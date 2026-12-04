@@ -1,0 +1,50 @@
+=== ITEM tech-92
+Some tools find things in data automatically. Examples are scripts that detect burning or building damage in satellite images, and classifiers, which sort items into categories. Do not treat what such a tool finds as evidence until you have checked how often it is wrong. There are two ways to check. First, run the tool on the same area for dates when nothing happened, and see whether it still finds something. In one investigation, a team's working theory was that the area was being burned on purpose, a scorched-earth campaign. Their satellite burn-detection script also found fires on dates in May when no fighting had been reported, and most of those fires were over the open water of Lake Chad. Those results disproved the team's theory. Second, check some of the tool's results by hand and count its mistakes. A text-extraction tool found 283 place names in a book, and about 3% of them were not places. Reading one section by hand showed that the tool had also missed about 5% of the place names. When Russell used a circle detector to count irrigation fields, he adjusted its sensitivity until its count matched what he could see in the image, and he noted the fields it still missed.
+
+=== ITEM tech-660
+The Berkeley Protocol separates information from evidence. Evidence is information that may be used to prove a fact in an investigation or a trial, so do not call everything you find evidence. For working notes, a screenshot is enough. For anything that may become evidence, save at least three things: the URL, the page's HTML source (the code behind the page) and a full-page screenshot that shows the date and time. Where they exist, also save three more things. First, save the embedded photos and videos as separate files. Second, save the metadata the platform shows, such as the uploader's name and ID, the post ID, the upload time and hashtags. Third, save the context, such as comments and the uploader's profile. Record who made the capture, the computer's IP address, the account used, and the date and time. Before you start, set the computer clock from an internet time server, so that the time stamps are right. Keep each file in the format you got it in, and write down anything the capture process changed. Bellingcat's Auto Archiver records a similar set for each link: an archived copy, a screenshot, the title, the upload time, the time of archiving and a hash (a short code calculated from the file, used to show the file has not changed). For videos it also records a thumbnail and the duration. In the International Criminal Court (ICC) Bemba et al. case, the defence argued that screenshots of a Facebook page were not the page itself. The defence also argued that the screenshots did not show who made the profile, or when and how the images were captured. A replayable web archive of the page, the platform's own metadata and a note from the person who made the capture could have answered more of those points. When you capture the same item again later, keep both versions, because a changed title or description is itself information. Keep the platform's raw data as you received it, not only the fields you copied out. Log each processing step, such as which tool pulled a date from the metadata and who changed a record.
+
+=== ITEM tech-96
+A misattributed image, one shown as being from an event it does not come from, is not always a hoax. A witness may have no photo of the event, or may not want to show the victims, and so may post a picture of a similar event to show what happened. People seeking help for a relative, campaigners and satirists also share misattributed material. After a new abuse, people often reshare older footage of similar abuses as part of the public response. So if you find that an image is older than the event, that shows only that the picture is not from this event. It does not show that the event did not happen. Check the claim on its own evidence. Do not repost the image as proof, because that exposes you to charges of spreading misinformation.
+
+=== ITEM tech-1322
+Vicarious, or secondary, trauma is distress caused by repeated exposure to other people's suffering, including through footage. It builds up and can arrive without warning. Being upset by one distressing video is normal and does not by itself mean harm, and most people recover. The greater risk comes from viewing such material again and again over time. Graphic images are not the only cause. Hateful text, extremist symbols, a sense of powerlessness, and seeing documented atrocities dismissed as fake can all do harm. Watch for changes in sleep (sleeping more, not sleeping, nightmares), in eating, drinking or drug use, and in mood, and watch for pulling away from people. Other signs include images that keep coming back and do not fade, feeling numb, a sense that life has lost meaning, and more drinking or overwork. Risk is higher if you have past trauma or a personal link to what you watch, if you hold yourself to perfectionist standards, or if you dismiss your own distress because the victims suffered more. When you notice the signs, step back, talk to colleagues and to people outside the work, and see a professional counsellor if the signs persist. Untreated symptoms tend to get worse, and trauma-focused therapies such as cognitive behavioural therapy (CBT) and EMDR help. Thoughts of harming yourself or others call for help at once. Acting on the signs also matters for safety, because a distressed researcher also makes security mistakes. To reduce exposure, first ask whether you need to see a graphic item at all before you open it. When you do need to see it, muting, previewing and blurring reduce exposure. Turn off autoplay where you can, because autoplay has shown people graphic footage they never chose to watch, such as a 2015 on-air killing on Twitter.
+
+=== ITEM tool-224
+The three-dot menu beside each Google result shows a description of the website the result comes from. Use that description as a starting point, not as an independent check of the site.
+
+=== ITEM case08-203
+UNCHANGED
+
+=== ITEM case08-204
+The obvious approach is to accept the claim that was circulating with the video. Several social media posts said it showed the crackdown on protests in Cameroon's English-speaking western regions. Digital Witness, the book this case comes from, reports this as the claim going round at the time, not as something the researchers tried. Taking the claim at face value would have put the abuse in the wrong region and given it the wrong motive.
+
+=== ITEM case08-206
+The researchers first checked that the video was not older footage, or footage from another country, posted again. They ran thumbnail images from the video through reverse image search, which looks for other copies of an image online. The search suggested that this upload was the earliest copy online. The social media profiles of the person who posted it suggested that he was based in Cameroon.
+
+=== ITEM case08-207
+UNCHANGED
+
+=== ITEM case08-208
+UNCHANGED
+
+=== ITEM case08-209
+UNCHANGED
+
+=== ITEM case08-210
+They searched for the site. BIR soldiers are based at several fortified bases in the Far North. Some of these bases have "BIR" painted in large letters on their roofs, and the letters can be seen in public satellite imagery. In Google Earth the researchers found a house inside a fortified area in Kolofata, a border town 70 km from Maroua. The house matched the features in the video.
+
+=== ITEM case08-211
+UNCHANGED
+
+=== ITEM case08-212
+UNCHANGED
+
+=== ITEM case08-213
+Do not let the claim that circulates with a video decide what you think it shows. First check that the copy you have is the earliest one. Then use the content to work out who is in the video, where it was filmed and why it happened. Clues in the video include insignia on clothing, the language spoken and the way people dress. Past reports about the same unit also help. Clues to a region narrow the search area enough that satellite imagery can find the exact site. A witness's account can then confirm the site.
+
+=== ITEM habit-9
+Provenance is who first recorded a claim, how, and when. Do not rely on a claim until you can name all three. Do not stop at a summary, an answer box (the direct answer a search engine shows above its results) or an AI output. Go back to the primary record, meaning the original: the scan, the registry entry, the original upload. If you cannot open a citation, treat it as missing.
+
+=== ITEM intro-7
+These principles come up again and again across sixteen years of the blog's puzzles, whichever tools were current at the time. They are ranked by how often they come up and by how much they matter when your findings will be used as evidence.

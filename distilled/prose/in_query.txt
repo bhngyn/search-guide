@@ -1,0 +1,75 @@
+=== ITEM tech-963 | tech | Find the term of art, then search again with it.
+A term of art is the word specialists use for something. Begin with a plain description of what you see or suspect. Then scan the snippets, the URLs and the first good pages for unfamiliar words. Russell calls this scanning anti-reading. Search again with the expert's term (for example "H pile", "progression map", "rights-of-way"). This step solves more stuck searches than any operator does. The term often turns up in a weak source or a foreign-language URL. In a library database, open the full record of a good hit and reuse the subject terms assigned to it. A librarian searching PsycInfo for unintended consequences found subject terms such as Intention and Social Processes to combine with the phrase. The best keywords are specific to the subject and almost certain to be on the page you want. To find a list of Syrian officers accused over chemical attacks, the names of two suspects together work better than Syria plus chemical weapons, because few other pages would name both. Medical words find pages by doctors, legal words pages by lawyers, and local slang pages from that region.
+
+=== ITEM tech-965 | tech | Search every name a place, person or thing has had.
+Places have historical, colloquial, official and transliterated names. Each name finds a different set of sources. Keep a running list of every variant you meet. Run the same query once per name. For older material, use the vocabulary of the period. This includes dated or offensive terms, because archives indexed material under them. Organizations change names too. A university's Department of Hygiene became a Division of Hygiene in 1927 and part of a Department of Public Health in 1941, so a person's old department may survive only under a later name.
+
+=== ITEM tech-967 | tech | Fill in the blank with a quoted phrase plus `*`.
+Take a standard sentence from a known document, one that recurs with small changes. Quote it, and replace the part that changes with `*`. This finds the next edition of a recurring report, other instances of the same phenomenon, or other people quoted on a topic.
+
+=== ITEM tech-969 | tech | Limit the search to the authoritative or local domain.
+Use `site:` with an agency host (`site:cdc.gov`), a whole TLD (`site:.gov`, `site:.sy`), a city or county site, or one newspaper. A TLD, or top-level domain, is the last part of a web address. This finds technical reports, local records and reader comments that rank low in a general search. `site:` needs a real hostname or TLD. US states have no TLD of their own. Before you trust a search with zero results, check that the domain really is `nj.gov`, for example.
+
+=== ITEM tech-971 | tech | Search in the language and on the country domain of the place.
+Searching in English misses most sources about events abroad. Find the local term of art. Direct translation is risky because of loan words and false cognates, which are words that look alike in two languages but mean different things. Combine the term with the ccTLD (the country's domain ending). Read the results through translation.
+
+=== ITEM tech-973 | tech | Compare perspectives by running one query across named outlets.
+For a contested event, run the same terms with `site:` restricted to several outlets in turn. Include national, state-aligned and local-language outlets. Then check the credentials of the analyst each outlet cites.
+
+=== ITEM tech-975 | tech | Use proximity to find connections between two entities.
+Google's undocumented `AROUND(n)` operator asks for two names within n words of each other. It behaves inconsistently, so check the snippets and do not assume it worked. Scan the snippets for the connection. Skip the travel ads and other irrelevant results. The operator works for two people, two places, or a claim and its subject. You can also search from both ends: research each entity separately and look for a person, place or group that appears in both. Check any link found this way. In the blog's own example, the shared link later turned out to be wrong and the post was corrected.
+
+=== ITEM tech-977 | tech | Exclude unwanted results, but sparingly.
+Sometimes a famous near-match or one dominant site fills the results. Remove it with `-term` or `-site:`. Choose a short word that is unlikely to appear in the true answer. Stop before the exclusions start to remove good pages too.
+
+=== ITEM tech-979 | tech | Keep your assumptions out of the first query.
+Leave out your hypothesis, the specific numbers in the claim, and locations you have assumed. Search neutral words ("behavior", not "aggressive"). Read the whole results page to test the premise before you narrow the search. This matters even more with LLM search (AI chatbot search), which tends to repeat a biased premise back to you. The people who post about an event describe it in their own terms. One may caption a video as soldiers massacring protesters, another as police repelling a terrorist attack. Search with the words each side would use, as well as neutral ones.
+
+=== ITEM tech-981 | tech | Don't take the top result as the answer.
+Ranking is not a check on truth. A student searching for the capital of the Belgian Congo in 1923 copied Kinshasa from the first result. That was the capital of a later country. Boma was the capital until 1926. A search about Holocaust crematoria returned revisionist sites in the top three places. Open the pages and read past the first few results, especially on topics you know little about.
+
+=== ITEM tech-983 | tech | See results without personalization in a private window.
+In 2021 Google News tailored its stories to your past activity on Google and YouTube and to topics you follow. To see the generic stream, open a private (incognito) browser window. Compare it with your usual results when you need to know what other people are likely to see.
+
+=== ITEM tech-985 | tech | Quote only the reliable fragment.
+Memory, OCR (software that turns scanned pages into text) and retellings all change the wording. Quote a short, distinctive fragment instead of the whole sentence. Keep details you trust, such as an author's name. Drop details you might be misremembering. Then read the context to see who is actually being quoted.
+
+=== ITEM tech-987 | tech | Force literal matching when the engine changes your query.
+Search engines substitute synonyms, correct spellings and localize results without telling you. This can ruin searches for rare surnames, transliterations and codes. Put the single word in quotes or switch to Verbatim, Google's exact-match mode. Supply your own synonyms with `OR` and do not rely on the engine's.
+
+=== ITEM tech-989 | tech | Log where and how you searched, and rerun the decisive queries.
+Results depend on the engine, your location and the date. Rankings change from week to week. The same query can give local results in one country and different results in another. A browser address bar can treat some queries differently from the search engine's own box. Each tool also has its own syntax: quotation marks that work in Google made a desktop file search fail. For each key query, log the engine, the country, the date and whether you were signed in. Before you treat a ranking or a missing result as evidence, rerun the query in another engine or with another region setting. A private window helps here too.
+
+=== ITEM tech-991 | tech | Find documents and files by file type and URL.
+`filetype:pdf` plus an exact title finds reports. It also finds legitimate preprint copies of paywalled papers. A preprint is an author's version posted before journal publication. `inurl:` with a filename, product code or directory pattern finds pages that have moved. It also finds other sites that reuse the same file. Read how a site arranges its paths, such as year folders or page numbers in filenames. Then you can point `site:` at a single directory.
+
+=== ITEM tech-993 | tech | Limit by time.
+Use date filters or `before:`/`after:` to find the current version of rules or figures that change fast. In image search, move the date window forward step by step. This finds the earliest appearance of a picture or meme and shows how it changed.
+
+=== ITEM tech-995 | tech | Turn key queries into alerts.
+An alert runs a search for you repeatedly and emails you new results. Build each alert from `site:` plus the exact form of the name that the source uses. Set up one alert per synonym phrase, so you can see which phrases produce results. Some chatbots can also run a search on a schedule and email a summary (ChatGPT and Gemini offered this in 2025). Write the task as a standing brief: what to search, the time window, the kinds of sources you want and the format of the summary. Keep sensitive case details out of these tasks, because they run on someone else's service. Every few months, review your feeds and drop the ones you no longer read. Material about an event can surface months or years later, so keep searches running for the life of an investigation.
+
+=== ITEM tech-997 | tech | When stuck, remove terms.
+Every added term or operator narrows the search. If a narrow query fails, remove operators and words one at a time. Zero results usually mean the query is wrong. They do not prove that nothing exists. Test any operator you read about on blogs before you rely on it.
+
+=== ITEM tech-999 | tech | Search a platform's own search differently from a web engine.
+A site's built-in search can be stricter than a web search engine. A long query of remembered words failed on Facebook, although every word was in the post. One rare word that was certainly in the post found it in fifth place. Start a platform search with the single rarest word you are sure of, then add terms. Web search engines cannot see most posts inside platforms such as Facebook. If the item was also published on an open website, search that site with `site:` and a quoted phrase, and use the wildcard operator for words you are unsure of.
+
+=== ITEM tech-1001 | tech | Look for words that mix two alphabets.
+In Kyrgyzstan, officials hid at least 72 tenders (invitations to bid for government contracts) from ordinary searches. They did it by typing Latin letters that look like Cyrillic ones. To catch this, scrape the procurement listings, which means collecting them with a program. Then flag words that mix the two alphabets. Words written entirely in Latin letters mean little, since tender titles often include brand names.
+
+=== ITEM tech-1003 | tech | In a language you don't read, build a glossary first.
+Start with an overview of the main actors, factions and places. Translate their names into the original script and search with them. Then switch to the spellings the groups themselves use, since machine translation can get names wrong. Use text recognition (OCR) on text in images and releases, and expect to fix its errors.
+
+=== ITEM tool-1060 | tool | Forcing an exact word
+The `+word` operator was removed in 2011. Put the single word in quotes instead, or use Tools > All results > Verbatim.
+
+=== ITEM tool-1061 | tool | Searching for synonyms
+The `~word` operator was removed by 2013. Write your own list with `OR`, such as `[car OR automobile OR vehicle]`.
+
+=== ITEM tool-1062 | tool | A search engine limited to a list of sites
+Google Custom Search Engine is now called Programmable Search Engine. You can still restrict it to sites you list. Whole-web search is being phased out.
+
+=== ITEM tool-1063 | tool | Searching headlines only
+Google News no longer has a headline field in advanced search. Use `intitle:` instead.
+

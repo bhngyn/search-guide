@@ -1,0 +1,273 @@
+=== ITEM case37-1128 | case37 | The question
+Ancient Egyptians brought food, drink and other goods to the tombs of the dead. Tombs such as Khufu's pyramid at Giza, built around 2600 BCE, were meant to last forever. After a pharaoh died, for how many years did people keep bringing offerings? How were the people who brought them organized, and what were those organizations called?
+
+=== ITEM case37-1129 | case37 | The obvious approach
+The obvious approach is to ask an AI chatbot. Russell asked ChatGPT. It said funerary cults (the regular bringing of offerings to a dead person's tomb) lasted for centuries, or several generations, with wide variation. It gave a few hundred years for state cults of the pyramid builders. That is a broad span with no sources.
+
+=== ITEM case37-1131 | case37 | step 1 (key step)
+Russell stopped asking the chatbot for the answer and used it only for a reading list. He asked ChatGPT for references, which show where the answer would be written down. It named three books: *The Complete Gods and Goddesses of Ancient Egypt* by Richard Wilkinson, *Death and Salvation in Ancient Egypt* by Jan Assmann, and *The Oxford History of Ancient Egypt*, edited by Ian Shaw.
+
+=== ITEM case37-1132 | case37 | step 2
+He got the Wilkinson book from his local library. The Assmann book came by inter-library loan, where a library borrows a book from another library for you. The Oxford History had a preview on Google Books. In the catalog he noticed a fourth book, *Death and the Afterlife in Ancient Egypt* by John H. Taylor.
+
+=== ITEM case37-1133 | case37 | step 3
+Three of the books were also on the Internet Archive, an online library where a free account lets you borrow a book and search inside it. He searched the full text of each for words the answer would contain: cult, offering and generation. Full-text search finds passages a book's index may miss. He read about 200 pages.
+
+=== ITEM case37-1134 | case37 | step 4
+Assmann writes that the organized mortuary cult seldom lasted more than one or two generations. Taylor says relatives, above all the eldest son, or priests did the work. Dead kings could be served longer through temple cults backed by the reigning pharaoh. So ChatGPT's several generations looked doubtful for family offerings. The books also separate family cults from state cults, a difference Russell says he had not thought about.
+
+=== ITEM case37-1135 | case37 | step 5
+To test the state cults, he searched [Ramesses II funerary cult]. Smithsonian magazine and the Archaeology Wiki site reported thousands of mummified ram heads found at Ramesses II's temple in Abydos. Offerings were made there about a thousand years after his death.
+
+=== ITEM case37-1136 | case37 | step 6
+For the second question, the answer was already in the books. Families served small tombs. For more important people, a fund paid until it ran out. For the most important, the state paid. A later ruler could end a cult, as the pharaoh Horemheb did when he set out to erase the earlier pharaoh Akhenaten from the record.
+
+=== ITEM case37-1137 | case37 | The answer
+Family offerings usually stopped within one or two generations. State-backed royal cults could last centuries, and at Ramesses II's temple about a thousand years. Families, priests, funds and the state did the work. The post gives no figure for Khufu's pyramid and no names for the organizations.
+
+=== ITEM case37-1138 | case37 | The lesson
+An AI answer can give a wide range with no sources. Use the chatbot for a reading list, then search inside the books. When a span varies widely, check whether it covers different groups, such as families and the state.
+
+=== ITEM case38-1142 | case38 | The question
+The Susquehanna River flows into Chesapeake Bay. Its drainage area is about 27,500 square miles, nearly half the land area of Pennsylvania. One dramatic point source of pollution, a single place where waste enters the water, turns an important tributary from clear to another colour. The task was to find it. The answer had to say what it is called, where it is, which tributary it flows into and why it exists. It also had to say what colour the water is just downstream.
+
+=== ITEM case38-1143 | case38 | The obvious approach
+The obvious approach is to paste the whole challenge into an AI chatbot. Russell did this, and Gemini gave a detailed answer that checked out. The problem is what it leaves out. It names one site as if it were the only one. It does not say whether other sites fit the question.
+
+=== ITEM case38-1145 | case38 | step 1
+Russell pasted the challenge text into Gemini. It named the Old Forge Borehole in Old Forge, Lackawanna County, Pennsylvania, which discharges into the Lackawanna River. It said the US Army Corps of Engineers drilled it in 1961 to relieve pressure in flooded coal mines that was pushing water into basements. The river turns orange.
+
+=== ITEM case38-1146 | case38 | step 2
+He checked the answer. A page on undergroundminers.com, a website that tracks US underground mining, and the Wikipedia articles on Old Forge and on the Lackawanna River all agreed with it. It was the site he had in mind.
+
+=== ITEM case38-1147 | case38 | step 3
+He gave the same prompt to ChatGPT, Claude, Grok and DeepSeek. ChatGPT and Claude agreed with Gemini. Grok named the Askam Borehole, which is real and turns Nanticoke Creek orange. DeepSeek invented an "Audubon Mine" but also named Shamokin Creek, which mine drainage really does turn orange. The post links Wikipedia articles on the Askam Borehole and on Shamokin Creek as support for both.
+
+=== ITEM case38-1148 | case38 | step 4 (key step)
+Russell treated the disagreement between the AI answers as a clue, not just as error. Different tools had named different real sites, so the question had more than one right answer. He listed four such sites: the Old Forge, Askam and Hughes boreholes and the Butler Water Tunnel at Pittston. The post does not say how he found the last two. It links a Wikipedia article on the Hughes Borehole and a US Environmental Protection Agency cleanup page on the tunnel. No chatbot said there were several sites.
+
+=== ITEM case38-1149 | case38 | step 5
+He then ran an ordinary Google search for a list, to see how many such sites exist: [list of boreholes in Pennsylvania that are acid mine discharge sources]. Acid mine drainage is acidic, metal-laden water flowing out of old mines. The results showed hundreds of such sites in the state, at least 100 draining into the Susquehanna.
+
+=== ITEM case38-1150 | case38 | step 6
+One result was an online map, "Abandoned Mines in Pennsylvania", on the millersville.edu website. Clicking a site gives details of the mine and its discharge.
+
+=== ITEM case38-1151 | case38 | The answer
+The site is the Old Forge Borehole, in Old Forge, Pennsylvania, on the Lackawanna River. It is a 1961 relief hole for flooded coal mines. Just downstream the water is orange. It is one of many. In his closing lessons Russell puts acid mine discharge points in the state at about 9,000. The post does not give a source for that figure.
+
+=== ITEM case38-1152 | case38 | The lesson
+Ask several AI tools the same question and verify every site or name they give. When they disagree, the question may have many answers. Then search for a list yourself, because an AI answers only the question as asked.
+
+=== ITEM case39-1228 | case39 | The question
+The challenge had two parts. Part 1 was to find data on how many US people had each number of years of schooling, from 1940 to 2013, and make a chart of it. Part 2 (extra credit) was to add people with post-graduate study, such as a master's, PhD, MD or law degree. In part 2, two official sources disagreed about how many doctorates the US awards each year. The task was to explain why.
+
+=== ITEM case39-1229 | case39 | The obvious approach
+The obvious approach is to decide that one agency is wrong, or that its survey missed people. For 1986 the Census Bureau gives about 100,000 doctorates and the National Science Foundation (NSF) about 30,000. NSF says 98% of new doctorate holders return its survey, so the missing 2% cannot explain a gap of three times. Both agencies may be counting correctly.
+
+=== ITEM case39-1231 | case39 | step 1
+Part 1. Russell searched [education data table by year]. The third result was the Census Bureau website. Its tables are filed under "Educational Attainment", the official term. A "Time series data" page (figures collected over many years) had a graph and a CSV file, a plain-text table that a spreadsheet can open. He also tried the National Center for Education Statistics (NCES) site but could not download decades of data from it.
+
+=== ITEM case39-1232 | case39 | step 2
+Part 1. He imported the CSV file into a spreadsheet and charted it. This answered part 1. These are totals of people at each level, not degrees awarded per year.
+
+=== ITEM case39-1233 | case39 | step 3
+Part 2. He found no post-graduate counts in the format of the part 1 chart. He turned to doctorates awarded per year and searched [number of doctorates awarded US]. An NSF data table on science and engineering graduates went back to the 1940s. He charted it with doctorate figures from the Census data site. The Census numbers were about three times higher. He could not explain it that day.
+
+=== ITEM case39-1234 | case39 | step 4
+Part 2. The next day he ran a similar query in Google Books: [number of doctorates awarded in US]. The first hit was the Science, Technology and Industry Scoreboard 2007, a report by the OECD (Organisation for Economic Co-operation and Development). A page says that NSF's definition of "postdoctorates" covers people with doctorates in science and engineering. That suggested NSF counts only science and engineering.
+
+=== ITEM case39-1235 | case39 | step 5 (key step)
+Part 2. He checked what each source counts as a doctorate. He had not written down where each table came from, so he closed everything and found them again. The Census figures were in its Table 815, doctorates awarded by field of study and year. He added a third source that breaks doctorates down by field: NCES Table 318.20, degrees conferred by field of study. If removing some fields made the sources match, the gap was one of definition.
+
+=== ITEM case39-1236 | case39 | step 6
+Part 2. He read the notes and definitions that come with the NCES table. One footnote lists the fields grouped under "Other", including agriculture, health professions, law, library science and public administration. This roughly matched the OECD definition. He subtracted the "Other" doctorates from the NCES totals, leaving out master's degrees.
+
+=== ITEM case39-1237 | case39 | step 7
+Part 2. The adjusted NCES numbers closely tracked the NSF numbers, with a small unexplained difference.
+
+=== ITEM case39-1238 | case39 | The answer
+Part 1 is the chart in step 2. For part 2, Russell did not add a post-graduate line in the format of that chart. He compared doctorates awarded per year instead. On the disagreement between the two sources, Russell concluded that the Census counts doctorates in all fields and NSF counts science and engineering only. The post does not chart the unadjusted NCES totals against the Census. For 2012 that was about 47,000 science and engineering doctorates out of about 170,000 in all fields.
+
+=== ITEM case39-1239 | case39 | The lesson
+When two credible sources disagree by a large factor, find out what each one counts before deciding one is wrong. The answer is often in the footnotes. Record where every data set came from as you go.
+
+=== ITEM case40-1243 | case40 | The question
+The challenge was a made-up mystery. A dead man's rucksack holds a vial of acetazolamide pills, fishing gear, a road map of northern California and a torn list of recently stocked lakes. The task had three parts. (1) Which lakes and reservoirs in Northern California were stocked with fish in 2014 and lie above 8,000 feet? (2) Which of those cover more than 500 acres? (3) How do you know the trip was to high altitude?
+
+=== ITEM case40-1244 | case40 | The obvious approach
+The obvious approach is to search one lake at a time for its height and stocking record. The post does not report trying this. The challenge post warns it would take roughly forever. Many separate searches can never show that the list of matches is complete. What worked was finding two complete lists that can be downloaded: every lake in the state, and every water that was stocked.
+
+=== ITEM case40-1246 | case40 | step 1
+Part 1. A Wikipedia list held only about 420 of some 3,000 named waters. Russell searched [USGS database California lakes reservoirs]. He found the Geographic Names Information System (GNIS), the US Geological Survey (USGS) database of official place names. It offered a file of about 2,000 California lakes with coordinates and elevation.
+
+=== ITEM case40-1247 | case40 | step 2
+Part 1. The word "stocking" found little. The state agency's term is "planting". A search for [California Department of Fish and Wildlife fish planting schedule] found that agency's schedule, which he exported as a table of waters and planting dates.
+
+=== ITEM case40-1248 | case40 | step 3 (key step)
+Part 1. With both full lists downloaded, he joined the tables on lake name, so each row held one lake's height, location and stocking dates. He did this because only complete data can show that no other lake fits. He kept plantings from January 2014 to January 2015, and sorted by elevation. Four lakes were above 8,000 feet. On a map none was high. One "Horseshoe Lake" was an old quarry in Alameda County, about 10 feet above sea level.
+
+=== ITEM case40-1249 | case40 | step 4
+Part 1. That result looked absurd, so he traced that one record back. The GNIS file had six Horseshoe Lakes, none in Alameda County, and its coordinates plotted slightly off. He searched [GNIS latitude longitude definition]. The file-format page showed coordinates in degrees, minutes and seconds, not decimal degrees as he had assumed. He converted them.
+
+=== ITEM case40-1250 | case40 | step 5
+Part 1. A search for [Horseshoe Lake Alameda County] showed it is a reservoir, which the lake file left out. He added the reservoir list. Every Horseshoe Lake in the joined table also had the same coordinates. The join used the name alone. So the one Horseshoe Lake planting row, with its coordinates, was copied onto all 11 Horseshoe Lake rows in the lake table. The post does not say how six became 11.
+
+=== ITEM case40-1251 | case40 | step 6
+Part 1. A join needs a key, the value used to match rows, that is unique for each lake. He joined again on lake name plus county, then filtered. He kept lakes north of latitude 39 degrees, roughly mid-state, that had been planted with trout. Only two were left, Lake Almanor and Baum Lake. The higher, Lake Almanor, is at 4,505 feet.
+
+=== ITEM case40-1252 | case40 | step 7
+Part 2. Searches gave Lake Almanor 43.75 square miles and Baum Lake 89 acres.
+
+=== ITEM case40-1253 | case40 | The answer
+Part 1: no planted lake or reservoir in Northern California lies above 8,000 feet. Part 2: so none meets part 2 either. Russell names Lake Almanor, Plumas County, the largest and highest planted lake, as the likeliest destination. Part 3: the acetazolamide pills show the trip was to high altitude. Russell notes that acetazolamide is a common prescription drug for altitude sickness.
+
+=== ITEM case40-1254 | case40 | The lesson
+To show that nothing meets a set of conditions, download the complete data and filter it. Join tables on a key unique to each item. When a result looks absurd, trace that one record back to its source.
+
+=== ITEM case41-1258 | case41 | The question
+The challenge gave an aerial photo of the California coast at 37.36872, -122.40683. It shows Highway 1 and flat land on a sea cliff. Between the road and the cliff edge are two marks: a long rectangle near the cliff and a thin line nearer the road. The task was to say what the rectangle was, when it was built and when it was removed. For extra credit, the task was to answer the same for the thin line.
+
+=== ITEM case41-1259 | case41 | The obvious approach
+The obvious approach is to treat the rectangle as an abandoned runway and search for old airfields. Russell did this. Older aerial images show a strip with X marks, and white shapes beside it that look like cars. The X marks suggested a closed airstrip. His runway searches found nothing nearby.
+
+=== ITEM case41-1261 | case41 | step 1
+Russell opened the coordinates in Google Earth Pro and used its historical imagery slider, which shows older aerial photos of the same spot. The site was blank in 1993. Images from 2003 and 2008 showed a runway-like strip, so it was recent.
+
+=== ITEM case41-1262 | case41 | step 2
+He searched [X mark on runway]. A US Federal Aviation Administration guide says an X marks a closed runway. He spent about 30 minutes searching for closed or abandoned airstrips. He found many around San Francisco Bay, but none near this site.
+
+=== ITEM case41-1263 | case41 | step 3 (key step)
+He tested the idea that the strip was a runway by measuring it. The white shapes beside the strip looked like parked cars, and they gave a scale. They made the strip only 2 or 3 car lengths wide. He measured it with the Google Earth ruler tool: 383 feet long and 41 feet wide. That is far too small for a normal runway. Russell said only aircraft that take off vertically or in a very short distance could use a strip that size. He said the staging area and ramps were too small even for those. So "runway" was the wrong category. This mattered because the right category gives the right search terms.
+
+=== ITEM case41-1264 | case41 | step 4
+He searched [photographs California coast] and found the California Coastline Project, a website of aerial photos of the coast. Its photo of the site showed a green strip labelled "San Mateo RC Airport". A search showed that an RC airport is a field for remote-controlled model planes.
+
+=== ITEM case41-1265 | case41 | step 5
+Guessing a club had built it, he searched [rc airport san mateo coast california]. This led to the Peninsula Channel Commanders, a Half Moon Bay club. Its history page says it moved to a field west of Highway 1 in 1999 and lost it when the land changed owners in fall 2008.
+
+=== ITEM case41-1266 | case41 | step 6
+GeoHack, a Wikimedia page that gathers many maps for one coordinate, linked to a crowd-edited map. It labelled the rectangle "Model Airplane Field" and the thin line "Ocean Shore Railway". In a followup post, Russell cites a blog post saying the field was torn up on September 30, 2008.
+
+=== ITEM case41-1267 | case41 | The answer
+The rectangle was the Peninsula Channel Commanders' model-airplane field. The club moved onto the site in 1999 and the field was torn up on September 30, 2008. The thin line is the Ocean Shore Railway. Its line on the ground runs up the coast toward Daly City. Russell says the railway lasted only a few years but gives no dates.
+
+=== ITEM case41-1268 | case41 | The lesson
+When the obvious search terms return nothing, test the premise behind them. A quick measurement can show the category is wrong. Then look for the organization involved, because its own history page often gives dates that no news report has.
+
+=== ITEM case42-1272 | case42 | The question
+The challenge gave a link to one file, named history-11-22-2014.kml, and nothing else. The task was to work out what was going on in the file and how you could tell.
+
+=== ITEM case42-1273 | case42 | The obvious approach
+The obvious approach is to put the file on a map and look at the whole trace at once. Russell's first answer post did this. But a line on a map does not show when each point was recorded, in what order, how fast the phone moved, or which points are errors.
+
+=== ITEM case42-1275 | case42 | step 1
+The file is in KML, Google Earth's format, and a search for [KML apps] listed programs that open it. Russell imported it into Google My Maps. Readers spotted two places on the trace: the Carolina Inn and the Costanoa Lodge, south of Half Moon Bay, California.
+
+=== ITEM case42-1276 | case42 | step 2
+He opened the file in a text editor. It holds a track: timestamps, then coordinates in the order longitude, latitude, altitude, the reverse of the usual order. In a spreadsheet he computed the speed between points. He used 55.3 miles per degree, which he calls a degree of latitude. In fact a degree of latitude is about 69 miles; 55 miles is closer to a degree of longitude at that latitude. The speeds are rough, but good enough to spot errors.
+
+=== ITEM case42-1277 | case42 | step 3
+He plotted speed against time, counted in days from 22 November (day 0). Gaps fell at night, when the phone was off. Day 0 showed freeway driving at up to 75 mph. Near day 4.5 one point showed close to 3,000 mph. From day 5.57 to 5.61 the phone moved at 5 to 18 mph: too fast for walking or running, too slow for a car.
+
+=== ITEM case42-1278 | case42 | step 4 (key step)
+He loaded the file into Google Earth and used its time slider to play the track forward, reading it as a sequence of events rather than a shape. Each point has a time, so order and speed show what happened at each place. The track starts in North Carolina, goes to Raleigh-Durham airport and stops while the phone was off on the plane. It resumes at San Francisco airport around 10 am. By 2 pm it is in Palo Alto, at about 65 mph, so by car. A later trip slowed from 25 to about 4 mph, partly on trails in the Los Altos Hills: a drive to a run.
+
+=== ITEM case42-1279 | case42 | step 5
+To name a building under the track, he switched Google Earth to its map view and searched for a lone asterisk, which puts a clickable marker on every known place. This named the start, the Carolina Inn in Chapel Hill, and an overnight stop on 26 November, the Costanoa Lodge.
+
+=== ITEM case42-1280 | case42 | step 6
+Some points jumped back and forth to one spot at over 100 mph, and some showed negative altitude. These were GPS errors. Computing speeds made them easy to find. He deleted them, leaving holes in the data. Without cleaning, the average speed for 26 November was misleadingly high.
+
+=== ITEM case42-1281 | case42 | The answer
+The file is the location history of Russell's own phone over about six days from 22 November 2014. He flew from North Carolina to San Francisco, went back and forth between home and work, ran, rode a bike and spent a night at the Costanoa Lodge. He says it even shows his favourite coffee shop. The 3,000 mph spike and the back-and-forth jumps are GPS errors. The post does not say what the 5 to 18 mph stretch was, but the bike ride fits those speeds.
+
+=== ITEM case42-1282 | case42 | The lesson
+Read a timed track as a sequence: order, timing and speed tell you what happened at each place. A track exposes a person's pattern of life: home, work, routines and trips. Clean it before you trust it, because logged data is not always right. Treat a track as sensitive personal data: collect only what the question needs, keep it secure, and do not publish the places it reveals.
+
+=== ITEM case43-1357 | case43 | The question
+In 2017, after a Bellingcat workshop, journalists at the Dutch public broadcaster KRO-NCRV looked at videos that Dutch police officers post on YouTube. A privacy expert had suggested the lead. One popular officer from the city of Almere filmed his working days for a channel with about 130,000 subscribers. In one clip he delivered legal papers to a house in Utrecht, with the house number blurred. Yet the team could trace the address by following the route he rode to it. So they surveyed dozens of hours of police video. Their worked example is a clip in which the officer was called to inspect a garden whose owners had refused to maintain it. The task was to find out whether a viewer could locate the garden from the video alone, and how often the officers' videos gave away where an incident happened.
+
+=== ITEM case43-1358 | case43 | The obvious approach
+The obvious approach is to assume that blurring is enough: if a house number or a face is blurred, the place and the people are protected. This fails because the rest of the frame still shows the route, road signs, buildings and roofs, and anyone can compare them with satellite images and Street View.
+
+=== ITEM case43-1360 | case43 | step 1
+The team knew the officer worked in Almere-Buiten, a district of Almere, so they started there.
+
+=== ITEM case43-1361 | case43 | step 2
+They paused the clip where the police car turned at a roundabout. A road sign named a street and a neighbourhood. They entered both names in Google Maps, which led to a street.
+
+=== ITEM case43-1362 | case43 | step 3
+A little later a church sign appeared on a building. The two signs together pointed to one road. They compared the shots with the map and confirmed that the car was driving along it.
+
+=== ITEM case43-1363 | case43 | step 4 (key step)
+In the garden, the camera showed two houses, some trees and solar panels on a roof, and a few seconds later a flat concrete wall on one side and a low-hanging roof on the other. These are shapes that can be seen from above. So the team searched the satellite view near the road they had found for that combination of wall, roof and panels. After about ten minutes they found a matching street in a nearby neighbourhood.
+
+=== ITEM case43-1364 | case43 | step 5
+They checked each object in the video against the satellite view. Then they placed Street View at the corner where the officer held his camera. The view matched.
+
+=== ITEM case43-1365 | case43 | step 6
+They applied the same method to almost 46 hours of video in 178 clips from two YouTube channels.
+
+=== ITEM case43-1366 | case43 | The answer
+Yes. The garden could be found from two signs and the shapes of a wall, a roof and solar panels, without any house number. Across the 178 clips from the two channels, the team traced the exact location of 23 incidents. The article points out that the same would apply if the call had been about domestic violence, even with faces blurred. After the findings were broadcast on the Dutch television programme De Monitor, the police opened a complaints desk for people whose privacy had been harmed, and some of the officer's videos were taken offline. The police said officers did not need social media guidelines.
+
+=== ITEM case43-1367 | case43 | The lesson
+Blurring faces and numbers does not hide a place. Signs, the route, roof shapes and walls can identify an address. Before you publish footage that shows private people or homes, try to locate it yourself as a stranger would. If you can find the address, so can anyone.
+
+=== ITEM case44-1371 | case44 | The question
+In January 2018 a researcher showed that the fitness app Strava revealed sensitive places, such as secret military outposts, by publishing the routes of people exercising there. Polar, a company that makes heart-rate monitors, runs a site called Polar Flow where users share their exercise sessions on a map. Bellingcat and the Dutch news site De Correspondent asked whether Polar's public data could identify people who work at sensitive sites, such as military bases, intelligence agencies and embassies, and show where they live.
+
+=== ITEM case44-1372 | case44 | The obvious approach
+The obvious approach is to treat each session on the map as an anonymous dot. One run across a base says little about who ran it, and secret sites are often blurred on Google's satellite images. This misses how Polar linked the data: every session belonged to a profile, often with a full name and photo, and the site would show all of that profile's sessions together.
+
+=== ITEM case44-1374 | case44 | step 1
+The team opened Polar's map at a military base and selected one session that started there. This showed the profile that had recorded it.
+
+=== ITEM case44-1375 | case44 | step 2 (key step)
+Instead of studying the base, they followed the person. Polar showed every session a user had recorded since 2014, anywhere in the world, on a single map. Other fitness sites showed one session at a time. People tend to switch their trackers on and off at their front door, so the start and end points of many sessions clustered at one house. A single session could be off because GPS is imprecise or because the user started a short way from home, but dozens of sessions usually averaged out to one address.
+
+=== ITEM case44-1376 | case44 | step 3
+At an airbase known to host nuclear weapons, a few clicks found a senior officer who jogged across the base in the mornings, and a house not far away where many of his runs began and ended. His profile gave his full name.
+
+=== ITEM case44-1377 | case44 | step 4
+They confirmed identities by comparing names and profile photos with social networks, including LinkedIn. For one soldier, Polar showed sessions at several bases and at what was likely his home.
+
+=== ITEM case44-1378 | case44 | step 5
+They measured the scale. By scraping Polar's site, which was itself a security flaw, they listed nearly 6,500 users who had exercised at more than 200 sensitive sites, with over 650,000 sessions between them.
+
+=== ITEM case44-1379 | case44 | step 6
+They tested the privacy settings. A profile set to followers only still showed a name, photo and stated location. Making sessions private applied only to new sessions. Even private sessions could be linked to one user, and in one apartment building the altitude at the start of some runs matched a particular floor.
+
+=== ITEM case44-1380 | case44 | The answer
+Yes. Polar's map let anyone go from a sensitive site to a named person, their full exercise history and, in many cases, their home. The people found included staff at bases thought to hold nuclear weapons, at intelligence agencies and at embassies. The article describes them only by role and place, not by name. After the investigation Polar temporarily suspended its explore feature and said it was working on further fixes.
+
+=== ITEM case44-1381 | case44 | The lesson
+Data that is harmless one item at a time can identify a person once combined. Ask what a source reveals when you follow one person across it, not just what one item shows. When you report such a pattern, describe the people by role, not by name.
+
+=== ITEM case45-1385 | case45 | The question
+The author of the article, a security specialist, was once running a penetration test, an authorised simulated attack, against a large European company. He sent phishing emails to its executives, linking to a server he had just set up, and watched the server's logs for visitors. A few hours later the server received a connection from an IP address that belonged to Skype, a chat and calling service. Minutes later another came from a different Skype server. The server was brand new, so there was no obvious reason for Skype to know about it. The task was to find out why Skype was visiting, and what that means for investigators who share links.
+
+=== ITEM case45-1386 | case45 | The obvious approach
+The obvious approach is to read the visits as routine automated traffic, such as anti-virus software checking a link, which was among the things he was watching for. That did not fit. The requests came from a chat service, not a security scanner, and they came to an address almost nobody knew.
+
+=== ITEM case45-1388 | case45 | step 1
+After sending the emails, he watched the server for clicks, anti-virus checks or anything else suggesting success or discovery. For several hours there was little activity.
+
+=== ITEM case45-1389 | case45 | step 2
+Then the two connections arrived, minutes apart, from different Skype servers.
+
+=== ITEM case45-1390 | case45 | step 3 (key step)
+He asked what Skype does when someone pastes a link into a chat. Like many messaging apps, it fetches the page to build a small preview. So the visits meant that someone had pasted his server's address into a Skype chat: people at the company were talking about it. He then reproduced the effect with his own Skype account.
+
+=== ITEM case45-1391 | case45 | step 4
+To see how other apps behaved, he set up a small Python web server on a cheap cloud server that logged the IP address and headers of every visitor, and gave it a domain name. He then pasted links to it into a range of messaging apps.
+
+=== ITEM case45-1392 | case45 | step 5
+Several apps, including Slack and WhatsApp, fetched the preview from the sender's own IP address. Facebook and Skype fetched it from their own servers, which hid the sender's address but still showed that the link had been posted there. Wire sent almost no headers, which is itself unusual enough to stand out. Some apps, including Signal, made no previews in his tests, which were published in January 2019.
+
+=== ITEM case45-1393 | case45 | The answer
+The company's incident response team had found the phishing server and was discussing it in Skype, and Skype's preview requests gave that away. He knew he had been spotted and changed tactics. For investigators the risk runs the other way: pasting a link to a subject's website into a chat can tell the subject that someone is discussing it, and in some apps it also reveals your IP address.
+
+=== ITEM case45-1394 | case45 | The lesson
+A site's owner can see more than your visits: a link shared in a chat can show up too. Before you pass a link to a site you are investigating, break it so the app cannot open it, for example by writing hxxps for https and putting brackets around the dots, or turn off link previews. A VPN hides your IP address but does not stop the preview request. Test the apps you use.
+

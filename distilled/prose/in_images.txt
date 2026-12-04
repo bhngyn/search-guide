@@ -1,0 +1,156 @@
+=== ITEM tech-235 | tech | Check the file's details before searching the image.
+Check the file name, alt text (the text description attached to an image on a web page), tooltip and EXIF metadata first. EXIF is the information a camera stores inside the file, such as GPS coordinates and timestamps. These can settle the location and time of day directly, and AI assistants usually do not read them for you. EXIF can be removed or forged, so test it like any other claim.
+
+=== ITEM tech-237 | tech | Zoom to full resolution and read everything.
+The strongest clue in a picture is often text: plaques, signatures, artists' initials, aircraft tail numbers, brand names on hardware and words reflected in glass. Flip reflected text horizontally so you can read it. Search for the rarest readable string in quotation marks. Use a viewer that shows the real pixels without smoothing, so that you are not misled by detail the software has invented.
+
+=== ITEM tech-239 | tech | Crop to the part other people photograph.
+A reverse image search looks for other copies of a picture or pictures like it. It often fails on a whole cluttered scene. A cropped landmark, logo, statue or single animal works better, because it matches how thousands of other people have framed the same thing. Try several crops quickly. A live-crop tool lets you run dozens in under a minute. Different crops can give completely different answers.
+
+=== ITEM tech-241 | tech | Search for other people's photos taken from the angle you need.
+Satellite and street imagery cannot show the back of a sign or a view from far away. Add the viewpoint, or the equipment that would produce it, to an image search. "Hollywood sign back" showed the support frames and ladders behind the letters. "Farallon Islands telephoto" found photos of the islands taken from San Francisco, 30 miles away. Read the captions. A NASA picture of the aurora seen from space was a composite: ultraviolet satellite data laid over a separate image of the Earth.
+
+=== ITEM tech-243 | tech | Run the same image through several engines.
+Google/Lens, Bing, Yandex and TinEye each index different pages. An image that one of them misses can be an exact hit in another. Lens is best at identifying what an object is. A near-duplicate search matches the same picture, not just the same subject. It is better for finding other copies, the earliest publication and the photographer.
+
+=== ITEM tech-245 | tech | Follow the wrong image matches for clues, then browse the candidate's own collection.
+In 2026 Google Lens's top match for a stained-glass window was a different window, and its AI Mode named another wrong one. The second Lens result led to a Washington National Cathedral service booklet that showed the target window. Russell then paged through the Wikimedia Commons category for the cathedral's windows. There he found the window, its designer and its date. He confirmed them in a docent talk on windows linked from the cathedral's own website. Open each match to check that it really is the same object, and follow the near misses.
+
+=== ITEM tech-247 | tech | Add words to the image search.
+After you upload the image, add a context word that you know is true. This can be a city, a category such as "medical" or "parking", or the rarest word visible on the object. You can also add a site: restriction, which limits results to one website. Both bring the results closer to the right subject. Add only hints you know are true, because a wrong location hint made AI answers worse. Lens identifies what an object is. Classic reverse image search finds similar pictures and shows a best-guess query that you can edit. In 2023 the Lens panel had a "Find image source" button that opened it.
+
+=== ITEM tech-249 | tech | Undo edits and clean up the input.
+Images that are flipped, recoloured or low-resolution can defeat matching. Mirror the image back, convert it to greyscale, or redraw a tiny symbol as a clean outline before you search. If the image is printed or in a book, take a screenshot of it and reverse-search that. This can turn up a sharper original, such as a postcard. Reversed text or numbers give a mirrored image away. In 2014 a fake soldier's profile posted a missile launcher photo that reverse search could not match. Its licence plate read backwards, and once the photo was flipped back, searches found the original.
+
+=== ITEM tech-251 | tech | Test authenticity: earliest copy, then physical consistency.
+For a viral image, reverse-search it and trace it back to the earliest publication. A "California mudslide" turned out to be a 2010 photo from Taiwan. Then zoom to the pixel level. Look for halos around inserted objects, missing shadows, and light that falls from different directions on different parts of the picture. Also look for markings that are implausible, such as national roundels (circular national insignia) or signage. Look for editing leftovers too, such as a stray cursor. Video can be staged too, so check that injuries and movement fit what is claimed. A 2014 video appeared to show a commander in eastern Ukraine ordering two hostages to be shot. The Ukrainian fact-checking group StopFake showed it was staged: there was no blood, and the men fell in a way that did not fit the direction of fire. One of the men later told journalists it was a stunt.
+
+=== ITEM tech-253 | tech | Flip between near-duplicates to see what changed.
+Overlay two versions of an image and switch between them quickly, so that every changed pixel shows up. You can use browser tabs, an animated GIF or a swipe slider. Do not assume one of the two is the original, because both may be edits of a third image. Automated comparison tools only help when the lighting and season match.
+
+=== ITEM tech-255 | tech | Narrow the date with dated comparison photos.
+When the metadata is gone, find other dated photos of the same spot. Compare vegetation height, fences and construction. Combine that with outside facts that limit the date, such as when an aircraft was bought or when an operator went bankrupt. A feature can be hidden by shadow or time of day in one image and visible in another.
+
+=== ITEM tech-257 | tech | Measure using a known object in the frame.
+You can estimate a size or height that has not been published. Compare its length in pixels with something in the picture whose size is documented. For a person's height, use several group photos in which the person stands beside companions whose heights are recorded. The reference object must be in the same image, at the same distance and angle from the camera, and its size must be known independently. Treat the result as an estimate and cross-check it with a second, independent method. For example, average measurements from several satellite images, or ask the local authority or manufacturer.
+
+=== ITEM tech-259 | tech | Identify explosive ordnance from images, and never go near it.
+Explosive ordnance means munitions that contain explosives, such as bombs, shells, rockets, mines and grenades. Never approach one, never ask a source to move it or get closer, and never encourage others in your posts to touch it. Tell people to report it to the police or another relevant authority. Verify the image first, then reverse-search it for earlier identifications. Then read any text. Larger munitions are often stamped with the model, date and lot, and items made in NATO countries often carry a CAGE code, a supplier code you can look up in a US government database. Next check the colour, since some countries' codes mark the filling or a practice round, and the shape and size. Use place and date to rule candidates out: a Russian mine first shown in public in 2021 is unlikely in an earlier image. Look at what lies nearby, such as crates, fuzes, casings and the plastic safety caps removed from mines before they are laid. In 2014 a shoe beside rocket debris in Syria, 23 to 28 cm long by shoe-size charts, gave the rocket's rough width; a tourist's high-resolution photos from a Russian military museum confirmed the match. Compare your item with verified examples in a reference collection such as the Open Source Munitions Portal. An online identification is preliminary, so report the likely type and have a munitions expert confirm it. Bellingcat itself later corrected several weapon identifications in a 2025 article.
+
+=== ITEM tech-261 | tech | Read a weapon's markings, then trace it through arms-trade records.
+First place the weapon in a class. Small arms, such as pistols and rifles, can be carried and used by one person. Light weapons, such as larger machine guns, rocket-propelled grenades and mortars, need a small crew. Heavy weapons include tanks, helicopters, fighter planes and warships. Then read the markings. They usually give the maker or the country of origin, and sometimes the factory or the arsenal that stored the weapon. Note the model and the calibre, which is the diameter of the bullet. A serial number can trace the weapon when it appears in records of manufacture, import, export, licensing or transfer within a country. Match the weapon against the photos in a weapons reference database. Arms-transfer data shows which countries supplied which weapon systems to whom, and in which years, and arms-embargo data shows whether that supply was banned. Journalists used tracking tools and open-source data to show that armoured vehicles and weapons made in the United Arab Emirates and Turkey reached warring factions in Libya despite the UN arms embargo. They could not visit the sites, so satellite imagery helped verify the claims.
+
+=== ITEM tech-263 | tech | Identify a drone from the screen its pilot sees.
+Drone footage alone usually shows only the general type. Smooth, stabilised video from a hovering camera suggests a small consumer quadcopter. Grainier, jerkier video from high up suggests a larger fixed-wing drone. The pilot's display tells you more, because combat clips are often filmed off the controller's screen and each maker's app looks different. Match the interface to an app, look up in the maker's manuals which models work with that app, then use details on the screen to narrow the list. In a 2024 guide's examples, a 7x zoom box pointed to the DJI Mavic 3, the only Mavic with that zoom. A bottom-light warning suggested a bomb-dropping attachment, because these are often worked by the light switch. Infrared video shown in an unfamiliar app pointed to an enterprise model whose app was missing from the maker's main download page and appeared only in that model's manual. An icon that a software update removed tells you the software is old, not the footage: the pilots may simply have avoided updates. Wide fisheye video, signal noise, battery-voltage readouts and propellers in the frame mark an FPV drone, a hand-built drone flown through a headset. Apps change, so check the current manuals, and report the likely type, not a certain model.
+
+=== ITEM tech-265 | tech | When software counts things in imagery, check its count against what you see.
+Detection tools can count objects such as circular irrigation fields in a satellite image. Their results depend heavily on settings. In one test, changing a single sensitivity setting gave counts from 172 to 3,459 for the same image. First decide what counts, for example whether a faint, disused field counts. Then tune the settings until the marked objects match what you see in the image. Record each setting with the count it produced. Report the error in both directions. In that test the tool missed about 20 small and 5 large fields in one image, and marked a few circles that were not there in another.
+
+=== ITEM tech-267 | tech | When image matching fails, describe it in words, then search the category.
+Plain descriptive queries in Images mode often work where reverse search does not, for example [orange white stripe sign gas pipeline]. You can also search for the category of symbol, such as veteran tombstone emblems or regional flags. That leads to a catalogue you can scan by eye. Once you have the proper name, search on it and refine.
+
+=== ITEM tech-269 | tech | Read unfamiliar scripts and symbols with recognition tools, then confirm with people.
+Use camera translation, handwriting input or a tool that finds a symbol from your drawing to get the actual characters. Then copy the characters into a search engine. Try more than one route for OCR (software that reads text from images) and for translation, and compare the results. If you are not sure of the language, ask a fluent person, because an AI's guess at the language can be skewed by the surrounding context.
+
+=== ITEM tech-271 | tech | Search video for moving things, processes and places you can't reach.
+Use video for moving objects, rituals, pronunciation and walk-throughs of sites. Descriptions and comments often name the creator or the location. Download clips so that you can step through them frame by frame. Reverse-search stills taken from them.
+
+=== ITEM tech-273 | tech | Search transcripts to find what was said in audio and video.
+General web search covers podcasts poorly. Podcast search engines index episodes, and some search the words spoken in them. Many podcasts and videos publish transcripts, which let you search for an exact phrase. A half-remembered radio episode was found only because its transcript was online. On YouTube, open a video's transcript and search it for your key terms to check that the video covers your topic. To make your own recordings searchable, transcribe them. Uploading a witness recording to a transcription service sends it to a third party. Instead, transcribe locally with an open-source speech model such as OpenAI's Whisper (or whisper.cpp), which runs on your own computer.
+
+=== ITEM tech-275 | tech | Listen to a video's sound for clues.
+Investigators study a video's pictures and often ignore its sound. Decide what you are listening for: names of people and places, a language or dialect, bells, trains, aircraft, birds, traffic-light signals, weather, or a radio or TV in the background. Extract the audio track, for example with the VLC media player, so you can replay it and clean it up. Identify the spoken language with a language-identification tool, then confirm it with a speaker of that language. Compare a sound you cannot place with reference recordings, such as xeno-canto for birdsong. If you identify a bird, check its range as you would for any species in a photo. Treat a match as one clue among others, not as proof of place. Uploading a sensitive recording to an online converter or translation app sends it to a third party, so work locally where you can.
+
+=== ITEM tech-277 | tech | Check suspect audio twice: is it AI, and is it this person?
+A voice clone is synthetic speech made to sound like a real person. WITNESS, a human-rights video organisation, runs a team of forensic experts who examine suspected deepfakes for journalists and rights groups. In 2025 audio was the most common and the hardest material that team handled. Background noise and people talking over each other lower detectors' confidence. Detectors also do worse on languages they were not trained on, such as Khmer and Bolivian Spanish. Ask for the original file, because a recording played on one device and captured on another loses detail. A finding of no AI does not rule out an impersonator, so check separately whether the speaker is who the clip claims. Compare the clip with authentic recordings of the same person. Ask a native speaker of the language and dialect to listen for rhythm, grammar and word choice. In one 2025 case a Spanish linguist's analysis helped show that a disputed recording of Evo Morales was real. In another, experts generated AI audio of the purported speaker's voice and compared it with the leaked clip. That method needs specialist skill and enough authentic speech, which less-known people may not have.
+
+=== ITEM tech-279 | tech | Treat AI image identification as a lead, never a finding.
+AI assistants that accept images, and the AI overviews shown with image results, confidently name the wrong building or place. They have even invented reflected text. They rarely warn you when they cannot read something. Ask "did you capture everything?", and tell them to write "can't read" when unsure. Then check every claim against near-duplicate matches, the metadata and a primary source, meaning an original record of the fact. Image search tools give no measure of confidence, and their answer changes with the part of the image you select. Select a region that holds every feature an expert would need, such as leaves, fruit and branches together. In 2026 Google Lens and Gemini disagreed about the same photo, and Gemini named the wrong building although the photo's EXIF showed where it was taken.
+
+=== ITEM tech-281 | tech | Treat manipulation detectors as weak evidence.
+Tools that detect image manipulation often flag areas that were never edited. Look for an innocent explanation and an earlier copy first. Run several tools before you call an image doctored. When a Bellingcat contributor ran 13 tools on two disputed photos, only one result matched the edit that was claimed. Reusing old images is a more common trick than editing them.
+
+=== ITEM tech-283 | tech | Before you geolocate an image, check that it has hard anchors.
+Soft cues give a scene its atmosphere: building style, wet paving, bicycles, weather. Hard anchors tie it to one place: a readable street sign, house numbers, a named shop, a row of façades you can match, a landmark. Real streets are full of dull administrative detail, such as doorbells, mail slots, parking signs, drain covers and plaques. Nico Dekens, a former Dutch law-enforcement intelligence analyst, found that AI-made scenes tend to have the atmosphere without that detail. In one experiment in mid-2026, he had ChatGPT make a fictional Amsterdam street. A new ChatGPT chat, given only the image, placed it on a real street with high confidence, based on a street sign the image did not contain. It then judged the picture likely to be a real photograph. Finding no visual flaws does not show that an image is real. List every clue in a table, and mark whether each is readable, searchable and unique. If nothing anchors the image, report it as not geolocated. When you mark up an image, draw on a separate layer over an untouched copy. In the same experiment, the AI tool redrew the scene while adding its notes, and added a street sign.
+
+=== ITEM tech-285 | tech | Look for the real footage a deepfake was built from.
+A deepfake is video or audio that AI has altered or generated to show someone doing or saying something they did not. Many deepfakes are built on real footage. Before you study the pixels, search for other recordings of the same event, speech or press conference, and compare them side by side. In 2025 a video shared nearly 700,000 times on X appeared to show a Pakistani general admitting the loss of two aircraft. Bellingcat found a 2024 clip of the same press conference. The microphones, his position next to the flags, his movements and the cut to the audience were identical, so new audio had been laid over old footage, with his lips appearing to follow it. A matching source clip is strong evidence. Visual glitches and detector scores are weak evidence, and detectors struggle most with what investigators usually have. Copies that were filmed off a screen or compressed many times lose the traces detectors rely on. Many detectors are trained on faces, so they do poorly on explosions, fires and night scenes.
+
+=== ITEM tech-287 | tech | Check suspected AI product images against each other and the listing.
+AI image generators are poor at drawing the same object twice. Warning signs are a single photo pasted into several scenes, with no other angles, or several photos in which details change, such as a pattern, the shape of a horn or the reflections in the two eyes. Look for lines that do not join and blurred, smudged patches. Read the full title and description for admissions, such as a mug described as crystal-like rather than crystal, or ornaments that look three-dimensional but are described as flat. Compare buyers' photos in reviews with the listing. Reverse-search the images. You may find the same item from other sellers, older removed listings with bad reviews, or an AI stock image that matches a seller's or author's profile photo. Check whether the seller or author exists outside the platform. Treat these signs as leads to check, not proof.
+
+=== ITEM tech-289 | tech | Date a photo from things that change.
+List the features in the photo that change over time: shop signs, event banners, posters and building work. Search for the event or campaign named on a banner to find its date. Collect other people's dated photos of the same building front to narrow down when a sign changed. The same works for maps and globes: list the countries and borders shown, and find when each existed. A globe that still showed South Arabia, which existed only from 1962 to 1967, could not have been made later than 1967. Border changes give a range of a year or two, so confirm with a catalogue record, such as a dealer's or library's listing with the same maker's code. Street View's older captures of the same spot help with small, short-lived details. In 2017 a man posted a photo of himself outside Harrods in London. Matching the stickers on a pole behind him to older Street View captures showed that it was taken before May 2015, more than two years before he posted it.
+
+=== ITEM tech-291 | tech | Gather every video of an event, starting with livestreams.
+After a major event, search livestream platforms first, because they carry the earliest footage. Then search that day's uploads with the words and hashtags local people use, in their language. Reverse-search thumbnails and stills to find the original upload of each clip. Then link clips through what they share. Amnesty's student investigators placed a hospital video that had few location clues by spotting a child in distinctive polka-dot trousers. The same child appeared, being carried away, in a video they had already geolocated to the market that was bombed.
+
+=== ITEM tech-293 | tech | Get a TikTok video's exact upload time and view count from the page source.
+In 2022 TikTok showed only the upload date and a rounded view count. The page-source fields below still worked in December 2026. Open the video in a desktop browser, view the page source, and use Find to search for createTime. The createTime next to the video's own ID number is the upload time in Unix time: the number of seconds since 1 January 1970, UTC. A later createTime, in the account details, is when the account was made. Convert the number with `date -r 1564234358` on macOS, `date -d @1564234358` on Linux, or any Unix time converter. Search for playCount to get the exact number of views. Compare the exact upload time with other copies of the clip: a copy posted after the same video appeared on another platform is probably a repost. Bellingcat's 2022 guide adds three more checks. If the creator recorded their own sound, the original sound link lists other videos that reused it. Searching a username or place with #duet or #stitch, plus the app's date filter, finds reactions to a video. In the mobile app, the profile shows linked accounts, and links in the bio, such as Linktree pages, can lead to other accounts.
+
+=== ITEM tech-295 | tech | Decode licence-plate formats.
+A plate's colour and format can show the type of vehicle, and where or by whom it is registered. In Russia, for example, black plates mark military and state security vehicles. Their last two digits show which branch, such as the National Guard. A plate may not identify the owner, but it can show which ministry or branch is moving equipment. Look up the local plate system before you read a plate.
+
+=== ITEM tech-297 | tech | Read a symbol in context before labelling it.
+Symbols used by extremists are often ambiguous or ironic, and many have innocent uses. Search for the symbol, reverse-search the image and check databases such as the ADL's. Before you call it extremist, look at who posted it, what other symbols appear with it and who it is aimed at.
+
+=== ITEM tech-299 | tech | Judge a fighter's affiliation from several features, never one.
+To work out which side a fighter is on, combine the uniform, patches, weapons, flags and language. Match the camouflage against a pattern catalogue such as Camopedia. Search any words on a patch, and look up rank badges in a comparative rank list. Identify the weapon, for example with the Small Arms Survey's resources, and ask which forces are issued it. Each feature alone can mislead. Camouflage is sold on the black market and small arms spread widely. Soldiers may wear another group's patch to disguise themselves or show support: a Russian soldier in Syria was photographed wearing a Hezbollah patch. Language can expose a false caption. A torture video said to show Syrian forces had people speaking Urdu, and an upload from more than a year earlier showed it was not from Syria. In Manipur, India, a patch on a fighter's fatigues was reverse-searched to a news story that showed the armed group's flag. State the result as an assessment and list the features that support it. In a 2017 video of soldiers beating detainees in Cameroon, the letters BIR on T-shirts named an army unit. One victim spoke Fulani, and a woman wore her clothes and hair in the Kanuri style. Together these placed the scene in the Far North, not in the English-speaking regions that posts claimed. Courts have also weighed footwear, headwear, vehicles, signs of rank and what perpetrators say about themselves.
+
+=== ITEM tech-301 | tech | Trace a technical symbol to the standard that defines it.
+Many symbols on equipment, labels and signs are defined in international standards from ISO and IEC. Reverse-search the symbol, or paste the character into a search engine, to get its name. Then look it up in the ISO Online Browsing Platform, which lets you search and browse the standard symbols. The exact definition can matter. The two common power symbols look alike, but one marks a switch that cuts the power fully and the other marks a switch that only puts the device into a low-power state.
+
+=== ITEM tool-403 | tool | Image colour filters, including black-and-white
+under Google Images Tools. Date filters show when an image was uploaded or scanned, not when the photo was taken.
+
+=== ITEM tool-405 | tool | Yandex reverse image search
+though access and coverage vary by region.
+
+=== ITEM tool-407 | tool | "Visual matches" section below the AI overview
+It worked in late 2025, but the layout changes often.
+
+=== ITEM tool-409 | tool | ImageEdited.com metadata and editing check
+FotoForensics ELA (2015): [still works]. ELA is error level analysis, which highlights parts of an image that were compressed differently.
+
+=== ITEM tool-411 | tool | Shapecatcher and the Google Docs special-character draw box
+Both find a character from a shape you draw.
+
+=== ITEM tool-416 | tool | Gemini and other vision LLMs for shelf OCR
+Shelf OCR means reading the text on items in a photo of a shelf, such as book spines. A vision LLM is an AI model that accepts images. Quality varies by model version, so always verify.
+
+=== ITEM tool-418 | tool | Google Lens for similar images, exact copies and refined searches
+"Visual matches" lists similar images. "Exact matches" lists pages that use the same image. "Add to your search" lets you add words to narrow the results.
+
+=== ITEM tool-419 | tool | Podcast search engines
+In a 2022 test, ListenNotes found the most relevant episodes and accepted quoted phrases. Google Podcasts, also tested, has since closed.
+
+=== ITEM tool-420 | tool | YouTube transcript panel
+Open the transcript from below the video, then search it with the panel's search or Ctrl-F.
+
+=== ITEM tool-421 | tool | MATLAB `imfindcircles` circle detection
+It finds circles of a set pixel size in an image, with a sensitivity setting you must tune. MATLAB is commercial software.
+
+=== ITEM tool-422 | tool | xeno-canto and the Macaulay Library for reference sounds
+xeno-canto collects bird recordings from around the world, and the Macaulay Library at the Cornell Lab of Ornithology holds recordings of birds and other wildlife. Use them to compare a sound in a video with recordings from known places.
+
+=== ITEM tool-423 | tool | TikTok page-source fields createTime and playCount
+On 4 December 2026 the page source of one public video, fetched without logging in, still contained both. The video's createTime is a Unix time in quotation marks, next to the video ID. Bellingcat's TikTok timestamp tool, which the 2022 guide recommends for upload times: [unverified].
+
+=== ITEM tool-424 | tool | TikTok app versus web
+In 2022 the mobile app could filter video searches by date posted (yesterday, this week, this month) and sort by likes. Follower lists, linked accounts, playlists and bookmarks were visible only in the app. Bellingcat used the app to find videos and the desktop browser to archive and analyse them. For a research account, it turned off contact suggestions and profile view history, and avoided liking or commenting on the accounts it studied.
+
+=== ITEM tool-425 | tool | Searching TikTok from a web search engine
+`site:tiktok.com/tag` plus a keyword listed hashtags containing that word, including ones with emoji. `site:tiktok.com intext:` plus a phrase in quotes found captions on Google and DuckDuckGo; Bing used `inbody:` in place of `intext:`. Engines index different subsets of TikTok, so use several and repeat the search later.
+
+=== ITEM tool-426 | tool | Open Source Munitions Portal
+A collection of verified images of munitions, searchable by where and when each was reported. It refused an automated check in December 2026.
+
+=== ITEM tool-427 | tool | Camopedia camouflage database
+An open database of camouflage patterns used around the world, with example pictures.
+
+=== ITEM tool-428 | tool | Arms databases named in the handbook
+A Weapons Identification Database of small arms and light weapons, with maker, type, calibre and photos for visual matching; an Arms Embargoes Database of multilateral embargoes by the EU, the UN or groups of states; an Arms Transfers Database of suppliers and recipients by year and weapon system; and a Military Expenditure Database covering 171 countries since 1988. The handbook does not say who runs them, so confirm the owner and coverage before citing.
+
+=== ITEM tool-429 | tool | InVID verification plug-in
+A browser plug-in, built from 2016 with EU funding, that showed a video's metadata, including the exact upload time, and pulled out thumbnails to reverse-search in Google, Yandex, TinEye and Twitter.
+

@@ -1,0 +1,321 @@
+=== ITEM case01-107 | case01 | The question
+Parrotfish bite off pieces of coral, digest the algae and excrete the ground coral as sand. How much sand does one parrotfish make in a year? Websites give two figures: about 200 pounds and about 2,000 pounds. The task was to find out which is right and where each figure comes from.
+
+=== ITEM case01-108 | case01 | The obvious approach
+The obvious approach is to trust the figure on the more authoritative page. This fails because neither figure has a source you can check. The 200-pound figure is in Wikipedia, which cites a 1984 marine biology textbook through a dead link. The Encyclopedia of Life repeats the same citation and the same dead link. The 2,000-pound figure is on a Florida Museum of Natural History page, which says parrotfish may produce up to a ton of sand per acre of reef each year. That page cites nothing.
+
+=== ITEM case01-110 | case01 | step 1
+Russell got the 1984 textbook by inter-library loan, where a library borrows a book from another library for you. Page 310 says one parrotfish may produce up to 90 kg of sand a year, which it gives as 190 lb. 90 kg is about 198 lb. The textbook gives no source.
+
+=== ITEM case01-111 | case01 | step 2 (key step)
+Before deciding which figure was wrong, he checked whether the two figures measure the same thing. He read the museum's full sentence closely, not just the number. A ton per acre of reef is the total from all the fish on that acre. It is not the amount from one fish. He searched for the sentence as an exact phrase, in quotes. Every result had copied the museum page, so those pages count as one source.
+
+=== ITEM case01-112 | case01 | step 3
+He then traced the ton figure back to a study that measured it. Other pages credited the figure to a reference book, *Fishes of the Bahamas*. Google Books showed only snippets, so he borrowed it. It reports about one ton per acre per year on a Bermuda study reef, mostly from parrotfish. It cites a 1961 paper in the journal *Science*.
+
+=== ITEM case01-113 | case01 | step 4
+He found the 1961 paper in Google Scholar by author and title. It reports at least 2,300 kg on a one-hectare study reef. The sentence Russell quotes from it gives no time period. The Bahamas book reports it as per year. He converted 2,300 kg per hectare to about 2,050 lb per acre, which matches the museum's ton per acre.
+
+=== ITEM case01-114 | case01 | step 5
+For a per-fish figure he searched Scholar for the stoplight parrotfish's scientific name: ["Sparisoma viride" sand OR sediment production]. A 1996 study charts how much coral one fish erodes per day, on average about 300 g. Over 365 days that is 109.5 kg. Russell calls this 204 lb. In fact 109.5 kg is about 241 lb.
+
+=== ITEM case01-115 | case01 | step 6
+He checked the fit. At 200 lb per fish, 2,000 lb per acre needs about 10 fish. A 2003 paper estimates 4 fish per 300-square-metre plot. Russell divides the 4,047 square metres in an acre by 300 and calls the result, 13.5, fish per acre. But 13.5 is the number of plots in an acre. At 4 fish per plot it is about 54 fish, five times the 10 needed, so the check does not confirm the fit.
+
+=== ITEM case01-116 | case01 | The answer
+By Russell's figure, one stoplight parrotfish makes about 200 lb of sand a year (his 300 g a day works out nearer 240 lb). That figure traces back to the 1984 textbook, which gives no source. The 2,000 lb figure is per acre of reef, from all the fish on it, not per fish. It traces through *Fishes of the Bahamas* to the 1961 *Science* paper.
+
+=== ITEM case01-117 | case01 | The lesson
+When two figures differ by about ten times, check their units and what each is measured per before choosing one. Trace each figure to the study that measured it, and redo the conversions yourself. Pages that copy each other count as one source.
+
+=== ITEM case02-121 | case02 | The question
+The challenge gave three polished websites. The first is RYT Hospital, a new hospital describing its services. The second is a re-election campaign site for Ann Kirkpatrick. The third is dhmo.org, which warns that a chemical called dihydrogen monoxide is dangerous. For each site, the task was to say what looks odd, what should make you check further, and whether the site is what it claims to be. [See the three sites in the challenge post](https://searchresearch1.blogspot.com/2014/10/search-challenge-102914-see-anything.html).
+
+=== ITEM case02-122 | case02 | The obvious approach
+The obvious approach is to judge each site by how it looks. This fails because all three are well designed and look professional. A 2006 study the post cites found that first impressions of a web page form in under a second. Russell was at first impressed by the hospital site's graphics and slick design. What worked was reading each site's own words closely, not just its design.
+
+=== ITEM case02-124 | case02 | step 1
+Hospital site. Russell noticed a section offering "male pregnancy" services. An extraordinary claim needs independent support. He searched [RYT Hospital]. The results showed it in lists of online hoaxes, and the search suggestions that appeared as he typed hinted at the same thing.
+
+=== ITEM case02-125 | case02 | step 2
+Hospital site. The address was on Avenue of the Americas, also called 6th Avenue, in New York. He checked Google Maps and found no hospital on 6th Avenue, so he could not find a real hospital at that address.
+
+=== ITEM case02-126 | case02 | step 3
+Hospital site. The only doctor named is Elizabeth Preatner. Google Books, which searches the text of scanned books, found her in an MIT Press book of research-ethics cases. A serious publisher seemed unlikely to back a hoax, so he kept digging. She is also in *Teaching Information Fluency*, a book about debunking misleading sites like this one.
+
+=== ITEM case02-127 | case02 | step 4 (key step)
+Candidate site. It looked like a donation site, but its text was hostile. It called her an embarrassment and said she does not do her job. The voice of the text clashed with the owner the design implied. So Russell checked who owned the site in a record the site does not control. He looked up who had registered the domain, in the public registration record for its domain name. The record showed the National Republican Congressional Committee (NRCC). Kirkpatrick is a Democrat. Today such records usually hide the owner's name. The registrar (the company that sold the domain), creation date and historical records still help.
+
+=== ITEM case02-128 | case02 | step 5
+Candidate site. He clicked the large Donate button. It led straight to a page clearly identified as the opposition's, though the post does not quote it. This confirmed the owner from the site itself.
+
+=== ITEM case02-129 | case02 | step 6
+Chemical site. Russell decoded the name: two hydrogens and one oxygen make H2O, water. The site also sold Klein bottles, a shape that cannot really be built, and its footer disclaimed accuracy. In its press kit the author, Tom Way, said he made it in late 1997 to protest careless chemistry reporting.
+
+=== ITEM case02-130 | case02 | The answer
+RYT Hospital is a hoax: an extraordinary claim, no hospital he could find at its address, and a lone doctor found in a book on debunking sites. The Kirkpatrick site is a fake attack site set up by her opponents' party committee, the NRCC. The dihydrogen monoxide site is a teaching hoax about water.
+
+=== ITEM case02-131 | case02 | The lesson
+When a site looks trustworthy, check whether its voice matches the owner it presents. Then check its claims, people, address and owner in sources it does not control. Apply it to any unfamiliar site.
+
+=== ITEM case03-135 | case03 | The question
+In Delavan, a small Wisconsin town between Chicago and Madison, a park has a life-size statue of an elephant rearing up over a clown. The task was to find out why it is there, and then to check the story behind it. Which parts can be confirmed, and how? [See the photo in the challenge post](https://searchresearch1.blogspot.com/2022/06/searchresearch-challenge-62222-why-is.html).
+
+=== ITEM case03-136 | case03 | The obvious approach
+The obvious approach is to search the web and read the top results. Russell did this. The results tell a vivid story about two circus elephants, a death in winter and a body put in a lake. The other results mostly repeat the first few. But pages that agree may simply be retelling each other. Agreement alone does not show that any of it happened.
+
+=== ITEM case03-138 | case03 | step 1
+Russell searched [elephant statue delavan wisconsin], then the full question [why is there an elephant statue in delavan wisconsin]. He opened the top ten results side by side. Roadside America, a guide to roadside attractions, said the statue shows Romeo, a circus elephant that killed 5 people in 15 years.
+
+=== ITEM case03-139 | case03 | step 2
+A history web page said Romeo's mate, Juliet, died one winter by Delavan Lake, and Romeo pulled her body onto the ice. Fishermen, it said, still find elephant bones there. A PDF essay said the Mabie Brothers circus spent its winters there and Juliet died in February 1864. It said her body went into the lake and elephant bones have been found there since, such as a bone reported in 1931 that some thought was a mastodon's.
+
+=== ITEM case03-140 | case03 | step 3 (key step)
+For each detail in the story, Russell asked who first wrote it down, and when. He searched a historical newspaper archive for reports from the time and compared them, claim by claim, with the later retellings. The archive was Newspapers.com, which holds scanned old newspapers and is available through many public libraries. He searched it for [Juliet elephant Delavan]. He found 1864 articles, such as one in the Semi-Weekly of Milwaukee on 16 March 1864. All said Juliet died in February 1864 at the circus's winter quarters, now the Lake Lawn resort. None mentioned a lake burial. He found nothing about a 1931 bone. This worked because a detail that every modern source repeats, but no report from the time contains, is unverified.
+
+=== ITEM case03-141 | case03 | step 4
+In Google Books, which searches the text of scanned books, he found a local-history book about Lake Lawn from Arcadia Publishing. It repeats the lake burial and the 1931 bone but points to no account from the time. The lake story seems to have grown up after Juliet died.
+
+=== ITEM case03-142 | case03 | step 5
+He found a Mabie circus poster online. It lists "the gymnastic elephants, Romeo and Juliet" with drawings of them. Both elephants were real.
+
+=== ITEM case03-143 | case03 | step 6
+A reader of the blog explained the clown. A 5-cent circus stamp was first issued at the Delavan post office. Searching [clown commemorative Delavan] led to Linn's, a stamp newspaper, which said clown Lou Jacobs inspired the stamp. Russell says he checked and Jacobs was clearly the model for stamp and statue, but the post does not say against what.
+
+=== ITEM case03-144 | case03 | The answer
+The statue honours Romeo, a Mabie circus elephant, and Delavan's past as a circus winter base. The clown is Lou Jacobs. The poster shows both elephants were real. Reports from 1864 confirm Juliet died there that February. The lake burial and the 1931 bone are unverified. Russell calls the burial plausible. He concludes Romeo was a killer, but the post does not show which source confirmed it.
+
+=== ITEM case03-145 | case03 | The lesson
+Retellings that agree do not confirm a story if none cites a record from the time. Check each specific claim against newspapers from the time, and report what is missing as well as what is found. Use this for local legends and much-repeated anecdotes.
+
+=== ITEM case04-149 | case04 | The question
+Russell found a small image of a lobster in his files. It looks like an engraving from an old printed document, and he did not know where it came from. The task had two parts: find where the image comes from, and find the story behind that source, which Russell remembered as unusual. [See the image in the challenge post](https://searchresearch1.blogspot.com/2019/10/searchresearch-challenge-102319-where.html).
+
+=== ITEM case04-150 | case04 | The obvious approach
+The obvious approach is to run a reverse image search, which looks for web pages that show a similar picture. Russell and most readers did this, and it worked. It showed the image comes from *Description de l'Égypte*, dated 1822. But it led to a dealer's listing, and a listing is not a checked source.
+
+=== ITEM case04-152 | case04 | step 1
+The search led to a listing for the print on the site of the Paulus Swaen gallery, an antiquities dealer. The listing showed the full page from the book. The dealer offered a certificate of authenticity, and Russell says this inclined him to believe the description.
+
+=== ITEM case04-153 | case04 | step 2
+The description credits the drawings to the French zoologist Marie Jules César Lelorgne de Savigny. It says he went to Egypt in 1798 with Napoleon's expedition and that the invertebrates on 105 plates come from his research. A quick search confirmed this. The description calls Napoleon "Emperor" in 1798, six years before he took that title. The post does not remark on this.
+
+=== ITEM case04-154 | case04 | step 3 (key step)
+Russell noticed that the description names different engravers in two places. Its heading says the lobster is a decorative engraving by Tresca. Further down it says the plate was engraved by Marcet and Leleu. He checked each name instead of trusting the certificate. Searches for Marcet and Leleu showed they were professional engravers, who turned a drawing into a copper plate for printing. Tresca appeared to be another engraver, who made engravings for decorative editions. The post hedges this and gives no source for it. This worked because each name can be tested on its own, while the certificate only repeats the seller's claim.
+
+=== ITEM case04-155 | case04 | step 4
+He then looked into the book. Its full title says it records the French army's expedition to Egypt and gives Paris, 1809 to 1830. The Wikipedia article on it gives 1809 to 1829. Wikipedia says about 160 scholars, the "savants", went with the expedition, and about 400 engravers worked on the book. A second source, which the post quotes without naming, says the plates were so large that a special press, and furniture to store them, had to be made.
+
+=== ITEM case04-156 | case04 | The answer
+The lobster is a plate from *Description de l'Égypte*, the record of Napoleon's 1798 expedition to Egypt. Russell concluded that Savigny made the drawings and that Marcet, Leleu and Tresca all made engravings of them, Tresca for decorative editions. The post does not establish which engraver made this print, so the dealer's attribution is not settled. Russell could not find a decent scan of the book's plates, so the identification rests on reverse image search and the dealer's page. The backstory is that Napoleon took about 160 scholars on a military campaign, an expedition that led to the discovery of the Rosetta Stone.
+
+=== ITEM case04-157 | case04 | The lesson
+A dealer's description and certificate of authenticity are claims by the seller, not independent checks. Read the whole listing and look for places where it contradicts itself, such as two different makers. Check every name and date separately. If you cannot resolve a conflict, report it as unresolved.
+
+=== ITEM case05-161 | case05 | The question
+On 5 July 2015 Greece voted in a referendum on whether to accept the austerity conditions attached to continued EU financial support. The news reported a large No vote. A reader asked how anyone could check that outcome. Part 1 was to find the official source of the vote data, the government's own results by precinct. Part 2 was to plot the results by voting area, to see whether some regions were especially Yes or especially No.
+
+=== ITEM case05-162 | case05 | The obvious approach
+The obvious approach is to take the figure from news reports. That gives the result but not its source, and the news was what needed checking. The post does not report trying this. Russell did not know the Greek government's domain name, so he could not limit a search to government sites.
+
+=== ITEM case05-164 | case05 | step 1
+Part 1. Russell searched [greek referendum data site:gr]. The `site:` operator limits results to one domain, here .gr, Greece's country domain. That covers all Greek sites, not only government ones. He then used the Search Tools menu to limit results to the past month (2015).
+
+=== ITEM case05-165 | case05 | step 2 (key step)
+Part 1. Three sites in the results looked useful. Before using any figure, he checked who runs each one, then compared their figures. PublicIssue.gr says on its English About page that it is a polling firm. ekloges.ypes.gr is the results site of the Ministry of the Interior, the official source, which ranked second in the results. AnalyzeGreece.gr calls itself a news site with a left-wing perspective. The Ministry gave 61.31% No. AnalyzeGreece gave the same, and PublicIssue gave 61.3%, the same figure rounded. Every other site he checked agreed. The post does not say where the pollster or the news site got their figures. If they took them from the Ministry, the agreement shows one count reported consistently, not three counts agreeing.
+
+=== ITEM case05-166 | case05 | step 3
+Part 2. The Ministry site had a table of results by election district, or by major region. Russell planned to download and plot it, but a few more clicks found the Ministry's own district map of the results.
+
+=== ITEM case05-167 | case05 | step 4
+Part 2. On the map every district voted No, except one small peninsula in northern Greece that showed no result. He could not match it to a district in the Ministry's table. The Guardian newspaper's interactive results map also showed no votes there.
+
+=== ITEM case05-168 | case05 | step 5
+Part 2. In Google Maps a dashed boundary marked off the peninsula, and a dropped pin named it Mt. Athos. A UNESCO World Heritage page describes it as a self-governing Orthodox monastic centre, closed to women and children, with about 20 inhabited monasteries and some 1,400 monks.
+
+=== ITEM case05-169 | case05 | step 6
+Part 2. Further searching, which the post does not detail, showed that it is reached only by boat and only adult men may visit. Russell concluded that its residents do not vote. The post gives no source for that.
+
+=== ITEM case05-170 | case05 | The answer
+Part 1: the official source is the Ministry of the Interior's results site, ekloges.ypes.gr, which gives 61.31% No. The pollster and the news site report the same figure. The Ministry reports by election district and major region. The post does not show results by precinct. Part 2: the Ministry's map already plots the results by district, so Russell made no plot of his own. Every district voted No, and the post does not say which were most strongly No. The one gap is Mount Athos, blank on both the Ministry and Guardian maps. Russell's explanation, that its residents do not vote, has no source in the post. Check it in the Ministry's results before repeating it.
+
+=== ITEM case05-171 | case05 | The lesson
+To find a country's official data, limit the search to its country domain and to the days after the event. Confirm who runs each site from its own About page. Compare figures across different kinds of source and note each one's stated position. Agreement shows a figure is reported consistently. It confirms the count only if the sources counted independently. Look around the official site before building your own analysis. When the data has a gap, find out why, and find a source for the explanation.
+
+=== ITEM case06-175 | case06 | The question
+In July 2020 Belarus arrested 33 Russian mercenaries in Minsk. Early reports said they had been lured there by a fake job offer, as part of a sting by Ukraine's military intelligence. Ukrainian media called the affair "Wagnergate". Russian and Ukrainian sources put out conflicting accounts, some of them apparently deliberate disinformation. Two suspended Ukrainian intelligence officers gave Bellingcat their account of the operation. They also supplied files the recruits had sent in: scans and photos of documents, filled-in application forms and recordings of recruitment calls. The officers had an interest in how the story was told. The task was to find out whether the files were authentic and whether they supported the officers' account.
+
+=== ITEM case06-176 | case06 | The obvious approach
+The obvious approach is to work from the versions already leaked to Ukrainian media. This fails because those versions had been edited: the recruiter's voice in the call recordings was disguised. An edited copy cannot show whether the original was tampered with. Bellingcat asked the officers for the original, unedited files instead.
+
+=== ITEM case06-178 | case06 | step 1
+The files came as one folder per recruit, with sub-folders for audio, documents and, for some, an application form. The document files still had their original metadata: creation and modification dates and, in some cases, a location.
+
+=== ITEM case06-179 | case06 | step 2 (key step)
+Bellingcat checked each file's metadata against what the file shows and against the other files, instead of trusting either alone. By its metadata, one photo of an application form was taken with a Redmi Note 4 phone. The phone's shadow on the paper matched that model's size and curved corners. The file name, the metadata and the date written on the form all gave 3 June 2020. The recorded location was Makiivka, a town about 10 km from Donetsk. The form gave an address in Donetsk, and in a recorded call it became clear that the recruit lived in Makiivka. This worked because separate details that agree are hard to fake together.
+
+=== ITEM case06-180 | case06 | step 3
+Not every file had enough detail for so full a check. But no file showed conflicting or clearly fake data. That included the files with the most newsworthy claims, which would be the most likely to have been altered.
+
+=== ITEM case06-181 | case06 | step 4
+The audio set had 236 files for 72 recruits, about 40% of everyone who applied, and included everyone arrested in Minsk. Most were Opus audio in an Ogg container, the format WhatsApp produces, and their little metadata confirmed WhatsApp. The recruiter's voice was recorded at full quality, while the other side sounded like a phone line played through a speaker. So the calls had been recorded on a second device in the same room. Many files had a modification date of 1 June 2020, which may be when they were all sent on by WhatsApp. Because the files had been re-encoded, the original recording times could not be established.
+
+=== ITEM case06-182 | case06 | step 5
+Bellingcat found no sign of cuts or splices in any recording, and each recruit's numbered calls followed on logically. One of the men arrested in Minsk agreed to talk if he was not named. To the ear, his voice and intonation matched the recordings in his folder, and he confirmed he had had three calls with the recruiter. Bellingcat judged a technical voice comparison unnecessary and did not make one.
+
+=== ITEM case06-183 | case06 | step 6
+Bellingcat compared the officers' account with interviews with former recruits. Independently and without prompting, the recruits described the same sequence of events. Some other documents that reached Bellingcat through other channels were shown to be fakes. One sign: a supposed passport carried the photo of a different, known member of the group.
+
+=== ITEM case06-184 | case06 | step 7
+One part of the officers' account could not be checked independently: meetings at the Ukrainian president's office about delaying the operation. The office did not answer requests to confirm or deny them. The only confirmation came from the former head of military intelligence, who said he took part.
+
+=== ITEM case06-185 | case06 | The answer
+The files the officers supplied were consistent with each other and showed no sign of tampering. Together with the recordings and the recruits' accounts, they confirmed most of the officers' account of the sting. The original recording times of the calls cannot be established, and the meetings at the president's office remain unverified. Some other documents presented as leaks were fakes.
+
+=== ITEM case06-186 | case06 | The lesson
+When you are given leaked files, ask for the unedited originals. Check each file's metadata against its own content and against the rest of the set, and check hardest the files that matter most. Say what re-encoding has destroyed and which parts of the story you could not confirm. Weigh the motives of whoever supplied the files.
+
+=== ITEM case07-190 | case07 | The question
+Maciej Makowski writes the OSINTme blog about open-source investigation. In May 2020 a reader sent him a WhatsApp message offering a Domino's Pizza giveaway. Its link looked like a Domino's address in Ireland, where the real site is dominos.ie. The task was to find out whether the site was genuine, what it did, and whether it was part of something larger.
+
+=== ITEM case07-191 | case07 | The obvious approach
+The obvious approach is to see "dominos" and "ie" in the link and trust it. This fails because a domain name is read from the right. The top-level domain is the part after the last dot, here .club. The part before it, here ie-pizza, is the name someone registered. Anything further left, here dominos, is a subdomain, a label the owner of ie-pizza.club can set to anything. So the address belonged to whoever registered ie-pizza.club. That shows the link is not Domino's, but not what the site does. Makowski explains this at the start of the post.
+
+=== ITEM case07-193 | case07 | step 1
+Makowski looked up the domain on who.is, a site that shows WHOIS records, the public record of who registered a domain and when. The domain was registered on 21 May 2020, the day before the message. The registrar, the company that sold it, was Namecheap. He reported the site to Namecheap's abuse address. He calls Namecheap the host, but the post does not show a separate check of who hosted the site.
+
+=== ITEM case07-194 | case07 | step 2
+He opened the site in what he calls a safe virtual machine, a separate operating system that keeps his own computer apart from anything the page runs. The guide does not recommend entering any data into such a page. Two malware analysis services, Any.Run and VirusTotal, found no malicious software. He found nothing on the page that asked for logins, payment or personal details.
+
+=== ITEM case07-195 | case07 | step 3 (key step)
+He then read the page's code, using the browser's developer tools (the F12 key). The code showed what the page did and where it sent people, which looking at the page could not. One script used geoplugin.net, a service that guesses a visitor's country from their IP address, with a table that sent visitors from certain countries to other sites. The table named four more sites in the same scheme. All were clones. All but one impersonated Domino's. The one for visitors in India promised free Adidas goods. One was in Italian and the rest in English.
+
+=== ITEM case07-196 | case07 | step 4
+The code also explained the customer reviews under the share buttons. They came from randomuser.me, a free service that generates made-up people for testing software. The script fetched five random people and paired each with a short stock review. The reviewers did not exist.
+
+=== ITEM case07-197 | case07 | step 5
+Another script read the browser's user agent, the text that says what device and software a visitor uses. On a phone, the page opened WhatsApp to share the link onward.
+
+=== ITEM case07-198 | case07 | The answer
+The site was not Domino's. It was a one-day-old scam page on a look-alike address, and its redirect script tied it to four more clone sites. When Makowski looked, it only spread itself: it pushed phone users to reshare the link and showed invented reviews. He found no harvesting of logins or payment details, and the scans found no malware. His warning that it could later turn to phishing or malware is a guess. So is his idea that the Italian site and some Spanish in the code show where the scammers are from, which he calls wide speculation. The post does not report whether the site was taken down.
+
+=== ITEM case07-199 | case07 | The lesson
+When a suspect page looks harmless, read its code. Redirect tables and calls to outside services show what the page does and which other sites belong to the same operation. Read a domain name from the right: the registered name just before the top-level domain says who controls it. Open suspect pages only in an isolated environment, and never enter data into them.
+
+=== ITEM case09-306 | case09 | The question
+The challenge imagined a person who wakes up with amnesia in a strange office. All they have is one photo of the view out of the window: a city skyline. Two buildings carry logos, and the nearest tower, a new one, has the letters "TP" on top. A flag is visible in the lower left corner. The task was to find the city, the street address and the building the photo was taken from. For extra credit, the task was to find the floor, office and phone number. [See the photo in the challenge post](https://searchresearch1.blogspot.com/2012/02/wednesday-search-challenge-feb-1-2011.html).
+
+=== ITEM case09-307 | case09 | The obvious approach
+The obvious approach is to follow the flag, or to run a reverse image search on the whole skyline. A reverse image search takes a picture as the query and looks for copies of it. The flag is Egyptian, but the city is not in Egypt, so it is a false lead. The post does not report trying a reverse image search. Russell notes that such a search rarely matches a skyline unless the view is famous.
+
+=== ITEM case09-309 | case09 | step 1
+Russell listed the few clues: two building logos and the flag. A flags-of-the-world reference showed the flag was Egyptian. Russell judged that the skyline was not Cairo or anywhere else in Egypt. The post does not say what showed this. He dropped the flag as a false lead.
+
+=== ITEM case09-310 | case09 | step 2
+The buildings outside gave the city. He searched the "TP" logo on the nearest tower. [tp logo] did not help. [tp office building] did. The results showed the Telekomunikacja Polska (TP) building in Warsaw, Poland. A diagram of Warsaw skyscrapers and the Wikipedia article confirmed it. Its address is 14/16 Twarda Street.
+
+=== ITEM case09-311 | case09 | step 3
+Next he needed the building the photo was taken from. Google Maps could not show the right angle. Then he used Google Earth, Google's 3D globe program. He found the tower and turned on its 3D buildings. He moved the viewpoint until the buildings lined up as in the photo. He then turned the view round and clicked the building at the camera position. It was the Warsaw Financial Center.
+
+=== ITEM case09-312 | case09 | step 4
+To estimate the floor, he read the viewpoint's altitude in Google Earth: 120 metres. He guessed this was around the 15th floor. This was only an estimate, so he kept looking for an exact floor.
+
+=== ITEM case09-313 | case09 | step 5 (key step)
+For the room he was in, he looked closely at the window glass itself for reflections. Faint marks in glass may be writing from inside the room, reflected backwards. In the full-size photo he noticed faint blue marks, which looked like backwards writing. He copied that area into an image editor and flipped it horizontally. It was the Google logo, reflected in the glass. The photo was taken from a Google office. This worked because a logo in a reflection can name the company whose office the photo was taken from. Looking up that company's office in the city then gives the building.
+
+=== ITEM case09-314 | case09 | step 6
+He searched [google offices warsaw]. Google's page of office addresses placed Google Warsaw in the Warsaw Financial Center. The post says the floor followed easily but does not show the source. It does not explain why this differs from the 15th-floor estimate.
+
+=== ITEM case09-315 | case09 | The answer
+The city is Warsaw, Poland. The photo was taken from Google's office in the Warsaw Financial Center, Emilii Plater 53, 00-113 Warsaw, on the 10th floor. The phone number is +48 22 207 19 00. The post gives no office number.
+
+=== ITEM case09-316 | case09 | The lesson
+Drop a clue that leads nowhere and change approach quickly. The decisive detail is often small, faint or mirrored, such as a reflection in glass. Enlarge it, isolate it and flip it before you search for it.
+
+=== ITEM case10-320 | case10 | The question
+The challenge gave two near-identical photos of a slice of cake. In one, a fork lies beside the cake. In the other, there is no fork. Both show the cake casting a shadow. The task was to say which of the two photos is the original and to explain how you can tell. [See the photos in the challenge post](https://searchresearch1.blogspot.com/2015/10/search-challenge-102815-fake-or-real.html).
+
+=== ITEM case10-321 | case10 | The obvious approach
+The obvious approach is to find the photo that shows signs of editing, such as the one with the fork, and call the other one the original. The post does not report anyone stopping there. It is not enough, because finding the edited photo does not by itself show that the other photo is untouched. The second photo needs the same checks as the first.
+
+=== ITEM case10-323 | case10 | step 1
+A reader of the blog zoomed in on the fork. It had a light border all round. The cake also had a light border, but its bottom edge was dark. The fork cast no shadow, while the cake's shadow fell to its right. A light edge all round often marks an object pasted in from another image.
+
+=== ITEM case10-324 | case10 | step 2
+Another reader searched [image photoshopped] and found an online checker that reads a photo file's metadata (information stored inside the file). Russell used it too. It reported that the fork photo was edited with Adobe Photoshop CC 2015 on a Macintosh. So the fork photo was edited.
+
+=== ITEM case10-325 | case10 | step 3
+The same check on the forkless photo also showed Photoshop editing. This file also held GPS coordinates, 59.917431, 10.775039, beside the Munch Museum in Oslo. The fork photo had none. Russell noted that location data does not make a file the original.
+
+=== ITEM case10-326 | case10 | step 4 (key step)
+Russell did not look only at the fork. He compared the rest of the two frames, part by part. He set the two photos side by side at full size. In the forkless photo, crumbs that the fork photo still had were covered by a patch that was slightly too white. He then put the two photos on top of each other and switched quickly between them, by making an animated GIF. This worked because every pixel that differed then flickered, not only the obvious change. The fork's missing shadow stood out. This is the idea behind a blink comparator, a device for switching back and forth between a pair of images to spot changes.
+
+=== ITEM case10-327 | case10 | step 5
+He searched [image edited analysis tool] and tried error level analysis on FotoForensics, a website that runs forensic tests on photos. This test is meant to show the parts of an image that were changed. On the forkless photo it did not pick up the change well.
+
+=== ITEM case10-328 | case10 | The answer
+Neither photo is the original. Russell took the original in the cafe of the Munch Museum in Oslo. It has crumbs and no fork. He added the fork to make one photo, and removed some of the crumbs to make the other.
+
+=== ITEM case10-329 | case10 | The lesson
+When asked which of two images is the original, do not assume either one is. Compare the whole frame, not just the obvious change. Treat metadata and forensic tools as aids, because one tool may miss an edit that another shows.
+
+=== ITEM case11-333 | case11 | The question
+The challenge gave two photos, each linked at full size with its metadata intact. Metadata is information stored inside the photo file, such as where it was taken. Part 1 shows a café's glass display case of labelled pastries, with faint letters reflected in the glass. The task was to say what kind of desserts these are and what kind of café it is. Part 2 shows an empty pedestal among cypress trees, seen on a walk in San Francisco. The task was to say where it is and why the statue is gone. [See the photos in the challenge post](https://searchresearch1.blogspot.com/2025/11/searchresearch-111325-how-good-is-ai-at.html).
+
+=== ITEM case11-334 | case11 | The obvious approach
+The obvious approach is to upload each photo to Google image search or a chatbot such as Gemini or ChatGPT, and accept the answer. Their confident answers disagreed and were often wrong. They either gave no reasons or gave reasons that were invented. A confident answer without evidence you can check does not settle either question.
+
+=== ITEM case11-336 | case11 | step 1
+Part 1. Russell ran a Google image search on the photo. An AI summary described the pastries well. This was not a classic reverse image search, which finds copies of the same picture. A side panel linked one café as "possibly relevant", with no reason given.
+
+=== ITEM case11-337 | case11 | step 2
+Part 1. For near-identical copies he used Bing image search. It found no exact copy, only many similar Middle Eastern cafés. That settled the type of café. Google's linked café was not the nearest Middle Eastern café to his house, where he was writing. So Google had not simply picked the closest café, and he asked how Google knew.
+
+=== ITEM case11-338 | case11 | step 3 (key step)
+Part 1. The tool had given a right answer, so he tested how it got there. He changed one input it might use, the photo's stored location, and reran it. To do this he changed the GPS coordinates in the photo's EXIF data (details stored inside the image file) and searched again. The answer did not change, so Google was not using location. Because the answer held, he looked for a near-identical photo it had matched. He looked below the AI's answer on Google's results page. In "Visual matches", a section lower on the page that shows similar images, three of the top five images came from that café. Google had matched a near-identical photo on Reddit.
+
+=== ITEM case11-339 | case11 | step 4
+Part 1. Google's AI Mode wrongly named a Levant dessert café. Gemini read the reflected letters in the glass as "Kunafas". Compared side by side with the photo, the reflection spells the café's real name. Gemini had invented the letters.
+
+=== ITEM case11-340 | case11 | step 5
+Part 2. Google's AI summary wrongly said Lands End park. Visual matches showed Mount Olympus in San Francisco. Gemini named a "Hilltop Monument" at The Sea Ranch, a place Russell has visited often. He is almost certain no such monument exists. ChatGPT also said Lands End.
+
+=== ITEM case11-341 | case11 | step 6
+Part 2. He looked inside the photo file itself. He read the GPS coordinates from the photo's EXIF data and entered them in Google Maps. They pointed to Mount Olympus. A search for [Mount Olympus Park San Francisco] led to its history on FoundSF.org, a local history site.
+
+=== ITEM case11-342 | case11 | The answer
+Part 1 shows Middle Eastern pastries at Sana'a Cafe in Oakland, California. The post does not name the pastries more specifically. Part 2 is Mount Olympus park in San Francisco. Its bronze statue, "The Triumph of Light", probably about 500 lb, vanished sometime after 1955 and has never been found. Nobody knows where it went or exactly when it disappeared, so the post cannot say why it is gone.
+
+=== ITEM case11-343 | case11 | The lesson
+When an AI image tool gives a confident answer, find out where it came from before trusting it. Check the visual matches and the photo's metadata yourself. Use this whenever a tool names a place without showing evidence.
+
+=== ITEM case12-347 | case12 | The question
+Russell photographed a stained-glass window while out on a walk. He knew where he was and who designed the window. The challenge gave only the photo, with no caption or place. The task was to find out where the window is and who designed it. Russell said he had already tried a couple of AI tools on the photo, and they had failed. [See the photo in the challenge post](https://searchresearch1.blogspot.com/2026/03/searchresearch-challenge-31826-who.html).
+
+=== ITEM case12-348 | case12 | The obvious approach
+The obvious approach is to run Google Lens on the photo and accept the top result. Google Lens is Google's search by image: you give it a picture and it finds pages with matching or similar pictures. Russell did this first, with a right-click on the image. The top result said the window was in the Church of St. Mary in Slough, England. When he clicked through to that church's window, it did not match his photo. A top match is not an identification until you compare the two images.
+
+=== ITEM case12-350 | case12 | step 1
+Russell clicked the "AI Mode" button on the same image search panel. AI Mode is Google's chatbot-style answer mode. It gave a different answer: the "Land is Bright" window in Washington National Cathedral, designed by John Piper.
+
+=== ITEM case12-351 | case12 | step 2
+He checked this with an ordinary Google Images search for ["Land is bright" Washington National Cathedral stained glass]. The result was a Wikimedia photo of the Piper window. It was clearly a different window, so the AI answer was also wrong.
+
+=== ITEM case12-352 | case12 | step 3 (key step)
+He went back to the first Lens results and looked past the wrong top hit. The second image in the list pointed to a window at Washington National Cathedral. He clicked it. It led to a PDF on the cathedral's own website, cathedral.org, which Russell describes as a page about Pentecost in 2022. The PDF was not about the window, but it contained a picture of it. It did not name the window, but it pointed to one building. The wrong AI Mode answer had also named this cathedral. This worked because a result that does not answer the question can still carry a true clue, here the place. The windows of one building are a small set that can be checked one by one.
+
+=== ITEM case12-353 | case12 | step 4
+He searched [stained glass windows of the National Cathedral]. It led to a category page of photos of the cathedral's windows. Russell calls it a Wikipedia category. It is a category on Wikimedia Commons, the shared media library used by Wikipedia. A category page gathers all the files on one subject. He paged through it and soon found his window, on a page headed "Founding of a New Nation".
+
+=== ITEM case12-354 | case12 | step 5
+To confirm the find in the cathedral's own records, he went to the cathedral's website. It led to a recorded talk by a cathedral docent (a volunteer guide), "Sacred Stories in Light & Color", from 25 January 2022, on YouTube. A slide at 26 minutes 11 seconds shows the same window and gives more details about it.
+
+=== ITEM case12-355 | case12 | step 6
+Russell also tried the main AI tools and Bing. None got the answer. In the Google results the right clue was well hidden. He wrote that if the online searches had failed, he would have borrowed one of the books on the cathedral's windows by inter-library loan.
+
+=== ITEM case12-356 | case12 | The answer
+The window is in Washington National Cathedral, in Washington, DC. It is the clerestory window above the George Washington Bay in the south nave. A clerestory is the upper row of windows in a church wall. Commons lists it as "Founding of a New Nation". Robert Pinart designed it, Dieter Goldkuhle made it, and it was dedicated in 1976.
+
+=== ITEM case12-357 | case12 | The lesson
+Compare every image match with your photo before trusting it, including answers from AI tools. When the top result is wrong, look at the other results, because a wrong match can still point to the right place. Once you have the place, browse a complete collection of its images, and confirm the find in the owner's own records.
+

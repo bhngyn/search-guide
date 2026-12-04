@@ -1,0 +1,123 @@
+=== ITEM tech-437 | tech | Collect every readable piece of text, then search the rarest one in quotes.
+Bus destinations, shop names, taxi phone numbers, foundry marks on manhole covers, aircraft registrations and company logos can each identify a city. Search the rarest one in quotes. Add a region word if you need to. Set aside clues that mislead, such as a flag that doesn't fit, and move on. Search a phone number in every way it might be written: with and without the country code, and with different spacing. Quote each version and join them with OR.
+
+=== ITEM tech-439 | tech | Treat EXIF GPS as a lead to check.
+EXIF is the data a camera stores inside a photo file, which can include GPS coordinates and the time. Read the coordinates yourself, paste them into a map, then pan around. The real feature may be some distance from the pin. Pins on user-uploaded photos can be wrong too: a photosphere shown beside a lodge on Google Maps had in fact been taken from a nearby point. You can settle small differences by comparing shadows and angles in satellite and street imagery. The camera's time stamp may be in the owner's home time zone, so check it against the scene.
+
+=== ITEM tech-441 | tech | Place a photo through what the photographer has made public.
+If a photo has an EXIF date but no GPS position, find out where the photographer was that day. Russell's photo of a brick pattern had only a date and time. His home page lists his talks, and it put him at Princeton that day. An image search for Princeton brick patterns then found the building. In another quiz, his home page and a social media post put him in Paris for a conference. The conference venue was beside the Bois de Boulogne, which matched the park in his photo. This is research into a person's movements, called pattern of life. Do it only when it is necessary and proportionate to the investigation, and publish no more of the person's movements than the finding needs.
+
+=== ITEM tech-443 | tech | Drop a pin and collect place names to search with.
+At any coordinate, zoom out through several levels and note the labels: parks, points, streets, facilities and the county. Some labels appear only at certain zoom levels. Use each label as a query term (place name + feature type). When a spot has no name, use the county, because agencies organise their data by jurisdiction.
+
+=== ITEM tech-445 | tech | List the candidate spots, then check each one against every clue.
+Geolocation mostly means checking candidates. Once a clue gives you a city, list the possible spots. For example, image-search landmarks of that type in the city, or run a category search near a landmark. Check each spot in Street View, and turn around to confirm what was behind the camera. Pavement patterns, features on the horizon and the direction a beach faces help you tell neighbouring candidates apart.
+
+=== ITEM tech-447 | tech | Sketch the scene as it would look from above.
+When there is no street-level imagery, draw a rough plan from the photo. Show the roof shapes, the gaps between buildings, the street layout and where the trees are. Then compare the sketch with satellite images of each candidate site. A 2016 photo of a papal visit in Tbilisi had no Street View coverage, and the city has only a few Catholic churches. At one, the trees and streets did not match. The other matched the gap beside the church, the open sight line and a T-shaped junction in front of the camera. If you know the time of day, the shadows can tell you which way is north.
+
+=== ITEM tech-449 | tech | Work out which way the camera faced, then extend a line.
+If there is no Street View, open nearby photospheres (360-degree photos uploaded by users) or ordinary user photos, and turn until they match your image. Then line up a straight foreground feature, such as a field edge or a road, with the distant target. Extend that direction as a line on a map that is zoomed out and not rotated. Alternatively, tilt a 3D view toward the horizon and click the peak to get its name.
+
+=== ITEM tech-451 | tech | Narrow the search area by reasoning before you scan by eye.
+For an aerial or landscape image, first work out what you can about scale, the direction the coast runs, soil colour, field pattern and level of development. For a video, use context such as the helicopter model, which tells you its range and where it can land, and archived flight tracks. Once the shortlist is small, scanning satellite imagery from a high zoomed-out view is fast. Knowledge of the region narrows the area quickly. In eastern Ukraine, slag heaps from coal mines are often the best landmarks. In Syria, look for the minarets of mosques.
+
+=== ITEM tech-453 | tech | Use the plants and animals in a photo to place it.
+Identify each species in the picture, including those in the background. Look up each one's range in a reliable database, such as FishBase for fish. The place lies where the ranges overlap. The two main fish in one dive photo placed it only somewhere in the Indo-Pacific. A saddle wrasse in the background lives only in Hawaiʻi, which placed the dive there. Ranges also test a caption. Stock video labelled as seals at Moorea showed a kind of seaweed that does not grow in Polynesia, and seals do not live in tropical seas apart from Hawaiʻi's monk seals. Animals do stray, so treat a range as strong evidence, not proof.
+
+=== ITEM tech-455 | tech | Work out the date and time from shadows, and expect two answers.
+Get the object's coordinates and height. Measure the length and direction of its shadow on the map. In a sun-position tool, change the date and time until the modelled shadow matches. Any shadow fits two dates a year, so report both. Check the tool against a shadow you have photographed yourself.
+
+=== ITEM tech-457 | tech | Never rely on one imagery provider.
+Providers differ in capture date, tide, season, shadow and censorship. A site blurred in one may be clear in another. An island missing from Google can appear in HERE or on national maps. Aggregators such as GeoHack list every source for a coordinate. Borders and labels on a map also reflect the politics of whoever made it.
+
+=== ITEM tech-459 | tech | Choose satellite imagery for what you need to see and when.
+Three things set what an image can show. Spatial resolution is the size of the smallest thing you can make out. Spectral resolution is which wavelengths the sensor records, including bands outside visible light. Temporal resolution, or revisit rate, is how often the same spot is imaged. Confirming what happened on the ground needs sharp imagery. Dating an event needs frequent imagery, because the fewer days between two images, the more tightly you can date a change, sometimes to the days when a particular unit was reported in the area. Cloud often decides for you. Over cloudy Anglophone Cameroon in 2018, Amnesty International found few clear sharp images, so it used coarser 3-metre imagery. Its infrared band showed a village burning on the day witnesses described, and a separate fire-detection sensor recorded heat there on the same day. Over Rakhine State, Myanmar, in August 2017, fire detections were the first sign, and repeated images showed burned villages one by one as gaps opened in the cloud. Write down which images you used and how you read them, so that another analyst can repeat the work.
+
+=== ITEM tech-461 | tech | Use historical and dated imagery to find when something changed.
+Step through Google Earth's historical slider or Timelapse to date construction, damage or a change in land use. Free base maps give no exact capture date, and they join tiles taken on different dates. Where the date matters, use a provider that lets you pick one, such as a Sentinel-based browser or a commercial archive. Sentinel is a family of European satellites whose imagery is free. Check how much imagery exists before you rely on it. Around 2018 Google Earth had six 2017 images of downtown Manhattan but only one image of Erbil, from 2004, and fewer images mean more room for error. Images of the same place taken from different angles help resolve shapes that are unclear in one view. Sometimes an image was taken just after an event. One image was taken hours after the July 2017 executions near Benghazi that the ICC cited. It showed dark marks almost exactly where the video showed the bodies.
+
+=== ITEM tech-463 | tech | Measure, then ask whether the claim is plausible.
+Use the map's ruler, elevation profiles and horizon formulas to check claims. A strip only about 400 ft long is too short to be a runway. You can check a claim of a 45 km mudflow against how far mudflows are known to travel. Whether something can be seen from a spot depends on the height of the observer and the height of the target. A straight line on a web map is not a great circle, which is the shortest route over the globe. Compare apparent sizes too. From the International Space Station's width and height, Russell worked out that it should look about one-fiftieth as wide as the sun. In a photo of the station crossing the sun he measured about one fifty-second, and other astronomers' photos agreed. Distances can test witness accounts too. On a site visit in an ICC case, judges found that some witnesses could not have seen what they described from where they said they were.
+
+=== ITEM tech-465 | tech | Identify unlabelled sites with crowd-sourced maps and entrance signs.
+When the main map shows nothing, enter the coordinates into Wikimapia, OpenStreetMap or Waymarking and compare their entries. These are maps and listings written by volunteers. You can also follow the access road in Street View until you reach a sign. Or search a list of that kind of site for the region, for example research stations in Greenland. To work out which company runs which of two neighbouring sites, match a photo from a company's website to a 3D map view. Then confirm with a video filmed on the site. Wikimapia can also mark every place with a given tag, such as hospital, across a whole city. Use this when a video is said to be at or near a type of place, then check each marked spot. Users add and edit the tags, as on Wikipedia, so confirm each one. In remote areas, standard maps may not name villages at all. Look for a place-name dataset from the government or a UN or humanitarian body. For Rakhine State in Myanmar, researchers loaded village data from the Myanmar Information Management Unit into Google Earth to find the places named in reports. They then matched hills, rivers and remaining buildings in videos to satellite images.
+
+=== ITEM tech-467 | tech | Check 3D models and map reconstructions against an independent source.
+A user-made 3D model of Cliff Palace in Google Earth sat south of the real site. The park service map and the site's published coordinates showed where it really was. The 3D view in Google Maps is a reconstruction, not a photograph. Russell used it to find where he had stood to photograph the Colosseum, then confirmed the spot on the street map and in Street View. Before you rely on a model or a 3D view, check it against coordinates, an official map or a photograph.
+
+=== ITEM tech-469 | tech | Place photos in a 3D model of the scene by working out where each camera stood.
+A 3D model of a building can hold photos, videos, satellite images and witness accounts in one place, so that you can test them against each other. For the March 2022 air strike on the drama theatre in Mariupol, Ukraine, Amnesty International's Crisis Evidence Lab first rebuilt the theatre from photos taken before the attack. In 3D software you mark the lines that set a photo's perspective, and the software estimates where the camera stood and its focal length. You can then trace details from the photo in the right proportions, and correct the overall scale with satellite images or with objects of known size, such as cars. For the interior the team used a witness's measured drawings, then plans from a 2018 refurbishment, and estimated floor heights from stairs seen in photos. They placed the model on satellite imagery and added the surrounding streets from map data. Photos taken after the attack went into the model the same way. A photo's metadata may also give the focal length. The team did not model the damage. Real photos of the damage laid over the undamaged model showed more. With witnesses' positions added, the model showed that the areas of worst damage matched the areas with known casualties.
+
+=== ITEM tech-471 | tech | Explain patterns on the ground by overlaying thematic maps.
+A thematic map shows one subject, such as geology or land ownership. Odd parcel shapes, straight borders or patches in a line usually have a cause. The cause may be an easement (a legal right to use a strip of someone else's land), a treaty line or the geology. To find the thematic map, search [geology map <county>], or image-search maps of the phenomenon and follow the credit line. Then lay the thematic map over the imagery, partly transparent.
+
+=== ITEM tech-473 | tech | Read activity heat maps with their gaps in mind.
+A fitness app's heat map shows only the people who use that app and share their data, so some countries and groups are over-represented. In 2018 Strava's global map showed activity at small American bases in Afghanistan, but very little at a large Russian training range that thousands of soldiers had passed through. Location data can be faked: a patch of activity at 0,0 in the Atlantic Ocean cannot be real. Check a bright spot against dated satellite imagery, and against a crowd-sourced map such as Wikimapia, whose user-written labels also need checking. Try ordinary explanations first. A geometric pattern of activity in the Nevada desert was the Burning Man festival. Many sites the map seemed to reveal were already known locally. The same map can also show one person's regular route, so handle it as personal data.
+
+=== ITEM tech-475 | tech | Work out a moving observer's position from track data.
+For a photo taken from a plane, get the flight number and an archived track. Estimate the position from the time elapsed, and measure along the route. For track files in KML, a text format for map data, whether your own or seized, open the raw text. Coordinates in KML are stored longitude first. Compute the speeds and discard points that would need an impossible speed.
+
+=== ITEM tech-477 | tech | Use aircraft crossing a live feed to narrow its location, but don't probe on the ground.
+If a live webcam shows only sky, note when planes cross the view and match them to tracks on a flight-tracking site. A couple of identified planes can narrow the camera's position. Russell described an online group that found a flag shown on a webcam this way, starting from the last known location of the person who put it up. The group were trolls who wanted to vandalise the flag. One of them then drove around the area honking a car horn until the others heard it on the stream. That last step is active interference. It can alert the subject and change the scene you are documenting. Match the flights, but stay an observer.
+
+=== ITEM tech-479 | tech | Get the time from the ratio of shadow length to object height.
+If you know the place and date, divide the length of a shadow by the height of the object that casts it. That ratio gives the sun's height in the sky, and so the time of day. You do not need the object's real size. Check the shadow's direction, because each length occurs once in the morning and once in the afternoon. The method works best when the object is side-on to the camera, the ground is flat and the lens is not a fisheye.
+
+=== ITEM tech-481 | tech | Use a known time and a shadow to narrow down the place.
+If you know when a photo was taken and can measure an object against its shadow, you can work out the sun's height. Only a band of locations around the globe had the sun at that height at that time. That can cut a worldwide search to a few countries.
+
+=== ITEM tech-483 | tech | Use the sun to rule out candidate spots.
+If you have a timestamp and can see the sun or shadows, the sun's direction shows which way the camera faced. Drop any candidate location where that geometry cannot match.
+
+=== ITEM tech-485 | tech | Search with big details, confirm with small ones.
+Big details tell you where to look. Examples are the building's overall look, the brick pattern or a distinctive staircase. Small details confirm the match. Examples are cracks, a sign or a drain.
+
+=== ITEM tech-487 | tech | Search the map for combinations of features.
+Sometimes nothing in a photo is unique on its own. In that case, query OpenStreetMap for places where several features sit close together, such as a fountain, tram tracks and a shop within 100 metres. Combinations of features also tell you what a site is. Researchers sorted suspected detention sites in Xinjiang, China, into tiers by the security features visible in satellite imagery, such as high perimeter walls, watchtowers and internal fences, and checked them against witness accounts, media reports and official construction tenders.
+
+=== ITEM tech-489 | tech | Grid a large search area and mark what you have checked.
+Before you scan imagery by eye, lay a grid of squares over the area. Mark each square once you have checked it. You and anyone working with you can then see what has been covered.
+
+=== ITEM tech-491 | tech | Match the ridgeline where there is no street imagery.
+In mountains and remote areas, generate a 3D panorama from each candidate coordinate and compare its skyline with the photo.
+
+=== ITEM tech-493 | tech | Step through historical imagery to see the sides of things.
+Satellite images are not always taken from straight above, and the angle changes from one capture to the next. Stepping through Google Earth's historical imagery can show the sides of buildings. It can also show the shadows of tall, thin objects that are hard to see from straight above.
+
+=== ITEM tech-495 | tech | Check a satellite image's claimed date against dated imagery.
+Take the disputed satellite image and compare its field patterns and other changing features with dated imagery of the same place. Bellingcat used this method on satellite images that Russia's Ministry of Defence released about the downing of flight MH17. It argued that the images were older than claimed. Google Earth can join strips taken on different dates, so check the date of each part of the view. When an image is in doubt, also check that it matches the original from the company credited with it, compare it with other sources, and ask a remote-sensing expert. Companies such as Maxar and Planet often release recent images through news agencies such as AP, AFP and Reuters.
+
+=== ITEM tech-497 | tech | Look at more than true colour, then confirm.
+True colour is satellite imagery that shows the ground as the eye would see it. In it, burnt villages show as white patches of ash where houses stood, blackened ground and exposed foundations. Infrared bands and indices such as NDVI, a vegetation index, show burning, vegetation loss, mining and other changes that true colour hides. Switch back to true colour to rule out cloud. NASA FIRMS heat detections point to fires. Farm burning, wildfires and industry such as cement kilns give the same signal. Radar imagery from Sentinel-1 can flag likely building damage across a whole area. Confirm that damage with optical imagery such as Sentinel-2. Near infrared, the band most used after visible light, also helps in other ways. It can see through some smoke. Man-made materials stand out against vegetation in it, so vehicles under trees and the tarpaulins of displaced people become easier to spot. Amnesty International and Forensic Architecture used NDVI to trace the routes of Israeli tanks in Gaza in 2014. Each FIRMS detection is time-stamped, which can narrow the date of an attack. FIRMS gives no image and no cause, and it records only large fires. To find burned villages in a remote area, overlay the fire points on settlement data from OpenStreetMap, shortlist the fires in or near settlements, and check each place on high-resolution imagery.
+
+=== ITEM tool-612 | tool | Copying coordinates in Google Maps
+Right-click a spot. The latitude and longitude appear at the top of the menu. Click them to copy.
+
+=== ITEM tool-613 | tool | Exporting your own location history
+Since 2024 Google Maps Timeline is stored on the phone. Export it from the Maps app on that device, not from the web.
+
+=== ITEM tool-614 | tool | Free Sentinel satellite imagery
+Copernicus Browser has replaced Sentinel Hub EO Browser as the main free viewer.
+
+=== ITEM tool-618 | tool | Traffic-camera layer in Bing Maps
+Zoom in and open the Traffic tab to see camera icons, and click one for its current view. The layer showed only the cameras Bing chose to include, not every camera in an area.
+
+=== ITEM tool-619 | tool | Finding user-built maps with `site:maps.google.com`
+Adding a subject to this search found a user's map of round houses that listed the address being sought. User-made maps have since moved to other Google addresses, so test the operator before relying on it.
+
+=== ITEM tool-620 | tool | Map layers from Natural Earth, and importing them into Google Earth Pro
+Natural Earth offers free map layers such as time-zone boundaries, and a search such as `time zones filetype:kml OR filetype:shp` finds other data sets. Google Earth Pro, free since 2015, imports KML, KMZ and SHP files for overlays; check each layer's source and date before relying on it.
+
+=== ITEM tool-621 | tool | Satellite imagery sources named in the handbook
+Free: Google Earth, NASA Worldview, the European Space Agency, the World Imagery Wayback tool and Zoom Earth. Paid: Maxar Technologies, Planet Labs, Sentinel Hub, SI Imaging Services and Spaceknow. Digital Earth Africa offers free satellite data for Africa on water, flood risk, farming and urban growth. Some may have changed since, so check each before relying on it.
+
+=== ITEM tool-622 | tool | Bing Streetside and Yandex Panorama
+The main street-level alternatives to Google Street View. Bing had wide coverage in the US and some western European cities. Yandex covered Russia and other former Soviet states well, plus parts of Turkey such as Istanbul and Ankara, but with fewer captures per street than Google. In Yandex Maps, the Panoramas option highlights the streets that have imagery.
+
+=== ITEM tool-623 | tool | Daily 3-metre imagery from Planet, and commercial radar satellites
+In 2019 Planet ran the largest fleet of small satellites, aiming to image all land daily at about 3 metres, with an infrared band. ICEYE was then launching small radar satellites, which see through most cloud. Check current coverage, resolution and access terms before relying on either.
+
+=== ITEM tool-624 | tool | Buying archive imagery from commercial providers
+Free coverage viewers showed which archived images existed for an area before you paid. Providers such as DigitalGlobe, now part of Maxar, and Airbus sold sharp archive images priced by area: in 2019 about US$400 per 25 square kilometres from DigitalGlobe and US$350 per square kilometre from Airbus. Harvard Humanitarian Initiative published guides to reading burned dwellings and displaced-people camps in satellite images. Prices, viewers and guides change, so check each one.
+

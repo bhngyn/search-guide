@@ -1,0 +1,68 @@
+=== ITEM tech-1071
+UNCHANGED
+
+=== ITEM tech-1073
+UNCHANGED
+
+=== ITEM tech-1075
+UNCHANGED
+
+=== ITEM tech-1077
+AI tools often get facts about named people wrong. When chatbots were tested on biographies, the biographies came back roughly half wrong, and in one test a living person was declared dead. In a bulk test of about 5,000 composers, one model invented foundations and plausible-looking web domains for most of them. The opposite mistake also happens. If a chatbot says it has nothing on someone, that is not evidence that nothing exists. A plain web search may find the person at once.
+
+=== ITEM tech-1079
+Enter the answers in a spreadsheet, with one row per claim and one column per tool. If the tools disagree widely, be skeptical. If a claim appears in only one tool's answer, check it separately. Agreement between tools does not verify a claim, because two chatbots have given the same wrong answer. Also, several tools are not always several sources. Many smaller search engines show results from another company's index, the database of pages that a search engine searches. In 2023 DuckDuckGo and Swisscows used Bing's index, and Startpage and Gibiru used Google's. So results from those engines were not independent of Bing or Google.
+
+=== ITEM tech-1081
+Test the tool before you rely on it for your topic. Run three tests. First, ask it something you already know well. Second, ask a question built on a false assumption, such as why the less dangerous thing is more dangerous, and see whether it corrects you. Third, give it a small reasoning trap. If it fails any of these tests, trust it less. Rewording a question can change the tool's answer from yes to no about the same person. So once you have tested a question, keep its wording fixed. Expect better results on settled topics than on contested ones. Russell found that chatbots answered questions about insect biology well. He thought this was because the topic is uncontroversial, so little misleading material had been published about it. He still checked every claim. Measure whether the tool helps you, rather than trusting your impression. In one trial, experienced developers took 19% longer with AI help, but believed it had made them 20% faster. A tool can help on one task and hurt on another task that looks just as hard. So test it again when the tool's version changes.
+
+=== ITEM tech-1083
+Investigators now install tools because they are popular on GitHub or social media, or they build their own tools with AI coding assistants. Nico Dekens, a former Dutch law-enforcement intelligence analyst, warns that a popular tool with a tidy description has not had a security review. He also warns that open-source code, code anyone can read, is not the same as audited code, code that someone has checked. Before you use a tool, ask who maintains it, what it stores, what it sends and where, and whether its owner has changed. Your keywords, watchlists, uploaded files and API keys (the passwords that let a tool use another service) show what you are investigating. So a tool that sees them can expose your case. The same applies to AI coding platforms when you describe your methods to them. Where you can, read the tool's code, check what other software it depends on, and watch what connections it makes. A tool can also give misleading results without crashing. For example, a scraper, a tool that collects posts from a site, can quietly stop collecting some posts. Calling a tool internal or local does not answer any of these questions.
+
+=== ITEM tech-1085
+Two rules apply. First, test software instructions yourself. Search engines and chatbots often give outdated or invented instructions for using a tool. Many pages explain a feature, but few report that it was withdrawn, so the old instructions are what you find. In 2024 a search for how to use a retired Google operator still returned instructions for it. In 2023 Bard gave step-by-step directions through a Chrome settings menu that did not exist, and the real cause of the problem was a macOS setting. Try the steps yourself before you rely on them or write them into a method. Second, keep case material out of chatbots. In 2023 Google warned its own staff to be careful what they typed into chatbots, because of the risk of leaks. Do not paste witness details, unpublished findings or other sensitive case material into a chatbot unless your organization has approved that tool for such material.
+
+=== ITEM tech-1087
+Nico Dekens, a former Dutch law-enforcement intelligence analyst, sorts uses of AI into three kinds. The first kind is bounded tasks, such as pulling email addresses out of a document. These have a clear method and a result you can check. The second kind is tasks that involve interpretation, such as a working translation. For these, keep the original alongside the AI's version and have a person check it. The third kind is uses that are off limits. He keeps all non-public case material out of AI services hosted by other companies. Before you ask an AI anything, consider what the question itself reveals. A set of public names, places and dates can show what you are investigating. Find out what the tool can reach. If the tool never searched some sites, or some sites block AI crawlers (the programs that collect web pages for AI tools), those sites are gaps. So if the tool finds nothing, that does not mean nothing exists. Keep each original next to every AI-made version of it. Make sure an "unverified" label stays on the material every time you move it from one tool to another. Do not let the model decide what is true or assign a confidence level, because that is the analyst's job. If a second model agrees with the first, that is not corroboration. In the report, say that you found no link in the sources you examined, and name those sources. Do not claim that no link exists. When you find an AI error, trace it into every table, chart and conclusion built on it, and correct those too. If material may be hostile, stop any automated handling and have a person examine it in an isolated setup.
+
+=== ITEM tech-1089
+UNCHANGED
+
+=== ITEM tech-1091
+UNCHANGED
+
+=== ITEM tech-1093
+Batch work means a model processes a list, for example one call per spreadsheet row or a batch of links. In batch work, the model may change URLs without saying so, and then confidently summarize pages that do not exist. So check the output by hand: the first rows, and a random sample of the rest. Use a script to check in bulk the fields a script can check, such as domains and whether links work. If the model says it "rechecked the links", treat that claim as unverified.
+
+=== ITEM tech-1095
+A deep-research tool searches many sources and writes a report from them. Assume the tool will follow your words literally. State the goal, the audience and what to ignore. Specify the number and type of sources, and a time window. List the fields to return for each source: title, URL, source type and relevance. Check each report for padding (text that adds length but no information), for contradictions, and for the reputation of its sources. The tool will answer a nonsense question with a well-formatted report, and the report will be nonsense.
+
+=== ITEM tech-1097
+UNCHANGED
+
+=== ITEM tech-1099
+A web page, PDF or spreadsheet can hold text that a reader never sees but an AI tool reads. Text written to steer the AI is called prompt injection. For example, it may tell the AI to leave out a name or to treat a claim as confirmed. Nico Dekens, a former Dutch law-enforcement intelligence analyst, built three training files to show where such text hides: a label moved off-screen in a web page, white text on a white PDF page, and a white cell below a spreadsheet's table. Before any AI reads a file, save the original. Record its name, date and hash, a code calculated from the file's contents that changes if the file changes. Then compare what you see with what a machine can read. In a web page, search the page source for words such as ignore, instruction, assistant and prompt. Also check alt text (the descriptions attached to images) and collapsed sections. For a document, extract its text and metadata (the hidden information about a file) with a separate tool, and look for text that appears in only one version. In a spreadsheet, unhide sheets, rows and columns, and check comments and cells outside the table. Hidden text alone does not prove an attack. If you find some, give the AI two versions, the original and a cleaned copy, with the same narrow task, and compare the two answers. Tell the AI to treat the material as evidence, not as instructions, and to give the location of every item it reports. Never let an AI that reads untrusted material send, export, delete or change anything.
+
+=== ITEM tech-1101
+A general prompt like "Describe this photo" leads the model to invent details, such as the wrong currency. Instead, ask it to identify one named thing, or to list every item in the photo as a table. Ask for raw attributes, the things it can see directly, not for categories it has to infer. Then decide the categories yourself. AI tools rarely say when they are unsure about plants, heraldry or labels.
+
+=== ITEM tech-1103
+Use a search engine to reach a known site, to find recent events, to get results from a named source (site:), and for specialist result types such as maps, images and books. Use an LLM (a large language model, the technology behind AI chatbots) to combine information into a summary, for how and why questions, and to reshape data you supply, such as writing code for a chart or a filter for a list. LLMs are weak at real-time facts, multi-step logic, spatial reasoning and sourcing.
+
+=== ITEM tech-1105
+AI answers vary, so record which model you used, which tier, and the date. The tier is the product level, such as the default or a stronger version. The same question gave different answers a week apart. The AI answer on a search page differed from the chat version of the same product. A stronger tier did a batch task correctly after the default tier got it wrong. An AI answer records only what one system said on one day, and the system keeps changing, so do not cite it as a source. If a model tells you about its own features, check what it says against the vendor's documentation.
+
+=== ITEM tech-1107
+In Bellingcat's 2023 test, the detector AI or Not correctly identified all 100 large, original AI images. After the images were compressed, it called 7 of 10 AI images real, including every photorealistic one. Investigators usually have compressed copies, so the detector's verdict counts for little on its own. WITNESS adds that detectors also give unreliable results on low-resolution copies, and when the method used to make a fake is unknown. In a suspected deepfake case in Myanmar, people used public detectors without the knowledge needed to interpret the results, and the results led to wrong conclusions. Visible glitches in AI images are not a lasting test either, because they disappear as the tools improve.
+
+=== ITEM tech-1109
+UNCHANGED
+
+=== ITEM tool-1163
+The 2024 warnings about Gemini were written about early versions. Open every source that Gemini cites, and confirm that the source says what the answer claims.
+
+=== ITEM tool-1164
+UNCHANGED
+
+=== ITEM tool-1165
+UNCHANGED

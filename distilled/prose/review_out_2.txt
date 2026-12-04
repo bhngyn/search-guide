@@ -1,0 +1,7 @@
+- PAIR: case27-748 | meaning | OLD: Makowski gives the location as Chisinau, Moldova; NEW: the record gave it.
+  FIX: The new owner was hidden. Makowski gives the owner's location as Chisinau, Moldova, and says this may not be accurate.
+- PAIR: case27-751 | reads worse | "twice, on ... and again on ..." repeats.
+  FIX: Its registrar was changed without authorisation on 30 December 2020 and again on 27 January 2021.
+- PAIR: case28-871 | reads worse | meta filler "Such an organization can tell you two things."
+  FIX: So Russell stopped describing the object and went to the organization that runs it. A phone call to the office could say how the equipment was used, and the office's purchasing documents could say what the equipment can do.
+CHECKED: 107 pairs, PROBLEMS: 3

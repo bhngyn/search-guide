@@ -1,0 +1,111 @@
+=== ITEM guide-intro-3 | guide-intro
+A study guide for investigators and human-rights researchers. It follows the Berkeley Protocol on Digital Open Source Investigations (OHCHR and UC Berkeley Human Rights Center, 2022). Its main source is Daniel M. Russell's SearchReSearch blog (2010–2026): 838 posts with teaching value, out of 1,520 on the blog. Other techniques and cases come from Bellingcat, WITNESS, OSINTme and Dutch OSINT Guy, and from two books: Digital Witness (Oxford University Press, 2020) and Al Jazeera's Open Source Investigation Handbook (2023). Every technique and case links to its source, and all of it is paraphrased. This guide is not affiliated with any of its sources.
+
+=== ITEM habit-10 | habit | Count independent origins, not matching pages.
+Ten sites repeating one press release count as one source. So do three AI tools trained on the same web. Confirm a claim with different *kinds* of evidence: records, imagery, maps, witnesses.
+
+=== ITEM habit-11 | habit | Learn the vocabulary of whoever wrote the record.
+When a search finds nothing, the usual cause is that your words differ from the record's words, not that the record is missing. Find the term of art (the specialist's word for the thing), the word used at the time, the local-language name and every spelling variant. Then search with each.
+
+=== ITEM habit-12 | habit | Choose the collection before the query.
+Ask who is required to record this fact. Then go directly to that registry, archive, map, newspaper collection or database. Much of the evidence is not in general web search engines, and some is not online at all.
+
+=== ITEM habit-13 | habit | Treat every answer as a hypothesis, and try to disprove it.
+List the candidates. Test each against independent clues. Search for evidence against it. Check whether the question's premise (what it assumes) is wrong. Be most suspicious of the first plausible match.
+
+=== ITEM habit-14 | habit | Treat discrepancies as findings.
+A conflicting number, a shadow that does not match, or two tools that disagree shows where the important information is. Find the cause of the discrepancy before you explain it away.
+
+=== ITEM habit-15 | habit | Look before you search.
+First read the metadata (data stored inside a file, such as the date and camera), the full-resolution image, the visible text and the URL. These clues cost the least and often settle the question. Every printed code, name or address can be looked up in records.
+
+=== ITEM habit-16 | habit | Measure instead of judging by eye.
+Distances, heights, bearings (compass directions), sun angles and dated comparison imagery turn "looks like" into a claim that can be tested.
+
+=== ITEM habit-17 | habit | Use AI for vocabulary and direction, and documents for facts.
+AI is good at suggesting terms, candidates and reading lists. Treat its answers as leads to verify, never as evidence, however confident they sound.
+
+=== ITEM habit-18 | habit | Narrow on purpose, widen in steps.
+Every operator (a search command such as site:) or filter excludes something. Start with a neutral query that leaves out your hypothesis. When you get nothing back, relax one constraint at a time.
+
+=== ITEM habit-19 | habit | Keep a log, and state your confidence.
+Record the date, tool, exact query and what you found or failed to find. Save copies, because pages and tools change. State your definitions and your confidence. To claim that something does not exist, document the searches you ran. "I couldn't find it" is not enough.
+
+=== ITEM habit-20 | habit | Ask a person when the documents run out.
+Librarians, archivists, officials, scholars and creators can find what your searches did not. Check what they tell you against the written record.
+
+=== ITEM intro-24 | intro | Start by task
+Find the situation you are in, then work through the techniques in the order given. The cases show each task done from start to finish.
+
+=== ITEM intro-44 | intro | Verification & provenance
+A finding is only as reliable as its weakest source. On the open web, a claim often has fewer independent sources than it seems to have. Ten articles often turn out to be one press release. A confident citation can point to a book that never says what is claimed. Russell's sixteen years of Challenges keep showing three things you have to do. Trace a claim back to whoever first recorded it. Check that sources that look independent really are independent. Say plainly what you could not confirm.
+
+=== ITEM intro-231 | intro | Images & video
+Photos and video clips are often the main evidence an investigator has. Examples are a scene posted without context, an emblem on a uniform, or a viral image attached to the wrong event. This chapter covers how to work out where and when a picture was taken, what it shows and who is in it. It also covers how to show that a picture is not what it is claimed to be. Both tasks need careful looking and several search engines. Both go wrong when you accept the first confident answer, whether it comes from a search engine or an AI.
+
+=== ITEM intro-433 | intro | Geolocation & maps
+Before you can check what a photo, video or claim shows, you need to know where it happened, and often when. If the location is wrong, every conclusion that depends on it is wrong too. The methods below are free and work in any country. Read every clue you can make out. Work from coordinates. Compare imagery from different sources and dates. Check that the geometry fits before you accept an explanation.
+
+=== ITEM intro-628 | intro | Archives & the past
+Investigations often depend on what something used to be, who owned it, or what people said about it before it seemed important. That evidence is in scanned books, old newspapers, maps, aerial photos and collections that are not online. General web search ranks these poorly or does not show them at all. To reach the evidence, use the vocabulary of the period, choose the right collection, and read the image of the page instead of relying on the index.
+
+=== ITEM intro-787 | intro | People, organizations & specialized collections
+Some facts are not on ordinary web pages. Examples are who owns a parcel of land, who registered a tower, who paid for a camera network, and who runs a website. These facts are held in registries (official lists), procurement files (records of government purchases) and court archives. Web search cannot search inside these collections. It mostly helps you find the right portal, the right term or the right person. In most of these cases the step that settles the question is the same. Find who holds the record, learn the words they use, and search with their own interface.
+
+=== ITEM intro-959 | intro | Query craft & operators
+A query is a guess about how the document you want was written: who wrote it, in which language, with which words, and on which site. Russell's Challenges show many times that the search engine is rarely the problem. The usual problem is that the searcher's words differ from the author's words. Operators are special words and symbols that narrow a search. They include quotes, minus, site:, filetype:, wildcards, proximity and date limits. Use them to match the author's words. Remove them again when they have cut out too much.
+
+=== ITEM intro-1067 | intro | Searching with AI — and checking it
+AI chatbots and "deep research" tools can turn a vague question into names, terms and reading lists in seconds. They also make up citations, invent facts about people, and miss the wider context. For an investigator, an AI answer shows where to look. It is not evidence. Before you rely on a claim, trace it to a source and check three things: the source exists, it says what the AI claims, and you can vouch for it.
+
+=== ITEM intro-1169 | intro | Sensemaking & the research process
+Investigations rarely fail because the searcher did not know a search operator. They usually fail for one of four reasons: the question was never made precise, an assumption was never tested, two sources were merged carelessly, or the first plausible explanation was accepted. This chapter covers the research process around individual searches. It explains how to frame the question, keep track of evidence and where it came from, resolve conflicts between sources, decide when to change approach, and report honestly what the evidence shows and what it does not.
+
+=== ITEM intro-1304 | intro | Working safely & ethically
+Open source research can harm people: the people shown in the material, the people who filmed or shared it, bystanders, and the researchers themselves. This chapter covers how to avoid that harm. It deals with what to collect and what to publish, how harmless public details can add up to expose a private person, how to keep your own activity from being traced, and how to look after yourself and your team when the material is distressing. It follows the Berkeley Protocol on Digital Open Source Investigations, published by the UN human rights office (OHCHR) and the Human Rights Center at UC Berkeley.
+
+=== ITEM step-1404 | step | Frame:
+write the question down. Define its key terms, its scope and what would count as an answer.
+
+=== ITEM step-1405 | step | Check the premise:
+could the question itself be wrong, for example the wrong event, place or person?
+
+=== ITEM step-1406 | step | Inventory the clues:
+list every name, code, date, place, visible text and piece of metadata you already have.
+
+=== ITEM step-1407 | step | Extract the file evidence:
+before any searching, read the EXIF (data a camera stores inside a photo file), file names, URLs, alt text (an image's text description on a web page) and full-resolution details.
+
+=== ITEM step-1408 | step | Find the vocabulary:
+terms of art, words used at the time, local-language names, spelling variants and transliterations (spellings in another alphabet).
+
+=== ITEM step-1409 | step | Choose the collection:
+which registry, archive, map, database or community records this? Go there directly.
+
+=== ITEM step-1410 | step | Search neutrally, then narrow:
+start without your hypothesis and read the whole results page. Then add operators, site:, filetype: and date limits one at a time.
+
+=== ITEM step-1411 | step | Vary the tool:
+use several search engines for text and for images, and try different crops. Many smaller engines reuse Bing's or Google's index, so they are not independent. Record which tool found what.
+
+=== ITEM step-1412 | step | Trace to the source:
+follow every claim to its earliest and primary source. Cite the scan or record, not the summary.
+
+=== ITEM step-1413 | step | Corroborate independently:
+require agreement from separate origins and different kinds of evidence. Check whether your sources share an earlier source.
+
+=== ITEM step-1414 | step | Locate and date:
+confirm place and time against imagery, shadows and sun angle, dated comparison photos and outside facts that limit the possible place or time.
+
+=== ITEM step-1415 | step | Treat AI as a source of leads:
+take vocabulary and candidates from it, then verify each fact elsewhere. Note the model and the date.
+
+=== ITEM step-1416 | step | Look for contrary evidence:
+actively search for evidence against your finding, and explain any discrepancies.
+
+=== ITEM step-1417 | step | Archive as you go:
+save copies, record the dates and the exact queries, and keep a search log that includes the dead ends. For anything that may become evidence, capture the URL, page source and a timestamped full-page screenshot, hash each file, keep the original untouched and log every transfer.
+
+=== ITEM step-1418 | step | Report your confidence:
+state your confidence, definitions, method, gaps and negative findings (what you searched for and did not find). Correct openly when wrong.
+

@@ -1,0 +1,147 @@
+=== ITEM tech-791 | tech | Use web search to find the portal, then search inside it.
+Interactive databases, such as seismic archives, permit maps and registries you search through a form, show a record only when someone runs a query. Their records are not indexed as web pages, so they do not appear in search results. Run a plain query to find the database, such as [earthquake data] or [<state> oil gas well map]. See which authority appears most in the results. Then use that site's own filters, its map identify tool, and its CSV export (a download in spreadsheet format).
+
+=== ITEM tech-793 | tech | Expect a structured database and full-text search to disagree.
+A structured database lists only what someone has entered. Wikidata's entry for the character Queequeg linked to only a few language editions of Wikipedia. A full-text search with `site:wikipedia.org`, or `site:fr.wikipedia.org` for one language, found many more pages that mention him, in French, Spanish and Italian. Search both ways. No single source gives a complete list, so combine several and say which ones you used.
+
+=== ITEM tech-795 | tech | Search printed identifiers to reach the registry, then read every field.
+Registration numbers on signs, codes on labels and archaeological site numbers each point to an entry in an official inventory. Search the exact code. Work out the pattern behind it (for example, state-county-number). Then build new codes from that pattern to reach records you have not yet seen. The owner field can be out of date, so compare it with the contact field. An acronym on a label can lead to a trade body and its member directory. On a promotional toy, ASI led to the Advertising Specialty Institute, whose site turned a supplier code into the maker's name. Makers sometimes add digits to a product code for their own use, so also try the code without its last digits.
+
+=== ITEM tech-797 | tech | Trace land and property through the assessor, then find who owns the owner.
+The county assessor is the office that values property for tax. Start from an address or coordinates. Open the assessor's parcel viewer or the county's GIS (online mapping) parcel viewer. Look for the owner, the build year, the block map and old Sanborn maps. If the owner is an LLC (a limited liability company) set up for a single purpose, search its exact name in quotes. This finds law-firm announcements and deal records. Then look up the company that owns the LLC, and that company's owner, and so on. The owner you expect is often not the owner of record.
+
+=== ITEM tech-799 | tech | Find out who backs a site or group.
+Ask who wrote it, why, and who hosts it. Read the about page. Then see what outsiders say. Search the name with -site: to exclude the site's own pages, or add [bias]. Check the street address and suite number. If they match the office of a PR or lobbying firm, that is strong evidence of a front group, meaning a group that hides who is behind it.
+
+=== ITEM tech-801 | tech | Read the paperwork that projects are required to file.
+Requests for quotation and contract awards name the equipment, the specifications and the vendor. Environmental impact statements, cultural-resource assessments and planning inventories describe sites in detail. A planning inventory might list every quarry in a county. Search the government domain for a quoted technical phrase. Then use Ctrl-F to find the phrase inside long PDFs.
+
+=== ITEM tech-803 | tech | Trace a component from the system down to the firm that made it.
+Large projects publish who built what. Start on the operator's own site, for example with `site:esa.int`, then look for fact sheets and instrument documents that assign each part to an institute or company. A device may have several names: the comet lander's anchor was also called a harpoon and a penetrator, so search each one. A rare surname from the team list can find the document that settles who did what. When a document gives a part's model number, search the number with the word datasheet to reach the manufacturer and its specifications.
+
+=== ITEM tech-805 | tech | Before searching a name, list its variants: formal forms, aliases, scripts and OCR errors.
+Library authority files are library records that list every form of a name. They include pseudonyms and spellings in other scripts. You can reach them from the Authority Control box on a Wikipedia article. Formal records use full legal names. A biography may be filed under an alias. Patent and newspaper indexes misread initials, often because of OCR (software that turns scanned pages into text). Try each variant on purpose.
+
+=== ITEM tech-807 | tech | Separate a person from other people with the same name.
+Add an occupation, past employers, a date range, or a relative's name nearby. Check for yourself that the face is the same across photos. Compare CVs or profiles from different years. Items that were dropped from later versions can tell you something. Confirm a current role on the organization's own pages and on the person's professional profile, and check the scope of the title. In 2012 two pages on a Paris hotel's website named different executive chefs: one oversaw restaurants in many places, and the other ran the hotel's own kitchen. Collect details that together fit only one person: date of birth, places lived, employer, family members. Many accounts share a common name, but few also list a father, mother and sister with the names you already know.
+
+=== ITEM tech-809 | tech | Record an account's numeric ID, not only its username.
+Usernames and display names can change. Platforms such as Facebook and X, then Twitter, also give each account a numeric ID that stays the same after a rename. Note the ID when you first find an account, so that you can find it again and show that an old name and a new name belong to the same account. A matching username on two platforms is a lead, not proof: a distinctive one may link a person's accounts, but a common one is shared by many people.
+
+=== ITEM tech-811 | tech | Find people through their groups and companions.
+A CV lists societies, lodges and conferences. These groups publish photos, membership rolls and proceedings. If the person left little trace, follow a companion who is better documented. Someone who has no social media of their own may still appear in it: look for tags and mentions in posts by their relatives, friends and co-workers.
+
+=== ITEM tech-813 | tech | Learn the industry's or agency's term of art, then pair it with a place.
+A term of art is the word specialists use for something. Examples are "fulfillment" and "airmen certificates". Once you have the term, quote it with town names to find companies and staff profiles. Or limit the search to the agency's domain to find official tables.
+
+=== ITEM tech-815 | tech | Ask which office is required to keep the record, then search for that office.
+The words "latest" and "current" do not help in a query. Name the office that issues the record, such as the health officer or the state fire agency. Search for it by name and role, then filter by date. For counts, skip articles that list only the "biggest" cases. Get the agency's full series of figures.
+
+=== ITEM tech-817 | tech | Map the actors before you draw conclusions.
+List every person and organization involved, with its address, its role and your open questions. Draw them as boxes and arrows. Read the official account and the contractor's materials side by side. County court archives can show how a dispute ended.
+
+=== ITEM tech-819 | tech | Look for what links leaders to the events, not only footage of the events.
+Most videos from a conflict show a crime or its aftermath. They rarely show who ordered it, and that link is what prosecutors most often lack. Collect a leader's public speeches, interviews and official propaganda, and the posts of the group's media office. These can show what the leader knew and intended, and even a reaction to an arrest warrant can count. Look for reports sent to the leader while the abuses went on, because they can show the leader had been warned. On social media, follows and friend links record who works with whom, which helps map a chain of command. The ICC's 2017 arrest warrant for the Libyan commander Al-Werfalli drew on his brigade media office's posts and internal orders as well as the execution videos.
+
+=== ITEM tech-821 | tech | Read patents for assignees and players, not just inventors.
+The assignee is the person or company that owns the patent. The named inventor may not be the brand on the product. Search by brand, then read the assignees. A patent tells you when an idea was recorded and who was active in the field. It does not tell you when the idea was adopted.
+
+=== ITEM tech-823 | tech | Get library cards and ask librarians for help.
+Public, university, alumni and virtual library cards give you access to paywalled genealogy, newspaper and journal databases. Librarians can scan microfilm (old records stored on film) within a day.
+
+=== ITEM tech-825 | tech | Call or write to the person who knows.
+In the 2014 challenge about what a set of cameras did, a call to the city department gave the answer. Scholars and filmmakers often answer a short, polite email. Then check what you are told against the documents. Verifying a single video can call for a pathologist, a ballistics expert or a metallurgist. Ask which kind of specialist could test the claim, then find one.
+
+=== ITEM tech-827 | tech | Find an active community that knows the subject, and read before you post.
+Search the topic with words such as forum, group, discussion, support or meetup. To find a subreddit, use `site:reddit.com` with the term, or add `inurl:` or `intitle:`. If a rare term finds no group, search one level up for the whole field, for example geology for a rock feature. Many groups turn out to be dead, closed or open only to members, so scan the recent topics to check that the group is active and that its members know the subject. The author of an active blog can also pass a question on to the blog's readers. Asking in public goes beyond open-source research: a question can alert the subject or the people around them. Read first, and think about what your question reveals before you post it.
+
+=== ITEM tech-829 | tech | Link anonymous sites through shared tracking IDs.
+Sites run by the same operator often share an analytics or advertising ID in their page source. This ID is the account code a site uses to count visitors or show ads. Search the ID in quotes and in reverse-lookup services. Then confirm each match in the page source yourself. Google retired its older Universal Analytics IDs, which start with UA-. Look for those in Wayback Machine copies of the pages. The Wayback Machine is the Internet Archive's store of saved web pages.
+
+=== ITEM tech-831 | tech | Find copies of a fake site through shared technical fingerprints.
+Sites that impersonate a bank or a brand are often copies of one another, and the copies share technical details. The OSINTme blog uses several. Each is a lookup in data that others have already collected. The favicon is the small icon in the browser tab, and fake sites often copy the real brand's icon. Compute the hash of the genuine site's icon with a favicon-hash tool, search that hash in Shodan or Censys, and filter the results, for example by country. A TLS certificate is what lets a site use https. Search its fingerprint on crt.sh or Censys to find other sites that use the same certificate. urlscan.io records a hash of each page it has scanned. The same hash on another site means an exact copy, but a page that changes on each visit will not match. urlscan also lists structurally similar pages. In one case this found four more copies of a fake tax login page, each on a separate cloud server. DNS Twister lists registered domains spelled like the real one. A reverse IP lookup lists other domains on the same server, but on large cloud hosts most of them are unrelated. A match shows the same brand or the same phishing kit, not the same operator, so confirm it with other evidence such as registration dates and hosting. Search urlscan's past scans first, because a new scan makes urlscan visit the site and may be public. Report the copies to the host's abuse contact.
+
+=== ITEM tech-833 | tech | Trace suspicious infrastructure through public records, and never use the lure.
+In 2026 Nico Dekens, a former Dutch law-enforcement intelligence analyst, received a fake interview request on X from an account posing as a Bloomberg reporter. Its link went to a genuine Calendly scheduling page. A separate public investigation had found that submitting the form led to a request to authorize an X app, whose callback address was on another domain. Dekens found a fake login page on that domain. He did not submit the form, authorize the app or enter a password. Use records that do not touch the lure: the registration date and registrar from RDAP, the domain's nameservers, its certificates in public certificate-transparency logs, historical DNS, and URL-reputation services. In this case the domain was under three weeks old. It had a wildcard certificate, so the operator could add subdomains without a new certificate for each. Reputation services showed no detections, which is common for new phishing sites and does not mean a site is safe. These records can link related sites, but they do not identify the operator. Save the message, the profile and the public pages you rely on as WARC files, which keep the page code and metadata, and use PDFs only for working notes. Report each part of the chain to the company that runs it: the platform, the scheduling service, the hosting provider and the registrar.
+
+=== ITEM tech-835 | tech | Find sites similar to a known one.
+Google's `related:` operator no longer works, although many web pages and AI answers still recommend it. Similar-site services such as SimilarSites and SimilarWeb list sites they judge to be alike. Each worked for some sites and not for others. You can also write a long description of what the site covers and search on the whole description. Long queries work well for this kind of broad search. Also search Reddit for threads asking for more sites like the one you know. An AI tool can draft the description, but pasting a target site's content into it sends that content to a third party. For an investigation, write the description yourself.
+
+=== ITEM tech-837 | tech | Find out who processes a site's payments.
+Go to the site's checkout. Look in the page source or the browser's developer tools for the payment provider's script, for example one loaded from `js.stripe.com`. Mainstream processors ban many abusive services. So the processor is a lead, and you can also report the site to it.
+
+=== ITEM tech-839 | tech | Follow cryptocurrency donations to the exchange that handled them.
+Bitcoin transactions are public. Paste a donation address into a block explorer, a site that displays the public ledger, and go through its transactions in order. In a spreadsheet, record each one's sending and receiving addresses, date and time, and amount. Search each address on the web too: an exchange may have published one of its addresses, for example to answer a rumour. An address with hundreds of thousands of transactions and a very large balance usually belongs to an exchange or a mixing service, which pools coins to hide where they came from. A wallet-clustering site such as WalletExplorer groups addresses that have been spent together, which can tie a little-used address to a known exchange. Scam reports linked to addresses come from users, so an address with no reports may still be involved in crime. In 2019 Bellingcat traced donations to an armed group's address to a major exchange this way. That shows which company holds records about the donors, not who they are.
+
+=== ITEM tech-841 | tech | See which networks connect an organisation to the internet.
+Each large network on the internet has an autonomous system (AS) number, and the routes between networks are announced publicly. In Bellingcat's 2024 guide, a search for an organisation's name on bgp.tools found its networks. Then read the upstreams: the networks that carry its traffic towards the internet's backbone, which usually means a paid business relationship. The site infers this from the shape of the network, because contracts are not visible in the routing data, and other connections may be unpaid. RIPEstat, run by the regional internet registry for Europe, Central Asia and the Middle East, showed a network's neighbours over a date range. That lets you see when a provider disconnected. In 2022 a Norwegian provider disconnected a sanctioned Russian bank on the day the EU cut Russian banks from SWIFT. A network's address blocks also show which websites it hosts. Connections change often for technical reasons, so do not read one change as a response to an event without other evidence.
+
+=== ITEM tech-843 | tech | Read company filings, not just the summary.
+Company registries hold filing histories that name officers and owners. The UK's Companies House is free to search. OpenCorporates gathers registries from about 145 jurisdictions and searches them at once. EDGAR is the filing database of the SEC, the US securities regulator. Its free text search finds a word across the SEC filings of US public companies. In OpenCorporates, search a director's name to find other companies run by the same person. The OCCRP's Investigative Dashboard gives access to company and court records from many countries. For offshore companies and trusts, search ICIJ's Offshore Leaks Database, which is built from leaked documents. For oil, gas and mining, ResourceContracts publishes more than a thousand contracts.
+
+=== ITEM tech-845 | tech | Look for the lawsuit.
+Disputes over money, property and buildings often end up in court, and court records give names, dates and background that other sources leave out. Add the word lawsuit to the names of the parties or the project. A search for a builder, a college and the word lawsuit found a student newspaper's report of a suit over buildings that were rusting less than six years after they went up. For older disputes, search the names in Google Books, because published law reports reprint court judgments. One state supreme court judgment set out a family dispute over a will that would have paid for a library. Freedom-of-information lawsuits, civil suits and legislative inquiries can also release official documents about what officials did. The ICC prosecutor's request to investigate in Afghanistan relied on tens of thousands of pages released through US freedom-of-information litigation.
+
+=== ITEM tech-847 | tech | Test footage of force against the rules that applied.
+First identify the weapon and the agency. Less-lethal weapons, those designed to control people without killing them, include pepper-ball launchers, 40 mm launchers, chemical grenades, sprays and Tasers. Many are bright orange or yellow to set them apart from firearms, but some are all black. Shape, colour and printed model numbers identify most of them, and the main makers list their model numbers online. Then find every rule that applied on that date: the agency's use-of-force policy, the maker's safety guidance and any court order. Rules differ between agencies. In early 2026 US Customs and Border Protection had published its policy, but Immigration and Customs Enforcement did not appear to have published any guidance on these weapons. The CBP policy of 2021 says not to aim these weapons at the head, neck, spine or groin. For pepper-ball guns it sets a minimum distance of 3 feet and bars use on small children and people driving. Check each use in the footage against each rule: the distance, the part of the body aimed at and who was hit. A Bellingcat review of incidents in October 2025 found about 30 that appeared to breach a court order in Illinois limiting these weapons. Write that a use appears to breach a rule, and leave legal conclusions to lawyers.
+
+=== ITEM tech-849 | tech | Search ad libraries to see who pays for ads and who they target.
+Meta's Ad Library shows ads by advertiser or keyword. For political ads it also shows spending details. By default it shows only ads that are running now. Choose all ads to include past campaigns.
+
+=== ITEM tech-851 | tech | Look at which hashtags appear together.
+Collect many posts that carry one hashtag, and count the other hashtags used with it. A set of tags that keeps recurring across accounts can point to a coordinated campaign. It can also show a hashtag changing meaning. In 2022 a German TikTok hashtag meaning "protect your children", once used by parents warning against posting children's photos online, was being used alongside anti-vaccine tags such as ungeimpft (unvaccinated). A tool that collects only the currently trending posts for a tag gives a sample, not every post, so report it as a snapshot.
+
+=== ITEM tech-853 | tech | Track aircraft by serial number and registration, then rule out the routine.
+A call sign is the name a flight uses on the radio, and it can change from flight to flight. A registration usually stays with the aircraft but can change when the aircraft is sold. The manufacturer's serial number never changes. Look the plane up by registration on more than one tracker and more than one plane-spotter photo site. A flight missing on one may show on another. Before you treat a flight as significant, rule out the ordinary explanation. Trackers also use the hex code, a 24-bit address that the aircraft's Mode-S transponder broadcasts. It is assigned with the registration. A tracker shows a plane only while its transponder is on. Some trackers hide US aircraft whose owners have asked for anonymity, and ADS-B Exchange does not. Owners are hard to find, because most countries do not publish their aircraft registers. Some owners register planes in places such as the Isle of Man, which ICIJ reported was used to avoid EU taxes.
+
+=== ITEM tech-855 | tech | Identify a ship by its IMO number, then follow its AIS track.
+Most ships broadcast their position through AIS, the Automatic Identification System. Ship-tracking sites such as MarineTraffic and VesselFinder collect these signals. A ship's track history shows where it has been, how long it stayed and when it moved in an unusual way. To be sure you have the right ship, confirm it by its IMO number. This is IMO followed by seven digits, and it is never given to another ship. Also check its MMSI, a unique nine-digit number that identifies the ship. If you do not know the ship's name, open the map at a port or shipping route and click the ships there. Fishing vessels also report to fisheries authorities through VMS, a satellite system, and Global Fishing Watch maps vessel activity at sea. A crew can switch the AIS transponder off, and the ship then drops out of the tracking data. Crew members or port workers, found through LinkedIn or other social media, can confirm what the data shows.
+
+=== ITEM tech-857 | tech | When you cannot visit a port, rebuild its traffic from what the port and its workers post.
+Lighthouse Reports, OCCRP and SIRAJ traced Syrian phosphate exports from Tartous, a port journalists could not visit. The port's Facebook page posted a daily list of the ships working there, with each ship's cargo and berth. After the page deleted most of its lists in June 2020, advanced search queries found other sites that had copied them. That rebuilt the timeline. Old articles about the port showed that phosphate ships always docked at one purpose-built pier, and satellite imagery confirmed the pier. The team then looked for ships at that pier in photos from an official visit and in a port worker's selfie, and followed those ships on AIS to Romania and Ukraine. They checked some results against bills of lading and customs records.
+
+=== ITEM tech-859 | tech | Where the internet is censored, search domestic platforms and archive at once.
+In China, many foreign platforms are blocked and some official records have been removed. Domestic platforms are the largest source left. Xiaohongshu, also called Rednote, has a lot of material on everyday life, but few political posts. Archive what you find straight away. Many mainland platforms need a Chinese phone number tied to a real identity.
+
+=== ITEM tool-940 | tool | Patent search by inventor
+The old USPTO full-text search is gone. Use USPTO Patent Public Search or Google Patents, which has an inventor field.
+
+=== ITEM tool-941 | tool | Finding public LinkedIn profiles
+LinkedIn's URL patterns have changed. Profiles now sit under `linkedin.com/in/`, so try `site:linkedin.com/in` with the name and employer.
+
+=== ITEM tool-944 | tool | Meta Ad Library
+You need a logged-in account to export results.
+
+=== ITEM tool-945 | tool | ADS-B Exchange flight tracking
+ADS-B is the position signal that aircraft broadcast. Bellingcat's Turnstone (2026) searches many flights at once. The hosted version is available by request.
+
+=== ITEM tool-946 | tool | Favicon-hash search
+The kmsec favicon-hash site computes a favicon's hash in the formats that Shodan and Censys search; it responded in December 2026, but its output was not tested. Shodan's `http.favicon.hash` filter needs a logged-in account, and some favicon tools used in 2021 had stopped working by 2025.
+
+=== ITEM tool-947 | tool | crt.sh certificate search
+It searches public logs of issued TLS certificates by domain name or certificate fingerprint. The site responded in December 2026; its search was not tested.
+
+=== ITEM tool-948 | tool | urlscan.io
+It shows a scanned page's IP address, host and loaded files, lists structurally similar pages, and lets you search past scans by hash. Searching past scans does not contact the site; submitting a new scan does, and a public scan can be seen by others.
+
+=== ITEM tool-949 | tool | DNS Twister look-alike domain search
+It lists registered domains spelled like a given domain and can alert you when new ones are registered. The open-source command-line program dnstwist does the same job.
+
+=== ITEM tool-950 | tool | Octosuite for GitHub research
+Bellingcat's command-line and desktop tool queries GitHub's public data for a user's or organisation's profile, activity, repositories, members and followers. It also searches commits and issues, and exports results as CSV files. Its repository was updated in October 2026.
+
+=== ITEM tool-951 | tool | WalletExplorer
+It groups bitcoin addresses into wallets and sometimes labels a wallet with an exchange's name. The site responded on 4 December 2026.
+
+=== ITEM tool-952 | tool | bgp.tools and RIPEstat
+bgp.tools refused an automated request on 4 December 2026, so check it in a browser. RIPEstat responded, and it also has an API for downloading data.
+
+=== ITEM tool-953 | tool | Bellingcat TikTok hashtag analysis tool
+It collected about 1,000 trending posts per hashtag per run, not the newest posts, so it had to be run regularly. Its code was last changed in June 2024, and changes at TikTok often break such scrapers.
+
+=== ITEM tool-954 | tool | Ship and flight trackers named in the handbook
+Ships: MarineTraffic, VesselFinder, FleetMon, Global Fishing Watch and the Inmarsat Ships Directory. Planes: ADS-B Exchange, FlightAware, Flightradar24, RadarBox, Freedar, the OpenSky Network and C4ADS's Icarus Flights. For aircraft owners it names AeroTransport, CH Aviation, Airframes and RZJets. Several have since changed hands or may be closed, so check each before relying on it.
+
+=== ITEM tool-955 | tool | email-format.com and hunter.io for work email patterns
+Both sites guess the pattern a company uses for staff email addresses. Apply the pattern to the person's name to guess their address. Myers suggests then entering the guessed address into a platform's search box, such as Facebook's, to find a linked account. Check whether a platform still allows search by email address before relying on that step.
+

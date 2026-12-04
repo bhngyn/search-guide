@@ -1,0 +1,110 @@
+=== ITEM guide-intro-3
+UNCHANGED
+
+=== ITEM habit-10
+Ten sites that repeat one press release count as one source. Three AI tools trained on the same web also count as one source, because they draw on the same material. Confirm a claim with different *kinds* of evidence: records, imagery, maps, witnesses.
+
+=== ITEM habit-11
+UNCHANGED
+
+=== ITEM habit-12
+UNCHANGED
+
+=== ITEM habit-13
+UNCHANGED
+
+=== ITEM habit-14
+A discrepancy, such as a conflicting number, a shadow that does not match, or two tools that disagree, shows where the important information is. Find the cause of the discrepancy before you explain it away.
+
+=== ITEM habit-15
+UNCHANGED
+
+=== ITEM habit-16
+Measure distances, heights, bearings (compass directions) and sun angles, and compare with dated imagery. Measurements turn a statement that something "looks like" a match into a claim that can be tested.
+
+=== ITEM habit-17
+UNCHANGED
+
+=== ITEM habit-18
+Every operator (a search command such as site:) or filter leaves some results out. Start with a neutral query that leaves out your hypothesis. When you get no results, remove one restriction at a time.
+
+=== ITEM habit-19
+UNCHANGED
+
+=== ITEM habit-20
+UNCHANGED
+
+=== ITEM intro-24
+UNCHANGED
+
+=== ITEM intro-44
+UNCHANGED
+
+=== ITEM intro-231
+UNCHANGED
+
+=== ITEM intro-433
+UNCHANGED
+
+=== ITEM intro-628
+UNCHANGED
+
+=== ITEM intro-787
+UNCHANGED
+
+=== ITEM intro-959
+UNCHANGED
+
+=== ITEM intro-1067
+UNCHANGED
+
+=== ITEM intro-1169
+UNCHANGED
+
+=== ITEM intro-1304
+UNCHANGED
+
+=== ITEM step-1404
+UNCHANGED
+
+=== ITEM step-1405
+UNCHANGED
+
+=== ITEM step-1406
+UNCHANGED
+
+=== ITEM step-1407
+UNCHANGED
+
+=== ITEM step-1408
+UNCHANGED
+
+=== ITEM step-1409
+UNCHANGED
+
+=== ITEM step-1410
+UNCHANGED
+
+=== ITEM step-1411
+UNCHANGED
+
+=== ITEM step-1412
+UNCHANGED
+
+=== ITEM step-1413
+UNCHANGED
+
+=== ITEM step-1414
+UNCHANGED
+
+=== ITEM step-1415
+UNCHANGED
+
+=== ITEM step-1416
+UNCHANGED
+
+=== ITEM step-1417
+save copies, record the dates and the exact queries, and keep a search log that includes the dead ends. Anything that may become evidence needs more. Capture the URL, the page source and a full-page screenshot with a timestamp. Hash each file (compute a fingerprint that shows whether the file later changes). Keep the original untouched, and log every transfer.
+
+=== ITEM step-1418
+UNCHANGED

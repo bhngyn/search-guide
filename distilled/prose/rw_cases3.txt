@@ -1,0 +1,356 @@
+=== ITEM case25-714
+UNCHANGED
+
+=== ITEM case25-715
+UNCHANGED
+
+=== ITEM case25-717
+Part 1. Russell asked what could be different between now and 1918. Horses were still called horses, so the difference had to be in the measurement. A 1918 advertisement would not give a height in metres, so a query in metres cannot match it. He needed to convert the number into the unit used for horses. He searched [horse measurement] and learned that a horse's height is given in hands. One hand is 4 inches (101.6 mm), so 2 metres is about 19.7 hands.
+
+=== ITEM case25-718
+Part 1. He first ran one query for any height from 19 to 20 hands. It found little in the newspaper archive or in Google Books. He then searched the newspaper archive again, one height at a time, going down by one hand each time. [1918 horse sale "20 hands"], "19 hands" and "18 hands" returned nothing. [1918 horse sale "17 hands"] returned a hit.
+
+=== ITEM case25-719
+Part 1. The hit was an advertisement in the Gettysburg Times of 27 April 1918. It did not offer the horse for sale. It offered the stud services of a Percheron stallion, that is, the use of the stallion for breeding. The ad said that such horses had sold in Franklin County, Pennsylvania, for about $250. Other items put most prices at $200 to $500, with the best horses selling for thousands.
+
+=== ITEM case25-720
+Part 1. Russell found no horse of 19 or 20 hands in the 1918 record, and he reported that absence as a finding. A 17-hand horse, the tallest he found, is about 1.7 metres at the shoulder, not 2 metres.
+
+=== ITEM case25-721
+Part 2. Here too he converted the number into the unit used for horse racing. A search for [horse racing distance] showed that races are measured in furlongs, and one furlong is 660 feet. So 5,800 feet is about 8.8 furlongs. A search for [oldest racecourse] led to Wikipedia articles on the Doncaster and Chester racecourses, both from the 1600s. Doncaster is 2 miles (16 furlongs) long. Chester is 1 mile 1 furlong (9 furlongs) long, so it is the closer fit to 8.8 furlongs.
+
+=== ITEM case25-722
+Part 3. He searched [horse gait "only one"] and read about the gaits of the Peruvian Paso and the Tennessee Walking Horse. The later results were no longer about gaits. He then searched for pages where the phrase "only one breed" appears within four words of "gait". This used a proximity operator, a search command that asks for two terms within a set number of words of each other. It is not confirmed that this operator works now. Pages about the Icelandic horse said it is the only breed with the tölt gait.
+
+=== ITEM case25-723
+UNCHANGED
+
+=== ITEM case25-724
+UNCHANGED
+
+=== ITEM case26-728
+UNCHANGED
+
+=== ITEM case26-729
+UNCHANGED
+
+=== ITEM case26-731
+Countries appear, disappear and change names on known dates, so the country names on a map can help date it. Russell searched [list of countries founded by date] and found several lists of countries with their start and end dates. The globe shows North and South Vietnam as separate countries, and they were unified in 1976. It shows "Muscat and Oman", which was renamed Oman in 1970. So the map is older than 1970.
+
+=== ITEM case26-732
+Next to Muscat and Oman, the globe shows "South Arabia". A name that was used for only a few years limits the date from both sides, giving both an earliest and a latest date. A search for [South Arabia] led to the Wikipedia article on the Protectorate of South Arabia. The post says it existed from 1962 to 1967, was dissolved in November 1967 and then became part of Yemen. So, as Russell reasoned, the map was drawn before the end of 1967. Russell calls South Arabia an independent country, but the article's title calls it a protectorate.
+
+=== ITEM case26-733
+He checked the other labels on the globe against this date, and these labels fit. The globe shows the Somali Republic, which existed from 1960 to 1969. It shows Kenya (1963) and Malawi (1964, formerly Nyasaland). It marks a tiny "FR SOM", French Somaliland, which was renamed the French Territory of the Afars and the Issas in 1967.
+
+=== ITEM case26-734
+Some labels did not fit. Equatorial Guinea, Mauritius and Swaziland became independent in 1968. The globe shows Equatorial Guinea as independent, but it shows Mauritius and Swaziland as British. So the two limits conflict. A map that shows Equatorial Guinea as independent cannot be older than 1968. Yet the same map still shows South Arabia, which ended in 1967. The newest change shown on a map is the firmer limit. An old name can stay on a map after it has changed, but a change cannot appear on a map before it happens. Russell put the date at about 1967. He blamed the mismatch on the time it takes to produce a globe, and on makers being cautious about showing new countries. He judged that a second source was needed.
+
+=== ITEM case26-735
+He started again and searched [world globes publication dates]. Using the phrase "world globes" kept out results about the many companies named Globe. Murray Hudson runs a dealer's site, antiquemapsandglobes.com. On that site, Russell searched for a terrestrial table globe, a globe of the Earth made to stand on a table, dated 1968 to 1969. That search found the same globe, with the same code in its cartouche. The listing calls it a Rand McNally World Portrait Globe.
+
+=== ITEM case26-736
+A reader, David Mackinder, entered the cartouche code, 'A-110000-751 -2-2-5.4', in a catalogue of the Newberry Library in Chicago, as if it were a book number. The catalogue entry says the globe is dated "c.1964" by hand on an attached tag. "c." stands for circa, which means about. Russell's comment was that 1964 is "circa" 1968, so he read the date on the tag as too early.
+
+=== ITEM case26-737
+UNCHANGED
+
+=== ITEM case26-738
+The globe is a Rand McNally globe, which the dealer's listing calls a World Portrait Globe. The country labels put the map at about 1967, within a year or two. The labels give two limits that conflict, 1967 and 1968. Two other things point to about 1968: the dealer's listing, found with a 1968 to 1969 filter, and Russell's comment that the date on the tag was too early. His lesson says the second sources fixed the exact date, but the post never states the year outright.
+
+=== ITEM case26-739
+UNCHANGED
+
+=== ITEM case27-743
+perl.com is the website of the Perl programming language. In late January 2021 a member of the Perl community reported on Twitter that the domain had a new owner and pointed to a different server. Maciej Makowski, who writes the OSINTme blog about open-source investigation, looked into it. The task was to find out what had happened to the domain and when. Other researchers had linked perl.com to related domains before he did, and he says so in his post.
+
+=== ITEM case27-744
+UNCHANGED
+
+=== ITEM case27-746
+Makowski first considered the common innocent explanation: an owner forgets to renew, the domain lapses and someone else buys it. Microsoft and Foursquare have lost domains this way. He says this is not what happened to perl.com. The post does not show how he ruled it out, beyond the record of registrar changes described in the next steps.
+
+=== ITEM case27-747
+He checked the domain's registration history and DNS history, not archived pages. These records show who controls a domain even when its pages do not change. A registrar is the company through which a domain is registered. DNS turns a domain name into a server's address, and a domain's name servers hold those answers. History services keep dated snapshots of both records. perl.com had been registered with Network Solutions. On 30 December 2020 it moved to Bizcn.com, a Chinese registrar. On 27 January 2021 it moved to Key-Systems GmbH in Germany. Its name servers then changed to those of Afternic, a domain marketplace that he says belongs to GoDaddy. Makowski calls these changes of ownership. Strictly, they are changes of registrar. The owner is shown in a different record, the registrant record. He compared four history services, SecurityTrails, WhoIS Request, Complete DNS and Spyse, to fill gaps in each, but he does not say which service showed which fact. These are 2021 tool notes.
+
+=== ITEM case27-748
+The registrant record, which names the owner, had changed too. The previous owner had been listed openly by name. The new owner was hidden. The record gave a location, Chisinau, Moldova, which Makowski says may not be accurate. From 28 January to 5 February 2021 the site showed a blank page. Meanwhile, the domain was listed for sale on Afternic.
+
+=== ITEM case27-749
+The post names the seller's username and points to accounts with the same name on other sites, while saying they may be unrelated. This guide leaves the username and the accounts out. A shared username is not evidence that the accounts belong to the same person, and repeating it could expose people who are not involved.
+
+=== ITEM case27-750
+Domain Gang, a domain industry blog, had already linked perl.com to other stolen domains. It suggested that Chinese hackers took them to sell. Makowski's post adds no evidence for this suggestion. Makowski also checked the IP address that perl.com used during the hijack. Three reputation services, which rate how trustworthy an address is, rated it badly. Other sites on the same address had been linked to spam, malware and ransomware. He suggests that something worse than resale was possible. The post does not say who runs the address. If many customers share an address, as on a cloud server, its reputation says little about this one domain.
+
+=== ITEM case27-751
+perl.com was hijacked; it was not lost through a lapsed renewal. Its registrar was changed without authorisation twice, on 30 December 2020 and again on 27 January 2021. Its name servers were pointed at a marketplace, and it was offered for sale. By the time of the post it was back with its legitimate owners. The person who first reported the hijack wrote an issue on GitHub, which the post quotes. The issue says Verisign restored the DNS on 2 February, but that some servers might still give old or blocked answers. That fits with the blank page lasting until 5 February. The post does not say what the site showed between 30 December and 27 January. The post does not establish who did it, or whether more than a resale was planned.
+
+=== ITEM case27-752
+UNCHANGED
+
+=== ITEM case28-864
+UNCHANGED
+
+=== ITEM case28-865
+UNCHANGED
+
+=== ITEM case28-867
+Russell searched [Palo Alto traffic camera] and [Palo Alto street camera]. A Palo Alto Online news story covered temporary cameras for counting bicycles. Its photos show a different kind of camera: a self-contained unit chained to a pole. So the story was not about the cameras on the streetlight poles.
+
+=== ITEM case28-868
+He searched [Palo Alto streetlight camera]. PhotoEnforced.com, a crowdsourced list of red-light and speed cameras, showed only one camera, in East Palo Alto, which is a separate city. A blog article explained that red-light cameras have several lenses and a flash. The cameras on the poles did not, so they were probably not red-light cameras.
+
+=== ITEM case28-869
+An image search for [traffic surveillance camera] found cameras that look like these. Russell then searched the local newspaper's website: [site:paloaltoonline.com traffic camera]. The `site:` operator limits results to one website. One result was a forum page where someone asked about the cameras. A reader comment there said that Santa Clara County runs its own traffic cameras.
+
+=== ITEM case28-870
+He searched [site:www.sccgov.org traffic camera] and found the county's live map of traffic cameras. The map did not include the intersections he was interested in. Street View showed that the county's cameras are square, not cylindrical, so they were not the cameras he was looking for.
+
+=== ITEM case28-871
+The county's cameras were a different kind, and several hours of searching had not found the cylindrical cameras. So Russell stopped describing the object and went to the organization that runs it. Such an organization can tell you two things. A phone call to the office could say how the equipment was used. The office's purchasing documents could say what the equipment can do. He looked up the phone number of the City of Palo Alto traffic department and called. A staff member said the cameras watch for cars waiting at the light and trigger the change of signal. The wire loops buried in the road are kept as a backup. Video is stored in the box at the curbside and is not sent anywhere.
+
+=== ITEM case28-872
+A reader found a 2011 request for quotation from the city, a document that asks suppliers to bid. It names the camera model and requires the cameras to stream video over a network connection. The request uses the term "video detection". Russell then searched [site:cityofpaloalto.org "video detection"] and found a $79,000 contract awarded to the maker, Iteris, on June 1, 2011.
+
+=== ITEM case28-873
+The cameras detect waiting vehicles and change the traffic lights. The City of Palo Alto traffic department runs them. The post shows no ownership record. The post does not say who physically installed them. The 2011 contract went to Iteris, but the cameras were in place before 2011, so the contract may not cover these units. The city says images stay in the curbside box. But the camera system in the 2011 request can stream video for remote monitoring.
+
+=== ITEM case28-874
+UNCHANGED
+
+=== ITEM case29-878
+UNCHANGED
+
+=== ITEM case29-879
+UNCHANGED
+
+=== ITEM case29-881
+Russell searched the numbers on the fence sign, not a description of the antenna. He searched [tower registration 1016438] and [tower registration 1016439]. Both searches led to a page on the Antenna Structure Registration (ASR) program of the FCC, the US Federal Communications Commission. The FCC keeps this federal record of structures that could endanger aircraft. These are usually structures over 200 feet tall or near an airport's flight path. The numbers on the sign are the antenna's registration numbers in that record. This search worked because the record names the owner of each structure, and the owner's name led to everything else.
+
+=== ITEM case29-882
+Using the "Measure distance" tool in Google Maps, he found that the antenna is 7.9 miles (12.7 km) from the SFO runway. It is almost on the final approach path, the path planes follow as they come in to land. Being so close to that path is why the antenna is registered.
+
+=== ITEM case29-883
+The second result of his search was the search page of the FCC's ASR database. Looking up the numbers there showed the owner as Susquehanna Radio Corp. Clicking the registration number opened the full record, with owner and contact details.
+
+=== ITEM case29-884
+A reader searched [Susquehanna radio corp antenna San Francisco airport] and found a write-up about the site on fybush.com. The tower is an AM radio mast radiator, which means the mast itself is the antenna. The hexagonal frame is a "top hat". It makes the mast act electrically as if it were taller.
+
+=== ITEM case29-885
+Russell then searched [hexagon AM radio transmitting antenna] and learned that top hats can also be square. A Wikimedia Commons category shows many masts with top hats. On AM antennas, a top hat lets a shorter mast radiate more power. Zooming in on Google Maps showed that the red letters on the ground read "HAZ". The FCC requires this marking.
+
+=== ITEM case29-886
+Russell then linked the tower to the radio station KNBR on 680 AM, which was once called KNBC. The post calls the link obvious and does not say which source showed it. He searched [Susquehanna Radio Corporation] and learned that the company no longer exists and was taken over by Cumulus. The ASR record still named Susquehanna as the owner, but its contact details named Cumulus.
+
+=== ITEM case29-887
+UNCHANGED
+
+=== ITEM case29-888
+The antenna is KNBR 680 AM's 50,000-watt transmitter near Belmont, California. For decades KNBR was NBC's West Coast flagship. The mast is near the airport, so it is kept short, and the top hat lets it send a stronger signal. As of 2017, Cumulus Media owns the station, which has aired CBS Sports Radio since 2013.
+
+=== ITEM case29-889
+UNCHANGED
+
+=== ITEM case30-893
+UNCHANGED
+
+=== ITEM case30-894
+UNCHANGED
+
+=== ITEM case30-896
+Russell investigated the publisher before the claim. Before reading the article, he looked at the site around it. He first noticed that the site looked more polished than most US government sites. Its other headlines, about the agency's office furniture costs and an employee caught with pot, read like criticism of the agency. An official agency site would not be expected to criticise its own agency, so these headlines did not fit.
+
+=== ITEM case30-897
+UNCHANGED
+
+=== ITEM case30-898
+He read how the site describes itself. Its top-level page said openly that EPA Facts is a project of the Environmental Policy Alliance, set up to highlight the costs of the agency's rules. The group's name has the same initials as the agency, and its logo is similar. The site ranked highly in results for [facts about the EPA], so people looking for basic facts about the agency would land on it.
+
+=== ITEM case30-899
+He searched the group's full name: [Environmental Policy Alliance]. Articles from the Huffington Post, Food and Water Watch, an architecture magazine and the SourceWatch website described it as a front group for Berman and Company. A front group is a group that appears independent but works for someone else. Berman and Company is a Washington, D.C. public relations firm run by Rick Berman. Several articles called the site astroturf. Astroturf means hiding the real sponsor so that a campaign looks like grassroots opinion, the opinion of ordinary people.
+
+=== ITEM case30-900
+He then checked the connection to the firm himself. He compared the site's postal address with the address of the organization that outside reporting said was behind it. The firm's own "About us" page gives its address as 1090 Vermont Avenue NW, Suite 800, Washington, DC 20005. The footer at the bottom of the EPA Facts site gives the same street address and the same suite number for the Environmental Policy Alliance. A shared office address is strong evidence that the two organizations are linked.
+
+=== ITEM case30-901
+The site is not the EPA. It is run by the Environmental Policy Alliance. This group shares its office with the public relations firm Berman and Company, and several outside sources describe it as that firm's front group. The site is open about its campaign against the agency, so its claims need careful checking. The post does not check whether the farmer lawsuit itself happened.
+
+=== ITEM case30-902
+UNCHANGED
+
+=== ITEM case31-906
+A space probe was due to reach the comet 67P/Churyumov-Gerasimenko in November 2014 and send down a small lander. The comet's gravity is too weak to hold the lander, so the lander must anchor itself. The challenge had four parts. (1) What are the probe and the lander called? (2) The anchoring device was built in the EU. Who built it, and what is it called? (3) How could you contact the team that built it? (4) The device has a built-in instrument that measures g-force. What is the most it can measure?
+
+=== ITEM case31-907
+The obvious approach is to search for the mission and "anchor", and to accept the team that the space agency's page names. Russell ran that search. The team it named, in Berlin, makes sensors on the anchor, not the anchor itself.
+
+=== ITEM case31-909
+UNCHANGED
+
+=== ITEM case31-910
+Part 2. He searched [Rosetta anchor]. It led to ESA's press release page on the lander, and from there to a page on MUPUS (Multi-Purpose Sensors for Surface and Subsurface Science). Its principal investigator, the scientist who leads it, is Tilman Spohn at DLR, the German Aerospace Center, in Berlin. A close reading shows that MUPUS is a package of sensors on the anchor, not the anchor itself.
+
+=== ITEM case31-911
+UNCHANGED
+
+=== ITEM case31-912
+UNCHANGED
+
+=== ITEM case31-913
+Part 2. After a couple of other queries, the query [Philae Kömle harpoon] worked. It combined a rare surname from the team with the agency's own word for the device. The search found the Philae Lander Fact Sheet, a DLR document that lists who did what, and where. The fact sheet says IWF designed and performance-tested the anchor, and MPE Garching, a Max Planck institute near Munich, built the hardware. IWF chose the sensors and gave their model numbers. The anchor's accelerometer, labelled ANC-M, is an ENDEVCO 2255B-1. With special conditioning of its signal, it can measure up to 12,000 g.
+
+=== ITEM case31-914
+Part 4. Every part has a datasheet from its maker, a document that gives the part's specifications. So he searched [ENDEVCO 2255B-1 datasheet]. It found the maker's datasheet on an archive site. Russell read it as showing that the Austrians' signal conditioning got slightly better performance than the maker rates. The post does not quote the datasheet's figure.
+
+=== ITEM case31-915
+Part 1: the probe is Rosetta and the lander is Philae. Part 2: no company built the anchor. IWF in Graz, Austria, designed and tested it, and MPE Garching built the hardware. Russell calls the anchor the harpoon, and says it is also called the PEN, short for penetrator. But the PEN he describes is a 35 cm rod hammered into the ground about 1.5 m from the lander. That does not sound like the anchor, so the post does not settle the name. Part 3: Russell names Günter Kargl and Norbert I. Kömle at IWF. He says their work contact details are easy to find from there, and leaves that to readers. Part 4: up to 12,000 g, with special conditioning of the signal.
+
+=== ITEM case31-916
+UNCHANGED
+
+=== ITEM case32-920
+UNCHANGED
+
+=== ITEM case32-921
+The obvious approach is to read the message and judge it. Makowski did this first, and reading it was enough to settle whether the message was genuine. The sender's number had the +1 country code, so it was a US number. The link used a free URL shortener, a service that hides where a link goes. The phone's preview showed part of the address, and it was not ros.ie. But reading the message does not show who sent it, or whether other copies of the site exist.
+
+=== ITEM case32-923
+UNCHANGED
+
+=== ITEM case32-924
+He searched the phone number in Google as an exact phrase, written in several formats. He also searched it on more than a dozen reverse phone lookup sites. Most found nothing. Two gave a detail that pointed to Twilio, a company that sells virtual phone numbers. Twilio's own lookup needs an account and costs a cent or less per lookup, and it added nothing. He notes that police could get the account holder's details from Twilio with a court order, but a researcher cannot.
+
+=== ITEM case32-925
+He found where the short link led without opening it. Many shorteners show the destination if you add "+" to the end of the short link. Services such as wheregoes.com list each address a link passes through. These are 2020 methods, so check that they still work before you use them. The shortener used here, Rebrandly, publishes click statistics for each link.
+
+=== ITEM case32-926
+In the virtual machine, he opened the real address. It was a single copy of the ROS login page, hosted on Microsoft's Azure cloud. He says its only function was to collect login details typed into it, but the post does not say how he established this. The guide does not recommend entering data into such pages.
+
+=== ITEM case32-927
+He scanned the address with urlscan.io, a free service that loads a page and records its IP address, the files it loads and how it looks. urlscan listed 5 structurally similar pages on other IP addresses, meaning pages built in much the same way. urlscan compares how pages are built, not their addresses, so it found copies that the link alone could not lead to. Makowski reads this as the scammers having cloned the site at least 4 more times on separate Azure servers. The post does not explain why urlscan listed 5 pages but he counts at least 4 copies. Similar structure shows that pages share a template. On its own, it does not prove that the same people run them.
+
+=== ITEM case32-928
+UNCHANGED
+
+=== ITEM case32-929
+The message was a scam. Lookups tied the sender's number to Twilio, a virtual number provider. The link led to a fake ROS login page on Microsoft Azure. This page was one of several look-alike pages that urlscan found. The sender stayed unknown, because only the provider could link the number to an account. Makowski reports that all the sites were taken down after he reported them, and that Google Safe Browsing then flagged the links as malicious. The post shows the order of events but no reply from Microsoft. So it does not show that his report caused the takedown.
+
+=== ITEM case32-930
+When you find one scam site, look for its copies before you report it. Two kinds of lookup help. Services that compare page structure find other copies of the site. A lookup of who owns the hosting IP address shows which company can take the sites down. Report the whole set of sites to that company's abuse contact. Who is behind a phone number or account is often known only to the provider, and the provider usually tells only law enforcement.
+
+=== ITEM case33-1008
+UNCHANGED
+
+=== ITEM case33-1009
+The obvious approach is to type the question and take the answer shown above the results. On Google, two phrasings gave two totals. One, about 2.63 million, came from a health-news site, Medical News Today, using 2014 figures from the CDC, the US public health agency. The other, 2.47 million, came from a Quora post using 2008 United Nations figures. Both answers are second-hand, and they are for different years.
+
+=== ITEM case33-1011
+Part 1. Russell traced each of the two answers to its source. The news site's link to the CDC was broken, so he searched [CDC 2014 data deaths] and found the CDC report. This report, a National Vital Statistics Report, gives 2,626,418 deaths in 2014, the same number as the first answer. The second answer, 2,473,018, was the UN figure for 2008.
+
+=== ITEM case33-1012
+Part 1. The Quora post's link led to a UN report updated in October 2017. Its line for the US gives 2,712,630 deaths in 2015, so the 2008 figure was not the latest data. The two answers were for different years.
+
+=== ITEM case33-1013
+Part 1. Next he wanted a CDC figure for 2015. Yearly reports are often written from a template, so only the year and the numbers change from one report to the next. He read the exact wording of the 2014 report and took one sentence from it: in 2014 a total of 2,626,418 resident deaths were registered. He searched that sentence as an exact phrase, with the year changed and the number left open: ["In 2015, a total of * resident deaths"]. The quotation marks asked for the exact phrase. In 2017 the asterisk acted as a wildcard, standing for the missing number. This guide has not confirmed that it still does.
+
+=== ITEM case33-1014
+Sources and trust. The 2015 report that this search found gives 2,712,630 deaths, exactly the same as the UN figure. The 2014 and earlier figures also matched. A footnote showed that the UN gets its US figures from the National Center for Health Statistics, which is part of the CDC. So the two sources are really one source.
+
+=== ITEM case33-1015
+UNCHANGED
+
+=== ITEM case33-1016
+Part 2. A 2017 CDC health report, with 2015 data, gives each cause as a share of deaths. The post does not say how he found it. He also found a chart with [site:cdc.gov causes of death by age]. The `site:` operator limits results to one website. The chart showed that before age 44, accidents are the leading cause of death. So the overall ranking hides large differences between age groups.
+
+=== ITEM case33-1017
+UNCHANGED
+
+=== ITEM case33-1018
+Before treating two sources as confirmation, find where each got its figure. When two figures match exactly, they often come from the same original source. To find the next edition of a report that comes out regularly, search one of its sentences with the changing part left open.
+
+=== ITEM case34-1022
+UNCHANGED
+
+=== ITEM case34-1023
+The obvious approach is to search a plain description of the steel, and then search the history of the place under the first names you find for it. The description search explains what the steel is, but not why it matters. History searches under the first place names you find return dull local material.
+
+=== ITEM case34-1025
+Russell entered the latitude and longitude from his comment in Google Maps. The pin landed next to a label reading "Steel beam". Zooming out showed nearby names, Coal Oil Point, Devereux Lagoon and Ellwood Mesa, and two large oil tanks. These names and tanks suggested that oil had been produced there in the past.
+
+=== ITEM case34-1026
+He searched [steel beam beach Goleta]. A City of Goleta beach cleanup report says oil operations on the "Ellwood coastline" were never properly removed. It lists leftover H piles and H beams (steel posts with an H-shaped cross-section), and page 55 shows the same beam. A page on Goleta History, a local history website, adds other names for the beach: Haskell's Beach and Coal Oil Point Beach.
+
+=== ITEM case34-1027
+The city report explained the steel but gave no story behind it. The same beach has several names, and each name leads to a different part of its history. Russell had collected the names from the map and from local documents. He searched the history under each name, not just the first. [history Coal Oil Point] and [history Haskell's beach] returned quiet local history. He then tried the name used in the city report: [history Ellwood beach]. The results included headlines about an "Attack on Ellwood".
+
+=== ITEM case34-1028
+He opened several different accounts of the attack and compared them. The Goleta History page on the attack and a Wikipedia article agree on what happened. On 23 February 1942 the Japanese submarine I-17 surfaced at sunset and fired about 17 shells at the Ellwood oil field. A derrick and a pump house were destroyed.
+
+=== ITEM case34-1029
+UNCHANGED
+
+=== ITEM case34-1030
+Reading further, he found that the shelling helped set off the Battle of Los Angeles the next night. In that event, anti-aircraft guns fired 1,440 rounds, but there was no real enemy. A 1983 Air Force history blamed a lost weather balloon. Five civilians died as an indirect result.
+
+=== ITEM case34-1031
+UNCHANGED
+
+=== ITEM case34-1032
+UNCHANGED
+
+=== ITEM case35-1036
+UNCHANGED
+
+=== ITEM case35-1037
+UNCHANGED
+
+=== ITEM case35-1039
+Part 1. Russell right-clicked the tower photo and ran a reverse image search on it. The search named Harkness Tower at Yale University, New Haven, Connecticut. A project page from WJE, an engineering firm, says the tower was built in 1917 to 1921, modelled on St Botolph's Church in Boston, England.
+
+=== ITEM case35-1040
+UNCHANGED
+
+=== ITEM case35-1041
+Part 2, the reason. Russell summarised the history from these sources and a Wikipedia article on collegiate Gothic, without saying which source gave each date. The style reached American colleges in 1829 at Kenyon College. Bryn Mawr's Pembroke Hall, from 1894, started a period of building in this style that reached Princeton and Yale. The aim was to look as old as Oxford and Cambridge.
+
+=== ITEM case35-1042
+Part 3. Russell looked for pages where the two town names appear within a few words of each other. A real connection between two places is usually stated in a single sentence, while a travel or job page mentions each place separately. So pages where the names are close together are more likely to state a link than pages that only list both places. He ran a proximity search, which asks for two terms within a set number of words of each other: [New Haven CT AROUND(3) "San Jose"]. AROUND is an undocumented Google operator, and how it behaves now is not confirmed. A reader had suggested almost the same search. Many results were still travel offers, lawyers and jobs. He skimmed past them, reading the result summaries, or snippets, to find one that told a story.
+
+=== ITEM case35-1043
+Part 3. One snippet named Sarah Winchester, heir to the Winchester rifle fortune. The article it came from says she moved from New Haven to San José in 1885 and bought a 45-acre ranch. She remodelled its farmhouse room by room for years. She died there in 1922 and was later reburied in New Haven.
+
+=== ITEM case35-1044
+UNCHANGED
+
+=== ITEM case35-1045
+UNCHANGED
+
+=== ITEM case36-1114
+UNCHANGED
+
+=== ITEM case36-1115
+The obvious approach is to ask an AI chat search tool and accept its answer and footnotes. Russell did not start this way. A friend tried it after Russell had searched. The tool's answer sounded confident and came with footnotes. But the answer alone does not show whether those footnotes are good evidence, so it cannot be trusted without checking them. What worked was opening each footnote and asking who wrote it, and whether it is independent of the question.
+
+=== ITEM case36-1117
+UNCHANGED
+
+=== ITEM case36-1118
+Part 1. Russell then looked for more support for the claim himself. Reading further results, he learned that Rome's marble-burning district was called the Calcarium. A term this specialised is used mostly by experts, so searching for it finds pages written by experts. He searched [burn marble calcarium]. It found a PDF on how ancient monuments supplied material for the new St. Peter's Basilica.
+
+=== ITEM case36-1119
+UNCHANGED
+
+=== ITEM case36-1120
+Part 1. Fritsch agrees with Deprez that burning statues was easier than quarrying limestone far away, and that lime was worth more. Checking who each author is shows which sources deserve trust. Russell checked Fritsch, who has published many papers on Roman antiquities. In an update four days after the post, a reader corrected the citation. The PDF is a 2017 article by Fritsch, and the 2018 book is a separate work on the same topic.
+
+=== ITEM case36-1121
+Part 1. A friend then sent him an answer from an AI chat search tool built on GPT-4. It said yes, with three footnotes. Russell could now judge the footnotes by comparing them with the sources he had found himself. The first was a Reddit answer by an author of unknown background. The second was the Deprez article. The third was a copy of Russell's own challenge post on another site. So the tool cited the question itself as evidence.
+
+=== ITEM case36-1122
+Part 2. Russell searched [uses for mummies] and found an Encyclopaedia Britannica list. He checked the claim that cat mummies were sold as fertiliser. The magazine Punch made fun of this trade in 1890.
+
+=== ITEM case36-1123
+UNCHANGED
+
+=== ITEM case36-1124
+UNCHANGED

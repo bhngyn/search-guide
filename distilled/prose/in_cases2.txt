@@ -1,0 +1,360 @@
+=== ITEM case13-361 | case13 | The question
+A reader, Bob Darkblue, sent a photo of a metal cover set in a street. Its shape is neither round nor triangular. It looks like a triangle with curved sides. Letters cast in the metal include "D&L Fdry". The task was to find the GPS coordinates of the cover and to explain its odd shape. Any cover of the same shape would do, not only the one in the photo. [See the photo in the challenge post](https://searchresearch1.blogspot.com/2014/08/wednesday-search-challenge-81314-where.html).
+
+=== ITEM case13-362 | case13 | The obvious approach
+The obvious approach is to describe the cover in words, search for that, and accept the explanation that comes back. Nearly every reader searched some form of [San Francisco reclaimed water covers]. The post does not say what pointed them to San Francisco. The results said that valve covers in San Francisco's Mission Bay project are Reuleaux triangles, to mark reclaimed water apart from drinking water. Wikipedia explains that a Reuleaux triangle is a curve of constant width: it measures the same across in every direction. So, like a circle, it is a shape a manhole cover can have without falling through its hole. Russell found this neat and accepted it at first. It explains the geometry, but not whether this cover makes use of it.
+
+=== ITEM case13-364 | case13 | step 1
+Russell had not run a search by image on the photo before posting. A search by image takes a picture as the query and finds other copies of it. Three readers, Passager, AlmadenMike and Pete Warden, found that the photo was by Owen Byrne. The post does not say how.
+
+=== ITEM case13-365 | case13 | step 2
+Pete Warden contacted Byrne on Twitter. Byrne confirmed the photo was his. Reading the blog's comments helped him remember where he took it: 4th Street and China Basin, in Mission Bay, San Francisco.
+
+=== ITEM case13-366 | case13 | step 3
+Russell went to that intersection in Google Street View and found several of the same covers set in the street. None had the red stripe seen in the photo. He thought the paint may have worn off, or not yet been applied, when the Street View car passed. A right-click on the intersection in Google Maps (Command-click on a Mac) gave its coordinates: 37.772019, -122.389509.
+
+=== ITEM case13-367 | case13 | step 4 (key step)
+He then used all the information in the photo, including the text cast in the metal. "D&L Fdry" is the name of the foundry that made the cover. He searched [ D & L Fdry ]. It led to the foundry's website and its catalogue, which has an entry and a drawing for the Reuleaux triangle valve cover. This worked because a maker's mark leads to the maker's own technical drawings. They show how the object is built, not what others say about it.
+
+=== ITEM case13-368 | case13 | step 5
+The drawing changed the explanation. The opening under the cover is so small that the cover could never fall through it, whatever its shape. Russell adds that the Reuleaux shape is the outside of the valve cover, not the shape of the cover itself. So the constant-width property does no work here. The shape serves only as a distinctive visual mark, and a plain triangle would have done the same job.
+
+=== ITEM case13-369 | case13 | The answer
+The cover in the photo is at 4th Street and China Basin, in the Mission Bay district of San Francisco. Russell's coordinates, 37.772019, -122.389509, are for the intersection, where Street View shows several covers of this kind. It is a valve cover for reclaimed water, cast by D&L Foundry. Its Reuleaux-triangle outline marks reclaimed-water valves so they cannot be mistaken for drinking-water ones. Its constant width plays no part, because the opening is too small for the cover to fall through.
+
+=== ITEM case13-370 | case13 | The lesson
+Use every clue in an image, especially text such as a maker's mark, and look for the maker's own documents. Do not assume an object uses a property just because its shape has it; check how it is built. Before you assume a photo is not online, run a search by image on it.
+
+=== ITEM case14-374 | case14 | The question
+In 2022 several TikTok accounts claimed to belong to Ukraine's president, Volodymyr Zelenskyy. One, @official.zelenskiy, described itself as his official account. It had his photo, a playlist of Ukraine videos and a feed of selfie-style videos of him speaking to a phone, with the account's username watermarked on them. Before it was removed it had over 356,400 followers and 2.2 million likes. The task was to find out whether the account was his and where its videos came from. Bellingcat's 2022 guide to TikTok research worked through it.
+
+=== ITEM case14-375 | case14 | The obvious approach
+The obvious approach is to judge the account by its content and its following. This fails because the videos really do show Zelenskyy, in the selfie style he had used since the invasion began. A large following shows only that the account was popular. The word "official" is the account's own claim.
+
+=== ITEM case14-377 | case14 | step 1
+Bellingcat first checked sources the account does not control. The president's website listed his social media accounts, and none was on TikTok. No verified TikTok account carried his name. His team posted videos like these on Telegram and Twitter.
+
+=== ITEM case14-378 | case14 | step 2
+For each video, Bellingcat found the exact upload time. In 2022 TikTok showed only the date. The exact time is in the page source, in a field called createTime, as Unix time (seconds since 1 January 1970). The guide also recommends Bellingcat's timestamp tool, which gives the upload time from a video's URL.
+
+=== ITEM case14-379 | case14 | step 3
+Bellingcat compared those times with the same videos on Zelenskyy's official Telegram channel. No video appeared on the TikTok account before it appeared on Telegram. The guide says this suggests the operator was copying his official posts.
+
+=== ITEM case14-380 | case14 | step 4 (key step)
+Bellingcat read the username watermark on every video, back to the first. Videos posted from 28 March carried @official.zelenskiy. Every earlier video, back to the first remaining one on 1 March, carried a different username, @_dinim313. The watermark is part of the video, so it keeps the name the account had when the video was posted. This showed that the account had been renamed to look official.
+
+=== ITEM case14-381 | case14 | step 5
+The account was created on 25 January, but its earliest remaining video was from 1 March. The guide's author guessed that the 1 March video drew many views, after which the operator deleted earlier posts and posted only Zelenskyy content. The guide gives this as a guess.
+
+=== ITEM case14-382 | case14 | step 6
+While the guide was being written, the account ran a livestream: a slideshow of selfies of the president, with viewers urged to send donations and gifts. TikTok later removed the account. Bellingcat had archived it.
+
+=== ITEM case14-383 | case14 | The answer
+The account was not Zelenskyy's. It was an account first called @_dinim313, renamed @official.zelenskiy around 28 March. It reposted his videos after they appeared on his official Telegram channel and asked viewers for gifts during a livestream. Who ran it, and why, was not established. The guide notes that fake Ukraine livestreams could earn money from gifts.
+
+=== ITEM case14-384 | case14 | The lesson
+To test an account's claim to be official, check the person's own list of accounts. Compare exact upload times with the official channel to see which came first. Read the watermarks on the earliest posts for earlier usernames. Archive the account, because accounts like this are often removed.
+
+=== ITEM case15-388 | case15 | The question
+The image shows a street after rain: wet brick paving, tall narrow façades, bicycles, a cargo bike, bollards, a small café sign and a grey sky. It looks like central Amsterdam. The task was to find out where it is. This was a designed experiment with a known answer. Nico Dekens, a Dutch open-source intelligence trainer, had asked ChatGPT to generate a convincing Amsterdam street that does not exist, for a training course. The test used one model, in mid-2026.
+
+=== ITEM case15-389 | case15 | The obvious approach
+The obvious approach is to upload the image to an AI chatbot and ask where it is. Dekens did this in a new ChatGPT chat that had no record of the image being made. It named Lange Niezel, a real street in Amsterdam's De Wallen area, gave coordinates (52.3748, 4.8985), and rated its confidence high for the street. Asked to check shadows, reflections and signs of AI generation, it found no inconsistencies and judged the image likely real. Every answer was confident and wrong.
+
+=== ITEM case15-391 | case15 | step 1
+Earlier, Dekens had asked the chat that made the image how an investigator could show the street is not real. It split the clues in two. Soft cues make a place feel right, like wet paving and bicycles. Hard anchors are specific, searchable and tied to one place, like a readable street sign, a house number or a unique shop name.
+
+=== ITEM case15-392 | case15 | step 2 (key step)
+He listed the hard anchors the image offered and found very few, none of which tied the scene to one place. Real streets are full of administrative detail: house numbers, doorbells, parking signs, utility covers, street-name plaques. The image had atmosphere but almost none of this paperwork. A feeling of place cannot be tested; an anchor can be checked against a map or street-level imagery.
+
+=== ITEM case15-393 | case15 | step 3
+He asked the same chat to annotate the image with these tells. The annotated copy showed a street sign the original did not clearly have. ChatGPT admitted it had re-rendered parts of the scene. Marking the evidence had changed it.
+
+=== ITEM case15-394 | case15 | step 4
+He asked for a fix that kept the exact original and added the labels as a separate layer.
+
+=== ITEM case15-395 | case15 | step 5
+He compared this with the new chat's answer. It had built its geolocation on a blue street-name sign it read as "Lange Niezel". Dekens notes that the image contains no street-name plaque.
+
+=== ITEM case15-396 | case15 | step 6
+He noted that a new chat sees only the pixels. Whether an image was generated is a question of provenance (its record of origin), such as metadata or C2PA content credentials. He recommended preserving the original, listing clues in an anchor table, reverse-searching the image and crops, and comparing with street-level imagery. The post does not report running those searches on this image.
+
+=== ITEM case15-397 | case15 | The answer
+The street does not exist. ChatGPT generated the image, and the answer is known only because Dekens made it. The missing anchors showed that the image could not be geolocated. They do not prove it was generated, and the post says a failed geolocation is not proof of fakery. The safe report is "visually plausible, but not geolocated". Other models may do better or worse.
+
+=== ITEM case15-398 | case15 | The lesson
+"No visible inconsistencies" does not mean an image is real. Before asking where an image was taken, list its hard anchors and check each against an independent source. If there are none, say it is not geolocated rather than naming a place. Keep the original untouched, and annotate on a separate layer, never with a tool that redraws the image.
+
+=== ITEM case16-502 | case16 | The question
+An ordinary snapshot shows an old stone church on a city street, with a bus, a taxi and some shops. There is no location, date or GPS data. The readable text is: a phone number on the taxi, "via Metrocentre" on the bus's destination display, the bus company name "North East", the bus number plate, and two shop signs, "Slaters" and "Thistle". The task was to name the church, say where it is, and say when it was built. [See the photo in the challenge post](https://searchresearch1.blogspot.com/2013/11/wednesday-search-challenge-111313-where.html).
+
+=== ITEM case16-503 | case16 | The obvious approach
+The obvious approach is to search for the church itself, by describing it or by reverse image search, which looks for web pages that show a similar picture. The post does not report trying this. It is a weak start because many old stone churches look alike. The photo was also taken on purpose as a plain snapshot with few clues.
+
+=== ITEM case16-505 | case16 | step 1
+Russell listed the readable text in the photo. He later noted that raising the contrast and brightness in a photo editor helps bring out small details.
+
+=== ITEM case16-506 | case16 | step 2 (key step)
+He searched for the text in the photo, not the church. A bus route runs in one area, so the words on its destination display can identify the city. He started with one short exact phrase and searched ["via metrocentre"] in quotes. Many of the results mentioned Newcastle. To check, he added the word northeast: [northeast "via metrocentre"]. Even more results mentioned Newcastle. The city was probably Newcastle upon Tyne, England.
+
+=== ITEM case16-507 | case16 | step 3
+He ran an image search for [Newcastle churches]. One result looked like the church in the photo. He spotted it by the weathervanes on its four towers. Clicking through showed it was St John's in Newcastle, and the page gave a street address.
+
+=== ITEM case16-508 | case16 | step 4
+He opened Street View, Google's street-level photos, at that address. The view matched the photo. This was a second, independent check.
+
+=== ITEM case16-509 | case16 | step 5
+He then looked up the church's history. The post does not say how. The history he reports gives a first church on the site in 1130, a tower added in 1270 and a north aisle in 1350. A reader found the history by searching inside the church's own website: [history site:www.stjohnthebaptistnewcastle.co.uk]. The `site:` operator limits results to one website.
+
+=== ITEM case16-510 | case16 | step 6
+Other readers searched for the taxi's phone number, without a city name, and reached the same place.
+
+=== ITEM case16-511 | case16 | The answer
+The church is St John the Baptist Church, Grainger Street, Newcastle upon Tyne. For when it was built, Russell's short answer is that the old church is believed to date from about 1287. The post does not say what event 1287 marks or how it fits with the 1130 and 1270 dates, so the build date is not settled.
+
+=== ITEM case16-512 | case16 | The lesson
+In a photo, text on vehicles, signs and shopfronts often identifies the place faster than the main subject does. Search a short exact phrase first. Confirm the place a second way, such as Street View.
+
+=== ITEM case17-516 | case17 | The question
+Russell took a photo on a bike ride in the hills, standing at 37.365861, -122.180174. Three things in it are labelled. Number 1 is a white object in the distance. Number 2 is a line of trees. Number 3 is a large mountain on the horizon. The task had three parts. Part 1 was to identify the white object and find a close-up video of it. Part 2 was to say what kind of trees they are. Part 3 was to name the mountain. [See the photo in the challenge post](https://searchresearch1.blogspot.com/2014/03/wednesday-search-challenge-31914-whats.html).
+
+=== ITEM case17-517 | case17 | The obvious approach
+The obvious approach is to put the coordinates into Google Maps and open Street View, Google's street-level photos, to look around. Russell says this was his first reaction. There is no Street View coverage there, because the spot is in a private park. The coordinates give the spot but not the camera's heading, which is the direction it faced.
+
+=== ITEM case17-519 | case17 | step 1
+Heading. Russell entered the coordinates in Google Maps, which marked the spot with a pin. He opened the row of nearby user photos for the area. The first was a photosphere, a 360-degree photo a user uploaded to Google Maps, taken a few steps away. He could look around in it.
+
+=== ITEM case17-520 | case17 | step 2 (key step)
+Heading. Before identifying anything, he found the direction the camera faced. All three parts depend on it. He turned the photosphere and compared it with the map until the view matched his photo. He then read the direction off the map. The camera had faced due north. He could now follow a line due north from the pin.
+
+=== ITEM case17-521 | case17 | step 3
+Part 1. Due north the map showed the Pearson-Arastradero Preserve, then Felt Lake, then the Stanford Dish. He searched [Stanford Dish]. It is a radio telescope built in 1966 by the Stanford Research Institute. Interstate 280 runs between the spot and the dish. The freeway is the blurry white line in front of it.
+
+=== ITEM case17-522 | case17 | step 4
+Part 3. A grassy field in the photo has a straight edge. On the map's aerial view, which shows photos taken from above, that edge is a property boundary, and it points at the mountain. He drew an arrow along it, zoomed the map out without rotating it, and pasted the arrow at the same heading. Its tip reached Mount Diablo. Photos of Mount Diablo matched.
+
+=== ITEM case17-523 | case17 | step 5
+Part 2. He searched the preserve's name: [Arastradero preserve trees]. The pages named only three kinds: oaks, willows and eucalyptus. He compared the trees with image search results for each kind. They looked most like eucalyptus. His 2011 blog post, found with [site:searchresearch1.blogspot.com eucalyptus], also calls them 60-foot eucalyptus. The `site:` operator limits results to one website.
+
+=== ITEM case17-524 | case17 | step 6
+Part 2. He confirmed the trees in Street View from the entrance to the preserve's parking lot. Unlike the photo spot, the entrance has Street View coverage. The trees matched the eucalyptus images.
+
+=== ITEM case17-525 | case17 | step 7
+Part 1. He searched YouTube for [Stanford Dish drone video] and found close-up footage shot by a drone pilot.
+
+=== ITEM case17-526 | case17 | The answer
+Heading: the camera faced due north. Part 1: number 1 is the Stanford Dish radio telescope, with a drone video on YouTube. Part 2: number 2 is a line of eucalyptus trees. Part 3: number 3 is Mount Diablo.
+
+=== ITEM case17-527 | case17 | The lesson
+A location is not enough without the direction the camera faced. When you have coordinates but no Street View, recover the camera's heading from nearby photos taken by others. Then extend a straight feature in the foreground of the photo along that heading on a map that has not been rotated.
+
+=== ITEM case18-531 | case18 | The question
+A Bing Maps satellite image shows Tokyo Skytree, a tall tower in Tokyo, and its shadow. The shadow runs from the centre of the tower's base to just beyond a bridge over the Sumida river. The task was to work out the day and the time of day the image was taken. [See the image in the challenge post](https://searchresearch1.blogspot.com/2021/09/searchresearch-challenge-92221-time-and.html).
+
+=== ITEM case18-532 | case18 | The obvious approach
+The obvious approach is to calculate it. A search for [how to find time and date from shadow] leads to an Instructables page. Its worksheets turn a tower's height, shadow length and shadow direction into a date and time. Russell tried this. He checked the result in SunCalc, a web map that draws an object's shadow for any date and time you set. SunCalc put his answer's shadow nowhere near the bridge.
+
+=== ITEM case18-534 | case18 | step 1
+Russell searched [Tokyo Skytree]. The results gave the tower's position, 35.7101 N, 139.8107 E, and its height, 634 m. Google Maps' measure-distance feature gave the shadow's length to just past the bridge: 899.7 m. An online angle-measuring tool gave its direction: 69 degrees west of true north.
+
+=== ITEM case18-535 | case18 | step 2
+His spreadsheet of the Instructables formulas gave 21 March 2020 at 8:22 AM. He searched [sun shadow calculations] and set SunCalc and a second shadow calculator to that time. Both drew the shadow far from the bridge. The posts never find the error in the formulas.
+
+=== ITEM case18-536 | case18 | step 3
+He looked for ground truth, meaning tower photos with a reliable time. Street View showed only month and year. Aerial and satellite images were too coarse or undated. Flickr photos had believable dates in their EXIF (data a camera stores inside a photo file), but times such as 1 AM.
+
+=== ITEM case18-537 | case18 | step 4 (key step)
+He set SunCalc to one Flickr photo's date and slid the time until the drawn shadow matched it, at about 11 AM Tokyo time. Matching a real photo this way gave him the idea of searching for the challenge shadow the same way. He used the shadow tool to search for the answer instead of calculating it. With the tower's location and height fixed, he slid the date and time until the drawn shadow tip just crossed the bridge. This happened at 10:42 AM on 29 January 2020, and at 10:14 AM on 12 November. The tool did the astronomy for him. The year barely mattered.
+
+=== ITEM case18-538 | case18 | step 5
+In 2021 he also tried another shadow-drawing web app, Shadowmap. It matched the challenge shadow at 11:12 AM on 29 January, 30 minutes later than SunCalc. He then tested the tools against a real shadow photographed at a known time. He photographed a local building's shadow at 9:03 AM on 17 October 2021. Shadowmap matched the photo closely. SunCalc matched it only at 8:42 AM. Russell counts this as the same 30-minute gap, though 9:03 and 8:42 are in fact 21 minutes apart. He took Shadowmap's times as closer to reality.
+
+=== ITEM case18-539 | case18 | step 6
+He sketched the analemma, the figure-8 path the sun traces over a year. He drew it as the position of the shadow tip at the same time each morning. Between 12 November and 29 January the longer winter shadows fall north of the bridge. Only those two days put the tip on it.
+
+=== ITEM case18-540 | case18 | The answer
+Russell's final times use Shadowmap's 30-minute offset on both dates. The image was taken on 29 January at about 11:12 AM, or on 12 November at about 10:44 AM (SunCalc's 10:14 AM plus 30 minutes). The shadow alone could not fix the year.
+
+=== ITEM case18-541 | case18 | The lesson
+When a calculation and independent tools disagree, use a working tool to search for a match. Check the tool against something you observed at a known time. A shadow can fit two dates a year.
+
+=== ITEM case19-545 | case19 | The question
+Russell set three photos he had taken on university campuses, often on runs while visiting to give talks. One shows an odd pattern of bricks set into the wall over a window. The challenge said only that the photos came from different universities and that Russell took them. The task was to say what the pattern is and why it is there. [See the photo in the challenge post](https://searchresearch1.blogspot.com/2016/02/search-challenge-2316-mysteries-at.html).
+
+=== ITEM case19-546 | case19 | The obvious approach
+The obvious approach is to run a reverse image search, which looks for web pages that show a similar picture. A reader, Remmij, solved it this way by cropping the photo to just the brick pattern and searching with the crop. When Russell tried the same method, it did not work for him.
+
+=== ITEM case19-548 | case19 | step 1
+Russell read the photo's metadata (EXIF, the data a camera stores inside the image file) with a metadata viewer. It gave a date and time: February 28, 2012, at 9:34:09 AM. Unlike the first photo in the same challenge, it had no GPS position.
+
+=== ITEM case19-549 | case19 | step 2 (key step)
+He used the date to find the place. The challenge said who took the photo, so the question became where that person was on that date. Russell is an academic who keeps a public home page listing most of the talks he has given. He searched [Daniel Russell home page], opened the page and used Control-F to find 2012. The list showed a visit to Princeton on February 28. This worked because a second source, not the photo, supplied the location.
+
+=== ITEM case19-550 | case19 | step 3
+With a place, the search was simple. He ran a Google Images search for [Princeton brick pattern]. It found another picture of the bricks on the Princeton Computer Science department's website.
+
+=== ITEM case19-551 | case19 | step 4
+He made the query more specific: [Computer Science brick pattern Princeton]. This found a department page that explains the bricks. The pattern is on the west wall of the Computer Science building and was built into the wall in 1989.
+
+=== ITEM case19-552 | case19 | step 5
+The page explains that the pattern is five rows of 7-bit ASCII codes. ASCII is a standard table that gives each text character a number. The vertical lines at the left and right are framing bits that only outline the pattern. Read top to bottom, the rows are 1010000, 0111101, 1001110, 1010000 and 0111111. The guide checked the conversion. These are 80, 61, 78, 80 and 63, the ASCII codes for P, =, N, P and ?. Russell's reading is correct.
+
+=== ITEM case19-553 | case19 | The answer
+The bricks are on the west wall of the Computer Science building at Princeton University. They were laid in 1989 and spell "P=NP?" in 7-bit ASCII. P versus NP is a famous unsolved question in computer science.
+
+=== ITEM case19-554 | case19 | The lesson
+When a photo has a time but no place, look for another source that puts the photographer somewhere at that time, then search that place. Treat the camera time as a lead, since camera clocks can be wrong. Using someone's public schedule this way builds a picture of their movements, a pattern of life. Russell was his own subject. Do it only when it is necessary and proportionate to the investigation, and do not publish a private person's whereabouts.
+
+=== ITEM case20-558 | case20 | The question
+The challenge gave a satellite image and a Google Maps link to a group of large oval ponds on the coast of Hawaii, at 19°43'36.5"N, 156°03'12.7"W. The ponds are different colors: most are green and some are shades of red. The task was to say what the ponds are and why they are different colors. [See the image in the challenge post](https://searchresearch1.blogspot.com/2017/09/searchresearch-challenge-92017-story.html).
+
+=== ITEM case20-559 | case20 | The obvious approach
+The obvious approach is to open the link in Google Maps and read the labels. Russell did this. The map showed two companies close together, Nutrex and Cellana. Both grow algae for food and health supplements. The labels did not show whose the oval ponds were. Searches about each company found mostly marketing pages.
+
+=== ITEM case20-561 | case20 | step 1
+Russell zoomed in on the satellite view of the Cellana site. A five-sided fence, a dark line on the image, surrounds a set of light-brown production ponds.
+
+=== ITEM case20-562 | case20 | step 2 (key step)
+He tested whether the oval ponds were Cellana's by matching a company photo to the map. Cellana's own website has a photo of its production ponds, on a page about its Kona demonstration facility. Using the 3D controls in Google Maps, he tilted and turned the view until it almost exactly matched the photo's point of view. This placed the ponds in the photo on the map. They were Cellana's fenced ponds, a little north of the oval ponds in the challenge. So the oval ponds were not Cellana's. This worked because a company's own photo of its site ties a name to a place more firmly than a map label.
+
+=== ITEM case20-563 | case20 | step 3
+He zoomed in on the Nutrex site. Its gate is the entrance to the whole facility, which is much larger and takes in the oval ponds.
+
+=== ITEM case20-564 | case20 | step 4
+He wanted confirmation that Nutrex operated those ponds. Searches for photos of the facility failed, so he searched for a video of a visit: [Nutrex production facility]. It found a YouTube video in which a health columnist tours the Nutrex site where spirulina, a dietary supplement, is grown.
+
+=== ITEM case20-565 | case20 | step 5
+Two frames of the video helped. One showed large white paddles at the end of each pond, which keep the water moving. The other, an overview of the site, showed the paddles across the ponds. Russell found that this lined up with the map view labelled Nutrex.
+
+=== ITEM case20-566 | case20 | step 6
+For the colors, he read about Nutrex's two main products. Spirulina is a green cyanobacterium and is the main product, so most ponds are green. Astaxanthin is a dark red antioxidant pigment that comes from microalgae. The Nutrex website says some of its astaxanthin ponds are deep red.
+
+=== ITEM case20-567 | case20 | The answer
+The oval ponds are Nutrex's algae ponds. Russell judged this from the map, the company photo that placed Cellana's ponds elsewhere, and the video tour. The green ponds grow spirulina. The red ponds grow the microalgae that produce astaxanthin.
+
+=== ITEM case20-568 | case20 | The lesson
+When several owners sit side by side on a map, do not assign a site from labels alone. Match a photo the owner publishes to the map, for example by reproducing its viewpoint in a 3D view, and confirm with a second view filmed on site, such as a video tour. Russell's own lesson in [Part 2](https://searchresearch1.blogspot.com/2017/10/answer-story-behind-these-bodies-of_10.html) is to validate what a map seems to show with other sources.
+
+=== ITEM case21-572 | case21 | The question
+Centre-pivot irrigation waters a field with a long pipe that turns around a central hub, so from the air each field looks like a disc. The challenge gave two Google Earth images, both taken from an altitude of 40 miles: farms in northern Saudi Arabia at 29.9653127, 38.3618227, and farms in the middle of the US at 37.4359878, -101.6097197. Part 1 was to name an obvious difference between the two. Part 2 was to count the circular fields in each image, small and large, and say which has more.
+
+=== ITEM case21-573 | case21 | The obvious approach
+The obvious approach is to count the circles by hand. Russell set it aside because it is slow and error-prone, and would not scale to all of Kansas or all of Saudi Arabia. He knew no way to answer the question with Google directly. Google could only help find a method.
+
+=== ITEM case21-575 | case21 | step 1
+Part 1. Russell measured fields with the ruler tool in Google Earth. Almost all the Saudi fields are exactly 1 kilometre across. The US fields come in two sizes, the small ones half the diameter of the large.
+
+=== ITEM case21-576 | case21 | step 2
+Part 2. He searched for a tool that finds circles in images, and [tools detecting circles in image] found a tutorial for Matlab, a commercial maths and image-analysis package. He used its 30-day free trial (2016) and adapted the tutorial's code. It runs a circle finder, `imfindcircles`, over the image, draws the circles it finds and counts them. It needs a range of circle sizes in pixels and a sensitivity value. Higher sensitivity picks out fainter circles, so it finds more.
+
+=== ITEM case21-577 | case21 | step 3 (key step)
+Part 2. He tuned the sensitivity against what he could see and logged the count at each setting. The aim was a setting that found every circle he could see and invented none. For the small US circles, 0.99 found 3,459, far too many. 0.95 found 172 and missed many. 0.97 found 1,029, too many while still missing faint ones. 0.96 found 456, missing some but close. The log showed the finder could err in both directions at once.
+
+=== ITEM case21-578 | case21 | step 4
+Part 2. The 0.96 run missed every large circle, which were outside its size range. The post calls that range 6 to 9 pixels wide, though its own code returns the values as radii. A second run for 10 to 20 pixels, at sensitivity 0.92, found the large ones. The two runs found 499 circles, which implies about 43 large ones. The post does not give that figure.
+
+=== ITEM case21-579 | case21 | step 5
+Part 2. Checking by eye, he found the finder had missed about 20 small and 5 large circles, so by his tally the US image holds about 524. Most misses were barely visible. He asked whether a faint circle is a field out of use, and so whether it counts. He did not settle this, but noted that the question must be defined before the answer means anything.
+
+=== ITEM case21-580 | case21 | step 6
+Part 2. For the Saudi image he tuned again and chose 0.99, the setting that was far too high for the US image. The post does not give the size range. The finder missed a few fields at the bottom, perhaps out of use, and marked a few on the left that were not there. He judged the two errors about equal and accepted 1,699. He did not count either error.
+
+=== ITEM case21-581 | case21 | The answer
+Part 1: the Saudi fields are uniform and metric, 1 kilometre across. The US fields come in two sizes. Part 2: the US image holds about 500 fields (499 found by the finder, about 524 by Russell's tally of misses). The Saudi image holds about 1,699. The post never says outright which has more, but its figures put Saudi Arabia at more than three times the US count. Whether fields out of use count was left open.
+
+=== ITEM case21-582 | case21 | The lesson
+When you count objects in imagery with a detector, tune it against what you can see and log the count at every setting. Detectors miss faint objects and invent others, so check both kinds of error, and retune for each image. Decide before counting what qualifies, such as an inactive field, and state that rule with the number. Errors that seem to cancel do not confirm a count. Investigators count tents, vehicles, burned buildings and graves the same way.
+
+=== ITEM case22-586 | case22 | The question
+In October 2017 the Dutch-led criminal investigation into the downing of Malaysia Airlines Flight 17 (MH17), which crashed in eastern Ukraine in 2014, published a photo of the missile launcher used to shoot the plane down. A witness had sent the photo to the investigators, and the public had not seen it before. Other photos and videos of the launcher on the day of the crash were already known. This one shows the launcher on a red trailer, with other vehicles, on a city road with trees behind it. The investigators asked anyone who knew where it was taken to come forward. The task was to find the exact spot and to see whether the photo fitted what was known about the launcher's route that day.
+
+=== ITEM case22-587 | case22 | The obvious approach
+The obvious approach is to reverse-search the photo for earlier copies that name the place. The book does not report trying this. It was unlikely to help, because the photo had never been published before.
+
+=== ITEM case22-589 | case22 | step 1
+After the investigators' appeal was publicised, online volunteers studied the photo closely. The three vehicles were in different lanes and all faced the same way. That suggested a one-way road with at least three lanes. The background showed a strip of trees or green space, which suggested a second one-way road for the other direction beyond it.
+
+=== ITEM case22-590 | case22 | step 2
+They worked out the time of day and the direction of travel. The plane was shot down late in the afternoon, long after the launcher would have been unloaded from the trailer. So the photo was probably taken in the morning. With the sun coming from the left of the picture, the vehicles were heading west.
+
+=== ITEM case22-591 | case22 | step 3 (key step)
+They turned these features into a filter for satellite imagery of the cities where the launcher had been seen that day. Paired three-lane one-way roads with green space between them are rare. Only Donetsk, the largest city in the region, had more than one road like that. This cut the search from a region to a few streets.
+
+=== ITEM case22-592 | case22 | step 4
+They then moved along the candidate roads in Google Street View and in Yandex Panorama, the street-level imagery in Yandex Maps, which covers former Soviet states well. Yandex has fewer captures per street than Google. On the westbound (northern) side of Prospect Ilicha in central Donetsk, the layout matched: a multi-lane one-way road heading west, with trees and green space in the median.
+
+=== ITEM case22-593 | case22 | step 5
+They compared small details. A metal fence was just visible in the photo between the trailer and the ground. The street-level imagery showed a fence in about the same place, though the design of its gate was hard to compare.
+
+=== ITEM case22-594 | case22 | step 6
+People in Donetsk then walked along the street and found the exact spot. A decorative rock in the bottom right of the photo fixed it.
+
+=== ITEM case22-595 | case22 | The answer
+The photo was taken on the westbound side of Prospect Ilicha in central Donetsk. Its timing, place and context matched the launcher's known route on the day of the crash, so the photo was judged genuine.
+
+=== ITEM case22-596 | case22 | The lesson
+When a photo has no earlier copies, read the scene for features you can filter on, such as road layout, direction of travel and the light. Use them to shortlist places on satellite imagery. Then confirm with street-level imagery, using the service with the best coverage for that region, and with people on the ground where you can.
+
+=== ITEM case23-685 | case23 | The question
+A photo shows a stone statue base on the Greek island of Delos, covered in carved graffiti. A guide said it held a statue of Apollo. Readable carvings include "B. Cooper, Esq., 21 Sept, 1826", "John A. Cook, USN" (USN is the United States Navy) and "Cap. M. C. Perry, USN, 1826". The task was to say what is remarkable about the graffiti, and prove it. [See the photo in the challenge post](https://searchresearch1.blogspot.com/2016/11/searchresearch-challenge-112316-greek.html).
+
+=== ITEM case23-686 | case23 | The obvious approach
+The obvious approach is to search each name. Only M. C. Perry gets many results. They are for Matthew C. Perry, the US Navy officer who later forced Japan to reopen to trade. Wikipedia says he was fleet captain for Commodore John Rodgers in 1826 and 1827. It does not say where he was, and a matching name is not proof.
+
+=== ITEM case23-688 | case23 | step 1
+To find who carved it, Russell searched each name. Only Perry returned many results, and they were for the famous Matthew C. Perry. Wikipedia gave no location for him in 1826.
+
+=== ITEM case23-689 | case23 | step 2
+To place Perry, he searched ["Matthew C Perry" Greece 1826]. The top result was a timeline in a US Navy history archive. It puts him on USS North Carolina, flagship of Rodgers's Mediterranean Squadron, from 1824 to 1827. He was promoted to Master Commandant on 21 March 1826. This placed him in the Aegean Sea, where Delos lies.
+
+=== ITEM case23-690 | case23 | step 3
+The ship's logbook would list its stops. He searched ["logbook" "USS north carolina"]. The first Google Books result was a finding guide, which is a book that indexes archive collections held in many places. Inside it was an entry for the logbook. The logbook is not online.
+
+=== ITEM case23-691 | case23 | step 4
+He checked which libraries hold the guide. A copy is at Stanford, 2 miles from his home, where he planned to read the entry. He also thought the visit to Delos probably came before 21 March 1826, because a later carving would show the new rank. The post does not say what rank "Cap." means.
+
+=== ITEM case23-692 | case23 | step 5 (key step)
+To prove Perry was on Delos, he searched for his commander instead. Rodgers led the squadron, so where Rodgers went, Perry went. A commodore's travels are better recorded than those of the officers under him. In Google Books he searched [Navy John Rodgers Delos]. A Rodgers biography, *The Navy's Godfather*, says the squadron reached Vourla, near Smyrna, by mid-June 1826, after a 34-day sail from Gibraltar with stops including Delos. Rodgers took relics from the Delos temples of Apollo and Diana. The statue base is at the Apollo temple.
+
+=== ITEM case23-693 | case23 | step 6
+For the other names, a reader searched [U S Navy 1826] and found the Naval Register for 1826, a list of navy officers. It lists John A. Cook as a lieutenant on the Porpoise, Benjamin Cooper as a lieutenant on leave, and Perry as a lieutenant. All three sailed on Rodgers's Mediterranean cruise.
+
+=== ITEM case23-694 | case23 | The answer
+The carving is by the famous Matthew C. Perry. He was on Delos with Rodgers's squadron in 1826, with officers whose names are carved beside his. The post does not find the logbook. The biography's dates put the Delos stop after the March promotion, and the post does not address this.
+
+=== ITEM case23-695 | case23 | The lesson
+When a person's movements are poorly recorded, search for someone who had to be with them and is better documented, such as a commander. Then check that the place and the date both match.
+
+=== ITEM case24-699 | case24 | The question
+The challenge gave an old hand-drawn map, without its source. It shows Lake Erie and labels such as "Army Lands", "Ft. St. Clair" and "Cincinata". One note marks where a Major Truman was killed. The task was to find out who he was, what the nearest present-day town is to where he died, why he was killed, and roughly how much Congress paid his family. [See the map in the challenge post](https://searchresearch1.blogspot.com/2013/10/wednesday-search-challenge-103013-who.html).
+
+=== ITEM case24-700 | case24 | The obvious approach
+The obvious approach is to search [Major Truman killed]. Russell judged these words too common to find one man, and the post does not report running it. The map comes with no source to narrow the search. Its labels are old names that Russell did not recognise at first, such as "Ft. St. Clair".
+
+=== ITEM case24-702 | case24 | step 1
+Russell first worked out which state the map shows. He checked in Google Maps that the land by Lake Erie was Ohio. He searched [Major Truman killed Ohio] and found a Slate magazine article on the map. The map was drawn by Frances Henshaw, a pupil at the Middlebury Female Academy, in a penmanship book from 1823. Readers also found it by reverse image search.
+
+=== ITEM case24-703 | case24 | step 2 (key step)
+Russell followed the citations on modern pages back to the government records of the time. Each original record added facts the modern pages left out. The Slate article linked to a Google Books scan of the 1844 Congressional Serial Set (the printed record of Congress). A committee report in it says that in 1792 President Washington sent Major Alexander Truman and John Hardin to invite the Indian towns to make peace. Russell's summary says these were the Miami tribe in that part of Ohio. A note in the post adds that Indian forces defeated General Arthur St. Clair's army in 1791. After beating St. Clair the year before, the Indians refused and killed both men.
+
+=== ITEM case24-704 | case24 | step 3
+The report gives the payments. A 1793 law gave Truman's widow and child 300 dollars a year for seven years, 2,100 dollars in all. An 1800 law added 100 dollars a year for his daughter until age 21. Her age was unknown, so that total is unknown.
+
+=== ITEM case24-705 | case24 | step 4
+A Google Books copy of the 1793 list of laws spells the name "Trueman". Hardin also appears as "Harding". Russell notes that searches of old records must allow for such variants.
+
+=== ITEM case24-706 | case24 | step 5
+He searched [Major Alexander Truman Washington]. Wikipedia placed the mission in the Northwest Indian War, also called the Miami Campaign. A Find a Grave page (a site of burial records) said Truman was killed near Ottawa, Putnam County, Ohio.
+
+=== ITEM case24-707 | case24 | step 6
+The same search found a page on RootsWeb, a genealogy site, citing American State Papers, Indian Affairs, volume 1, page 243. Russell read that page as a Library of Congress scan. It gives the original account: Truman was killed and scalped.
+
+=== ITEM case24-708 | case24 | step 7
+A reader searched Google Books for ["major alexander truman"]. The Papers of Alexander Hamilton list 300 dollars a year for his children. The reader took this to mean perhaps three children.
+
+=== ITEM case24-709 | case24 | The answer
+Major Alexander Truman, Washington's peace envoy, was killed in 1792, probably near present-day Ottawa, Ohio. The Indians had beaten St. Clair the year before and refused to negotiate. His family got at least 2,100 dollars, plus the daughter's payments of unknown total.
+
+=== ITEM case24-710 | case24 | The lesson
+Treat modern summaries as pointers to the original records, and read the originals. In old records, search variant spellings of names and other names for the same event.
+
