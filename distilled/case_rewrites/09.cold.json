@@ -1,0 +1,22 @@
+{
+ "nn": "09",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "pass",
+  "3": "pass",
+  "4": "pass",
+  "5": "fail: step 4 does not say why matching the Flickr photo at 'about 11 AM' mattered (calibration? sanity check?); step 5 gives the 30-minute offset only for 29 January",
+  "6": "pass",
+  "7": "fail: the Answer gives 12 November 'about 10:44 AM' but step 4 found 10:14 AM; the +30-minute correction is never applied to the November date in the Path, so the reader cannot see where 10:44 comes from",
+  "8": "pass",
+  "9": "pass",
+  "10": "pass",
+  "13": "pass"
+ },
+ "fixes": [
+  "Step 4: add one clause saying what the Flickr match showed, e.g. 'This showed SunCalc's shadows were plausible for a real photo' (whatever the post concluded).",
+  "Step 5 or 7: state that Russell added the 30-minute Shadowmap correction to both SunCalc times: 10:42 -> 11:12 on 29 January and 10:14 -> 10:44 on 12 November."
+ ]
+}

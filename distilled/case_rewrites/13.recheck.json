@@ -1,0 +1,12 @@
+{
+ "nn": "13",
+ "verdict": "pass",
+ "remaining": [
+  "Fact error introduced by the fix: the First instinct says [Palo Alto traffic camera] 'returned look-alike cameras that turned out to be different devices', and that 'devices that look alike can do different jobs'. The post says the bicycle cameras found by that search 'look very different', and step 1 of the case says the same ('a different, self-contained unit'). The look-alike claim and its moral are not in the post and contradict step 1."
+ ],
+ "fixes": [
+  "First instinct: 'It returned look-alike cameras that turned out to be different devices. Searching by the camera's look did not identify these cameras, because devices that look alike can do different jobs.' -> 'It returned stories about other cameras in the city, such as temporary cameras for counting bicycles, which look different from these. Describing the object did not identify it.'"
+ ],
+ "notes": "Other first-round items fixed: spoiler sentence removed, reason for phoning added (several hours without success, county cameras a different kind), source of 'video detection' given, ownership softened. Step 6 to Answer is consistent with the post (RFQ 2011, $79K Iteris contract June 1 2011, cameras predate it).",
+ "lead": "remaining fixes applied verbatim by lead"
+}

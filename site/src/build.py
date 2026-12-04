@@ -1,0 +1,318 @@
+"""Build site/index.html from distilled/lessons.md and site/src/template.html.
+
+Usage: python3 -I site/src/build.py
+All content is rendered to static HTML (the page works without JavaScript).
+The script asserts structure counts and that every citation link is carried over.
+"""
+import html, pathlib, re, sys
+from collections import Counter
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from art import EMBLEMS  # noqa: E402
+
+SRC = pathlib.Path(__file__).resolve().parent
+ROOT = SRC.parent.parent
+MD = (ROOT / "distilled/lessons.md").read_text()
+# one wording fix: a stray ",." in the source
+MD = MD.replace("with `-site:`,.", "with `-site:`.")
+
+CHAPTERS = [  # (heading in lessons.md, id, short label)
+    ("Verification & provenance", "verification", "Verification"),
+    ("Images & video", "images", "Images & video"),
+    ("Geolocation & maps", "geolocation", "Geolocation"),
+    ("Archives & the past", "archives", "Archives"),
+    ("People, organizations & specialized collections", "people", "People & records"),
+    ("Query craft & operators", "query", "Query craft"),
+    ("Searching with AI — and checking it", "ai", "AI, checked"),
+    ("Sensemaking & the research process", "sensemaking", "Sensemaking"),
+]
+STATUS = ("still works", "changed", "gone", "unverified")
+LINK = r"\[([^\]]+)\]\((https?://[^)\s]+)\)"
+esc = html.escape
+
+
+def inline(md, queries=True):
+    """Markdown inline -> HTML. Handles code, links, status chips, [search queries], bold, italic."""
+    stash = []
+
+    def keep(s):
+        stash.append(s)
+        return "\x00%d\x00" % (len(stash) - 1)
+
+    md = re.sub(r"`([^`]+)`", lambda m: keep('<code>%s</code>' % esc(m.group(1), quote=False)), md)
+    def link(m):
+        cls = ' class="src-bc"' if "bellingcat.com/" in m.group(2) else ""
+        return keep('<a href="%s"%s rel="noopener">%s</a>' % (esc(m.group(2)), cls, esc(m.group(1), quote=False)))
+
+    md = re.sub(LINK, link, md)
+    md = esc(md, quote=False)
+
+    def chip(m):
+        key = m.group(1).replace(" ", "-")
+        return keep('<span class="chip chip-%s">%s%s</span>' % (key, m.group(1), m.group(2)))
+
+    md = re.sub(r"\[(%s)([^\]]*)\]" % "|".join(STATUS), chip, md)
+    if queries:
+        md = re.sub(r"\[([^\[\]]+)\]", lambda m: keep('<span class="q">%s</span>' % m.group(1)), md)
+    assert "[" not in md and "]" not in md, md
+    md = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", md)
+    md = re.sub(r"\*(.+?)\*", r"<em>\1</em>", md)
+    assert "*" not in md, md
+    while "\x00" in md:
+        md = re.sub(r"\x00(\d+)\x00", lambda m: stash[int(m.group(1))], md)
+    return md
+
+
+def plain(md):
+    md = re.sub(LINK, r"\1", md)
+    return re.sub(r"[*`]", "", md)
+
+
+# ---------- parse ----------
+sections = re.split(r"^## ", MD, flags=re.M)
+head, sections = sections[0], {s.split("\n", 1)[0].strip(): s.split("\n", 1)[1] for s in sections[1:]}
+INTRO = re.search(r"^\*(.+)\*$", head, flags=re.M).group(1)
+
+hab = sections["The investigator's core habits"]
+HAB_INTRO = hab.strip().split("\n", 1)[0]
+HABITS = re.findall(r"^\d+\. \*\*(.+?)\*\* (.+)$", hab, flags=re.M)
+assert len(HABITS) == 12
+
+CHECK = re.findall(r"^\d+\. \*\*(.+?):\*\* (.+)$", sections["The investigator's search protocol (one-page checklist)"], flags=re.M)
+assert len(CHECK) == 15
+
+# A worked case is a linear case study with these five fields, in this order (see distilled/CASE_STUDY_BRIEF.md).
+FIELDS = ["The question", "The obvious approach", "How the search went", "The answer", "The lesson"]
+KEY = "**Key step:**"  # exactly one step of "How the search went" starts with this marker
+# The six-field quiz format the cases used before the 2026-12-03 redesign.
+OLD_FIELDS = ["The challenge", "First instinct (and why it stalls)", "Hint", "Key move", "Path to the answer", "Lesson"]
+# Transition switch. True: cases still in the old format are accepted and shown in the new layout.
+# Set to False once all 24 cases are converted; the build then fails on any old-format case.
+ALLOW_OLD_SCHEMA = False
+
+
+def split_path(text):
+    """Old format only: split '(1) a (2) b' into steps, only on the next expected number."""
+    steps, n, pos = [], 1, text.find("(1)")
+    assert pos == 0, text[:40]
+    while True:
+        nxt = text.find("(%d)" % (n + 1), pos)
+        seg = text[pos + len("(%d)" % n): nxt if nxt != -1 else len(text)].strip()
+        steps.append(seg)
+        if nxt == -1:
+            return steps
+        pos, n = nxt, n + 1
+
+
+def from_old(f, steps, title):
+    """Map an old six-field case onto the new one. The Hint is quiz scaffolding and is not shown."""
+    assert list(f) == OLD_FIELDS and all(f[k] for k in OLD_FIELDS if k != "Path to the answer"), title
+    steps = steps or split_path(f["Path to the answer"])
+    answer, mark = "", "**Answer:**"
+    if mark in steps[-1]:
+        before, answer = [x.strip() for x in steps[-1].split(mark, 1)]
+        answer = answer[:1].upper() + answer[1:]
+        steps = steps[:-1] + ([before] if before else [])
+    return {"q": f["The challenge"], "obvious": f[OLD_FIELDS[1]], "idea": f["Key move"],
+            "steps": [(s, False) for s in steps], "answer": answer, "lesson": f["Lesson"], "old": True}
+
+
+def parse_cases(block):
+    cases = []
+    for chunk in re.split(r"^- \*\*Case: ", block, flags=re.M)[1:]:
+        lines = chunk.rstrip().split("\n")
+        m = re.match(r"(.+?)\*\* \((.+)\)\s*$", lines[0])
+        assert m, lines[0][:80]
+        title, f, steps, cur = m.group(1), {}, [], None
+        for ln in lines[1:]:
+            fm = re.match(r"- \*(.+?):\*\s*(.*)$", ln)
+            sm = re.match(r"  \d+\. (.+)$", ln)
+            if fm:
+                cur = fm.group(1)
+                assert cur not in f, (title, cur)
+                f[cur] = fm.group(2).strip()
+            elif sm and cur in ("How the search went", "Path to the answer"):
+                steps.append(sm.group(1).strip())
+            else:
+                assert not ln.strip(), (title, ln)
+        if list(f) == FIELDS:
+            assert not f["How the search went"], (title, "steps go in the numbered list, not on the field line")
+            assert all(f[k] for k in FIELDS if k != "How the search went"), (title, "empty field")
+            assert len(steps) >= 4, (title, "fewer than 4 steps")
+            assert [i + 1 for i in range(len(steps))] == [int(x) for x in re.findall(r"^  (\d+)\. ", chunk, flags=re.M)], (title, "step numbers")
+            keys = [s.startswith(KEY) for s in steps]
+            assert sum(keys) == 1 and sum(s.count(KEY) for s in steps) == 1, (title, "need exactly one step starting with " + KEY)
+            assert not any("**Answer" in s for s in steps), (title, "the answer goes in its own field")
+            case = {"q": f["The question"], "obvious": f["The obvious approach"], "idea": "",
+                    "steps": [(s[len(KEY):].strip() if k else s, k) for s, k in zip(steps, keys)],
+                    "answer": f["The answer"], "lesson": f["The lesson"], "old": False}
+        else:
+            assert ALLOW_OLD_SCHEMA, (title, "not in the five-field case-study format", list(f))
+            case = from_old(f, steps, title)
+            assert len(case["steps"]) >= 4, title
+        case.update(title=title, src=m.group(2))
+        cases.append(case)
+    return cases
+
+
+BOOK = []
+for name, cid, short in CHAPTERS:
+    body = sections[name]
+    intro, rest = body.strip().split("\n", 1)
+    parts = re.split(r"^### (.+)$", rest, flags=re.M)
+    sub = {parts[i].strip(): parts[i + 1] for i in range(1, len(parts), 2)}
+    assert list(sub) == ["Techniques", "Worked cases", "Tool notes (dated)"], list(sub)
+    techs = []
+    for ln in sub["Techniques"].strip().split("\n"):
+        if not ln.strip():
+            continue
+        m = re.match(r"\*\*(.+?)\*\*\s+(.+)$", ln)
+        assert m, ln[:60]
+        tail = re.search(r"((?:%s(?:;\s*)?)+)\s*$" % LINK, m.group(2))
+        assert tail, ln[:60]
+        techs.append((m.group(1), m.group(2)[: tail.start()].strip(), tail.group(1)))
+    n_src = len(re.findall(r"^\*\*", sub["Techniques"], flags=re.M))
+    assert len(techs) == n_src, (cid, len(techs), n_src)
+    cases = parse_cases(sub["Worked cases"])
+    assert len(cases) == 3, cid
+    tools = [ln[2:].strip() for ln in sub["Tool notes (dated)"].strip().split("\n") if ln.strip()]
+    assert all(re.search("|".join(STATUS), t) for t in tools), cid
+    BOOK.append(dict(name=name, id=cid, short=short, intro=intro, techs=techs, cases=cases, tools=tools))
+
+N_TECH = sum(len(c["techs"]) for c in BOOK)
+N_TOOL = sum(len(c["tools"]) for c in BOOK)
+N_CASE = sum(len(c["cases"]) for c in BOOK)
+assert N_CASE == 24
+N_OLD = sum(case["old"] for c in BOOK for case in c["cases"])
+
+# ---------- render ----------
+out = {}
+
+out["INTRO"] = inline(INTRO)
+out["HAB_INTRO"] = inline(HAB_INTRO)
+out["N_TECH"], out["N_TOOL"] = str(N_TECH), str(N_TOOL)
+
+h = []
+for i, (t, b) in enumerate(HABITS, 1):
+    h.append(
+        '<li class="habit" id="habit-%d"><h3><button type="button" class="habit-btn" aria-expanded="true" aria-controls="habit-%d-body">'
+        '<span class="habit-n" aria-hidden="true">%d</span><span class="habit-t">%s</span><span class="cue" aria-hidden="true"></span></button></h3>'
+        '<div class="habit-body" id="habit-%d-body"><p>%s</p></div></li>' % (i, i, i, inline(t.rstrip(".")), i, inline(b))
+    )
+out["HABITS"] = "\n".join(h)
+
+# chapters (field manual)
+rail, opts, chs, picker, cases_html = [], [], [], [], []
+case_no = 0
+for ci, ch in enumerate(BOOK, 1):
+    cid = ch["id"]
+    rail.append('<li><a href="#ch-%s" data-rail="%s"><span class="rail-em" aria-hidden="true">%s</span><span class="rail-t">%s</span></a></li>' % (cid, cid, EMBLEMS[cid], esc(ch["short"])))
+    opts.append('<option value="%s">%d. %s</option>' % (cid, ci, esc(ch["name"])))
+    t = []
+    for ti, (title, body, src) in enumerate(ch["techs"], 1):
+        srcs = "".join("<li>%s</li>" % inline(m.group(0)) for m in re.finditer(LINK, src))
+        t.append(
+            '<details class="tech item" id="t-%s-%d" data-kind="durable" data-ch="%s"><summary><span class="tech-t">%s</span></summary>'
+            '<div class="tech-body"><p>%s</p><p class="src-label">Sources</p><ul class="srcs">%s</ul></div></details>'
+            % (cid, ti, cid, inline(title.rstrip(".")), inline(body), srcs)
+        )
+    tl = []
+    for note in ch["tools"]:
+        sts = []
+        for s in re.findall(r"\[(%s)" % "|".join(STATUS), note):
+            if s not in sts:
+                sts.append(s)
+        lead = sts[0].replace(" ", "-") if len(sts) == 1 else "mixed"
+        tl.append('<li class="tool item tool-%s" data-kind="tool" data-ch="%s" data-status="%s"><p>%s</p></li>' % (lead, cid, "|".join(sts), inline(note)))
+    pr, pk = [], []
+    for case in ch["cases"]:
+        case_no += 1
+        kid = "case-%02d" % case_no
+        pr.append('<li><a href="#%s" class="case-link"><span class="pn">%02d</span> %s</a></li>' % (kid, case_no, inline(case["title"])))
+        pk.append('<li><a href="#%s"><span class="pn">%02d</span><span class="pt">%s</span></a></li>' % (kid, case_no, inline(case["title"])))
+
+        def part(key, label, inner, kid=kid):
+            return '<div class="cs cs-%s"><h4 id="%s-%s">%s</h4>%s</div>' % (key, kid, key, label, inner)
+
+        path = '<ol class="path">%s</ol>' % "".join(
+            ('<li class="is-key"><div class="key"><b class="key-tag">Key step</b> %s</div></li>' if k else "<li>%s</li>") % inline(s)
+            for s, k in case["steps"])
+        body = [
+            part("q", "The question", "<p>%s</p>" % inline(case["q"])),
+            part("obvious", "The obvious approach", "<p>%s</p>" % inline(case["obvious"])),
+            # old-format cases only: the key idea is a separate paragraph, not yet a marked step
+            part("idea", "The key idea", "<p>%s</p>" % inline(case["idea"])) if case["idea"] else "",
+            part("search", "How the search went", path),
+            part("answer", "The answer", "<p>%s</p>" % inline(case["answer"])) if case["answer"] else "",
+            part("lesson", "The lesson", "<p>%s</p>" % inline(case["lesson"])),
+        ]
+        nav = []
+        if case_no > 1:
+            nav.append('<a class="btn" href="#case-%02d">Previous case: %02d</a>' % (case_no - 1, case_no - 1))
+        nav.append('<a class="btn" href="#case-list">All cases</a>')
+        if case_no < N_CASE:
+            nav.append('<a class="btn btn-primary case-next" href="#case-%02d">Next case: %02d</a>' % (case_no + 1, case_no + 1))
+        cases_html.append(
+            '<article class="case" id="%s" data-ch="%s" aria-labelledby="%s-h">'
+            '<header class="case-head"><p class="case-tab"><span>Case %02d</span> of %d</p>'
+            '<p class="case-ch"><span class="case-em" aria-hidden="true">%s</span><a href="#ch-%s">%s</a></p>'
+            '<h3 id="%s-h">%s</h3></header>'
+            '%s'
+            '<footer class="case-foot"><p class="case-src"><span class="label">Source post</span> %s</p>'
+            '<p class="case-nav">%s</p></footer></article>'
+            % (kid, cid, kid, case_no, N_CASE, EMBLEMS[cid], cid, esc(ch["name"]), kid, inline(case["title"]),
+               "".join(body), inline(case["src"]), "".join(nav))
+        )
+    picker.append('<div class="pgroup"><h4>%s</h4><ol>%s</ol></div>' % (esc(ch["short"]), "".join(pk)))
+    chs.append(
+        '<section class="chapter" id="ch-%s" data-ch="%s" aria-labelledby="ch-%s-h">'
+        '<header class="ch-head"><span class="ch-em" aria-hidden="true">%s</span><div><p class="kicker">Chapter %d</p><h3 id="ch-%s-h">%s</h3></div></header>'
+        '<p class="ch-intro">%s</p>'
+        '<div class="group g-tech"><h4 class="group-h">Techniques <span class="tag tag-durable">durable</span> <span class="count">%d</span></h4>%s</div>'
+        '<div class="group g-prac"><h4 class="group-h">Worked cases for this chapter</h4><ul class="prac">%s</ul></div>'
+        '<div class="group g-tool"><h4 class="group-h">Tool notes, dated <span class="tag tag-tool">tool-specific</span> <span class="count">%d</span></h4><ul class="tools">%s</ul></div>'
+        '</section>'
+        % (cid, cid, cid, EMBLEMS[cid], ci, cid, esc(ch["name"]), inline(ch["intro"]), len(ch["techs"]), "\n".join(t), "".join(pr), len(ch["tools"]), "\n".join(tl))
+    )
+out["RAIL"] = "".join(rail)
+out["CH_OPTIONS"] = "".join(opts)
+out["CHAPTERS"] = "\n".join(chs)
+out["PICKER"] = "".join(picker)
+out["CASES"] = "\n".join(cases_html)
+
+out["CHECKLIST"] = "\n".join(
+    '<li><label><input type="checkbox" data-check="%d"><span class="box" aria-hidden="true"></span><span class="ck-t"><strong>%s:</strong> %s</span></label></li>'
+    % (i, inline(a), inline(b))
+    for i, (a, b) in enumerate(CHECK, 1)
+)
+
+import base64
+out["HRC_LOGO"] = "data:image/png;base64," + base64.b64encode((SRC / "assets/hrc-logo-web.png").read_bytes()).decode("ascii")
+
+tpl = (SRC / "template.html").read_text()
+for k, v in out.items():
+    assert "<!--@%s-->" % k in tpl, k
+    tpl = tpl.replace("<!--@%s-->" % k, v)
+left = re.findall(r"<!--@\w+-->", tpl)
+assert not left, left
+(ROOT / "site/index.html").write_text(tpl)
+
+# ---------- verify ----------
+cite = r'https?://searchresearch1\.blogspot\.com/\d{4}/\d{2}/[^\s)"\'<>\]]+\.html|https?://(?:www\.)?bellingcat\.com/[^\s)"\'<>\]]+'
+a, b = Counter(re.findall(cite, MD)), Counter(re.findall(cite, tpl))
+missing = a - b
+print("citations: source %d (%d unique), page %d (%d unique), missing %d" % (sum(a.values()), len(a), sum(b.values()), len(b), sum(missing.values())))
+assert not missing, missing
+
+body_html = re.sub(r"<(script|style)[\s\S]*?</\1>", " ", tpl)
+page_txt = html.unescape(re.sub(r"<[^>]+>", " ", body_html))
+words = lambda s: Counter(re.findall(r"[A-Za-z0-9À-ž']+", s.lower()))
+src_txt = re.sub(r"\((https?://[^)\s]+)\)", " ", MD)
+lost = words(src_txt) - words(page_txt)
+print("techniques %d, tool notes %d, cases %d; source words %d; words not carried: %d %s" % (N_TECH, N_TOOL, N_CASE, sum(words(src_txt).values()), sum(lost.values()), dict(lost)))
+print("cases in the case-study format: %d of %d%s" % (N_CASE - N_OLD, N_CASE, "" if not N_OLD else "; %d still in the old format (ALLOW_OLD_SCHEMA is on)" % N_OLD))
+for gone in ("<textarea", 'class="guess', "step-btn", "solvedN", "Case closed", "sg.guess", "aria-controls=\"case-"):
+    assert gone not in tpl, "quiz leftovers on the page: " + gone
+assert tpl.count('<article class="case"') == N_CASE and tpl.count('class="cs cs-search"') == N_CASE
+assert tpl.count('class="cs cs-answer"') + sum(1 for c in BOOK for k in c["cases"] if not k["answer"]) == N_CASE
+print("bytes", len(tpl.encode()))

@@ -1,0 +1,988 @@
+[
+ {
+  "id": "7119081655762012996",
+  "url": "https://searchresearch1.blogspot.com/2021/08/answer-what-are-those-things-on-ground.html",
+  "date": "2021-08-25",
+  "title": "Answer: What are those things on the ground that hurt my feet?",
+  "kind": "answer",
+  "question": "Identify small knobby objects under an oak tree and explain their purpose.",
+  "lessons": [
+   {
+    "strategy": "Re-check the premise you were handed. When results never match, the original identification (here the tree species) may be wrong, and fixing it unlocks the rest.",
+    "how": "Compared leaves and acorns against reference species pages and ID keys until the real species emerged.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Wrong starting assumptions (location, identity, source claims) silently derail an investigation."
+   },
+   {
+    "strategy": "Go back to primary material and gather more samples; a small or biased sample (only what fell to the ground) misleads. Dissecting specimens revealed the answer.",
+    "how": "Collected extra specimens from the tree and cut cross-sections.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Direct examination of the original evidence beats secondhand descriptions."
+   },
+   {
+    "strategy": "Notice what is missing from the literature: if every real photo shows a feature that formal illustrations omit, it is probably too ordinary to label, not mysterious.",
+    "how": "Searched species name plus image search; compared photos to botanical drawings.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Test alternative hypotheses (such as galls) against distinguishing features before accepting an explanation.",
+    "how": "Compared size, shape and contents with known gall types.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3364980271594581167",
+  "url": "https://searchresearch1.blogspot.com/2021/09/searchresearch-challenge-9121-floods_17.html",
+  "date": "2021-09-17",
+  "title": "SearchResearch Challenge (9/1/21): Floods, floods, and history?",
+  "kind": "answer",
+  "question": "What are the largest floods in history, what causes them, and where is the risk today?",
+  "lessons": [
+   {
+    "strategy": "Know the scope of your source. An authoritative report may cover only a limited time span, so the true extreme can lie outside it.",
+    "how": "Noticed the USGS report covered only the Quaternary, then searched the older Mediterranean refilling event.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Authoritative documents have boundaries; absence from one source is not absence from reality."
+   },
+   {
+    "strategy": "Triple-check superlative claims (the biggest, first, largest) with at least two more independent sources.",
+    "how": "Searched alternate terms and found Nature, ScienceDaily and a review paper that agreed.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Superlatives and surprising claims are where errors and hype concentrate."
+   },
+   {
+    "strategy": "Harvest specialist vocabulary from your reading (megaflood, outburst flood) and reuse it as query terms; rare precise words sharply improve later searches.",
+    "how": "Queries such as [prehistory megaflood OR \"outburst flood\" Zanclean] and [megaflood risk].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Domain jargon gets you to expert literature rather than news noise."
+   },
+   {
+    "strategy": "Skip tempting but off-topic results (here death-toll flood lists) and keep notes to return to later when working on a deadline.",
+    "how": "Dismissed deadliest-flood lists; found the USGS PDF about a dozen results down.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Focus under time pressure."
+   },
+   {
+    "strategy": "Search results vary with location and personalization; expect different results for localized topics.",
+    "how": "Noted that [megaflood risk] results differ by where you search from.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4977637518802330284",
+  "url": "https://searchresearch1.blogspot.com/2021/09/comment-dan-is-away-but-thinking-of-you.html",
+  "date": "2021-09-19",
+  "title": "Comment: Dan is away, but thinking of you...",
+  "kind": "answer",
+  "question": "Identify a reef fish and a sponge from photos.",
+  "lessons": [
+   {
+    "strategy": "Reverse image search works best when you isolate a single individual object, not a whole crowd or school, and you should still verify the match.",
+    "how": "Cropped one fish from a school before running search-by-image.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Crop to the subject of interest to avoid noisy matches."
+   },
+   {
+    "strategy": "Appearance can vary a lot by life stage, so the representative Wikipedia photo may not match yours. View grids of many images before deciding.",
+    "how": "Image-searched the Latin name and compared variants plus a reef guide site.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "A single reference image can lead to false mismatches or matches."
+   },
+   {
+    "strategy": "Learn the natural categories (families, types) of a domain, and use an identification key to narrow candidates, then refine with place plus type queries.",
+    "how": "Searched [fish identification key Caribbean], then [sponge Bonaire] refined to [rope sponge Bonaire].",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Knowing categories speeds up identifying objects such as vehicles, weapons or uniforms."
+   }
+  ]
+ },
+ {
+  "id": "1105793946403514773",
+  "url": "https://searchresearch1.blogspot.com/2021/10/comment-youve-gotta-love-tough-challenge.html",
+  "date": "2021-10-04",
+  "title": "Comment: You've gotta love a tough Challenge!",
+  "kind": "other",
+  "question": "Author discovers his own answer disagrees with independent cross-checks.",
+  "lessons": [
+   {
+    "strategy": "Always cross-check your own result with an independent method, and when answers differ, work out why before publishing.",
+    "how": "Found multiple methods that disagreed and delayed the answer to resolve it.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Disagreement between methods signals an error or hidden assumption."
+   }
+  ]
+ },
+ {
+  "id": "643684953281119508",
+  "url": "https://searchresearch1.blogspot.com/2021/10/answer-time-and-date-from-shadow.html",
+  "date": "2021-10-08",
+  "title": "Answer (1): Time and date from a shadow?",
+  "kind": "answer",
+  "question": "Work out the time and date a photo was taken from the shadow of Tokyo Skytree.",
+  "lessons": [
+   {
+    "strategy": "Chronolocation from shadows needs three inputs: the object's coordinates, its height, and the measured shadow length and compass bearing; from these you can compute sun altitude and azimuth, hence time and a day of year.",
+    "how": "Looked up tower coordinates and height; measured shadow length with the Google Maps distance tool; measured the bearing with an online protractor; put formulas from an Instructables guide into a spreadsheet.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Shadow analysis dates and times photos and video for verification."
+   },
+   {
+    "strategy": "A shadow generally fits two dates a year (the sun passes through the same declination twice), so expect two candidate answers.",
+    "how": "Reasoned from the analemma path of the sun.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Report both candidate dates and use other clues to choose."
+   },
+   {
+    "strategy": "Sanity-check hand calculations against independent tools; here two shadow simulators agreed with each other and contradicted the manual math.",
+    "how": "Compared results with SunCalc and a ShadowCalculator site.",
+    "category": "verification-and-provenance",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Your own formula can be wrong; tool consensus exposed the error."
+   },
+   {
+    "strategy": "Putting a multi-step calculation in a spreadsheet organizes inputs and makes unit mistakes (degrees vs radians) easier to catch.",
+    "how": "Built a sheet with degree and radian columns.",
+    "category": "other",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2016279459974741701",
+  "url": "https://searchresearch1.blogspot.com/2021/10/answer-2-time-and-date-from-shadow.html",
+  "date": "2021-10-14",
+  "title": "Answer (2): Time and date from a shadow?",
+  "kind": "answer",
+  "question": "Continue dating the Skytree shadow photo by other routes after the formula failed.",
+  "lessons": [
+   {
+    "strategy": "When one approach stalls, ask how else the information could be obtained, such as dated photos or webcams for ground truth.",
+    "how": "Tried Street View, aerial, satellite, time-lapse and Flickr photos.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Switching approach is a core skill when evidence is thin."
+   },
+   {
+    "strategy": "Image sources differ in timestamp reliability: Street View shows only month and year, Google Earth gives no time, and EXIF dates are usually trustworthy while EXIF times may reflect the camera's clock or wrong time zone.",
+    "how": "Checked metadata of Flickr photos and found impossible 1AM times.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Never trust a single metadata timestamp without corroboration."
+   },
+   {
+    "strategy": "Match the shadow by search: set the date in a sun-position tool, slide the time, and find the date and time at which the modeled shadow matches the photo.",
+    "how": "Used SunCalc's time slider on the tower's shadow tip crossing the bridge.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "A direct way to chronolocate imagery with shadows."
+   },
+   {
+    "strategy": "Playing with a model helps you understand how shadows change over day and year, which guards against misreading output.",
+    "how": "Varied date, time and year in SunCalc.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7347510131919579637",
+  "url": "https://searchresearch1.blogspot.com/2021/10/answer-3-can-you-get-time-and-date-from.html",
+  "date": "2021-10-20",
+  "title": "Answer (3): Can you get the time and date from a shadow?",
+  "kind": "answer",
+  "question": "Validate shadow-modeling tools and finalize candidate dates for the Skytree photo.",
+  "lessons": [
+   {
+    "strategy": "Test a tool against real ground truth: photograph a known building's shadow at a known time and compare with each model; one tool was consistently 30 minutes off.",
+    "how": "Compared Shadowmap and SunCalc predictions for a shadow photographed at 9:03AM.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Never assume an analysis tool is accurate; calibrate it against a known case."
+   },
+   {
+    "strategy": "Run more than one independent tool and treat a systematic offset as a finding to explain, not noise.",
+    "how": "Found a consistent 30 minute offset between SunCalc and Shadowmap.",
+    "category": "verification-and-provenance",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Document tool disagreement and report uncertainty."
+   },
+   {
+    "strategy": "Base maps can miss features (such as a bridge), so you may need to estimate positions by hand when matching a shadow.",
+    "how": "Guesstimated bridge position in Shadowmap.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Sketching the sun's path over the year explains why two different dates yield the same shadow.",
+    "how": "Hand-drew the shadow-tip analemma.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Aids explaining chronolocation results to a reader."
+   }
+  ]
+ },
+ {
+  "id": "2193094811580820158",
+  "url": "https://searchresearch1.blogspot.com/2021/10/answer-are-these-documentaries.html",
+  "date": "2021-10-27",
+  "title": "Answer: Are these documentaries difficult to find?",
+  "kind": "answer",
+  "question": "Find online copies of older documentaries and films.",
+  "lessons": [
+   {
+    "strategy": "Use the Videos tab and look at displayed run times to separate trailers and clips from full-length films.",
+    "how": "Scanned duration badges in Google Videos results.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Quickly separates full footage from excerpts."
+   },
+   {
+    "strategy": "Use aggregators that track availability across many outlets, and library services such as Kanopy via a library card.",
+    "how": "JustWatch (set country), Kanopy through library or university login.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Licensed film archives and library access can supply otherwise unavailable media."
+   },
+   {
+    "strategy": "Distinguish versions: older works exist in many cuts and quality levels, so check running time against a reference list before treating a copy as the canonical one.",
+    "how": "Compared Metropolis run times with versions listed on Wikipedia.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Edited or recut versions can change what a piece of footage shows."
+   },
+   {
+    "strategy": "Mine clues from anywhere, including video comments and archived personal pages, and verify them. A misremembered title was corrected by search spell-correction.",
+    "how": "Followed the creator through LinkedIn to a defunct site recovered in the Internet Archive.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Wayback captures recover dead pages and leads on the people behind content."
+   },
+   {
+    "strategy": "Accept that only fragments may be findable and keep a watch item.",
+    "how": "Found partial clips but not the full film.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1031822783913605562",
+  "url": "https://searchresearch1.blogspot.com/2021/10/update-are-these-documentaries.html",
+  "date": "2021-10-28",
+  "title": "Update: Are these documentaries difficult to find?",
+  "kind": "answer",
+  "question": "Follow-up: obtaining the film the web searches could not find.",
+  "lessons": [
+   {
+    "strategy": "Ask the creator or holder directly and politely; a short email often resolves what search cannot.",
+    "how": "Located the filmmaker and wrote to him; he replied with an open copy.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Direct outreach to sources is a core investigative tactic."
+   }
+  ]
+ },
+ {
+  "id": "902343631829475584",
+  "url": "https://searchresearch1.blogspot.com/2021/11/answer-why-is-carquinez-strait-so.html",
+  "date": "2021-11-18",
+  "title": "Answer: Why is the Carquinez Strait so undeveloped?",
+  "kind": "answer",
+  "question": "Explain why a stretch of coastline remained undeveloped.",
+  "lessons": [
+   {
+    "strategy": "For a 'why did X not happen' question, build a timeline from ownership, land-use and map history rather than seeking a single explanatory page.",
+    "how": "Combined historical maps, newspapers, land-use plans and assessor records.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Absence questions need layered documentary evidence."
+   },
+   {
+    "strategy": "Compare dated aerial imagery to check for obvious physical causes and as an overview before digging in.",
+    "how": "Used Google Earth historical imagery for 1939, 1993 and 2021.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Historical imagery shows change over time at a site."
+   },
+   {
+    "strategy": "Harvest place names from current maps and run 'history of <place>' searches; a historic name (here a land grant) unlocks archives.",
+    "how": "Searched [history Port Costa], and later [plat Rancho Canada del Hambre], using the specialist term plat.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Old names and technical document terms open archival collections."
+   },
+   {
+    "strategy": "Use government land and property records: the county assessor's GIS parcel viewer shows current ownership, and land-use or zoning maps show planned use.",
+    "how": "Searched [county assessor] and [land use map county].",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Property ownership research relies on assessor and zoning data."
+   },
+   {
+    "strategy": "Digitized newspapers record land sales, mortgages and notices; start from a list of newspaper archives and check several collections.",
+    "how": "Chronicling America, California Digital Newspaper Collection, Google News Archive, Newspapers.com.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Public notices in old papers document ownership and events."
+   },
+   {
+    "strategy": "Ephemera sources like eBay and Etsy listings can be the best source for dated commercial maps of a region.",
+    "how": "Searched [county map 1970] style queries in marketplaces.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Gives dated snapshots of a place when official archives lack them."
+   },
+   {
+    "strategy": "Compare different crowdsourced map layers side by side (OpenStreetMap, Wikimapia, Google Maps) and read their pop-ups, since each contains different features.",
+    "how": "Side-by-side comparison of three map views.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Different layers expose different landmarks and land labels."
+   },
+   {
+    "strategy": "Keep running notes of names, dates and where each fact came from; most go unused but the critical fraction is vital.",
+    "how": "Paper notes of names and sources.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Source tracking supports later citation and review."
+   }
+  ]
+ },
+ {
+  "id": "7808809732820014218",
+  "url": "https://searchresearch1.blogspot.com/2021/11/lessons-why-is-carquinez-strait-so.html",
+  "date": "2021-11-19",
+  "title": "Lessons: Why is the Carquinez Strait so undeveloped?",
+  "kind": "answer",
+  "question": "Lessons from the Carquinez Strait counterfactual research.",
+  "lessons": [
+   {
+    "strategy": "Place names are some of the most valuable search terms; record every name encountered.",
+    "how": "Collected names of villages, parks and ranches.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Names link maps, records and archives."
+   },
+   {
+    "strategy": "Triangulate across versions of the same data (map layers) instead of trusting one.",
+    "how": "Side-by-side map comparisons.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Keep your university or library login, since libraries and universities often give free access to paid archives such as Newspapers.com.",
+    "how": "Library portal access.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Subscription archives matter for historical research."
+   },
+   {
+    "strategy": "Use the vocabulary of the domain, for example 'land use planning', as a search phrase.",
+    "how": "Searches using the government term of art.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1962935826721377618",
+  "url": "https://searchresearch1.blogspot.com/2021/12/answer-whats-that-group-of-animals.html",
+  "date": "2021-12-01",
+  "title": "Answer: What's that group of animals called?",
+  "kind": "answer",
+  "question": "Identify the term for animal group names and verify origins of examples.",
+  "lessons": [
+   {
+    "strategy": "If you do not know the name of a concept, describe it and find its category term (here collective noun, then terms of venery); the right term gives better searches.",
+    "how": "Searched [collective noun animals] then followed Wikipedia to venery.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Finding the formal term opens specialist literature."
+   },
+   {
+    "strategy": "For word-origin claims, use the authoritative reference (OED) and primary texts rather than popular websites; seek independent confirmations, not copies of the same story.",
+    "how": "Used the OED online via a university login.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Folk etymologies and viral 'facts' spread by duplication."
+   },
+   {
+    "strategy": "Ngram viewer and archival newspapers show when a phrase actually entered use, helping test whether a popular term is old or recently coined.",
+    "how": "Compared phrase frequencies and found earliest Google Books and newspaper uses.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Dates the first appearance of a phrase or claim."
+   },
+   {
+    "strategy": "A charming-sounding claim may trace to one popularizing book; trace back to the first appearance in sources.",
+    "how": "Traced 'charm of hummingbirds' to the 1970s.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Tracing claims to origin exposes invented provenance."
+   }
+  ]
+ },
+ {
+  "id": "8669203764099122691",
+  "url": "https://searchresearch1.blogspot.com/2021/12/update-whats-that-group-of-animals.html",
+  "date": "2021-12-03",
+  "title": "Update: What's that group of animals called?",
+  "kind": "answer",
+  "question": "Follow-up to locate original text of a 1486 book and a transcription.",
+  "lessons": [
+   {
+    "strategy": "To find a modern transcription of an old text, search exact rare phrases from the old spelling or its translation in quotes.",
+    "how": "Searched a phrase such as \"a bery of conies\" which led to a compilation paper.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Quoted rare strings find documents that quote or reproduce the original."
+   },
+   {
+    "strategy": "If a scan seems to lack the content, check other scans (HathiTrust, Internet Archive); scans differ in legibility and page numbering.",
+    "how": "Compared Google Books, HathiTrust and Internet Archive copies.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Different scans of the same item can fill gaps."
+   },
+   {
+    "strategy": "Notice when something does not fit ('that's funny') and re-check primary text; here it corrected the claimed source of a famous phrase.",
+    "how": "Found the crow phrase was not in the book but in another work.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1395489958911883464",
+  "url": "https://searchresearch1.blogspot.com/2021/12/lens-on-desktop.html",
+  "date": "2021-12-06",
+  "title": "Lens on Desktop",
+  "kind": "other",
+  "question": "How to run Google Lens on desktop and when to prefer it over classic reverse image search.",
+  "lessons": [
+   {
+    "strategy": "No single image search engine is best; try several (Google, Lens, Bing, TinEye, Yandex) when one fails.",
+    "how": "Enabled Lens via Chrome flags or a drag-and-drop page.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Reverse image search is a staple for provenance checks."
+   },
+   {
+    "strategy": "Lens is better at identifying objects; classic Search by Image is better at finding other copies and recent news photos. Use both, and crop to the region of interest.",
+    "how": "Compared both on a news photo and a crab photo.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Choose by goal: identification versus finding copies."
+   }
+  ]
+ },
+ {
+  "id": "174319467530903887",
+  "url": "https://searchresearch1.blogspot.com/2021/12/answer-whats-deal-with-iowa-and.html",
+  "date": "2021-12-15",
+  "title": "Answer: What's the deal with Iowa and magazine renewals?",
+  "kind": "answer",
+  "question": "Why do magazine renewals go to Boone or Harlan, Iowa?",
+  "lessons": [
+   {
+    "strategy": "Look for the industry term for the activity (here fulfillment) and combine with place names in quotes to find the companies behind it.",
+    "how": "[\"magazine fulfillment\" boone harlan iowa] surfaced staff profiles and the company.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Industry terms plus locations identify businesses and their sites."
+   },
+   {
+    "strategy": "Use company staff profiles, Wikipedia references and old newspaper pieces to reconstruct an organization's origins.",
+    "how": "Followed Wikipedia footnote to a 1997 newspaper article.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Corporate history comes from footnoted press coverage."
+   },
+   {
+    "strategy": "Date a building or facility by stepping through Earth imagery history, and use local library newspaper archives for local coverage.",
+    "how": "Used the Google Earth time slider; local newspaper archives via library sites.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Gives bounds for when a site was built."
+   },
+   {
+    "strategy": "Query the artifact itself ([magazine renewal \"Boone, IA\" OR \"Harlan, IA\"]) to get a sample of related entities, and email local librarians for what is not online.",
+    "how": "Used OR search and wrote to town librarians.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Librarians and locals can answer local-history questions."
+   },
+   {
+    "strategy": "Some research takes days; notice anomalies and pursue them.",
+    "how": "Waited for email replies.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6020261069937763289",
+  "url": "https://searchresearch1.blogspot.com/2022/01/image-identification-is-great-when-it.html",
+  "date": "2022-01-07",
+  "title": "Image identification is great, when it works.",
+  "kind": "other",
+  "question": "Limits of reverse image search for identifying living things.",
+  "lessons": [
+   {
+    "strategy": "Results from image search change with the region you select, and the system gives an ID without expressing confidence. Re-run with different crops (subject plus context) and double-check.",
+    "how": "Three Lens attempts on one plant gave three answers.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Crop choice changes outcomes; confident-looking answers can be wrong."
+   },
+   {
+    "strategy": "Never rely on image matching alone for safety-critical identifications such as mushrooms; know the tool limits.",
+    "how": "Warned about mushroom ID requiring spores and gills.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Automated matches are leads, not findings."
+   },
+   {
+    "strategy": "Rankings reflect visual similarity rather than accuracy, so treat the list as candidates to verify.",
+    "how": "Observed ranked lists without certainty.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Same caution applies to face or object matching."
+   }
+  ]
+ },
+ {
+  "id": "5458433009530533628",
+  "url": "https://searchresearch1.blogspot.com/2022/01/answer-new-year-new-challenge-about.html",
+  "date": "2022-01-12",
+  "title": "Answer: A new year, a new Challenge about parakeets!",
+  "kind": "answer",
+  "question": "Find a depiction of an extinct bird drawn from life.",
+  "lessons": [
+   {
+    "strategy": "Your search phrase may not match period vocabulary; the artist said 'from nature', not 'from life'. Try the era's wording and alternate names.",
+    "how": "Switched from [\"from life\"] to the old names Carolina Parrot and Parrakeet.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Historic documents use outdated names and phrasing."
+   },
+   {
+    "strategy": "Use exact-match quotes on variant names and date-limit Google Books to pre-1918 to find period sources; modern scientific names miss historic texts.",
+    "how": "Searched [\"Carolina Parrot\"] in Google Books.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Taxonomic and place names have changed over time."
+   },
+   {
+    "strategy": "Read widely and browse laterally to pick up synonyms.",
+    "how": "Learned alternate names while skimming results.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1531684737246528709",
+  "url": "https://searchresearch1.blogspot.com/2022/01/how-to-find-downloadable-books-in.html",
+  "date": "2022-01-18",
+  "title": "How to find downloadable books in Google Books",
+  "kind": "other",
+  "question": "Find downloadable scans of all volumes of a historic book.",
+  "lessons": [
+   {
+    "strategy": "In Google Books, filter to Full view, open a volume, clear the query, choose Other editions, then More, and filter by Download available to surface downloadable PDF scans not otherwise visible.",
+    "how": "Sequence of Full view filter, Other editions, Download available.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Gets primary-source books for offline study."
+   }
+  ]
+ },
+ {
+  "id": "4506241434215658351",
+  "url": "https://searchresearch1.blogspot.com/2022/01/answer-time-and-tides-in-different.html",
+  "date": "2022-01-26",
+  "title": "Answer: Time and tides in different places?",
+  "kind": "answer",
+  "question": "Understand how tides vary globally over time.",
+  "lessons": [
+   {
+    "strategy": "To understand a spatial phenomenon, look for animated visualizations; scientists often publish them as video, so YouTube and agency sites are a good place to start.",
+    "how": "Searched [global tides] and found a NASA animation.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "A simple broad query can reframe a local question into the right global scope.",
+    "how": "[global tides].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Read comment threads for leads and expert pointers, but treat them as leads to check.",
+    "how": "Reviewed contributors' pointers.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3546956903975085883",
+  "url": "https://searchresearch1.blogspot.com/2022/01/how-to-find-anything-4-part-23-news-and.html",
+  "date": "2022-01-28",
+  "title": "How to find anything #4 (part 2/3): News and Late Breaking Information - how to keep track",
+  "kind": "other",
+  "question": "Organize and preserve news sources during research.",
+  "lessons": [
+   {
+    "strategy": "Maintain your own list of trusted outlets and sources by type (providers, video, aggregators, Wikipedia lists, real-time sources), kept in a plain-text file with full URLs for portability.",
+    "how": "Google Doc or text file with links and notes.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Pre-vetted source lists speed work during breaking events."
+   },
+   {
+    "strategy": "In fast-moving events, avoid the raw social feed; find reliable accounts beforehand and prefer authoritative outlets, accepting official feeds can be slow.",
+    "how": "Pre-identify authoritative accounts.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Early disaster information often contains misinformation."
+   },
+   {
+    "strategy": "Links go stale, so save important pages as PDF or MHT with the URL and date.",
+    "how": "Print to PDF or save web page complete.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Preserving evidence before it disappears or goes behind a paywall."
+   },
+   {
+    "strategy": "Use Wikipedia lists of newspapers, news sites and TV news by country to find local sources, and reader mode to cut clutter.",
+    "how": "Wikipedia lists; browser Reader Mode.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finds local outlets in any country."
+   }
+  ]
+ },
+ {
+  "id": "2375346993038103927",
+  "url": "https://searchresearch1.blogspot.com/2022/02/answer-search-in-world-of-changing-names.html",
+  "date": "2022-02-10",
+  "title": "Answer: Search in a world of changing names?",
+  "kind": "answer",
+  "question": "Find alternate names for people, places and things that changed over time.",
+  "lessons": [
+   {
+    "strategy": "Use authority files (Library of Congress, WorldCat via the Wikipedia Authority Control box) to get a person's pseudonyms and name variants in multiple scripts; they may not be complete, so check other sources.",
+    "how": "Expanded Wikipedia Authority Control, WorldCat and LOC records.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Name variants and aliases are critical to finding all records on a person."
+   },
+   {
+    "strategy": "Search variants explicitly (pseudonym, pen name, nom de plume, other names) and compare multiple sources for agreement.",
+    "how": "[Mark Twain pseudonym], [Samuel L. Clemens pen name], [Mark Twain \"other names\"].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Synonyms of 'alias' pull different results."
+   },
+   {
+    "strategy": "For renamed places, read several non-duplicate sources, including original-language Wikipedia pages with translation, and look for points of agreement.",
+    "how": "Used Russian Wikipedia with Google Translate.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Local-language sources give names and dates English sources omit."
+   },
+   {
+    "strategy": "For historical terms, search an era-specific topic history and list names then.",
+    "how": "[history of movies].",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6605659115583098902",
+  "url": "https://searchresearch1.blogspot.com/2022/02/how-to-find-anything-5-assessing.html",
+  "date": "2022-02-14",
+  "title": "How to find anything #5: (part 3/3) Assessing Credibility of News Sources",
+  "kind": "other",
+  "question": "Assess credibility of news sources.",
+  "lessons": [
+   {
+    "strategy": "Credibility accrues from a record of accurate reporting and is not captured by one checklist; evaluate the source over time and mind that publications mix op-eds with news.",
+    "how": "Mentions CRAP, MLA, SIFT checklists but warns of limits.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Source evaluation should consider track record, not surface features."
+   },
+   {
+    "strategy": "Compare coverage of the same story across outlets to judge consistency, and check whether sources publish corrections.",
+    "how": "Side-by-side reading via aggregators.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Corrections policy is a marker of reliability."
+   },
+   {
+    "strategy": "Use fact-checking sites and topic-specialist outlets, and follow individual authors with expertise.",
+    "how": "Factcheck.org, Politifact, FullFact, Snopes; Wikipedia fact-checking list.",
+    "category": "verification-and-provenance",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Look for existing debunks first."
+   },
+   {
+    "strategy": "Retell the story to someone in simple terms; gaps in your understanding show where sourcing is weak.",
+    "how": "'Can you tell the story' test.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "A self-check on whether a conclusion is supported."
+   },
+   {
+    "strategy": "Wikipedia's current events portal gives a low-commentary overview with archives back to 1994.",
+    "how": "Portal archive.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5796557025425718421",
+  "url": "https://searchresearch1.blogspot.com/2022/02/answer-how-can-i-search-over-audio.html",
+  "date": "2022-02-23",
+  "title": "Answer: How can I search over audio?",
+  "kind": "answer",
+  "question": "Search across podcasts and audio, transcribe recordings and find specific sounds.",
+  "lessons": [
+   {
+    "strategy": "Consider coverage: compare several engines and use specialized ones (podcast search tools such as ListenNotes) because general engines miss content; use quotes to tighten large result sets.",
+    "how": "Compared Google, Bing, DuckDuckGo with CastBox, Audioburst, Listen Notes.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Specialist indexes cover material general search misses."
+   },
+   {
+    "strategy": "Transcripts make audio findable; searching distinctive remembered details finds the episode only when a transcript exists.",
+    "how": "[Radiolab satyr butterfly].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "To search your own recordings, transcribe them with speech recognition (Video Indexer, uploading to YouTube for captions, or services such as Otter or HappyScribe), checking language support.",
+    "how": "Convert to mp3, upload to a transcription service.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Transcribing interviews and recordings makes them keyword searchable."
+   },
+   {
+    "strategy": "For sounds, search curated collections and the Internet Archive audio section.",
+    "how": "[cartoon sound effects], Internet Archive Audio.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3832043307486658255",
+  "url": "https://searchresearch1.blogspot.com/2022/03/answer-what-are-some-good-almost-real.html",
+  "date": "2022-03-11",
+  "title": "Answer: What are some good (almost) real-time satellite image sources?",
+  "kind": "answer",
+  "question": "Find time-stamped, near-real-time satellite imagery.",
+  "lessons": [
+   {
+    "strategy": "Start with a 'list of' query to collect providers and put them in a spreadsheet to compare cost, resolution and timestamps.",
+    "how": "[list of satellite image providers] then a Google Sheet.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Tool landscape mapping for imagery."
+   },
+   {
+    "strategy": "Free map layers (Google Earth, Bing, Mapbox) give no exact capture date; use providers with date selection such as Sentinel Hub (EO Browser, Playground) or Maxar for dated imagery.",
+    "how": "Compared pyramids across providers and used date selectors for Kyiv and Brisbane.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Dated imagery is needed to verify events and changes."
+   },
+   {
+    "strategy": "Imagery mosaics tiles taken at different times, so the same scene may mix dates; free Sentinel is 10m resolution and clouds block views.",
+    "how": "Observed tile seams and cloud cover.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Avoid mis-dating by assuming one capture date."
+   },
+   {
+    "strategy": "Look for special collections and regional specialists for high resolution; trade off cost, resolution, and timestamp.",
+    "how": "Soar's special Kyiv collection; regional providers.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Event-specific releases can be high resolution."
+   },
+   {
+    "strategy": "Compare the same known location in several providers to see differences in date and quality.",
+    "how": "Pyramids in multiple providers.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1273421541724843820",
+  "url": "https://searchresearch1.blogspot.com/2022/03/answer-finding-connections.html",
+  "date": "2022-03-23",
+  "title": "Answer: Finding the connections?",
+  "kind": "answer",
+  "question": "Find the specialist term for wind-bent trees and a related word.",
+  "lessons": [
+   {
+    "strategy": "Ask for the word directly: queries like [word for <description>] often return the technical term, which then makes follow-up searches precise.",
+    "how": "[tree bent over by wind] failed; [word for tree bent over by wind] returned krummholz.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Finding the precise term unlocks specialist sources."
+   },
+   {
+    "strategy": "Watch spelling corrections and suggestions, since a near miss may expose the intended word.",
+    "how": "[krummh musical instrument] corrected to krumm... leading to krummhorn.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "After finding the answer, explore surrounding context, which reveals connections.",
+    "how": "Etymology link between krumm and bent.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ }
+]

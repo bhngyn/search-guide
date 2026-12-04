@@ -1,0 +1,8 @@
+{
+ "id": "g4",
+ "verdict": "fix",
+ "problems": [
+  "'the type of building' is not in the source; the article's big-picture detail is what the building looks like from the street or from angled satellite imagery."
+ ],
+ "replacement": "Big details, such as the building's overall look, the brick pattern or a distinctive staircase, tell you where to look. Small details, such as cracks, a sign or a drain, confirm the match."
+}

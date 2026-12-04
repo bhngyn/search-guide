@@ -1,0 +1,14 @@
+{
+ "nn": "23",
+ "verdict": "pass",
+ "remaining": [
+  "All first-round failures fixed and backed by posts 1642173475495223115, 3524679450661519220, 4311890979584488367: GNIS and USGS expanded in step 1; Baum Lake named in step 6; step 5 rewritten in short sentences and no longer tied to 'the next join'; First instinct and Key move no longer say that no lake fits; the 'Later steps use...' sentence is gone. Keeping 'The post does not say how six became 11' is correct: part 2 gives 11 rows without explaining them.",
+  "Spoiler in the challenge (not introduced by the fixes, but against criteria 3 and 7 in spirit): 'altitude-sickness pills (acetazolamide)' answers part 3 ('How do you know the trip was to high altitude?') before the reader starts. The challenge post says only 'a vial of Acetazolamide pills'; Russell's answer explains it as a common prescription drug for high-altitude sickness. Step 7's 'Part 3: the acetazolamide pills' then depends on the challenge having told the reader.",
+  "Minor, not failing: step 3 'On a map none was high.' is terse; 'Mapped, none of the four was in high country.' would read more easily."
+ ],
+ "fixes": [
+  "Challenge: 'A dead man's rucksack holds altitude-sickness pills (acetazolamide), fishing gear,' -> 'A dead man's rucksack holds a vial of acetazolamide pills, fishing gear,'",
+  "Step 7: 'Part 3: the acetazolamide pills.' -> 'Part 3: the acetazolamide pills; Russell notes it is a common prescription drug for altitude sickness.'"
+ ],
+ "lead": "remaining fixes applied by lead"
+}

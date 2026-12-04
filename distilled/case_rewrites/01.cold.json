@@ -1,0 +1,29 @@
+{
+ "nn": "01",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "pass",
+  "3": "fail: First instinct already quotes the museum figure as 'a ton of sand per acre of reef', and the hint 'Check what each one is measured per' then all but states the key move",
+  "4": "fail: the key move states the finding ('One is sand per fish. The other is sand per acre of reef') rather than an idea to try",
+  "5": "fail: arithmetic a reader can check does not hold: step 1 '90 kg (190 lb)' is about 198 lb; step 5 '300 g' x 365 = 'about 110 kg', which is about 240 lb, not 'roughly 200 lb'; step 6 '4 fish per 300 square metres' is about 54 per acre, not 'about 13.5 per acre'. Step 4 also omits 'per year' for the 2,300 kg",
+  "6": "pass",
+  "7": "fail: the challenge asks where each figure comes from; the Answer gives only per fish vs per acre and does not name the origin of either figure",
+  "8": "pass",
+  "9": "pass",
+  "10": "pass",
+  "13": "pass: Google Books and inter-library loan have a [still works] note; Google Scholar and the quoted exact phrase have no tool note but are only narrated as 2013 steps, not gone tools"
+ },
+ "fixes": [
+  "Hint: 'Compare the wording of the two figures. Check what each one is measured per.' states the key move; make it point less directly (e.g. only 'Read each figure's full sentence, not just the number'). Keep the museum quote in First instinct as the source words it.",
+  "Key move: rewrite 'The two figures measure different things. One is sand per fish. The other is sand per acre of reef' as an idea, e.g. 'Check whether the two figures measure the same thing before deciding which is wrong.'",
+  "Step 1: '90 kg (190 lb)' -> correct the conversion (about 198 lb) or check the source number.",
+  "Step 5: 'about 110 kg, or roughly 200 lb' does not convert (110 kg is about 240 lb); check the source's daily figure and the stated total.",
+  "Step 6: '4 fish per 300 square metres, which is about 13.5 per acre' is inconsistent (4 per 300 m2 is about 54 per acre); check the source and correct one number.",
+  "Step 4: add 'a year' after the 2,300 kg figure.",
+  "Step 5: tie 'Sparisoma viride' to 'stoplight parrotfish' where the species name first appears.",
+  "Answer: state where each figure comes from, using the sources already in the Path (steps 1, 3, 4, 5).",
+  "Note (not scored): 'Russell' is never described within the case; acceptable only if the page intro introduces him."
+ ]
+}

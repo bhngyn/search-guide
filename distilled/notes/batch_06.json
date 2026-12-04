@@ -1,0 +1,1076 @@
+[
+ {
+  "id": "8953367549186402846",
+  "url": "https://searchresearch1.blogspot.com/2013/03/answer-what-came-from-mine.html",
+  "date": "2013-03-22",
+  "title": "Answer: What came from the mine?",
+  "kind": "answer",
+  "question": "Dating and identifying a quarry from a photo whose EXIF GPS was slightly off.",
+  "lessons": [
+   {
+    "strategy": "Treat embedded GPS as a lead, not truth: pan around the stated coordinates to find the real feature, then research the surrounding named place (park, county).",
+    "how": "Extract lat/long from EXIF, inspect Maps, identify the park/county, query [park history] and [\"local term\" intext:quarry place].",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Photo metadata is often imprecise; coordinates need visual reconciliation."
+   },
+   {
+    "strategy": "Industrial sites are often catalogued by county and by company, so search the owner plus county and use specialist mine/mineral directories; expect multiple near-identical entries for one site.",
+    "how": "[Kaiser quarry Contra Costa]; Mindat and similar mine databases with a distance tool; add a disambiguating term (gravel) when the name is common.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Corporate/site registries expose aliases and neighbouring facilities."
+   },
+   {
+    "strategy": "Do not trust uncited guidebook dates; corroborate historical claims with dated imagery and flag unresolved gaps explicitly.",
+    "how": "Google Earth historical imagery slider (1939/1993/2002 frames) to bracket activity; note when archival frames are too sparse.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Historical imagery brackets when a site existed but cannot alone prove opening dates."
+   }
+  ]
+ },
+ {
+  "id": "3477492773426100089",
+  "url": "https://searchresearch1.blogspot.com/2013/03/more-searches-on-that-mine-value-of.html",
+  "date": "2013-03-26",
+  "title": "More searches on that mine--the value of sticking with it",
+  "kind": "answer",
+  "question": "Follow-up on dating the two quarries; collaborative resolution.",
+  "lessons": [
+   {
+    "strategy": "Restrict a search to a government or agency host to surface obscure technical reports that general search buries.",
+    "how": "[\"tunnel rock\" site:ftp.consrv.ca.gov] found a 1956 state geology bulletin naming opening-era details.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Site-limited queries find official documents and old PDFs."
+   },
+   {
+    "strategy": "Infer dates from context: link an industrial site's opening to the public works that needed its output (road upgrades), then check that history.",
+    "how": "Read the report carefully, then cross-check with a project history page.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Motive/context reasoning helps date undocumented activity."
+   },
+   {
+    "strategy": "Persistence and learning from other searchers' queries, plus asking a human expert, are legitimate parts of the method.",
+    "how": "Read comment threads for the winning query; email the naturalist/author.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Peer review of search paths speeds up hard questions."
+   }
+  ]
+ },
+ {
+  "id": "6938091192093547966",
+  "url": "https://searchresearch1.blogspot.com/2013/03/answer-where-can-i-find-blueblossom-in.html",
+  "date": "2013-03-28",
+  "title": "Answer: Where can I find a blueblossom in Montaña De Oro?",
+  "kind": "answer",
+  "question": "Locating a specific plant species within a state park.",
+  "lessons": [
+   {
+    "strategy": "Convert vernacular names to the formal Latin binomial, which is unique and unlocks scientific databases.",
+    "how": "Look up Ceanothus thyrsiflorus from 'blueblossom' and use it as the query term.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Canonical identifiers beat common names in any domain (species, chemicals, vessels)."
+   },
+   {
+    "strategy": "When direct search fails, search for a tool or database that does the job, reasoning about who would collect such data.",
+    "how": "[California wildflower finder tool] led to CalFlora; filter by county, view distribution grid and individual observations with coordinates; map polygon search ('What Grows Here').",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Searching for the right dataset/tool is often faster than searching for the answer."
+   },
+   {
+    "strategy": "Observation databases give point-level coordinates you can verify on a map.",
+    "how": "CalFlora individual observations -> lat/long -> map.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Citizen-science records can place objects/species at specific coordinates."
+   }
+  ]
+ },
+ {
+  "id": "4500727484591228225",
+  "url": "https://searchresearch1.blogspot.com/2013/04/answer-how-to-find-conference.html",
+  "date": "2013-04-04",
+  "title": "Answer:  How to find the conference proceedings?",
+  "kind": "answer",
+  "question": "Finding complete runs of a conference series proceedings.",
+  "lessons": [
+   {
+    "strategy": "Find who hosts or publishes an event series (the organisation), then browse that host's archive rather than searching for individual items.",
+    "how": "Exact-phrase query for the conference name; 'more results from' site; add 'proceedings'; use previous/next links in the digital library table of contents.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Identifying the issuing body gives you the authoritative archive."
+   },
+   {
+    "strategy": "Use quotes for a distinctive sequence of common words, and look for open-access author copies in Scholar results.",
+    "how": "[\"user interface software and technology\" proceedings]; [PDF] side links in Scholar.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Scholar shows free preprint copies of paywalled papers."
+   }
+  ]
+ },
+ {
+  "id": "811091639458958669",
+  "url": "https://searchresearch1.blogspot.com/2013/04/answer-when-did-windmills-arrive.html",
+  "date": "2013-04-11",
+  "title": "Answer: When did the windmills arrive?",
+  "kind": "answer",
+  "question": "When were wind turbines installed at a pass, and what ranch preceded the park.",
+  "lessons": [
+   {
+    "strategy": "Use at least three independent routes to the same fact: browse maps/photos, web search, and a topical database, then second-source the date.",
+    "how": "Maps Photos layer to find geotagged images; Wikipedia plus owner homepage; wind-power database page found with [wind power database] and Ctrl-F on the list.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Convergence of independent routes raises confidence."
+   },
+   {
+    "strategy": "Dig into ownership history: the current owner's founding date may not match when the structures went up; use books and archived news for predecessors.",
+    "how": "Google Books query on owner name; Google News archive query on [\"US Windpower\" \"Pacheco Pass\"] for 1979 reporting.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Corporate succession changes who built what and when."
+   },
+   {
+    "strategy": "Engines silently synonymize (windmill to windfarm); read the vocabulary used in results to refine terms such as 'wind turbine'.",
+    "how": "Note term shifts in snippets and rerun with better terms.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1538806431018225204",
+  "url": "https://searchresearch1.blogspot.com/2013/04/answer-pows-in-us.html",
+  "date": "2013-04-18",
+  "title": "Answer:  POWs in the US?",
+  "kind": "answer",
+  "question": "POW camps near a lake in Idaho, and what Germans thought of internment.",
+  "lessons": [
+   {
+    "strategy": "Learn the term of art in the target language and search in that language and on that country's domains, since the English framing hides the relevant sources.",
+    "how": "Learn 'Kriegsgefangene' from a German-language page; [site:.de Kriegsgefangene] plus a context word; use autocomplete spelling in the target language.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Foreign-language terms and ccTLD filters surface non-English sources essential to cross-border research."
+   },
+   {
+    "strategy": "Cross-check a Wikipedia list against other official pages; lists can be incomplete or contain a transcription error, and a single advocacy-minded site should not be your only source.",
+    "how": "State-government history page revealed a missing camp; flagged possible name error (Algoma vs Algona).",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Reference lists omit entries and carry typos; confirm with primary pages."
+   },
+   {
+    "strategy": "Use the Wikipedia article in another language and its cited foreign-language books as a gateway to scholarship.",
+    "how": "German Wikipedia page on WWII POWs -> bibliographic citations -> searches for those titles.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1465265994008243862",
+  "url": "https://searchresearch1.blogspot.com/2013/04/ramong-writes-in-with-great-question-i.html",
+  "date": "2013-04-23",
+  "title": "When to use \"Translated foreign pages\"?",
+  "kind": "other",
+  "question": "When to use the Translated foreign pages filter.",
+  "lessons": [
+   {
+    "strategy": "Cross-language search works best when your concept survives translation; for idioms or compound words, supply the native term yourself.",
+    "how": "Search tools -> Translated foreign pages translates the query into several languages and searches each; add languages manually; test with phrases that have direct equivalents.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Multilingual searching is a core investigative technique."
+   },
+   {
+    "strategy": "Names, acronyms and simple verbs translate reliably, but check that acronyms (e.g. POW) are actually used in the other language.",
+    "how": "",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Wrong acronyms silently miss foreign sources."
+   }
+  ]
+ },
+ {
+  "id": "316149294514322051",
+  "url": "https://searchresearch1.blogspot.com/2013/04/answer-what-kind-of-trees-are-those.html",
+  "date": "2013-04-25",
+  "title": "Answer: What kind of trees are those?",
+  "kind": "answer",
+  "question": "What trees are in a photo and why was a bell ringing, from EXIF alone.",
+  "lessons": [
+   {
+    "strategy": "Start with the image's EXIF: GPS gives location and the timestamp gives the time of day, which together constrain explanations of sounds or events.",
+    "how": "Extract lat/long and DateTime; paste coordinates into Street View.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "EXIF location/time are the first thing to check on any photo."
+   },
+   {
+    "strategy": "In Street View, rotate and zoom to read signs and names, then search for the name to learn about the property and its land use.",
+    "how": "[Taaffe House Los Altos Hills] then a confirming second query from an authoritative source.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Signage in street imagery gives searchable entity names."
+   },
+   {
+    "strategy": "Searching a map for an asterisk lists all known entities in view, a quick way to enumerate candidate institutions (churches, schools) nearby.",
+    "how": "[ * ] in Google Maps; then check each candidate's website for bell/schedule.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Enumerating nearby entities supports geolocation and event attribution."
+   },
+   {
+    "strategy": "Match event timing to a published schedule and reason about wind direction to choose among candidate sources, stating residual uncertainty.",
+    "how": "Convent's daily schedule vs EXIF time.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5399750646324855475",
+  "url": "https://searchresearch1.blogspot.com/2013/05/answer-what-was-name-of-that-stream.html",
+  "date": "2013-05-02",
+  "title": "Answer:  What was the name of that stream?",
+  "kind": "answer",
+  "question": "Identify a stream in a photo of an unknown park, given the photographer's whereabouts.",
+  "lessons": [
+   {
+    "strategy": "Locate the person first via their public posts/home page, then match the photo's landscape features (big road, circle, green space) against map candidates.",
+    "how": "Search the person's site and social posts; scan map for a park with the distinctive boulevard; confirm with the event venue on the map edge.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Subject's known location plus visual feature matching is classic geolocation."
+   },
+   {
+    "strategy": "Confirm a hypothesis with a second independent link (conference venue adjacent to the park) and check reading for the target word (Ctrl-F 'stream').",
+    "how": "Wikipedia article for the park; venue page.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2510308483452546762",
+  "url": "https://searchresearch1.blogspot.com/2013/05/answer-what-was-defining-publication.html",
+  "date": "2013-05-10",
+  "title": "Answer: What was the defining publication?",
+  "kind": "answer",
+  "question": "Find the earliest defining publication on a storm type (derecho).",
+  "lessons": [
+   {
+    "strategy": "Chain sources: an event leads to the technical term, the term to its coining article, and that article's own citations to an earlier publication.",
+    "how": "[2012 Maryland wind storm] -> Wikipedia -> derecho -> Google Books query for the journal limited to 1888, search inside the volume -> NOAA PDF.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Following citations backwards finds origin documents."
+   },
+   {
+    "strategy": "Search inside digitised periodicals by restricting to the year and using in-book search for the term.",
+    "how": "Google Books date restriction plus search-inside.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Old journals are full-text searchable in book archives."
+   },
+   {
+    "strategy": "Odd features of a document (looks handwritten) prompt questions about how it was produced; resolving them explains provenance.",
+    "how": "Electric pen stencil duplication found on a NOAA page.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Understanding production methods helps authenticate historical documents."
+   }
+  ]
+ },
+ {
+  "id": "4897327505856186671",
+  "url": "https://searchresearch1.blogspot.com/2013/05/answer-whats-your-search-challenge.html",
+  "date": "2013-05-16",
+  "title": "Answer:  What's YOUR search challenge?",
+  "kind": "answer",
+  "question": "Reader-submitted challenges and testing questions.",
+  "lessons": [
+   {
+    "strategy": "Test a problem by actually solving it, because simple-looking questions hide complications, and the web and search engines change what is findable over time.",
+    "how": "Take notes during solving.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Keep a log; revisit old dead ends later."
+   }
+  ]
+ },
+ {
+  "id": "7537274679138870660",
+  "url": "https://searchresearch1.blogspot.com/2013/05/answer-can-you-find-political-cartoon.html",
+  "date": "2013-05-24",
+  "title": "Answer: Can you find a political cartoon from the day...",
+  "kind": "answer",
+  "question": "Find period political cartoons about a specific historical event.",
+  "lessons": [
+   {
+    "strategy": "Add the genre word and the year to an image query, and drop filters that exclude what you want.",
+    "how": "[freedom riders political cartoon 1961] in Image search; B&W and line-drawing filters did not help.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Genre plus date terms narrow image searches."
+   },
+   {
+    "strategy": "Click through to the host page to learn creator and repository, then pivot: search the creator's name with the topic and search the repository site.",
+    "how": "[Herb Block freedom riders]; [site:loc.gov freedom riders cartoon 1961].",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Provenance of an image (creator, archive) opens further searches."
+   },
+   {
+    "strategy": "When a search stalls, use fewer terms and alternate vocabulary (editorial vs political cartoon); think about where such material was originally published and which archives hold it.",
+    "how": "Newspapers/magazines, library archives.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Overconstrained queries and vocabulary mismatch are common failure modes."
+   }
+  ]
+ },
+ {
+  "id": "1439925836525823402",
+  "url": "https://searchresearch1.blogspot.com/2013/05/answer-wednesday-search-challenge-52913.html",
+  "date": "2013-05-31",
+  "title": "Answer: Wednesday search challenge (5/29/13): Who owned Edgewood Park before it was a park?",
+  "kind": "answer",
+  "question": "Who owned the land of a local park a century ago, and biography details.",
+  "lessons": [
+   {
+    "strategy": "When 'owner' queries fail, ask for the place's history and read local friends-of-the-park documents to get a name; then an uncommon name makes the rest easy.",
+    "how": "[Edgewood Park history California]; park-friends strategic plan PDF; archival newspaper stories.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Property history documents give owner names that unlock biographical research."
+   },
+   {
+    "strategy": "Check patent databases by name, expecting OCR errors in the inventor's name; verify burial via a grave search.",
+    "how": "Google Patents [Henry C Finkler] found record under a misread initial; [name grave].",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Name variants and OCR errors affect records searches."
+   },
+   {
+    "strategy": "Disambiguate same-name places by adding a region term.",
+    "how": "",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1911643895970618346",
+  "url": "https://searchresearch1.blogspot.com/2013/06/answer-who-came-up-with-this-big-idea.html",
+  "date": "2013-06-13",
+  "title": "Answer:  Who came up with this big idea?",
+  "kind": "answer",
+  "question": "A question with a flawed premise: a quoted poem attributed to the wrong person.",
+  "lessons": [
+   {
+    "strategy": "Beware problem-statement errors: the question itself may contain a wrong attribution or premise, so verify the premise before building on it.",
+    "how": "Exact-phrase search of the quoted line found the text quoted in a biography; the poem was by a different author.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Investigators are often handed claims with embedded false attributions."
+   },
+   {
+    "strategy": "Quote distinctive sequences of common words and read the surrounding context carefully to see who is actually being quoted.",
+    "how": "",
+    "category": "operators-and-filters",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Misattributed quotes are common in secondary sources."
+   }
+  ]
+ },
+ {
+  "id": "8172495816973292180",
+  "url": "https://searchresearch1.blogspot.com/2013/06/newspaper-archives-googles-archive-and.html",
+  "date": "2013-06-17",
+  "title": "Newspaper Archives--Google's archive... and beyond",
+  "kind": "other",
+  "question": "Where to search old newspapers.",
+  "lessons": [
+   {
+    "strategy": "No single newspaper archive is complete; combine several collections and use curated lists of archives (including international and library-card-gated ones).",
+    "how": "Google News Archive; Wikipedia list of online newspaper archives noting free/paid and scope.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Newspaper archives are key to historical and local reporting."
+   },
+   {
+    "strategy": "Newspaper text is OCR: errors are inevitable, so view the page image rather than relying on the text.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "OCR errors can hide or distort evidence."
+   }
+  ]
+ },
+ {
+  "id": "8038809422050640570",
+  "url": "https://searchresearch1.blogspot.com/2013/06/followup-ground-truth.html",
+  "date": "2013-06-18",
+  "title": "Followup:  Ground Truth",
+  "kind": "other",
+  "question": "Follow-up visit confirming the apricot trees in an earlier photo.",
+  "lessons": [
+   {
+    "strategy": "Ground truth, when you can get it, is the best verification; a later site visit confirmed an earlier remote identification.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "On-site confirmation completes remote analysis."
+   }
+  ]
+ },
+ {
+  "id": "3106553210922932757",
+  "url": "https://searchresearch1.blogspot.com/2013/06/answer-how-hard-can-it-be-what-color-is.html",
+  "date": "2013-06-20",
+  "title": "Answer: How hard can it be?  What color is the roof?",
+  "kind": "answer",
+  "question": "Roof colour of a building in a blurred area of a map, and why it is obscured.",
+  "lessons": [
+   {
+    "strategy": "Do not depend on one imagery provider; if one blurs or lacks a location, check other aerial and satellite sources and use aggregators such as GeoHack that list all map sources for coordinates.",
+    "how": "Bing/Yahoo maps; Wikimedia GeoHack with lat/long; Google Earth historical imagery to see when blurring started.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Obscured areas are often visible in other providers' imagery."
+   },
+   {
+    "strategy": "Triangulate explanations: test each proposed reason against addresses and dates, and accept that sometimes no definitive answer exists.",
+    "how": "Compared addresses of the proposed facility and agency to the blurred zone; found they did not match; Wikipedia list of obscured satellite imagery.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Plausible-sounding explanations for redactions may not fit the facts."
+   },
+   {
+    "strategy": "Keep notes of tools discovered along the way.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5762568207060974955",
+  "url": "https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html",
+  "date": "2013-06-22",
+  "title": "TipSheet for IRE 2013 ( #IRE13 )",
+  "kind": "other",
+  "question": "Conference tip sheet outlining eight key skills of expert searchers.",
+  "lessons": [
+   {
+    "strategy": "Expert searchers know what is possible to ask, use multiple resources, understand the language and genre of their topic, know their tools' capabilities and information structure, search for tools, and use different media types.",
+    "how": "Outline: reverse dictionary, define, site:, filetype:, minus, quotes, date restriction, inurl/intext, AROUND, Earth time slider, image search, Scholar, Books, Patents.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "A compact skills checklist for researchers."
+   },
+   {
+    "strategy": "Think how someone else would say it: vary terms, use regional variants, check related searches, and use plain words you expect on the page.",
+    "how": "'3 elses' tactic; define to verify terms.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Vocabulary mismatch hides sources."
+   },
+   {
+    "strategy": "Time-restricted search combined with content type, inurl, intext, and cache operators gives control over what you see.",
+    "how": "",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7830674456624137304",
+  "url": "https://searchresearch1.blogspot.com/2013/06/answer-what-are-names-and-styles-of.html",
+  "date": "2013-06-27",
+  "title": "Answer: What are the names and styles of those buildings?",
+  "kind": "answer",
+  "question": "Identify two adjacent buildings in downtown San Francisco and their architecture.",
+  "lessons": [
+   {
+    "strategy": "Use the quoted wildcard to fill in a half-remembered name, then use street-level imagery and parcel outlines to find the neighbour accurately.",
+    "how": "[\"Adam *\" building San Francisco]; Street View down the cross street; Maps parcel outline.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Wildcards recover partially known names."
+   },
+   {
+    "strategy": "Recognise authoritative domain databases (architecture directories, building web pages, Wikipedia pointers) and note them for later.",
+    "how": "Emporis for building data; address query [\"130 Bush\" San Francisco].",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Knowing the standard reference for an object class speeds verification."
+   }
+  ]
+ },
+ {
+  "id": "6022928225828774707",
+  "url": "https://searchresearch1.blogspot.com/2013/07/what-happened-to-tilde-operator.html",
+  "date": "2013-07-02",
+  "title": "What happened to the tilde ( ~ ) operator?",
+  "kind": "other",
+  "question": "Why Google retired the tilde synonym operator.",
+  "lessons": [
+   {
+    "strategy": "Operators come and go; when one is removed, quote the terms you want literal and use OR for manual synonym lists to retain control.",
+    "how": "[\"homicide\" \"investigation\" officer report]; [antidepressant OR SSRI ...].",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Query behaviour changes; build skills that don't depend on one operator."
+   }
+  ]
+ },
+ {
+  "id": "6240292823106954465",
+  "url": "https://searchresearch1.blogspot.com/2013/07/answer-when-was-it-signed-not-when-you.html",
+  "date": "2013-07-04",
+  "title": "Answer: When was it signed?  (Not when you think!)",
+  "kind": "answer",
+  "question": "When the Declaration of Independence was actually signed.",
+  "lessons": [
+   {
+    "strategy": "Double-check even things you believe you know; identify an image's real subject with reverse image search, then confirm dates with an authoritative archive.",
+    "how": "Search-by-image on the painting; Wikipedia article and Talk page; National Archives page.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Popular narratives and image captions are often wrong."
+   },
+   {
+    "strategy": "Wikipedia talk pages and revision history show what is contested.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1992554577742130468",
+  "url": "https://searchresearch1.blogspot.com/2013/07/answer-how-can-you-map-world-literacy.html",
+  "date": "2013-07-11",
+  "title": "Answer: How can you map world literacy rates?",
+  "kind": "answer",
+  "question": "Quickly map world literacy rates by country.",
+  "lessons": [
+   {
+    "strategy": "There are several routes to data: find the table in a reference page and its upstream source, look for analyses others already made, use data-table search, public data explorers, or infographics, always checking provenance.",
+    "how": "[literacy rate by country]; World Bank CSV; Fusion Tables; Public Data Explorer; image search with 'infographic'.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Public datasets underpin quantitative investigations."
+   },
+   {
+    "strategy": "Derive a new variable (male minus female rate) to reveal patterns not visible in raw columns.",
+    "how": "Spreadsheet column and map.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "976528293972235403",
+  "url": "https://searchresearch1.blogspot.com/2013/07/notes-on-data-wrangling-from-tony-hirst.html",
+  "date": "2013-07-16",
+  "title": "Notes on data wrangling from Tony Hirst",
+  "kind": "other",
+  "question": "Pointer to data-wrangling tutorials.",
+  "lessons": [
+   {
+    "strategy": "Cleaning scraped tables is often the slow step; use spreadsheet import functions and regex, or OpenRefine.",
+    "how": "=ImportHTML(url,\"table\",n) in Google Sheets; regex replace; OpenRefine.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Structured scraping and cleaning are common OSINT tasks."
+   }
+  ]
+ },
+ {
+  "id": "2668630218771790837",
+  "url": "https://searchresearch1.blogspot.com/2013/07/answer.html",
+  "date": "2013-07-19",
+  "title": "Answer: What are the connections between the flag and the rest of US history?",
+  "kind": "answer",
+  "question": "Facts about the California Bear Flag, with several traps.",
+  "lessons": [
+   {
+    "strategy": "Verify claims by finding the original source of a Wikipedia quotation: a dead reference link is a reason to chase the text, not accept it.",
+    "how": "Search a long exact sentence from the quote; found it in a nineteenth-century history book.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Quotes copied around the web lose their sources; trace to the original."
+   },
+   {
+    "strategy": "Question premises baked into the question (a monument that does not exist) and check even trusted sites (a hoax page on Snopes).",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Question premises and trust assumptions are failure points."
+   },
+   {
+    "strategy": "Look up unfamiliar jargon first, and put a rare name in the query to pull only pages that mention both subject and detail.",
+    "how": "[define vexillographic]; [California flag ink Todd].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8499251963912783968",
+  "url": "https://searchresearch1.blogspot.com/2013/07/answer-have-tour-riders-really-gotten.html",
+  "date": "2013-07-25",
+  "title": "Answer: Have the Tour riders really gotten faster over the years?",
+  "kind": "answer",
+  "question": "Have Tour de France riders gotten faster?",
+  "lessons": [
+   {
+    "strategy": "Import tables directly into a spreadsheet, record the source in a cell comment, paste values into a new tab to freeze them, and clean in small steps in separate columns.",
+    "how": "=importHTML(url,\"table\",1); LEFT/FIND to split units.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Preserving source and raw data is good evidentiary practice."
+   },
+   {
+    "strategy": "Look for confounders and missing data when charting (war years, race length).",
+    "how": "Charts of speed vs year and vs distance.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5288045517895530270",
+  "url": "https://searchresearch1.blogspot.com/2013/07/postscript-have-tour-de-france-riders.html",
+  "date": "2013-07-29",
+  "title": "Postscript:  Have the Tour de France riders really gotten faster?",
+  "kind": "other",
+  "question": "Postscript on statistical caution in the Tour analysis.",
+  "lessons": [
+   {
+    "strategy": "Check whether expert communities have already analysed or debated your question; their discussions surface factors you missed.",
+    "how": "StackExchange communities, including an open-data one.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Expert forums supply method critique and data sources."
+   },
+   {
+    "strategy": "Be clear about what question you are answering; correlation is not causation.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6093868192436718080",
+  "url": "https://searchresearch1.blogspot.com/2013/08/answer-whats-going-on-here.html",
+  "date": "2013-08-01",
+  "title": "Answer:  What's going on here?",
+  "kind": "answer",
+  "question": "Identify a cloud type in an image, find where to see it, and prove it is happening now.",
+  "lessons": [
+   {
+    "strategy": "Try cheap clues first: the image's saved file name, descriptive plain-word image search, and reverse image search.",
+    "how": "[long cloud] in Images; save image to see filename; search-by-image.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "File names/metadata sometimes reveal the subject."
+   },
+   {
+    "strategy": "When a place name keeps recurring in results, add it to the query.",
+    "how": "[Queensland roll cloud].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "For current-event confirmation, date-filtered Video search can beat Image search because uploads are timely.",
+    "how": "Video tab plus 'past week' tool.",
+    "category": "verification-and-provenance",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Recent video helps verify whether an event is current."
+   }
+  ]
+ },
+ {
+  "id": "6412548314664800705",
+  "url": "https://searchresearch1.blogspot.com/2013/08/answer-famous-19th-century-house-parties.html",
+  "date": "2013-08-08",
+  "title": "Answer: Famous 19th century house parties?",
+  "kind": "answer",
+  "question": "Identify a historical type of house party, its attendees and an instrument.",
+  "lessons": [
+   {
+    "strategy": "Choose the corpus first: searching Books for a historical question avoids modern web noise.",
+    "how": "[1820 Vienna house music party] in Google Books; [Schubertiade guests 1820..1830] using a numeric date range.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Corpus selection filters out irrelevant modern pages."
+   },
+   {
+    "strategy": "Identify people in a painting via reverse image search and the scholarship about it.",
+    "how": "",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6452596839502211429",
+  "url": "https://searchresearch1.blogspot.com/2013/08/answer-can-you-find-victorian-domestica.html",
+  "date": "2013-08-16",
+  "title": "Answer:  Can you find a Victorian domestic scene of music AND (science OR magic)?",
+  "kind": "answer",
+  "question": "Find a description of a Victorian domestic gathering combining music with science or magic.",
+  "lessons": [
+   {
+    "strategy": "Revising the goal as you learn is normal: accept near-matches in time or place while continuing to look for exact ones.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Reference-desk style flexibility."
+   },
+   {
+    "strategy": "Anchor on a known person from the era (and their memoirs and letters), search inside books for the key word, and use full-view filters.",
+    "how": "Search inside Google Books for 'music'; expert-search limit to full-view books.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Person-centred searching grounds time and place."
+   },
+   {
+    "strategy": "Ask where such evidence would have been published then (illustrated periodicals, genre painting) and what period terms were used ('At Home', 'conversazione').",
+    "how": "Illustrated London News, Punch; quoted period phrases.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Think like the original writer and find period venues and vocabulary."
+   },
+   {
+    "strategy": "Check for digital copies before travelling to a physical archive.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5050183047518351458",
+  "url": "https://searchresearch1.blogspot.com/2013/08/answer-masons-presidents-and-star-wars.html",
+  "date": "2013-08-22",
+  "title": "Answer: Masons, Presidents, and Star Wars?",
+  "kind": "answer",
+  "question": "Chain from a mission cornerstone to a cathedral with a pop-culture carving.",
+  "lessons": [
+   {
+    "strategy": "Combine all distinctive terms into one query, then relax terms if it is over-constrained; use a known date to find event photos.",
+    "how": "[teddy roosevelt cornerstone starwars carved]; [September 29, 1907 roosevelt].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use Maps with the Photos layer and a site-restricted query to locate pictures and guides at an institution's site.",
+    "how": "[site:nationalcathedral.org Darth Vader].",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Institution sites often hold visitor guides with locations."
+   },
+   {
+    "strategy": "Derive orientation (which way a feature faces) from diagrams and photos, and correct errors openly.",
+    "how": "",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8306299596072053686",
+  "url": "https://searchresearch1.blogspot.com/2013/08/new-dictionary-service.html",
+  "date": "2013-08-23",
+  "title": "New dictionary service",
+  "kind": "other",
+  "question": "New dictionary features.",
+  "lessons": [
+   {
+    "strategy": "Use a define query for definitions, etymology and usage over time.",
+    "how": "[define mellifluous]; chevron for etymology and word-usage graph.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6096681979330093781",
+  "url": "https://searchresearch1.blogspot.com/2013/08/answer-quickly-poisonous-or-not.html",
+  "date": "2013-08-29",
+  "title": "Answer:  Quickly!  Poisonous or not?",
+  "kind": "answer",
+  "question": "Identify a wildflower and whether it is poisonous, quickly.",
+  "lessons": [
+   {
+    "strategy": "Search regional guides with a local descriptive query, then verify the Latin name on a trusted database whose provenance you have checked.",
+    "how": "[summer wildflowers bay area]; CalFlora; check 'more photos' for colour variants.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Verify a tentative identification against a vetted database."
+   },
+   {
+    "strategy": "Search older terminology when that is where the content lives.",
+    "how": "[tarweed Indians].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Historical sources use period terms."
+   }
+  ]
+ },
+ {
+  "id": "6220250203540340200",
+  "url": "https://searchresearch1.blogspot.com/2013/08/when-you-want-to-understand-obscure.html",
+  "date": "2013-08-30",
+  "title": "When you want to understand an obscure part.... search for a diagram",
+  "kind": "answer",
+  "question": "Understand an unfamiliar technical term (ligule).",
+  "lessons": [
+   {
+    "strategy": "Define first, then search '<term> diagram' to see a part in context, combining diagrams with real photos.",
+    "how": "[define ligule]; [ligule diagram] in Images.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Diagram searches help decode technical parts and equipment."
+   }
+  ]
+ },
+ {
+  "id": "6591895360367910435",
+  "url": "https://searchresearch1.blogspot.com/2013/09/answer-what-made-that-mark-on-land.html",
+  "date": "2013-09-05",
+  "title": "Answer: What made that mark on the land?",
+  "kind": "answer",
+  "question": "What made a long rectangular mark on a coastal bluff, found via historical imagery.",
+  "lessons": [
+   {
+    "strategy": "Measure features: a runway-looking strip that was only about 400 feet long was a clue it was not a runway.",
+    "how": "Ruler tool in Google Earth; FAA marking lookup for an X.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Measuring in imagery tests whether your interpretation fits scale."
+   },
+   {
+    "strategy": "Use several imagery sources (Earth time slider, Coastline Project oblique photos, GeoHack, Wikimapia polygons).",
+    "how": "California Coastline Project; GeoHack; Wikimapia old places.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Different imagery collections give different dates and angles."
+   },
+   {
+    "strategy": "When search terms (abandoned runway) fail, your category may be wrong; reconsider what it is, then find the club/owner and its own history page.",
+    "how": "[rc airport san mateo coast california]; club history page matched imagery.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Club or owner histories date changes at a site."
+   },
+   {
+    "strategy": "Check a single source's dating limits: older snapshots are sparse.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4731918391054342729",
+  "url": "https://searchresearch1.blogspot.com/2013/09/followup-what-made-that-mark-on-land.html",
+  "date": "2013-09-06",
+  "title": "Followup:  What made that mark on the land?",
+  "kind": "answer",
+  "question": "Follow-up: more routes to the airstrip answer.",
+  "lessons": [
+   {
+    "strategy": "Triangulate old, confused history with maps, old photos and period newspapers (e.g. state digital newspaper collections).",
+    "how": "California Digital Newspaper Collection.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Archives corroborate site history."
+   },
+   {
+    "strategy": "Check layers in Google Earth (community layer, turn on all) for hints, and consult expert communities and unusual sources (pilot forums, real estate listings, simulators).",
+    "how": "Google Earth layers; member-only pilot forum; property listing.",
+    "category": "research-process-and-mindset",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Unconventional sources and experts break deadlocks."
+   },
+   {
+    "strategy": "Search a known researcher's name plus the topic to find their related writing.",
+    "how": "[Vonderlin Gordon's Chute].",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "590403418308488247",
+  "url": "https://searchresearch1.blogspot.com/2013/09/answer-what-kind-of-fish.html",
+  "date": "2013-09-12",
+  "title": "Answer: What kind of fish?",
+  "kind": "answer",
+  "question": "Identify a fish from a description and explain its geological effect.",
+  "lessons": [
+   {
+    "strategy": "Use curated identification guides organised by family and drop quotes when a bigram is already specific; broaden when too narrow.",
+    "how": "[Caribbean fish guide]; [parrotfish geology].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "When estimates differ tenfold, flag that one must be wrong and check Scholar for primary measurements.",
+    "how": "Google Scholar query; cite paper.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Conflicting numbers require tracing to the original study."
+   }
+  ]
+ },
+ {
+  "id": "3513537419030259807",
+  "url": "https://searchresearch1.blogspot.com/2013/09/yesterdays-challenge-who-is-my-meaning.html",
+  "date": "2013-09-19",
+  "title": "Answer: Who is my great-advisor (7 PhD generations back)?",
+  "kind": "answer",
+  "question": "Trace an academic advisor lineage back seven generations.",
+  "lessons": [
+   {
+    "strategy": "Include the formal full name and a distinctive title in the query because genealogies and official records use formal naming conventions; try name variants.",
+    "how": "[Daniel Martin Russell \"Schema based problem solving\"] found Mathematics Genealogy Project.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Formal-name queries find records; variants matter."
+   },
+   {
+    "strategy": "If the relationship is a repeated chain, look for a tool/database that computes it.",
+    "how": "Mathematics Genealogy Project advisor tree.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Specialist graph databases map relationships."
+   }
+  ]
+ }
+]

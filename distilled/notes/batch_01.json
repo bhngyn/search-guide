@@ -1,0 +1,1102 @@
+[
+ {
+  "id": "5210733285940647437",
+  "url": "https://searchresearch1.blogspot.com/2010/01/chemical-compound-search.html",
+  "date": "2010-01-30",
+  "title": "Chemical compound search",
+  "kind": "answer",
+  "question": "Identify a chemical compound from a structure diagram",
+  "lessons": [
+   {
+    "strategy": "Look for clues hidden in an image's tooltip, filename, or alt text before doing anything fancy.",
+    "how": "Hover over image; view page source / inspect element to read the ALT attribute and filename.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Embedded metadata and captions often name the subject outright."
+   },
+   {
+    "strategy": "When the generic engine is weak for a domain, find the specialist database; a formula can also be searched directly.",
+    "how": "Search [search for chemical formula] to find NIST chemistry tool; or query the molecular formula string itself.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Domain databases beat general search for technical identification."
+   }
+  ]
+ },
+ {
+  "id": "6770244006333614195",
+  "url": "https://searchresearch1.blogspot.com/2010/01/monitoring-web-page-for-changes.html",
+  "date": "2010-01-31",
+  "title": "Monitoring a web page for changes on a topic",
+  "kind": "other",
+  "question": "Monitor a page that has no feed",
+  "lessons": [
+   {
+    "strategy": "Set up change-monitoring on pages that do not offer an RSS feed so you do not have to recheck manually.",
+    "how": "Google Reader custom feed for a URL (since retired; use a page-change monitoring service today).",
+    "category": "research-process-and-mindset",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Tracking changes to a target page is routine for ongoing investigations."
+   }
+  ]
+ },
+ {
+  "id": "5445955940890689717",
+  "url": "https://searchresearch1.blogspot.com/2010/02/when-translations-fail-you-can-often.html",
+  "date": "2010-02-01",
+  "title": "When translations fail, you can often search for just the right word",
+  "kind": "other",
+  "question": "Translation fails on an unknown word",
+  "lessons": [
+   {
+    "strategy": "If machine translation chokes on a word, search the word alone and let spell-correction reveal the typo, then retranslate.",
+    "how": "Query the odd token; accept the suggested spelling; also look up culture-specific references separately.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Typos and idioms in source-language material derail translations of foreign documents."
+   }
+  ]
+ },
+ {
+  "id": "7603839343543740840",
+  "url": "https://searchresearch1.blogspot.com/2010/02/time-control-changing-time-view-of-your.html",
+  "date": "2010-02-02",
+  "title": "Time control - changing the time view of your search results",
+  "kind": "other",
+  "question": "Time-slicing search results",
+  "lessons": [
+   {
+    "strategy": "View a topic through different time windows: latest/past 24h for what is happening now, date ranges for a specific event, a timeline view for historical shape.",
+    "how": "Search-tools time filters, custom date range, and the (then) Timeline view over scanned newspapers and books.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Date-bounded searches isolate coverage around a specific incident or reveal what existed before it."
+   }
+  ]
+ },
+ {
+  "id": "8079942630170759090",
+  "url": "https://searchresearch1.blogspot.com/2010/02/chaining-searches-how-kids-search.html",
+  "date": "2010-02-04",
+  "title": "Chaining searches / how kids search / teaching kids how to search",
+  "kind": "answer",
+  "question": "Who is the CEO-coach in a Gladwell article",
+  "lessons": [
+   {
+    "strategy": "Solve multi-step questions by chaining: find the intermediate fact, then use it as the next query, rather than pasting the whole question or testing every option.",
+    "how": "Find the article, read for the name, search the name for the company.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Most investigative questions decompose into linked lookups."
+   },
+   {
+    "strategy": "Avoid typing the question verbatim as a natural-language query; extract the essential terms and plan the sequence of sub-answers.",
+    "how": "Write down the steps (who, birthday, calendar, weekday) before searching.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8420484120795106354",
+  "url": "https://searchresearch1.blogspot.com/2010/02/searching-for-data-and-datasets.html",
+  "date": "2010-02-05",
+  "title": "Searching for data and datasets",
+  "kind": "other",
+  "question": "Finding data and datasets",
+  "lessons": [
+   {
+    "strategy": "Choose \"data\" versus \"dataset\" deliberately: datasets are curated and cleaned, whereas \"data\" can surface raw feeds straight from the instrument or provider.",
+    "how": "Search e.g. [rainfall data <city>]; use CSV downloads from the primary provider; chart in a spreadsheet with a moving average.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Primary-source raw data lets you test claims yourself instead of trusting an intermediary."
+   },
+   {
+    "strategy": "Test a hunch yourself with public data and a quick spreadsheet instead of waiting for a third party's summary.",
+    "how": "Import CSVs into a spreadsheet, smooth, compare.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8450003800780137026",
+  "url": "https://searchresearch1.blogspot.com/2010/02/spelling-is-still-problematic-or-why.html",
+  "date": "2010-02-08",
+  "title": "Spelling is still problematic (or, Why the Superbowl commercial is more complicated than you think)",
+  "kind": "other",
+  "question": "Spelling and language detection in search",
+  "lessons": [
+   {
+    "strategy": "A dropped accent or misheard spelling can silently change the language the engine assumes; try phonetic variants of a heard term plus a context word.",
+    "how": "e.g. add the cuisine/category word (\"bhel Indian food\") when the exact spelling is unknown.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Names heard aloud or transliterated from other scripts are frequently misspelled."
+   },
+   {
+    "strategy": "Search tool behavior changes constantly, so recheck rather than assume a tip still works.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4580329954878667410",
+  "url": "https://searchresearch1.blogspot.com/2010/02/strategies-of-thought-when-do-you.html",
+  "date": "2010-02-09",
+  "title": "Strategies of thought: When do you search for something? When do you stop?",
+  "kind": "other",
+  "question": "When do you start and stop searching",
+  "lessons": [
+   {
+    "strategy": "The commonest error is accepting a plausible answer that answers a different question, especially when you know little about the topic; treat the first answer as one candidate and check it.",
+    "how": "Sanity-check numbers against back-of-envelope estimates; look for several independent sources.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Premature stopping on a plausible but wrong answer is the core failure in verification work."
+   },
+   {
+    "strategy": "Judge whether the question is a fact lookup or needs synthesis across perspectives; for contested topics expect any single document to be one-sided and keep reading.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7149308278958098762",
+  "url": "https://searchresearch1.blogspot.com/2010/02/answer-how-long-was-haiti-earthquake.html",
+  "date": "2010-02-11",
+  "title": "Answer: How long was the Haiti earthquake from Jan 12, 2010?",
+  "kind": "answer",
+  "question": "How long was the Haiti earthquake",
+  "lessons": [
+   {
+    "strategy": "Expect to become an instant expert in the domain: learn its jargon, because precise terms (e.g. instrument versus recording) unlock the right results.",
+    "how": "Noticed \"seismogram\" in a page and re-queried; used a site restricted query to the authoritative agency.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Wrong vocabulary hides primary data; domain terms are the key to finding it."
+   },
+   {
+    "strategy": "Search engines cannot see inside a site's database, so use the site's own search and drill-down tools to reach the raw data.",
+    "how": "Navigated a university seismology portal to station seismograms.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Primary data portals are often only reachable through their own interfaces."
+   },
+   {
+    "strategy": "Let the question change as you learn; a \"simple\" quantity may be ill-defined, and finding that out is itself the answer.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5770418397222913658",
+  "url": "https://searchresearch1.blogspot.com/2010/02/answer-what-does-extra-claustral-mean.html",
+  "date": "2010-02-18",
+  "title": "Answer: What does extra-claustral mean?",
+  "kind": "answer",
+  "question": "What does \"extra-claustral\" mean",
+  "lessons": [
+   {
+    "strategy": "To understand a rare word, see it in many real contexts: book snippets and quotation-rich dictionaries reveal meaning better than a single definition.",
+    "how": "define: operator, then Google Books snippets, then Wordnik; decompose the word into prefix and root.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "If the full term has no results, look up its parts.",
+    "how": "define:claustral after define:extra-claustral failed.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4567971692601581176",
+  "url": "https://searchresearch1.blogspot.com/2010/02/finding-specific-kinds-of-files-on-web.html",
+  "date": "2010-02-19",
+  "title": "Finding specific kinds of files on the web -- the wonders of filetype:",
+  "kind": "other",
+  "question": "The filetype: operator",
+  "lessons": [
+   {
+    "strategy": "Restrict results to a file type to find reports, slides, spreadsheets, and data files that normal pages bury; any extension can be used.",
+    "how": "filetype:PDF with author names; filetype:TSV data; quote common names to keep them together.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Leaked or obscure documents (PDF, XLS, DOC) are a mainstay of document-based investigations."
+   }
+  ]
+ },
+ {
+  "id": "4859868232493079664",
+  "url": "https://searchresearch1.blogspot.com/2010/02/why-control-f-is-single-most-important.html",
+  "date": "2010-02-22",
+  "title": "Why Control-F is the single most important thing you can teach someone about search",
+  "kind": "other",
+  "question": "Control-F on a page",
+  "lessons": [
+   {
+    "strategy": "Use in-page find (Ctrl/Cmd-F) instead of scrolling; most people never do, and it works in PDFs and office documents too.",
+    "how": "Ctrl-F / Cmd-F.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Fast scanning of long filings, transcripts and reports."
+   }
+  ]
+ },
+ {
+  "id": "8021363323811547455",
+  "url": "https://searchresearch1.blogspot.com/2010/02/answer-only-mollusk-to-walk-on-two-legs.html",
+  "date": "2010-02-25",
+  "title": "Answer: Only mollusk to walk on two legs?",
+  "kind": "answer",
+  "question": "Only mollusk to walk on two legs",
+  "lessons": [
+   {
+    "strategy": "Predict the vocabulary of whoever would have written about the thing (science journalists, university press offices) and use their terms; word order can matter in unquoted queries.",
+    "how": "[bipedal walking mollusk] gave a university press release; for video sites use plain words like [youtube octopus walking].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Matching the source's register finds primary coverage faster."
+   }
+  ]
+ },
+ {
+  "id": "4946269125325915126",
+  "url": "https://searchresearch1.blogspot.com/2010/03/answer-finding-insect.html",
+  "date": "2010-03-05",
+  "title": "Answer: Finding an insect",
+  "kind": "answer",
+  "question": "Identify an insect from a description",
+  "lessons": [
+   {
+    "strategy": "When something is easier to recognize than to describe, search images and filter, rather than reading text descriptions.",
+    "how": "Image search [california insect], then filter by dominant color.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Visual identification of objects, vehicles or equipment from partial descriptions."
+   },
+   {
+    "strategy": "Try the obvious cheap search first, then add filters, before building elaborate queries.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5129628376339764607",
+  "url": "https://searchresearch1.blogspot.com/2010/03/quick-note-about-google-books.html",
+  "date": "2010-03-08",
+  "title": "A quick note about Google Books",
+  "kind": "other",
+  "question": "Google Books features",
+  "lessons": [
+   {
+    "strategy": "Full-text search of scanned books and magazines can find old sources on local or historical topics; use date ranges and the magazine collection.",
+    "how": "Books search with date range; filter to magazines.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Historical books and periodicals are a source for background on places and people."
+   },
+   {
+    "strategy": "Use library-holding links to find a physical copy of a rare book near you.",
+    "how": "\"Find in a library\" link hands off to WorldCat with your zip code.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Locating scarce print sources and archived editions."
+   }
+  ]
+ },
+ {
+  "id": "7358049744708388757",
+  "url": "https://searchresearch1.blogspot.com/2010/03/few-days-in-anchorage-at-alaska.html",
+  "date": "2010-03-09",
+  "title": "A few days in Anchorage at the Alaska Librarians conference: perceptions about search skills",
+  "kind": "other",
+  "question": "Librarians and search skills",
+  "lessons": [
+   {
+    "strategy": "Do a \"reference interview\" on yourself: clarify what you really want and what a good answer would look like before searching, since terms like \"top\" are ambiguous.",
+    "how": "Ask: what is it I am looking for? what counts as great? which meaning?",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Defining the question tightly prevents wasted effort and misleading answers."
+   },
+   {
+    "strategy": "People overrate their own search ability; hard questions need strategy beyond simple lookups.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7736753974326373056",
+  "url": "https://searchresearch1.blogspot.com/2010/03/answer-alaskan-sled-dog-questions.html",
+  "date": "2010-03-12",
+  "title": "Answer: Alaskan sled dog questions",
+  "kind": "answer",
+  "question": "Sled dog weights and who delivered the serum",
+  "lessons": [
+   {
+    "strategy": "Read biographies closely to separate the famous person from the one who actually did the thing; do not assume the well-known name is the right answer.",
+    "how": "Read Wikipedia bios carefully; cross-check chain-of-custody details.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Roles and sequences of events get conflated in popular accounts."
+   }
+  ]
+ },
+ {
+  "id": "5239077885921946060",
+  "url": "https://searchresearch1.blogspot.com/2010/03/making-sense-of-conflicting-information.html",
+  "date": "2010-03-15",
+  "title": "Making sense of conflicting information: the case of the wild radish",
+  "kind": "other",
+  "question": "Conflicting information about wild radish",
+  "lessons": [
+   {
+    "strategy": "Use the formal (Latin) name to reach authoritative scholarly sources and avoid common-name ambiguity; start with a reference article to learn the vocabulary then move to Scholar.",
+    "how": "Wikipedia for names/vocab, then scholarly search on the binomial plus the attribute.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Precise identifiers cut through ambiguous names."
+   },
+   {
+    "strategy": "Sensemaking is searching and reorganizing what you find to understand something complex; check claims against credible institutional sources.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "430871440474372152",
+  "url": "https://searchresearch1.blogspot.com/2010/03/answer-what-is-that-thing-in-sky.html",
+  "date": "2010-03-18",
+  "title": "Answer: What is that thing in the sky?",
+  "kind": "answer",
+  "question": "What is that bright thing in the sky",
+  "lessons": [
+   {
+    "strategy": "When you do not know the name of a thing, add a few descriptive words, scan result snippets for an unfamiliar term, then look that term up and search it directly.",
+    "how": "[bright spot in sky] gave \"sun dog\"; define: then image search to confirm visually.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Naming an unknown object or phenomenon is the first step to any identification."
+   },
+   {
+    "strategy": "Each search teaches vocabulary that improves the next one.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6677611552677202083",
+  "url": "https://searchresearch1.blogspot.com/2010/03/smallest-sensemaking-problem.html",
+  "date": "2010-03-20",
+  "title": "The smallest sensemaking problem",
+  "kind": "other",
+  "question": "Smallest sensemaking problem",
+  "lessons": [
+   {
+    "strategy": "When a pattern will not yield, try different representations of the data and abandon your favored theory; a spreadsheet makes this fast.",
+    "how": "Tabulate, sort, try text versus numeric views.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Reframing the data (e.g. alphabetical order, text instead of numbers) often reveals structure."
+   }
+  ]
+ },
+ {
+  "id": "3261265193632488664",
+  "url": "https://searchresearch1.blogspot.com/2010/03/why-we-need-to-teach-people-how-to.html",
+  "date": "2010-03-22",
+  "title": "Why we need to teach people how to search..",
+  "kind": "other",
+  "question": "Why teach search",
+  "lessons": [
+   {
+    "strategy": "Strong searchers have strategies for when results are off-topic: vary terms, reformulate repeatedly, and triangulate across sources while watching for bias.",
+    "how": "Try many query variants rather than one or two; seek independent validation.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Triangulating independent sources is core to verification."
+   }
+  ]
+ },
+ {
+  "id": "7354338309112462317",
+  "url": "https://searchresearch1.blogspot.com/2010/03/answer-what-do-you-call-rotating-flower.html",
+  "date": "2010-03-26",
+  "title": "Answer: What do you call a rotating flower?",
+  "kind": "answer",
+  "question": "What do you call a rotating flower",
+  "lessons": [
+   {
+    "strategy": "To find an unknown term, bounce between searches and reading: use a reverse dictionary or related category word, mine a book or article for new vocabulary, re-query, and reassess whether you are in the right concept family.",
+    "how": "Queries evolved: rotation flower stem, plant tropism, plant stem spiral growth, which gave phyllotaxis; define: for new words.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Iterating on vocabulary is how obscure subjects become searchable."
+   },
+   {
+    "strategy": "Confirming the term and finding first-hand evidence are separate tasks; note where the evidence stops.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Paywalled papers: note what is blocked and look for other routes.",
+    "how": "",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1537479173576838562",
+  "url": "https://searchresearch1.blogspot.com/2010/04/answer-quotes-misquotes-mondegreens.html",
+  "date": "2010-04-01",
+  "title": "Answer: Quotes / misquotes / mondegreens",
+  "kind": "answer",
+  "question": "Who really said a quote",
+  "lessons": [
+   {
+    "strategy": "For a misremembered quote, search only the distinctive, least-likely-to-be-wrong fragments rather than the whole sentence.",
+    "how": "[writing is easy staring at the blank drops of blood] without exact quotes.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Partial-fragment queries tolerate paraphrase and misremembering."
+   },
+   {
+    "strategy": "Trace attribution to a primary source (byline or firsthand report); use specialist verification books and compare their sourcing over repeated unsourced attributions.",
+    "how": "Search within a reference book (The Quote Verifier) via Google Books; check news archives and author texts.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Misattributed quotes are classic disinformation fodder; demand a primary source."
+   }
+  ]
+ },
+ {
+  "id": "646822221793206157",
+  "url": "https://searchresearch1.blogspot.com/2010/04/little-more-on-quotations-why.html",
+  "date": "2010-04-02",
+  "title": "A little more on quotations--why attribution is tricky",
+  "kind": "other",
+  "question": "Why quotes get misattributed",
+  "lessons": [
+   {
+    "strategy": "Expect memory-driven distortion: quotes get smoothed and attributed to whoever plausibly would say them; treat famous attributions as suspect until a primary source appears.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Plausible-speaker attribution is a common failure in verifying statements."
+   }
+  ]
+ },
+ {
+  "id": "4044128163918002353",
+  "url": "https://searchresearch1.blogspot.com/2010/04/show-images-from-page-when-and-why-you.html",
+  "date": "2010-04-03",
+  "title": "Show \"Images from the page\"  -- when and why you want to use this",
+  "kind": "other",
+  "question": "Images from the page",
+  "lessons": [
+   {
+    "strategy": "When you cannot describe a target well but would recognize it, display images extracted from result pages and scan them visually.",
+    "how": "\"Images from the page\" option in search options (a retired feature).",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Quick visual triage of many pages."
+   }
+  ]
+ },
+ {
+  "id": "509531045712737163",
+  "url": "https://searchresearch1.blogspot.com/2010/04/all-magazines-in-google-books.html",
+  "date": "2010-04-06",
+  "title": "All the magazines in Google books",
+  "kind": "other",
+  "question": "Magazines in Google Books",
+  "lessons": [
+   {
+    "strategy": "Scanned magazine archives, e.g. Life, give period context and advertisements for a given era.",
+    "how": "Browse the list of indexed magazines.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Contemporary period publications help establish how things looked and what was said at the time."
+   }
+  ]
+ },
+ {
+  "id": "446135242541425200",
+  "url": "https://searchresearch1.blogspot.com/2010/04/figuring-out-differences-between-fishes.html",
+  "date": "2010-04-12",
+  "title": "Figuring out the differences between fishes",
+  "kind": "other",
+  "question": "Binomial names to disambiguate",
+  "lessons": [
+   {
+    "strategy": "Search by the precise scientific name to eliminate regional common-name collisions, but verify you have the right name.",
+    "how": "e.g. Latin binomial instead of \"zebrafish\".",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Unambiguous identifiers beat colloquial names."
+   }
+  ]
+ },
+ {
+  "id": "4529834770800931440",
+  "url": "https://searchresearch1.blogspot.com/2010/04/answer-tough-song-to-find.html",
+  "date": "2010-04-15",
+  "title": "Answer: A tough song to find",
+  "kind": "answer",
+  "question": "A tough song to find",
+  "lessons": [
+   {
+    "strategy": "When a famous near-match floods results, exclude it with a minus operator, using a short distinctive term from it that is unlikely to appear in the true answer.",
+    "how": "[\"it was just one of those things\" billie holiday -porter].",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Excluding the well-known false match lets rarer true hits surface."
+   }
+  ]
+ },
+ {
+  "id": "4705617600861378208",
+  "url": "https://searchresearch1.blogspot.com/2010/04/answer-when-did-jockeys-start-riding.html",
+  "date": "2010-04-23",
+  "title": "Answer: When did jockeys start riding differently?",
+  "kind": "answer",
+  "question": "When did jockeys change riding style",
+  "lessons": [
+   {
+    "strategy": "When a source is paywalled, find the underlying study by guessing how journalists quoted it, then confirm via other reputable outlets that quote it widely.",
+    "how": "Queried [Science magazine racehorse speed jockey] using a distinctive word from the news article; later searched the paper title.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Tracing news back to the original study."
+   },
+   {
+    "strategy": "If a direct visual series is not found after a bounded effort, switch to finding an article that discusses the change.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1942373478474818010",
+  "url": "https://searchresearch1.blogspot.com/2010/04/misreading-texts.html",
+  "date": "2010-04-26",
+  "title": "Misreading texts",
+  "kind": "other",
+  "question": "Misreading texts",
+  "lessons": [
+   {
+    "strategy": "Notice when a headline contradicts what you know and re-read; misreadings can slip in unnoticed and become belief.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Careful re-reading catches misinterpretation."
+   }
+  ]
+ },
+ {
+  "id": "1253154828156309006",
+  "url": "https://searchresearch1.blogspot.com/2010/04/answer-how-to-find-faces-of-people.html",
+  "date": "2010-04-30",
+  "title": "Answer: How to find faces of people",
+  "kind": "answer",
+  "question": "Find faces of people from a specific country",
+  "lessons": [
+   {
+    "strategy": "Scope searches to the country domain and to local-language terms, then to specific local outlets listed by a search; filter image results by type.",
+    "how": "[<term> site:.sy] in Arabic via translate; site: restricted to newspaper domains; face filter in image search.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Country-code domains and local-language queries target regional sources otherwise buried."
+   },
+   {
+    "strategy": "Think like the people publishing the content you want and search collections they control.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5457223589372343064",
+  "url": "https://searchresearch1.blogspot.com/2010/05/wednesday-search-challenge-answer-on.html",
+  "date": "2010-05-07",
+  "title": "Wednesday Search Challenge / Answer (on Friday, May 7, 2010): Finding similar images",
+  "kind": "answer",
+  "question": "Find similar images",
+  "lessons": [
+   {
+    "strategy": "If you cannot describe an image type, find one example and use a similar-image search to get more.",
+    "how": "Image search then \"find similar images\" on a good example.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Finding visually similar images underlies reverse-image work and pattern spotting."
+   }
+  ]
+ },
+ {
+  "id": "6536793551131666750",
+  "url": "https://searchresearch1.blogspot.com/2010/05/answer-searching-for-something-someone.html",
+  "date": "2010-05-13",
+  "title": "Answer: Searching for something someone once said",
+  "kind": "answer",
+  "question": "Find something someone once said in a paper",
+  "lessons": [
+   {
+    "strategy": "For a common personal name, use the canonical/professional name form and the publication's naming conventions, plus site: and a distinctive context term.",
+    "how": "[Daniel M Russell site:nytimes.com] with name variants.",
+    "category": "people-and-organizations",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Name variants and house style determine whether a person is findable in an outlet."
+   },
+   {
+    "strategy": "Test name variants because reporters err.",
+    "how": "",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8328084246563873212",
+  "url": "https://searchresearch1.blogspot.com/2010/05/tips-1-and-2-towards-better-searching.html",
+  "date": "2010-05-14",
+  "title": "Tips 1 and 2 towards better searching...  (Control-F and Toolbar highlighting)",
+  "kind": "other",
+  "question": "Tips 1 and 2",
+  "lessons": [
+   {
+    "strategy": "Highlight query terms on the landing page to spot them fast on long pages.",
+    "how": "Browser/toolbar highlight; Ctrl-F.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3369552372179680642",
+  "url": "https://searchresearch1.blogspot.com/2010/05/tips-3-and-4-towards-better-searching.html",
+  "date": "2010-05-21",
+  "title": "Tips 3 and 4 towards better searching",
+  "kind": "other",
+  "question": "Tips 3 and 4",
+  "lessons": [
+   {
+    "strategy": "Know the separate search properties (news archive, books, scholar, finance, translate); each reaches different material.",
+    "how": "",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Different corpora hold different evidence."
+   },
+   {
+    "strategy": "Keep queries short and on-target; extra narrative words reduce accuracy.",
+    "how": "",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5309811263806968186",
+  "url": "https://searchresearch1.blogspot.com/2010/05/search-for-ideas-from-long-ago.html",
+  "date": "2010-05-25",
+  "title": "Search for ideas from long ago",
+  "kind": "other",
+  "question": "Search for ideas from long ago",
+  "lessons": [
+   {
+    "strategy": "Historical searches fail if you use today's terminology; learn period names and subject headings (e.g. Abyssinia for Ethiopia) and search with them.",
+    "how": "Check a reference article for former names; consult indexing-service retro-term lists.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Archive and old newspaper searches require period terms and former place names."
+   }
+  ]
+ },
+ {
+  "id": "4873594110257864384",
+  "url": "https://searchresearch1.blogspot.com/2010/05/answer-larrys-first-patent.html",
+  "date": "2010-05-28",
+  "title": "Answer: Larry's first patent",
+  "kind": "answer",
+  "question": "Larry Page first patent",
+  "lessons": [
+   {
+    "strategy": "When a tool breaks, go to the authoritative registry directly and learn its field syntax; small result sets make sorting by date easy.",
+    "how": "USPTO advanced search with inventor fields, e.g. IN/Lawrence AND IN/Page; also sort Google Patents by date.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Patent offices are primary records for inventors and organizations."
+   },
+   {
+    "strategy": "Use the full formal name an inventor files under.",
+    "how": "",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5975272232394683066",
+  "url": "https://searchresearch1.blogspot.com/2010/06/answer-looking-up-land.html",
+  "date": "2010-06-03",
+  "title": "Answer - Looking up land",
+  "kind": "answer",
+  "question": "Looking up land parcel information",
+  "lessons": [
+   {
+    "strategy": "Official records like parcel data live in the deep web: find the county assessor's site and use its parcel lookup and plat maps.",
+    "how": "[tax assessor <county> parcel maps], follow site navigation to property lookup and assessor map for acreage.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Property ownership and parcel geometry are core to people/organization and land investigations."
+   },
+   {
+    "strategy": "Much expertise is knowing what is findable and where.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7751055653789085778",
+  "url": "https://searchresearch1.blogspot.com/2010/06/subtleties-of-choose-your-control-f.html",
+  "date": "2010-06-14",
+  "title": "The subtleties of choose your Control-F string",
+  "kind": "other",
+  "question": "Choosing a Control-F string",
+  "lessons": [
+   {
+    "strategy": "For in-page text search, use a short, rare, probably-correct substring so spelling variants (Dan vs Daniel) do not hide the hit.",
+    "how": "Search \"Russ\" instead of a full name; \"maq\" for \"maquette\".",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Name variants in rosters and filings are a frequent reason matches are missed."
+   }
+  ]
+ },
+ {
+  "id": "4475191212409530607",
+  "url": "https://searchresearch1.blogspot.com/2010/06/answer-pennsylvania-river-names.html",
+  "date": "2010-06-26",
+  "title": "Answer - Pennsylvania river names",
+  "kind": "answer",
+  "question": "Pennsylvania river-name suffix",
+  "lessons": [
+   {
+    "strategy": "To search a word fragment, describe its role (e.g. add \"suffix\", \"etymology\") rather than the fragment alone, and do not exclude it with a minus sign by mistake.",
+    "how": "[suffix kill etymology]; Online Etymology Dictionary.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Compare multiple sources for agreement.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3694349972528844803",
+  "url": "https://searchresearch1.blogspot.com/2010/07/answer-whats-happening-with-employment.html",
+  "date": "2010-07-03",
+  "title": "Answer - What's happening with employment in California?",
+  "kind": "answer",
+  "question": "Employment trends in California",
+  "lessons": [
+   {
+    "strategy": "Know the public-data portals: statistics from agencies (e.g. labor statistics) can be compared and charted directly; always check the underlying source.",
+    "how": "Query for an indicator surfaced a public-data viewer sourced from BLS.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Official statistics are evidence for context claims."
+   }
+  ]
+ },
+ {
+  "id": "5674983760170126565",
+  "url": "https://searchresearch1.blogspot.com/2010/07/answer-whats-this-mysterious-rock-wall.html",
+  "date": "2010-07-08",
+  "title": "Answer: What's this mysterious rock wall?",
+  "kind": "answer",
+  "question": "What is this rock wall",
+  "lessons": [
+   {
+    "strategy": "Name an unknown thing by describing it to a reverse dictionary or rewording the description, then verify by searching the new term plus the location.",
+    "how": "Reverse dictionary on [polished rock wall] gave \"slickenside\"; verify with [slickenside <place>].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Describe-then-verify is the standard route from an unnamed object to its name."
+   },
+   {
+    "strategy": "Anchor to the location first by a descriptive query.",
+    "how": "",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6266790979661749095",
+  "url": "https://searchresearch1.blogspot.com/2010/07/knowing-what-you-can-search-for.html",
+  "date": "2010-07-10",
+  "title": "Knowing what you can search for...",
+  "kind": "other",
+  "question": "Knowing what you can search for",
+  "lessons": [
+   {
+    "strategy": "Do not let assumptions stop you from searching: material not online can still be found through catalogs; if you do not think to look, you will not find it.",
+    "how": "Library catalog entries via Google Books to WorldCat.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Offline and catalogued records are findable if you think to ask."
+   }
+  ]
+ },
+ {
+  "id": "4021698501178647806",
+  "url": "https://searchresearch1.blogspot.com/2010/07/answer-how-to-find-list-of-all-authors.html",
+  "date": "2010-07-16",
+  "title": "Answer: How to find a list of all an author's books",
+  "kind": "answer",
+  "question": "List all of an author's books",
+  "lessons": [
+   {
+    "strategy": "For \"find all of X\" questions, check several overlapping sources (author site, Wikipedia, WorldCat, Library of Congress, bookseller, bibliographic databases, Google Books) and reconcile, since none is complete.",
+    "how": "WorldCat author search with filters; Google Books advanced search with author and 100 results.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Building a complete list needs union and de-duplication across catalogs."
+   }
+  ]
+ },
+ {
+  "id": "2195895113991500450",
+  "url": "https://searchresearch1.blogspot.com/2010/07/answer-finding-reviews.html",
+  "date": "2010-07-24",
+  "title": "Answer:  Finding reviews",
+  "kind": "answer",
+  "question": "Finding book reviews",
+  "lessons": [
+   {
+    "strategy": "Specialist scholarly databases are behind paywalls and invisible to web search; access them through a university or any public library card.",
+    "how": "Book Review Index, JSTOR, Project Muse; get library cards from other cities.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Library cards open paywalled databases and news archives."
+   }
+  ]
+ },
+ {
+  "id": "792020406605343313",
+  "url": "https://searchresearch1.blogspot.com/2010/08/tale-of-difficult-search-hard-for-me-at.html",
+  "date": "2010-08-13",
+  "title": "The tale of a difficult search (hard for me at least)",
+  "kind": "other",
+  "question": "A difficult search for a half-remembered article",
+  "lessons": [
+   {
+    "strategy": "For a half-remembered item, restrict by date and outlet, and when stuck, step away and return with a new term (here \"crowdsourced\").",
+    "how": "Date filter within last week; added outlet name instead of site:; then Ctrl-F on an aggregator page.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "926135157491954304",
+  "url": "https://searchresearch1.blogspot.com/2010/08/answer-finding-american-tongues-dvd.html",
+  "date": "2010-08-20",
+  "title": "Answer: Finding \"American Tongues\" DVD",
+  "kind": "answer",
+  "question": "Finding \"American Tongues\" DVD",
+  "lessons": [
+   {
+    "strategy": "To locate a physical item, use union catalogs rather than retailers: WorldCat shows which libraries hold it, and the video search may yield a streamable copy.",
+    "how": "WorldCat then \"Find a copy in the library\"; also checked video search.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Locating rare media and publications."
+   }
+  ]
+ },
+ {
+  "id": "2108083367704341984",
+  "url": "https://searchresearch1.blogspot.com/2010/08/answer-where-did-seedless-grapes-come.html",
+  "date": "2010-08-27",
+  "title": "Answer: Where did seedless grapes come from?",
+  "kind": "answer",
+  "question": "Where did seedless grapes come from",
+  "lessons": [
+   {
+    "strategy": "Triangulate history claims: compare industry-body pages, marker databases and company histories, trusting each only for what it is positioned to know (e.g. a marker database for locations).",
+    "how": "[Thompson seedless history]; Historical Marker Database for coordinates.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Judge each source by what it can credibly know and cross-check conflicting origin stories."
+   }
+  ]
+ },
+ {
+  "id": "4756894614377403133",
+  "url": "https://searchresearch1.blogspot.com/2010/08/why-libraries.html",
+  "date": "2010-08-29",
+  "title": "Why libraries?",
+  "kind": "other",
+  "question": "Why libraries",
+  "lessons": [
+   {
+    "strategy": "Libraries give access to databases invisible to web search (genealogy, full newspaper archives) and to reference librarians who teach research.",
+    "how": "",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Newspaper and genealogical archives need library access."
+   },
+   {
+    "strategy": "Wildcards inside quotes find phrases with an unknown word.",
+    "how": "[\"Obama said * about Israel\"].",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Find variants of a statement or phrase."
+   }
+  ]
+ },
+ {
+  "id": "3462798256481277648",
+  "url": "https://searchresearch1.blogspot.com/2010/08/genealogical-detective-story.html",
+  "date": "2010-08-31",
+  "title": "A genealogical detective story",
+  "kind": "other",
+  "question": "A genealogical detective story",
+  "lessons": [
+   {
+    "strategy": "Combine crowd (social) help for broad questions with domain-site knowledge for specialist records (e.g. a genealogy site) since search results need background knowledge to navigate.",
+    "how": "JewishGen-type genealogy resources.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Name origin and genealogy research relies on known specialist databases."
+   }
+  ]
+ }
+]

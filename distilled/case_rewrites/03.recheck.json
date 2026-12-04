@@ -1,0 +1,9 @@
+{"nn": "03", "verdict": "pass",
+ "remaining": [
+  "All first-round failures fixed: First instinct outlines the story before the Hint refers to it; Hint no longer states the Key move; Delavan Lake named and the body's fate given per source; 1931 bone tied to Juliet via the essay; Arcadia Publishing named as a publisher; 'None mentioned a lake burial'; Newspapers.com wording matches the post; Answer reports Russell's 'killer' conclusion and its missing source. No-spoiler override applied: Newspapers.com introduced in step 3, Google Books in step 4; Key move describes the archive by kind. All facts check against 7671941047449553743 and 2836649798083863716.",
+  "Minor, not failing: step 6 'but the post does not say against what' is slightly unclear; step 7 'honours' uses British spelling while the guide uses US spelling."
+ ],
+ "fixes": [
+  "Optional, step 6: 'Russell says he checked and Jacobs was clearly the model for stamp and statue, but the post does not say against what.' -> 'Russell says he checked and Jacobs was clearly the model for the stamp and the statue, but he does not say how he checked.'",
+  "Optional, step 7: 'honours' -> 'honors'."
+ ]}

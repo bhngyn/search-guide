@@ -1,0 +1,16 @@
+{
+ "nn": "16",
+ "role": "facts",
+ "verdict": "pass",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order matches 8231649808637369039 (two answer boxes -> broken MNT link -> [CDC 2014 data deaths] -> Quora/UN Oct 2017 report -> template query -> comparison -> UN source footnote/NCHS -> footnote 36 -> causes -> [site:cdc.gov causes of death by age])",
+  "7": "pass: totals for 2014 and 2015, top five with shares, source/trust answered; Wolfram Alpha and Bing marked untraced",
+  "11": "pass: 2.47M/2.67M/2.65M (Bing computed by Russell, 'about' ok) from 5780914276447171879; 2,626,418 (2014), 2,473,018 (2008 UN), 2,712,630 (2015), UN report updated October 2017, NCHS part of CDC, footnote on deaths abroad, 23.4/22.0/5.7/5.4/5.2%, 2017 report with 2015 data, accidents lead before 44 all match. Correctly avoids the post's inconsistent '250,000' gap. Minor: step 4 label 'Part 3, trust' - the challenge post says 'just two questions' plus the data-source question; label is the rewriter's numbering, not a factual error",
+  "12": "pass: no quotes; template sentence paraphrased, query given exactly",
+  "13": "pass with note: site: has [still works] note (lessons.md 479). The quoted-phrase `*` wildcard has no dated [still works] tool note (only a technique at lessons.md 422); step 3 narrates it as Russell's 2017 query and Key move/Lesson do not name it, so acceptable. Lead may want to add a tool note confirming the wildcard"
+ },
+ "fixes": [
+  "Optional, step 4: change 'Part 3, trust.' to 'Trust.' (the challenge has two numbered parts plus the source question)."
+ ]
+}

@@ -1,0 +1,10 @@
+# Third-party corpus: kept local only (see CLAUDE.md)
+data/
+# Berkeley Protocol source text and PDF: all rights reserved, keep local
+berkeley/
+# Local backups and scratch
+distilled/backups/
+*.bak*
+__pycache__/
+.DS_Store
+.claude/settings.local.json

@@ -1,0 +1,23 @@
+{
+ "nn": "17",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "fail: step 1 says 'Russell entered the photo's latitude and longitude', but the Challenge never says coordinates are given",
+  "3": "fail: 'Note every name this stretch of coast goes by' states the key move (collect all the names), especially after the First instinct says history searches 'under two of its names' were dull",
+  "4": "pass",
+  "5": "pass",
+  "6": "pass",
+  "7": "pass",
+  "8": "pass",
+  "9": "fail: 'H piles and H beams' in step 2 is unexplained jargon",
+  "10": "pass",
+  "13": "pass"
+ },
+ "fixes": [
+  "Challenge: add 'The post gives the photo's latitude and longitude.'",
+  "Hint: point without telling, e.g. 'Compare the labels on the map around the beach with the wording of the cleanup report.'",
+  "Step 2: gloss the term: 'H piles and H beams (steel posts with an H-shaped cross-section driven into the ground)'."
+ ]
+}

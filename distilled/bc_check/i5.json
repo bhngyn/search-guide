@@ -1,0 +1,9 @@
+{
+ "id": "i5",
+ "verdict": "fix",
+ "problems": [
+  "'Search the symbol and its variants' is not in the article; it recommends web and image searches, reverse image search and databases such as the ADL's.",
+  "'Read what the poster wrote around it' is loose; the article asks who posted it, what other symbols the account or place shows, and who the audience is."
+ ],
+ "replacement": "Symbols used by extremists are often ambiguous or ironic, and many have innocent uses. Search the symbol, reverse-search the image and check databases such as the ADL's. Then look at who posted it, what other symbols sit around it and who it is aimed at before you call it extremist."
+}

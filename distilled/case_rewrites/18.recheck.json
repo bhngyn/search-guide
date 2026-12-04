@@ -1,0 +1,14 @@
+{
+ "nn": "18",
+ "verdict": "pass",
+ "remaining": [
+  "First-round items are fixed: 'the narrower search used later', sources for step 3 given with the honest note that the post does not attribute the dates, 'no readable sign' removed, 'many' instead of 'mostly', and AROUND given a dated caveat in step 4, the Key move and the Lesson (lessons.md line 326 marks it [unverified]).",
+  "New problem (criteria 3 and 4, no spoiler in the Hint): the Hint 'Look for pages where the two town names sit close together, not just on the same page.' says nearly the same thing as the Key move 'Look for pages where the two town names appear within a few words of each other.' The Hint gives the Key move away.",
+  "Minor wording issue (criterion 10): the Key move opens with the meta-sentence 'This is the key move for part 3.'"
+ ],
+ "fixes": [
+  "Hint: 'A real connection is usually stated in one sentence. Look for pages where the two town names sit close together, not just on the same page.' -> 'A real connection between two places is usually stated in a single sentence. A travel or job page mentions each place on its own.'",
+  "Key move: 'This is the key move for part 3. Look for pages where' -> 'For part 3, look for pages where'"
+ ],
+ "lead": "remaining fixes applied verbatim by lead"
+}

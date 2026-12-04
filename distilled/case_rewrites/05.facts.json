@@ -1,0 +1,13 @@
+{"nn": "05", "role": "facts", "verdict": "fail",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order matches the answer post (fork zoom, [image photoshopped] checker on fork photo, checker on forkless photo with GPS, side-by-side crumbs, animated GIF blink, [image edited analysis tool] and FotoForensics ELA, answer)",
+  "7": "pass: neither is original; original described (Munch Museum cafe, crumbs, no fork); how each copy was made stated",
+  "11": "fail: 'free' in First instinct ('a free metadata checker') and step 2 ('a free online checker') is not in the post, which never says the checker is free. All other facts check out: Lap Fun Lee fork zoom (light border all round, cake's bottom border dark, no fork shadow, cake shadow on right), Tim Grove's [image photoshopped], Adobe Photoshop CC 2015 on a Macintosh, forkless file also Photoshopped with 59.917431, 10.775039 by the Munch Museum, fork file no lat/long, slightly-too-white crumb coverup, animated GIF / blink comparator, [image edited analysis tool], ELA on forkless image 'didn't seem to pick up on the change especially well', original taken in the Munch Museum cafe, some crumbs edited out, fork Photoshopped in",
+  "12": "pass: no quotes",
+  "13": "pass: FotoForensics ELA is [still works]; ImageEdited.com ([unverified]) and GifMaker.me ([unverified]) are not named, only described generically in past tense"
+ },
+ "fixes": [
+  "First instinct: change 'Readers used a free metadata checker' to 'Readers used an online metadata checker'",
+  "Step 2: change 'found a free online checker' to 'found an online checker'"
+ ]}

@@ -1,0 +1,9 @@
+{
+ "id": "q2",
+ "verdict": "fix",
+ "problems": [
+  "'posters, banners and text in videos' is not in the article; it uses OCR on images of media releases and posts, and stresses correcting OCR errors.",
+  "The article's key step is checking machine-translated names against spellings found in search results, since the first translation was wrong; the draft leaves that out."
+ ],
+ "replacement": "Start with an overview of the main actors, factions and places. Translate their names into the original script, search with them, and switch to the spellings the groups themselves use, since machine translation can get names wrong. Use text recognition (OCR) on text in images and releases, and expect to fix its errors."
+}

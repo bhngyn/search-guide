@@ -1,0 +1,780 @@
+[
+ {
+  "id": "6125505759878670526",
+  "url": "https://searchresearch1.blogspot.com/2023/02/answer-musicians-travels-how-did-they.html",
+  "date": "2023-02-01",
+  "title": "Answer: Musicians travels--how did they get from A to B?",
+  "kind": "answer",
+  "question": "How did Chopin and Bach make their historic long journeys?",
+  "lessons": [
+   {
+    "strategy": "For historical details of a person's movements, go to biographies and period books rather than only the open web; searching inside books surfaces travel specifics that web pages omit.",
+    "how": "Google Books search for a biography, then search-inside-the-book for a place name (e.g. a port city); read the subject's own memoir, available via HathiTrust or Project Gutenberg.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Reconstructing a person's past movements and logistics from primary and secondary print sources."
+   },
+   {
+    "strategy": "Cross-check a travel claim against institutional sources (a museum-run exhibit) and then against first-person accounts, which also supply colorful corroborating detail.",
+    "how": "Museum/cultural-site article for dates and vessels; subject's memoir for conditions; biography for the anecdote.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Corroborating an itinerary from independent source types."
+   },
+   {
+    "strategy": "Before researching a specific episode, read a general overview of the subject's life to place the episode in context, then estimate plausibility yourself (e.g. walking time versus map estimates adjusted for season and terrain).",
+    "how": "Overview biography first; mapping-tool walking duration adjusted for short winter days and mountainous terrain; satellite/terrain view of the route.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Sanity-checking whether a claimed journey was physically feasible in the time stated."
+   }
+  ]
+ },
+ {
+  "id": "2299601311079922301",
+  "url": "https://searchresearch1.blogspot.com/2023/02/answer-what-do-you-call-this-thing.html",
+  "date": "2023-02-15",
+  "title": "Answer: What do you call this thing?",
+  "kind": "answer",
+  "question": "What is the right name for an unfamiliar hanging object, when image search fails?",
+  "lessons": [
+   {
+    "strategy": "When reverse image search fails on a cluttered scene, fall back to keyword search and describe the object the way you would to a friend; the natural everyday word is often the best query.",
+    "how": "Say the description aloud to someone; use the word that comes out (here 'chandelier') in an image search, then add context words like greenery/tent.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Naming an unidentified object when image search gives nothing."
+   },
+   {
+    "strategy": "Do not carry incidental details (location, count of parts) into the query if they are not essential to the thing's identity; they can send you down unproductive paths.",
+    "how": "Drop terms like the city name or 'two ring' and search on the object's function/appearance.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Avoids over-constraining queries when identifying items in photos."
+   },
+   {
+    "strategy": "Reverse image search is unreliable when foreground and background are visually confusing; compare more than one engine and then switch to text/image-results search with iterated descriptive queries.",
+    "how": "Try Google and Bing image search; then keyword queries run in image mode, refining with added descriptors.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Limits of automated image matching on busy scenes."
+   }
+  ]
+ },
+ {
+  "id": "869519582097967920",
+  "url": "https://searchresearch1.blogspot.com/2023/02/if-you-lose-ability-to-fly-in-3d-on.html",
+  "date": "2023-02-28",
+  "title": "If you lose the ability to fly in 3D on Google Maps",
+  "kind": "other",
+  "question": "Restoring the 3D fly-through navigation in Google Maps satellite view",
+  "lessons": [
+   {
+    "strategy": "If a mapping tool stops behaving as before, check display/layer settings before assuming a fault; here a Globe View setting enabled 3D flying through satellite imagery, and labels can be toggled off to see imagery unobstructed.",
+    "how": "Layers > More > Globe view checkbox; hold Control and move the mouse in satellite view to fly; turn off Labels.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "209013139395329263",
+  "url": "https://searchresearch1.blogspot.com/2023/03/answer-worlds-largest-waterfall.html",
+  "date": "2023-03-02",
+  "title": "Answer: World's largest waterfall?",
+  "kind": "answer",
+  "question": "What is the world's largest waterfall, and the second largest?",
+  "lessons": [
+   {
+    "strategy": "Superlative questions hide definitions; pin down the measure (height, volume, width), time frame, and what counts as the category before searching.",
+    "how": "Ask what 'largest' means; consider unusual cases (underwater cataract, prehistoric flood) and decide whether they count.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Precise question framing avoids answering the wrong question in fact-checks."
+   },
+   {
+    "strategy": "The same quantity differs across reference sources, and even within a single article; do not average, report the range and the sources, and note the ambiguity about how it was measured.",
+    "how": "Compare several list pages (Wikipedia lists, a specialist database, a travel site) and individual articles side by side for the same items.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Discrepant numbers between sources are routine; documenting them is part of verification."
+   },
+   {
+    "strategy": "Expect the first query to reveal the question is stranger than assumed; follow surprising results to learn the domain before settling.",
+    "how": "Initial query [largest waterfall] surfaced an underwater feature, prompting reading on hydrography.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Staying open to reframing during research."
+   }
+  ]
+ },
+ {
+  "id": "1229773642571838395",
+  "url": "https://searchresearch1.blogspot.com/2023/03/answer-what-do-these-everyday-symbols.html",
+  "date": "2023-03-15",
+  "title": "Answer: What do these everyday symbols mean?",
+  "kind": "answer",
+  "question": "What do everyday symbols and icons mean?",
+  "lessons": [
+   {
+    "strategy": "To identify a typographic or text symbol, paste the character itself into a search engine; for a graphic icon, use search-by-image.",
+    "how": "Copy/paste the glyph into search; right-click an image and choose search with Google Lens/image search; then confirm in a standards body or encyclopedia page.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Quickly identifying unknown symbols, logos, or insignia seen in material."
+   },
+   {
+    "strategy": "For standardized symbols, trace the identification to the governing standard (IEC/ISO catalogs) and use the standards' public symbol browsers, which distinguish subtly different icons with different meanings.",
+    "how": "Search image result to a Wikipedia article on power symbols, then the cited IEC/ISO symbol numbers; browse the ISO online browsing platform.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Authoritative identification of safety/regulatory markings on equipment."
+   }
+  ]
+ },
+ {
+  "id": "4072804304227914382",
+  "url": "https://searchresearch1.blogspot.com/2023/03/rivers-ultimately-flow-to-sea.html",
+  "date": "2023-03-29",
+  "title": "Answer: What do you call the sediment that blocks a river flowing to the sea?",
+  "kind": "answer",
+  "question": "What is the pile of sediment that blocks a river mouth called?",
+  "lessons": [
+   {
+    "strategy": "When you lack the term for a thing, start with plain-language descriptions and scan the results page for candidate terms, then test each candidate (e.g. image search) to rule it in or out.",
+    "how": "Search a description; note unfamiliar words in results (sandbar, bar-mouth bar, tombolo); check candidate by image search such as [river delta]; refine to the exact term.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Finding the correct technical vocabulary is the gateway to expert sources."
+   },
+   {
+    "strategy": "Keep early queries simple and avoid using words whose meaning you are unsure of; when reading near-topic material, look up any unfamiliar word you encounter.",
+    "how": "Single-concept queries first; open an encyclopedia entry for each new term and read its taxonomy of related terms.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Avoids false precision from half-understood jargon."
+   },
+   {
+    "strategy": "Once you have the technical term, scholarly search engines return specialist literature that answers consequence questions; add a context word to steer toward the right subfield.",
+    "how": "Google Scholar query [river mouth bar estuary changes]; read papers on a named example and follow their cited work.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Moving from the general web to scholarly literature on a topic."
+   }
+  ]
+ },
+ {
+  "id": "6049487382799839818",
+  "url": "https://searchresearch1.blogspot.com/2023/04/using-llms-to-find-amazing-words-that.html",
+  "date": "2023-04-01",
+  "title": "Using LLMs to find amazing words that fit a pattern ... or, ChatGPT, Bard, and cottagecore",
+  "kind": "other",
+  "question": "Using LLMs to find words that fit a pattern (-core aesthetics)",
+  "lessons": [
+   {
+    "strategy": "A pattern-matching dictionary is the deterministic way to list words with a given ending; an LLM adds the ability to find semantically related terms that do not fit the pattern.",
+    "how": "OneLook reverse dictionary wildcard [*core]; versus chat prompts asking for words 'like' the example.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": "Mostly about vocabulary expansion for query terms."
+   },
+   {
+    "strategy": "Build up an LLM conversation in small steps (define the term, ask for examples, ask for more, ask for N more) and then verify each returned item independently, since LLMs may fabricate and may misread the pattern you asked for.",
+    "how": "Sequence of four prompts; compare two different chatbots; confirm terms on the web.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Iterative prompting plus verification for any LLM-generated lead list."
+   },
+   {
+    "strategy": "LLMs can be wrong about people: a biography prompt about the author claimed he had died. Treat anything an LLM says about a person as unverified.",
+    "how": "Test by asking for a short bio of a known person and compare to reality.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Hallucinated biographical claims are a direct risk in people research."
+   }
+  ]
+ },
+ {
+  "id": "3305798200888011211",
+  "url": "https://searchresearch1.blogspot.com/2023/04/when-you-ask-llm-silly-question.html",
+  "date": "2023-04-03",
+  "title": "When you ask an LLM a silly question...",
+  "kind": "other",
+  "question": "LLMs answer nonsense questions confidently",
+  "lessons": [
+   {
+    "strategy": "LLM output sounds smooth even for absurd premises, so you need enough background knowledge to catch errors; never ask questions whose answers you cannot verify.",
+    "how": "Pose absurd test questions (e.g. nonexistent 'cow feathers') to see whether the system challenges the premise.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "LLMs may accept false premises embedded in a question."
+   },
+   {
+    "strategy": "Model behavior changes week to week, so a test result from one day may not hold later; repeat tests and do not rely on remembered capabilities.",
+    "how": "Re-run the same probe questions over time.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Reproducibility problem for AI-assisted workflows."
+   }
+  ]
+ },
+ {
+  "id": "4799943350517484102",
+  "url": "https://searchresearch1.blogspot.com/2023/04/an-llm-doesnt-know-its-own-mind-about.html",
+  "date": "2023-04-04",
+  "title": "An LLM doesn't know its own mind about using multiple languages",
+  "kind": "other",
+  "question": "An LLM cannot reliably report its own capabilities",
+  "lessons": [
+   {
+    "strategy": "A chatbot's statements about itself (supported languages, features, help documentation) can be as wrong as any other output; verify against official documentation found via ordinary search.",
+    "how": "Compare what the model claims to do with what it does when tested; find the vendor help page via regular web search.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Do not trust a tool's self-description when assessing its reliability."
+   },
+   {
+    "strategy": "Different LLMs and versions differ substantially in what they know, so test the same question on more than one system.",
+    "how": "Ask the same question in two or three chatbots and in different languages and compare.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Cross-checking AI answers across systems."
+   }
+  ]
+ },
+ {
+  "id": "402805340541964931",
+  "url": "https://searchresearch1.blogspot.com/2023/04/answer-whats-this-architecture-all-about.html",
+  "date": "2023-04-12",
+  "title": "Answer: What's this architecture all about?",
+  "kind": "answer",
+  "question": "Identify a university from its architecture, its style, and a link to Silicon Valley",
+  "lessons": [
+   {
+    "strategy": "Reverse image search on a distinctive landmark building quickly identifies the place; confirm with an engineering/architecture firm or institutional source that gives dates and designers.",
+    "how": "Right-click image to search by image; read the specialist firm's page for the building; confirm other photos show the same campus.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Identifying a location from a photo of a notable building."
+   },
+   {
+    "strategy": "Use proximity search to find a connection between two places or entities: require terms to occur near each other and scan the snippets for the link.",
+    "how": "Google query: [New Haven CT AROUND(3) \"San Jose\"]; skim past ads/travel hits to the relevant snippet.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Finding links between two entities (people, places, organizations) in unstructured web text."
+   },
+   {
+    "strategy": "Skimming a large results page quickly for the few relevant hits is a core skill; practice scanning and discarding irrelevant categories fast.",
+    "how": "Visually skip travel ads, lawyer and job listings; look for names or facts that connect the two entities.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Efficient triage of noisy search results."
+   }
+  ]
+ },
+ {
+  "id": "6307407134923161976",
+  "url": "https://searchresearch1.blogspot.com/2023/04/comment-how-well-do-llms-answer-srs.html",
+  "date": "2023-04-21",
+  "title": "Comment: How well do LLMs answer SRS questions?",
+  "kind": "other",
+  "question": "LLMs produce inaccurate biographies",
+  "lessons": [
+   {
+    "strategy": "An LLM biography of a real person was only about half correct and cited sources that did not support the claims; asking for accuracy and citations did not fix it. Fact-check every detail.",
+    "how": "Ask for a biography of someone you know well and mark each claim; request citations and check whether the cited works exist and support the claim.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Direct warning for people/organization research: LLMs fabricate biographical facts and citations."
+   },
+   {
+    "strategy": "A chatbot may refuse or claim it lacks information about a person who is easy to find with ordinary web search, so absence of an AI answer is not evidence of absence.",
+    "how": "Compare chatbot response with a plain web search for the same name.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Do not infer low online presence from an AI refusal."
+   }
+  ]
+ },
+ {
+  "id": "6794006317866771238",
+  "url": "https://searchresearch1.blogspot.com/2023/04/comment-llms-truth-and-consistency-they.html",
+  "date": "2023-04-23",
+  "title": "Comment: LLMs, truth, and consistency--they don't have any idea",
+  "kind": "other",
+  "question": "LLMs lack a notion of truth or consistency",
+  "lessons": [
+   {
+    "strategy": "LLMs predict likely text and can give contradictory answers about the same facts; probe by asking follow-up questions that rephrase or challenge a claim and watch whether the answers stay consistent.",
+    "how": "Ask a 'first X' question, then ask about earlier candidates and see whether it flips; compare with Wikipedia history pages.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Inconsistency under follow-up questioning is a practical test for unreliable AI claims."
+   },
+   {
+    "strategy": "Questions with words like 'first' need a definition of the category; an LLM will not point out that the category is contested, while a human researcher should.",
+    "how": "Check what 'first' and the type of work mean before accepting an answer; read the history-of-field article.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Superlative and 'earliest' claims are often definitional disputes."
+   }
+  ]
+ },
+ {
+  "id": "8378394342415127608",
+  "url": "https://searchresearch1.blogspot.com/2023/05/answer-how-well-do-llms-answer-srs.html",
+  "date": "2023-05-03",
+  "title": "Answer: How well do LLMs answer SRS questions?",
+  "kind": "answer",
+  "question": "Readers' experiences with LLMs answering questions",
+  "lessons": [
+   {
+    "strategy": "Because LLMs change continuously, you cannot build a stable picture of their performance; treat each result as a snapshot of a moving system, as with changing search indexes.",
+    "how": "Re-test and record the model/version and date.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Record tool version and date for reproducibility."
+   },
+   {
+    "strategy": "'Confabulation' describes LLM error better than 'hallucination': the system does not know whether what it states is true. Look for tools that return real citations (e.g. a scholar-focused LLM) and verify them.",
+    "how": "Use citation-linked tools; open every cited source.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Prefer systems that show sources, then read the sources."
+   }
+  ]
+ },
+ {
+  "id": "1810522353118286481",
+  "url": "https://searchresearch1.blogspot.com/2023/06/answer-did-they-really-burn-roman.html",
+  "date": "2023-06-08",
+  "title": "Answer: Did they really burn Roman statues?",
+  "kind": "answer",
+  "question": "Did Romans really burn ancient statues for lime?",
+  "lessons": [
+   {
+    "strategy": "Find a specialist term that appears only in expert writing and use it as a query to land on scholarly sources; note such terms as you read.",
+    "how": "Learned the term 'calcarium' from results and searched [burn marble calcarium]; keep a notebook of specialty terms.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Expert vocabulary filters out popular summaries."
+   },
+   {
+    "strategy": "Confirm a surprising claim with a second independent source, then assess each source's author and publisher credentials.",
+    "how": "Trace a popular article's quotation to the 19th-century archaeologist's book it cites (full view on Google Books), then find a modern academic article agreeing; check the author's publications.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Surprising claim, check source credibility and independent corroboration."
+   },
+   {
+    "strategy": "Citations from Google Scholar may have missing metadata; open the PDF and read footnotes on the first page to identify the true publication, and expect to correct your own attribution (the post issued a correction).",
+    "how": "Read first-page footnote; search series title plus article title; distinguish an article from the later book on the same topic.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Provenance of a document and publication details; and the value of public corrections."
+   },
+   {
+    "strategy": "When an AI answer cites sources, check them: one citation pointed to an unvetted forum post and another to a copy of the very blog post under test (circular sourcing).",
+    "how": "Open every footnote of the chatbot answer and judge each source.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Circular citation and weak sources in AI answers."
+   }
+  ]
+ },
+ {
+  "id": "3076111760251716537",
+  "url": "https://searchresearch1.blogspot.com/2023/06/another-cautionary-note-why-you-need-to.html",
+  "date": "2023-06-16",
+  "title": "Another cautionary note: Why you need to fact-check everything an LLM-based system tells you",
+  "kind": "other",
+  "question": "Chatbot gave fabricated instructions for a software problem",
+  "lessons": [
+   {
+    "strategy": "An LLM's step-by-step instructions can reference menu options that do not exist; verify the documented path before following it, and check whether the advice is for a different software version.",
+    "how": "Open the settings it describes and see whether the option exists; find real documentation through conventional search.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Fabricated procedural detail looks authoritative."
+   },
+   {
+    "strategy": "Behavior seen in an application may originate in a lower layer (the operating system), so search for the symptom at the level of the whole stack rather than only the app.",
+    "how": "Searching for the symptom plus the OS led to an OS text-handling setting.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5459698721122009737",
+  "url": "https://searchresearch1.blogspot.com/2023/06/answer-how-to-find-best-ai-powered.html",
+  "date": "2023-06-21",
+  "title": "Answer: How to find the best AI-powered search engine of the moment?",
+  "kind": "answer",
+  "question": "How to find the best AI-powered search engine of the moment",
+  "lessons": [
+   {
+    "strategy": "For fast-changing topics, limit results by date so you see only recent reviews and news; check the status of tools you hear about because they close.",
+    "how": "Use Tools > Past month, or the before: and after: operators; discovered a hyped search engine had shut down.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Date-restricted search for current developments; confirm a tool is still operating."
+   },
+   {
+    "strategy": "Compare AI search tools yourself by running the same query on several, each with its own strengths, and consult comparative reviews, keeping in mind the evaluation problem is hard.",
+    "how": "Run the same prompt on ChatGPT, Bard, and other chat search products; skim top five dated comparison articles.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Use several tools and compare outputs rather than trusting one."
+   },
+   {
+    "strategy": "Keep a list of search engines (including specialist ones and privacy front ends that rely on a major index) and check an encyclopedia list of search engines periodically.",
+    "how": "Wikipedia list of search engines; specialty engines such as an image search service or computational engine.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Knowing which engines draw on which indexes helps broaden coverage."
+   }
+  ]
+ },
+ {
+  "id": "6133976974624377210",
+  "url": "https://searchresearch1.blogspot.com/2023/07/answer-how-can-you-find-free-audio-book.html",
+  "date": "2023-07-05",
+  "title": "Answer: How can you find a free audio book?",
+  "kind": "answer",
+  "question": "Finding free audiobooks, including foreign-title books",
+  "lessons": [
+   {
+    "strategy": "Search the exact title in its original language to learn its translated title, then search for the translation in other databases.",
+    "how": "Searching a Swedish title revealed the English title of a famous novel; then look for audio under the English title.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Cross-language title matching helps locate records and sources."
+   },
+   {
+    "strategy": "For public-domain works, multiple repositories exist (volunteer audio libraries, Internet Archive, video sites, library apps); check each.",
+    "how": "Search title + author + audio; check LibriVox, Internet Archive, library apps.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1000570556365576356",
+  "url": "https://searchresearch1.blogspot.com/2023/07/comment-how-can-we-use-llms-to-search.html",
+  "date": "2023-07-14",
+  "title": "Comment: How can we use LLMs to search even better?",
+  "kind": "other",
+  "question": "Using LLMs to widen search vocabulary",
+  "lessons": [
+   {
+    "strategy": "LLMs can invent citations that look real (real author names, fake titles), and may drift to a different topic; never use them for specific references.",
+    "how": "Search each citation title in Scholar; ask for citations only to test.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Fabricated citations are a known failure; verify every one."
+   },
+   {
+    "strategy": "Use an LLM as a brainstorming partner for query terms: ask for the N most common subtopics of a topic or for top search keywords, then run those terms in a normal search engine.",
+    "how": "Prompt pattern: [what are the N most common subtopics related to TOPIC?] or [list without description the 5 top keywords for searching TOPIC].",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Generating alternative search vocabulary for unfamiliar topics."
+   },
+   {
+    "strategy": "Ask neutral, open questions to avoid biasing the LLM, and compare terms from different models, since each suggests different vocabulary.",
+    "how": "Run the same keyword prompt on two LLMs and merge lists.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "836343101474897410",
+  "url": "https://searchresearch1.blogspot.com/2023/07/answer-how-can-we-use-llms-to-search.html",
+  "date": "2023-07-19",
+  "title": "Answer: How can we use LLMs to search better?",
+  "kind": "answer",
+  "question": "Using an LLM to build a list of challenge and answer posts",
+  "lessons": [
+   {
+    "strategy": "Break a data-wrangling task into steps (collect, filter, reorder) and ask an LLM for each step, then test and tweak the code since it is often close but not exact.",
+    "how": "Copy page text to a text file; filter lines with grep using single quotes and escaped OR; reverse lines with tail -r on macOS (tac unavailable); check output.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Cleaning and restructuring exported lists for analysis."
+   },
+   {
+    "strategy": "Ask an LLM for search terms and for data-transformation help rather than factual answers; verify with ordinary search when the command or advice fails.",
+    "how": "If an LLM-suggested command fails, search the web for the failure (e.g. command name plus operating system).",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Safer LLM uses: brainstorming and data cleanup."
+   }
+  ]
+ },
+ {
+  "id": "7977200963943892860",
+  "url": "https://searchresearch1.blogspot.com/2023/08/answer-how-do-you-know-what-to-still.html",
+  "date": "2023-08-03",
+  "title": "Answer: How do you know what to still believe?",
+  "kind": "answer",
+  "question": "How can you tell if a scientific finding is still believed?",
+  "lessons": [
+   {
+    "strategy": "To see how a published claim has fared, search for the original authors plus their distinctive key terms, then look for follow-up papers that mention the original title.",
+    "how": "Query author name + terms like 'automaticity' or 'introspection'; search the original title in quotes preceded by 'in' to find articles that cite it.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Tracking later reception, replication, or retraction of a source."
+   },
+   {
+    "strategy": "Use the cited-by feature of a scholarly search engine to see later papers that discuss the work, and look for overview/review articles on the topic.",
+    "how": "Google Scholar 'Cited by'; query [overview + key terms]; check dates in results.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Assess whether a study cited in a report has been challenged or failed replication."
+   },
+   {
+    "strategy": "Books are a historical record of how ideas were received; search inside books for authors and key ideas.",
+    "how": "Google Books search on author names and key concepts.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "An LLM may give pointers to relevant papers even when its summary is wrong; use it only for leads and read the real papers.",
+    "how": "Prompt describing the paper and asking how well it has held up; read the papers it names.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "LLM leads then primary-source verification."
+   }
+  ]
+ },
+ {
+  "id": "6546171147374535282",
+  "url": "https://searchresearch1.blogspot.com/2023/08/answer-animal-plant-how-do-you-know.html",
+  "date": "2023-08-18",
+  "title": "Answer: Animal? Plant? How do you know?",
+  "kind": "answer",
+  "question": "Do mixotroph plankton steal more than chloroplasts, and how old is the concept?",
+  "lessons": [
+   {
+    "strategy": "Use a fill-in-the-blank wildcard query to discover phrasings and completions used in the literature.",
+    "how": "Google query with an asterisk inside quoted phrase, e.g. [mixotrophs \"steal the *\"].",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finding how a concept is phrased by experts."
+   },
+   {
+    "strategy": "Check an LLM answer by reading the underlying papers; the chat answers had confusions (e.g. about vacuoles) yet pointed to useful leads. Prefer chat tools that link sources.",
+    "how": "Compare outputs of two LLMs on the same prompt; follow the link provided to the cited article; search the specific named organism and term.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Chatbots with citations are easier to verify."
+   },
+   {
+    "strategy": "To date a concept, chart word frequency in the book corpus and also filter a scholarly search by publication date, checking for wrong metadata dates in results.",
+    "how": "Google Ngram Viewer for the term stem; Google Scholar custom date range up to a year; verify suspicious old dates by opening items.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Dating when a term or concept came into use; watch for faulty dates in metadata."
+   },
+   {
+    "strategy": "LLMs can summarize dense technical abstracts at a requested reading level to help you follow the paper.",
+    "how": "Prompt: simplified summary at a 9th grade level plus the abstract text.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7028914918826933801",
+  "url": "https://searchresearch1.blogspot.com/2023/08/answer-whats-that-in-belly-of.html",
+  "date": "2023-08-30",
+  "title": "Answer: What's that in the belly of the Redondasaurus?",
+  "kind": "answer",
+  "question": "What are the belly ribs of a phytosaur called, and who else has them?",
+  "lessons": [
+   {
+    "strategy": "Describe the unfamiliar thing in plain terms plus a broader category word (even if technically wrong) to find the specialist term, then verify that the term applies to your specific case.",
+    "how": "Query [ribs in dinosaur belly] gave 'gastralia'; then [gastralia phytosaur] confirmed for the specific animal.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Using a broader word to find the right term, then narrowing and verifying."
+   },
+   {
+    "strategy": "Compare many images side by side to spot what is missing or inconsistent; reconstructions can differ from real specimens.",
+    "how": "Image search of skeleton reconstructions; compare features; search [missing X] to find the museum explanation.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Visual comparison to spot discrepancies."
+   },
+   {
+    "strategy": "Check the same Wikipedia topic in other languages; they can contain history and sourcing the English page lacks.",
+    "how": "Read the Spanish-language article for the term's origin.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Foreign-language pages add original-source details."
+   }
+  ]
+ },
+ {
+  "id": "1762142638472774582",
+  "url": "https://searchresearch1.blogspot.com/2023/09/answer-mysterious-octopus-and-woman-who.html",
+  "date": "2023-09-15",
+  "title": "Answer: A mysterious octopus? And the woman who understood.",
+  "kind": "answer",
+  "question": "Is there an octopus with a shell, and who first studied it?",
+  "lessons": [
+   {
+    "strategy": "When a query returns more than you expected, make sure that what you are reading is about your actual target (species, entity) and not a similar one.",
+    "how": "Distinguish animals with similar names and appearance; confirm taxonomy through encyclopedia pages.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Disambiguation of similarly-named entities."
+   },
+   {
+    "strategy": "Read pages in full; the most interesting facts come from careful reading rather than skimming.",
+    "how": "Practice syntopical reading of multiple sources.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Detail in full text often holds the facts that matter."
+   },
+   {
+    "strategy": "To identify the first researcher of a topic, search for [first researcher + topic] and add a clarifying word to focus results; then follow biography leads.",
+    "how": "Query [first researcher argonaut octopus] led to a historical figure whose lost work only survived partially.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finding early or pioneering figures in a field."
+   }
+  ]
+ },
+ {
+  "id": "3694373900120007602",
+  "url": "https://searchresearch1.blogspot.com/2023/09/it-seems-obvious.html",
+  "date": "2023-09-27",
+  "title": "Answer: What is dietary fiber?",
+  "kind": "answer",
+  "question": "What is dietary fiber, and how much do we need?",
+  "lessons": [
+   {
+    "strategy": "When something you read does not fit your mental model, stop and look up the basics, starting with a plain definition query.",
+    "how": "Search [define X], read the definition carefully, then search related terms to check your assumptions.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Questioning assumptions about basic terms."
+   },
+   {
+    "strategy": "Compare recommendations from several reputable institutions and note differences in units and populations (serving vs. per 100 g).",
+    "how": "Search recommendation queries and tabulate five institutional sources; use a government nutrient database; convert per-100-g values to serving sizes.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Reconciling different numbers across authoritative sources."
+   }
+  ]
+ },
+ {
+  "id": "8583367039386434761",
+  "url": "https://searchresearch1.blogspot.com/2023/10/answer-how-might-we-best-use-llms-for.html",
+  "date": "2023-10-18",
+  "title": "Answer: How might we best use LLMs for online medical research?",
+  "kind": "answer",
+  "question": "Using LLMs for medical research",
+  "lessons": [
+   {
+    "strategy": "Test an LLM on your topic with probes: ask for citations and verify they exist, ask a question with a false premise, and ask a reasoning question; failures in any of these should lower trust.",
+    "how": "Prompt for latest literature with citations; search each citation; ask 'why is X more deadly than Y' when the opposite is true; ask a dose-arithmetic trap.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Practical method to evaluate an AI tool's reliability before use on high-stakes work."
+   },
+   {
+    "strategy": "Do not use LLMs for diagnosis or treatment; they are more useful for describing conditions and background where there is plenty of training text. For high-stakes work, use a medical literature database.",
+    "how": "Ask for definitions; use databases such as PubMed or Google Scholar for the literature.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Match AI use to low-risk tasks and verify with primary sources."
+   },
+   {
+    "strategy": "Different LLMs fail differently, so compare outputs side by side; a made-up citation casts doubt on every claim attached to it.",
+    "how": "Run the same prompt on multiple LLMs; check each reference.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Cross-model comparison and citation checking."
+   }
+  ]
+ }
+]

@@ -1,0 +1,8 @@
+{
+ "id": "p3",
+ "verdict": "fix",
+ "problems": [
+  "EDGAR: the cited article describes a free text search for terms (its example is 'ESG') across filings by US public companies; 'finds a name' is not what it shows. Also OpenCorporates' reach can be stated concretely (145 jurisdictions as of June 2023)."
+ ],
+ "replacement": "Company registries hold filing histories that name officers and owners. The UK's Companies House is free to search. OpenCorporates gathers registries from about 145 jurisdictions and searches them at once. EDGAR's free text search finds a word across the SEC filings of US public companies."
+}

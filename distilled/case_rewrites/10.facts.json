@@ -1,0 +1,16 @@
+{"nn": "10", "role": "facts", "verdict": "fail",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: steps follow the answer post's order (Perry timeline, logbook query, finding guide and Stanford, pre-promotion reasoning, Rodgers search, reader's Naval Register)",
+  "7": "pass: answer stated; logbook and date conflict marked open",
+  "11": "fail: step 6 says Cook and Cooper 'served in Perry's squadron'; the post says they were on the same cruise 'under John Rodgers' (it was Rodgers's squadron, Perry was executive officer of the flagship). Key move calls Perry 'a junior officer'; the post makes him executive officer of the flagship, promoted to Master Commandant in March 1826, so 'junior' is unsupported. Step 4 'One is at Stanford' implies the post names several holding libraries; it names only Stanford. Step 4 'reasoned that the visit came before 21 March 1826' overstates the post, which says only that this 'looks completely plausible'. Step 1 'all for the famous Matthew C. Perry' adds 'all'; the post says only Perry got many hits. Other numbers, names, dates and queries check out (21 Mar 1826, 1824-1827, 34-day sail, mid-June 1826, Vourla, 2 miles, queries verbatim).",
+  "12": "pass: no quotes beyond the carved inscriptions read from the photo",
+  "13": "pass: Google Books search and search-inside-book have [still works] notes; Find in a Library button is not named; Wikipedia and the Navy archive appear only as sources read in 2016"
+ },
+ "fixes": [
+  "Step 6: change 'Both served in Perry's squadron.' to 'Both sailed on the same Mediterranean cruise under Rodgers.'",
+  "Key move: change 'A commodore's travels are better recorded than a junior officer's.' to 'A commodore's travels are better recorded than those of the officers under him.'",
+  "Step 4: change 'One is at Stanford, 2 miles from his home' to 'A copy is at Stanford, 2 miles from his home'",
+  "Step 4: change 'He also reasoned that the visit came before 21 March 1826' to 'He also thought the visit probably came before 21 March 1826'",
+  "Step 1: change 'all for the famous Matthew C. Perry' to 'and they were for the famous Matthew C. Perry'"
+ ]}

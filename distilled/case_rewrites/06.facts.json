@@ -1,0 +1,15 @@
+{"nn": "06", "role": "facts", "verdict": "fail",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: part 1 order matches the post (Google image search with 'possibly relevant' panel, Bing, EXIF edit test, Visual matches / Reddit match, AI Mode Levant cafe, Gemini 'Kunafas'); part 2 order matches (AI overview Lands End, Visual matches Mount Olympus, Gemini Hilltop Monument, ChatGPT Lands End, EXIF GPS in Maps, [Mount Olympus Park San Francisco], FoundSF.org). Omitting AI Mode's partly correct part-2 answer is a scope cut, not an error",
+  "7": "fail: part 2 asks why the statue is gone; the post says nobody knows where or exactly when it disappeared. Step 7 says it 'vanished ... and has never been found' but does not mark the 'why' as unknown/open",
+  "11": "fail: (a) First instinct says the AI answers 'gave no reasons' - Gemini gave 'a florid explanation that's completely wrong' and explained where 'Kunafas' came from; only AI Mode gave no chain of reasoning; (b) challenge 'empty stone pedestal' - the posts never say stone; (c) step 5 'Russell says no such place exists' drops his hedge (he is '99.9% sure'). Verified correct: full images with metadata, Sana'a Cafe Oakland, 'possibly relevant' side panel, not the nearest Middle Eastern cafe to his house, Bing no exact match / many similar Middle Eastern cafes, lat/long edited with same answer, Reddit close match, 3 of top 5 Visual matches, AI Mode Levant dessert cafe, F A N U K hallucinated, Lands End, Mount Olympus, Hilltop Monument at The Sea Ranch, ChatGPT Lands End, Monterey cypress, query wording, The Triumph of Light, bronze, probably 500 pounds, after 1955, never found, FoundSF.org",
+  "12": "pass: only short labels quoted ('possibly relevant', 'Kunafas', 'Hilltop Monument', 'The Triumph of Light'), each attributed to the tool or post",
+  "13": "pass: Google image search with Visual matches and the check-the-visual-matches advice are covered by the [still works] notes 'Reverse image search from the browser' and 'Google Lens for similar images'; Bing image search by the [still works] Bing Visual Search note; coordinates into Google Maps by 'Copying coordinates in Google Maps' [still works]; Gemini, ChatGPT and AI Mode appear only as tools that gave wrong answers, not as recommendations"
+ },
+ "fixes": [
+  "First instinct: change 'Their confident answers disagreed, were often wrong and gave no reasons.' to 'Their confident answers disagreed, were often wrong, and either gave no reasons or gave reasons that were invented.'",
+  "Challenge: change 'an empty stone pedestal' to 'an empty pedestal'",
+  "Step 5: change 'Russell says no such place exists' to 'Russell is almost certain no such place exists'",
+  "Step 7: after 'vanished sometime after 1955 and has never been found' add 'Nobody knows how, or exactly when, it disappeared.'"
+ ]}

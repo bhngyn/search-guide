@@ -1,0 +1,16 @@
+{"nn": "18", "role": "facts", "verdict": "fail",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order matches the answer post (reverse image search to Harkness Tower and the WJE page, [Yale architecture style] to the visitor center, Atlantic/NYT, Kenyon 1829 and Bryn Mawr 1894 history, proximity query, skim past ads, Winchester snippet)",
+  "7": "pass: all three parts answered (Yale in New Haven; collegiate Gothic, aspiring to look like Oxford and Cambridge; Sarah Winchester)",
+  "11": "fail (minor): 'There is no readable sign' in the challenge is not stated in either post. 'Most results were still travel offers' (step 4) and 'returned mostly flight offers' (First instinct) overstate the post, which says only that he skimmed over 'all of the travel ads' and lawyers and employment results; it gives no proportion. Everything else checks out: run/jog around campus, Harkness Tower via right-click reverse image search, WJE 1917 to 1921, St Botolph's Church in Boston, England, collegiate Gothic, [Yale architecture style], visitor center 'Gothic Revival or collegiate Gothic', Atlantic and NYT versions, Old Kenyon 1829, Pembroke Hall 1894 wave reaching Princeton and Yale, Oxford/Cambridge aspiration, New Haven CT within 3 words of \"San Jose\", reader Ramon's near-identical suggestion, Sarah Winchester heir to the Winchester rifle fortune, 1885 move, 45-acre ranch, room-by-room remodelling, died there 1922, moved to Evergreen Cemetery in New Haven",
+  "12": "pass: no quotes",
+  "13": "fail: the Key move and Lesson tell the reader to run a proximity search ('Ask for pages where the two town names appear within a few words of each other'). Google's only proximity method, AROUND(n), is marked [unverified] in lessons.md (lines 326, 408, 477), and no proximity tool is marked [still works]. Not naming the operator does not remove the instruction. The reverse image search in step 1 is fine (right-click 'Search with Google Lens' is [still works])"
+ },
+ "fixes": [
+  "Challenge: delete 'There is no readable sign.' (not in the post) or confirm it from the photos",
+  "First instinct: change 'Even Russell's narrower search returned mostly flight offers, law firms and job listings' to 'Even Russell's narrower search returned many flight offers, law firms and job listings'",
+  "Step 4: change 'Most results were still travel offers, lawyers and jobs' to 'Many results were still travel offers, lawyers and jobs'",
+  "Key move or step 4: either get the lead to test AROUND(n) and mark it [still works] in lessons.md, or add one plain sentence that Google's proximity operator is undocumented and gives inconsistent results, so the reader should treat it as one option and also try the two names inside quoted phrases",
+  "Note for the lead: lessons.md line 430 (chapter technique) and the old case at lines 470-471 still name AROUND(n) as current; reconcile with the [unverified] notes"
+ ]}

@@ -1,0 +1,8 @@
+{
+ "id": "t3",
+ "verdict": "fix",
+ "problems": [
+  "The article carries a Jan. 6, 2026 update saying the extension was removed from the Chrome Web Store and no longer works as intended. The note should say so."
+ ],
+ "replacement": "**Bellingcat Filename Finder for Google Maps photo file names** (2024): [unverified]. Bellingcat noted in January 2026 that the extension was removed from the Chrome Web Store and no longer works as intended."
+}

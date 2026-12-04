@@ -1,0 +1,10 @@
+{
+ "id": "s1",
+ "verdict": "fix",
+ "problems": [
+  "'Messaging apps fetch a preview of any link you paste' overstates it: source 10 found several apps (Signal, Threema, Twitter DM, Wickr and others) made no preview request.",
+  "'Avoid pasting target links into chats' is not the article's advice; it recommends defanging URLs, turning off link previews where possible, and a VPN as a secondary step.",
+  "Source 12 calls the LinkedIn setting 'private mode'."
+ ],
+ "replacement": "Many messaging apps fetch a preview of any link you paste, and that request can show a site's owner that the site is being discussed. Before sharing a target link, break it, for example hxxps in place of https, or turn off link previews. On platforms that show who viewed a profile, such as LinkedIn, switch on private mode first."
+}

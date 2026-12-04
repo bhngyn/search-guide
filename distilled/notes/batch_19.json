@@ -1,0 +1,874 @@
+[
+ {
+  "id": "5360174015542075634",
+  "url": "https://searchresearch1.blogspot.com/2019/07/answer-couple-of-questions-about.html",
+  "date": "2019-07-25",
+  "title": "Answer: A couple of questions about Polynesia! (Why so long? What are those clear patches?)",
+  "kind": "answer",
+  "question": "Why was there a long pause in Polynesian colonization, and what causes ripple-free lanes on water?",
+  "lessons": [
+   {
+    "strategy": "Note recurring jargon phrases while skimming sources, then search those exact phrases; they unlock the expert literature on a topic.",
+    "how": "Open ~10 sources in parallel tabs, spot repeated terms, then query [ \"term A\" OR \"term B\" ] in Google Scholar and Google Books.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Finding the field's own vocabulary is the fastest way into specialist reports and academic work."
+   },
+   {
+    "strategy": "Open several results in parallel tabs to gauge consensus and disagreement on a contested fact before trusting any one source.",
+    "how": "Parallel browsing of top results; compare dates/claims across sites.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Contested dates or figures are common; a quick breadth scan shows the real spread."
+   },
+   {
+    "strategy": "For visual phenomena you cannot name, switch to image search and match by sight, then read the page that labels the image.",
+    "how": "Descriptive text queries first, then Images tab, then follow a matching image to its article.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Same move works for unidentified objects or scenes in verification work."
+   },
+   {
+    "strategy": "Be honest that 'why' questions often lack a settled answer; report the leading hypothesis and its source rather than overclaiming.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Investigators must separate documented fact from plausible explanation."
+   }
+  ]
+ },
+ {
+  "id": "202095746160691558",
+  "url": "https://searchresearch1.blogspot.com/2019/08/rethinking-langmuir-circulation-lanes.html",
+  "date": "2019-08-01",
+  "title": "Rethinking Langmuir Circulation lanes",
+  "kind": "other",
+  "question": "Follow-up: a first identification of a visual phenomenon turned out not to fit new observations.",
+  "lessons": [
+   {
+    "strategy": "Test a tentative identification against fresh field observations and revise it when the evidence does not fit.",
+    "how": "Compared new photos of lines on water with the earlier match; noted differences (wavelets present vs. glassy patches).",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Treat a first match as a hypothesis and keep checking for disconfirming detail."
+   }
+  ]
+ },
+ {
+  "id": "5779875278652501079",
+  "url": "https://searchresearch1.blogspot.com/2019/08/answer-are-there-seals-in-tahiti.html",
+  "date": "2019-08-08",
+  "title": "Answer: Are there seals in Tahiti?",
+  "kind": "answer",
+  "question": "Are there seals or sea lions in Tahiti, and what is an unidentified shipboard device?",
+  "lessons": [
+   {
+    "strategy": "When a generic word returns junk (yachts, hotels, stock video), replace it with the precise technical term for the category.",
+    "how": "Looked up the Wikipedia article to learn that seals and relatives are 'pinnipeds', then searched [ pinnipeds Tahiti ].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Specific terms cut noise and surface authoritative literature."
+   },
+   {
+    "strategy": "To prove absence or presence of something in a place, search for range/distribution maps rather than the place name.",
+    "how": "Queries [ pinniped distribution ] and Images to reach a range map in a scholarly paper.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Range and distribution data supports claims about what could plausibly be somewhere."
+   },
+   {
+    "strategy": "Be wary of stock footage with a location tag; check content details (e.g. kelp type) that contradict the claimed place.",
+    "how": "Noticed seaweed not native to Polynesia in a video labelled Moorea.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Mislabelled location metadata is a classic verification trap."
+   },
+   {
+    "strategy": "If reverse image search fails on a generic object, add context words to the image query afterwards; and try several engines with the same crop.",
+    "how": "Google image search plus added terms [ ship line rope ] found a winch; Bing found it after cropping tightly while Google failed.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Different engines and added context terms recover matches one engine misses."
+   }
+  ]
+ },
+ {
+  "id": "8327848115945495323",
+  "url": "https://searchresearch1.blogspot.com/2019/08/searchresearch-81419-whats-your.html",
+  "date": "2019-08-14",
+  "title": "SearchResearch (8/14/19): What's your favorite geo-mapping / geo-information tool?",
+  "kind": "challenge",
+  "question": "Name a favorite geo-information resource and find a new one, describing the discovery process.",
+  "lessons": [
+   {
+    "strategy": "Treat discovering new tools as a skill: record the process by which you find resources, not just the resource.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4276823492856520467",
+  "url": "https://searchresearch1.blogspot.com/2019/08/answer-whats-your-favorite-geo-mapping.html",
+  "date": "2019-08-26",
+  "title": "Answer: What's your favorite geo-mapping / geo-information tool? (Part 1/2)",
+  "kind": "answer",
+  "question": "How can you discover new geo-information resources?",
+  "lessons": [
+   {
+    "strategy": "To find genuinely recent resources, filter by date rather than relying on the word 'new', which sites leave on pages for years.",
+    "how": "Google after: and before: operators, e.g. [ mapping resources after:2016-1-1 ].",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Date filters surface fresh tools and pages in fast-moving fields."
+   },
+   {
+    "strategy": "Search for synonyms and adjacent terms for the thing you want; unexpected terms found in results (an agency name, a coined word) become new query seeds.",
+    "how": "[ synonyms geo-information ] surfaced USGS as a productive search term.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Expands recall when a topic has several names."
+   },
+   {
+    "strategy": "Find people or institutions deeply into a topic and follow their posting trails to discover tools and data sources.",
+    "how": "Followed a map-focused Twitter account to tools like TrueSize and World Bank data maps.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Expert curators in OSINT/geo communities are efficient discovery channels."
+   }
+  ]
+ },
+ {
+  "id": "4037120714515483284",
+  "url": "https://searchresearch1.blogspot.com/2019/08/answer-whats-your-favorite-geo-mapping_27.html",
+  "date": "2019-08-27",
+  "title": "Answer: What's your favorite geo-mapping / geo-information tool? (Part 2/2)",
+  "kind": "answer",
+  "question": "Survey of geo-resources and how to find them.",
+  "lessons": [
+   {
+    "strategy": "Compare multiple map providers for the same place; each shows different features and some obscure sensitive sites that others reveal.",
+    "how": "Compared Google, Bing, Yandex, Baidu and Tencent maps; example of an airport blurred in one service but visible in another.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Core geolocation practice: cross-check imagery and map coverage across providers."
+   },
+   {
+    "strategy": "Maps reflect the politics of their country of origin (borders, disputed territory labels), so note who produced a map before relying on it.",
+    "how": "Compared Chinese and Russian maps of disputed borders.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Disputed-territory labelling affects how findings should be reported."
+   },
+   {
+    "strategy": "Use crowd-sourced and specialty layers (Wikimapia, OpenStreetMap, live traffic maps for ships and aircraft) to identify things on the ground.",
+    "how": "Wikimapia, OpenStreetMap, MarineTraffic, FlightAware, lightning maps.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Identify buildings and track movements of vessels and aircraft."
+   },
+   {
+    "strategy": "Mine the 'See Also' section of a Wikipedia article on a known tool to discover peer tools and the field's vocabulary.",
+    "how": "Opened the OpenStreetMap article and read See Also.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Quick way to enumerate alternatives and new keywords."
+   }
+  ]
+ },
+ {
+  "id": "3177084499559852761",
+  "url": "https://searchresearch1.blogspot.com/2019/09/answer-what-are-these-three-things.html",
+  "date": "2019-09-04",
+  "title": "Answer: What are these three things?",
+  "kind": "answer",
+  "question": "Identify an insect nymph, a hardware part, and the right material for a piano cover.",
+  "lessons": [
+   {
+    "strategy": "If one reverse image engine returns near misses, try others; Yandex found an exact species match where Google did not.",
+    "how": "Yandex search-by-image, then confirmed on a Wikipedia/iNaturalist page; Bing and Baidu are other options.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Engine choice often decides success in image verification."
+   },
+   {
+    "strategy": "Avoid leading the search engine with a guess (e.g. 'ladybug with yellow dots'); describe features neutrally.",
+    "how": "",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Guess-laden queries return confirming but wrong results."
+   },
+   {
+    "strategy": "Use near-miss results to learn the exact term, then search with it.",
+    "how": "[ pin and clip ] led to 'clevis'; [ clevis pin groove clip ] found the exact part.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Iteratively acquiring vocabulary from near hits."
+   },
+   {
+    "strategy": "Search for products that sell the thing you need; seller descriptions reveal names and materials.",
+    "how": "[ piano covers for sale ].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1659772447715906965",
+  "url": "https://searchresearch1.blogspot.com/2019/09/answer-whats-relationship-between-these.html",
+  "date": "2019-09-18",
+  "title": "Answer: What's the relationship between these two fish?",
+  "kind": "answer",
+  "question": "Identify two fish, explain their interaction, and infer where the photos were taken.",
+  "lessons": [
+   {
+    "strategy": "Identify a species by combining visual match with range data; look-alike species may differ mainly by geographic range.",
+    "how": "Image search, then FishBase and range maps to separate two similar species.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Range data constrains where a photo could have been taken."
+   },
+   {
+    "strategy": "Look at background objects in a photo; a third organism in the background narrowed the location to one island chain.",
+    "how": "Identified a background wrasse found only in Hawaii.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Incidental details (flora, fauna, objects) can geolocate images."
+   },
+   {
+    "strategy": "Describe a visual target in plain words first, then switch to the Images tab to pick the match.",
+    "how": "[ tropical fish vertical bars yellow purple ].",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Quick triage for unknown subjects."
+   },
+   {
+    "strategy": "To find a relationship between two entities, search both names together and read pages naming both.",
+    "how": "[ Sargent Major Raccoon butterflyfish ].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Co-mention searches reveal links between people, orgs or objects."
+   }
+  ]
+ },
+ {
+  "id": "738415030934567097",
+  "url": "https://searchresearch1.blogspot.com/2019/10/answer-why-are-palm-trees-so-tall.html",
+  "date": "2019-10-03",
+  "title": "Answer: Why are palm trees so tall?",
+  "kind": "answer",
+  "question": "Why are palm trees so tall?",
+  "lessons": [
+   {
+    "strategy": "Do not lock onto one result; look for claims repeated consistently across different kinds of sources (Q&A sites, forums, news, papers).",
+    "how": "Read the top varied results and compared them.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Convergence across independent sources guards against confirmation bias."
+   },
+   {
+    "strategy": "Chart or image results can point to an underlying scholarly paper; follow it into Google Scholar for higher-quality sources.",
+    "how": "Image result with a scatter plot led to a journal paper, then a Scholar search.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Switching media types can reveal primary sources."
+   }
+  ]
+ },
+ {
+  "id": "2754474073597300393",
+  "url": "https://searchresearch1.blogspot.com/2019/10/answer-why-are-there-contour-lines-there.html",
+  "date": "2019-10-22",
+  "title": "Answer: Why are there contour lines there?",
+  "kind": "answer",
+  "question": "Why do green vegetation arcs follow contours on hillsides near Mill Creek, California?",
+  "lessons": [
+   {
+    "strategy": "When a place has no name, use the larger named jurisdiction (county) that contains it, because agencies publish data organized by county.",
+    "how": "[ springs Tehama county ], [ geology map Tehama County ].",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Official records are indexed by administrative units, not by your unnamed site."
+   },
+   {
+    "strategy": "Plot found coordinates and features on your own map to see spatial relationships (springs uphill of the arcs).",
+    "how": "Built a Google My Maps layer from a feature list.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Overlaying datasets on a map reveals patterns."
+   },
+   {
+    "strategy": "Use satellite, terrain and tilted 3D views together; geological maps explain what imagery shows.",
+    "how": "Compared terrain, satellite and 3D views, then USGS geologic map.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Do not be intimidated by dense professional maps; learn enough background to read them. Note names that appear in them (e.g. a formation name) and search those.",
+    "how": "Found 'Tuscan Formation' in a geologic map, searched [ hydrology Tuscan formation ].",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Specialist government maps and reports are often the best source."
+   }
+  ]
+ },
+ {
+  "id": "5998026711540076447",
+  "url": "https://searchresearch1.blogspot.com/2019/11/answer-wheres-this-lobster-from-whats.html",
+  "date": "2019-11-04",
+  "title": "Answer: Where's this lobster from? What's the story?",
+  "kind": "answer",
+  "question": "Find the source of a lobster engraving and the backstory of that source.",
+  "lessons": [
+   {
+    "strategy": "After reverse image search finds a source, verify seller claims about attribution by checking the named people independently, and note internal inconsistencies (two different engravers named).",
+    "how": "Searched each named person; checked Wikipedia for the book and expedition.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Dealer descriptions and certificates are claims, not proof."
+   },
+   {
+    "strategy": "Finding an original, complete scan of historical illustrations can be hard even when many copies exist.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Provenance tracing for old images may stop at reproductions."
+   }
+  ]
+ },
+ {
+  "id": "3043398166013381459",
+  "url": "https://searchresearch1.blogspot.com/2019/11/answer-how-many-species-arent-11-in.html",
+  "date": "2019-11-13",
+  "title": "Answer: How many species aren't 1:1 in gender ratios?",
+  "kind": "answer",
+  "question": "How common are non-50/50 sex ratios in animals, and why?",
+  "lessons": [
+   {
+    "strategy": "Parallel-browse many results at start to test your assumptions; here it quickly overturned a naive premise.",
+    "how": "Opened top results, scholarly articles, Wikipedia and a science news piece at once.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Reduces confirmation bias."
+   },
+   {
+    "strategy": "Pick precise vocabulary for the sense you mean (sex vs. gender) to avoid off-topic social-science results.",
+    "how": "[ sex ratios animals ].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Search for underlying mechanisms to understand why, not just to document what.",
+    "how": "Followed leads on genetics, environment, infection and social structure.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Follow Wikipedia article links to cited sources and verify claims there.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "162835657794295503",
+  "url": "https://searchresearch1.blogspot.com/2019/11/answer-whered-river-go-whats-logo.html",
+  "date": "2019-11-27",
+  "title": "Answer: Where'd the river go? What's the logo?",
+  "kind": "answer",
+  "question": "Why was a river in Seville cut off, and what does the NO8DO logo mean?",
+  "lessons": [
+   {
+    "strategy": "For a change to the landscape, look for old and archival maps, then use a Wikipedia article's historical map and its named features as search terms.",
+    "how": "Searched [ Expo 92 Tapón de San Jeronimo ]; found newspaper archive and local history site.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Dating physical changes uses archival maps and period news coverage."
+   },
+   {
+    "strategy": "Read diagrams and map legends carefully; they carry clues.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use browser auto-translation to read foreign-language sources and pick up local vocabulary.",
+    "how": "Chrome translate on Spanish pages.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Local-language sources are often the best for local facts."
+   },
+   {
+    "strategy": "Try the most obvious query first; people write about things using the same simple label you see.",
+    "how": "[ NO8DO ].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1544970956939732997",
+  "url": "https://searchresearch1.blogspot.com/2019/12/why-connected-people-are-also-better.html",
+  "date": "2019-12-03",
+  "title": "Why connected people are also better searchers!",
+  "kind": "other",
+  "question": "How personal networks and writing improve research.",
+  "lessons": [
+   {
+    "strategy": "Cultivate a network of people you can ask; they surface sources you would not think to look for.",
+    "how": "",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Trusted contacts and experts are a research asset."
+   },
+   {
+    "strategy": "Write a mini-essay or explanatory email on your findings to expose gaps and inconsistencies in your reasoning.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Writing up forces checks of evidence."
+   },
+   {
+    "strategy": "Local historical societies and libraries hold archival photos and records not online; contact them directly.",
+    "how": "Search for a county historical society, then phone or visit.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Local archives hold records not indexed by search engines."
+   },
+   {
+    "strategy": "Searchable content sits in silos and is growing; periodically re-search for new sources in your field.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2536421429833720090",
+  "url": "https://searchresearch1.blogspot.com/2019/12/answer-does-anything-live-deep-in-earth.html",
+  "date": "2019-12-16",
+  "title": "Answer: Does anything live deep in the earth?",
+  "kind": "answer",
+  "question": "What lives deep underground?",
+  "lessons": [
+   {
+    "strategy": "Assess the credibility of the organization behind a report: who they are, who funds them, who manages them.",
+    "how": "Checked the Deep Carbon Observatory, its funder's grant page and host institution.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Source evaluation of organizations and funders."
+   },
+   {
+    "strategy": "Keep a notes document with URL, relevance and source type (peer-reviewed, news) for each find.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Source logs support later citation and audit."
+   },
+   {
+    "strategy": "Pick up technical terms while reading and use them as queries.",
+    "how": "'microbiome' led to [ deep underground microbiome ].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Trace press reports to the primary scientific papers they link.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7098623101989300097",
+  "url": "https://searchresearch1.blogspot.com/2020/01/answer-difficult-to-find.html",
+  "date": "2020-01-03",
+  "title": "Answer: Difficult to find?",
+  "kind": "answer",
+  "question": "Find the full text of a 1978 magazine article, and a yellow-covered James Patterson novel with a number in its title.",
+  "lessons": [
+   {
+    "strategy": "Not everything is online; for pre-digital material, check publisher archives, back issue sellers, library holdings, then request scans from libraries.",
+    "how": "Used WorldCat advanced search by title/year/format, then a university catalog 'Check availability' and on-site access request.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Print-only records need library catalogs and interlibrary help."
+   },
+   {
+    "strategy": "Check holdings (coverage dates) in library catalogs before traveling or paying; database coverage often starts decades later.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Ask librarian friends; university libraries can deliver scans from microfilm within a day.",
+    "how": "Emailed contacts at three universities.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Librarians are a key resource for archival documents."
+   },
+   {
+    "strategy": "Use [ list of ... ] queries to find authoritative lists; use image color filters to narrow by cover color.",
+    "how": "[ list of books by James Patterson ]; Google Images color filter.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Record each step as it leads to the next; one failed approach often suggests the next.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1094643169059082852",
+  "url": "https://searchresearch1.blogspot.com/2020/01/answer-mysterious-rainbows-and-fossils.html",
+  "date": "2020-01-21",
+  "title": "Answer: Mysterious rainbows and fossils in the floor?",
+  "kind": "answer",
+  "question": "What causes rainbow patterns in a polished floor, and what are the fossils in it?",
+  "lessons": [
+   {
+    "strategy": "Some questions cannot be answered by online search alone; recognize when you lack data and ask experts or run physical experiments.",
+    "how": "Consulted an optics expert and tested hypotheses by pressing the window and photographing at different times.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Know when to go offline and gather primary observation."
+   },
+   {
+    "strategy": "Document many photos of places where the effect appears and does not appear to find the discriminating variable.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Read results carefully to catch category errors (fossils occur in limestone, not marble).",
+    "how": "[ ammonite marble flooring ].",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "9059099781698299946",
+  "url": "https://searchresearch1.blogspot.com/2020/01/dataset-search-is-out-of-beta.html",
+  "date": "2020-01-24",
+  "title": "Dataset Search is out of Beta!",
+  "kind": "other",
+  "question": "Announcement of Google Dataset Search.",
+  "lessons": [
+   {
+    "strategy": "Use a dataset-specific search engine with filters for update date, format, usage rights and free access to find open data.",
+    "how": "Google Dataset Search; autocompletion shows what others search for.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Finding public datasets for analysis and verification."
+   }
+  ]
+ },
+ {
+  "id": "9103525089895593191",
+  "url": "https://searchresearch1.blogspot.com/2020/02/answer-how-can-i-find-this-old-song.html",
+  "date": "2020-02-05",
+  "title": "Answer: How can I find this old song?",
+  "kind": "answer",
+  "question": "Identify songs from partial lyrics heard in other languages.",
+  "lessons": [
+   {
+    "strategy": "Translate the key word into the likely languages first, then search in that language.",
+    "how": "Checked that 'yule' is 'jul' in Scandinavian languages.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Search for how a word sounds (phonetic mishearing); others likely misheard it the same way.",
+    "how": "[ German beer song eins zwei sofa ].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Useful for transcribing audio in unfamiliar languages."
+   },
+   {
+    "strategy": "Quote a short phrase of 4-5 words rather than a long string, which risks a mistake.",
+    "how": "[ \"running in and out delights thee\" ].",
+    "category": "operators-and-filters",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "For traditional material, prefer the original-language Wikipedia article.",
+    "how": "German Wikipedia for a German folk song.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5313751468061870385",
+  "url": "https://searchresearch1.blogspot.com/2020/02/answer-where-is-this-place-where-do.html",
+  "date": "2020-02-07",
+  "title": "Answer: Where is this place? Where do the people live?",
+  "kind": "answer",
+  "question": "Identify an island group from a satellite image, a local cooking method, and where emigrants live.",
+  "lessons": [
+   {
+    "strategy": "Look at the map itself: labels and distinctive seafloor shapes in satellite view can identify a place.",
+    "how": "Panned a map of the North Atlantic and matched the feature.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Terrain and bathymetry features can be matched to map views."
+   },
+   {
+    "strategy": "Add a place name to a rare term to get the local sense.",
+    "how": "[ cozido Azores ].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Generalize with a template query and substitute place names to find analogues.",
+    "how": "[ Yellowstone hot springs cooking ].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Clarify what a question means (emigrants vs. descendants) before searching; follow Wikipedia links to validate.",
+    "how": "[ emigration Azores ].",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Diaspora research needs clear definitions."
+   }
+  ]
+ },
+ {
+  "id": "1474180386882014451",
+  "url": "https://searchresearch1.blogspot.com/2020/02/fluff-filters-and-why-you-want-to-read.html",
+  "date": "2020-02-11",
+  "title": "Fluff filters, and why you want to read with them turned on",
+  "kind": "other",
+  "question": "How to read past promotional language.",
+  "lessons": [
+   {
+    "strategy": "Read with a fluff filter: trim descriptive text, drop what you already know, strike puffy adjectives to reach the core claim.",
+    "how": "Rewrite promotional paragraphs into one-sentence cores.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Corporate and propaganda pages bury few facts in persuasion."
+   }
+  ]
+ },
+ {
+  "id": "693008480383360999",
+  "url": "https://searchresearch1.blogspot.com/2020/02/answer-what-is-bernard-singing-about.html",
+  "date": "2020-02-19",
+  "title": "Answer: What is Bernard singing about?",
+  "kind": "answer",
+  "question": "Identify a festival, song history, lyrics and costume from a video.",
+  "lessons": [
+   {
+    "strategy": "Look up every unknown word you meet; here 'Armailli' unlocked the job and costume.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use Google Translate for foreign pages and accept that some languages (Arpitan) have no translator.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use Wikimedia Commons file pages: the 'file usage' list shows other pages using the image and gives useful terms.",
+    "how": "[ Armailli costume ] to a Commons file, then usage list.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Run reverse image search on a still from a video to find related event imagery.",
+    "how": "",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8947996993147186786",
+  "url": "https://searchresearch1.blogspot.com/2020/03/answer-does-banning-plastic-bags.html",
+  "date": "2020-03-09",
+  "title": "Answer: Does banning plastic bags actually help? How can you find out?",
+  "kind": "answer",
+  "question": "Find a study cited in a podcast, its data source, the technical term for the effect, and other studies.",
+  "lessons": [
+   {
+    "strategy": "To get past a paywall, look for preprints on repositories using filetype:pdf and the exact title in quotes.",
+    "how": "[ filetype:pdf \"exact title\" ] found an SSRN preprint.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Retrieving full text of cited studies."
+   },
+   {
+    "strategy": "Trace data provenance by reading the methods section: who collected the data, sample, and how representative it is.",
+    "how": "Read how store scanner data was sampled.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Evaluating evidence quality for claims."
+   },
+   {
+    "strategy": "When a paper uses a word in a special sense, treat it as a technical term and search it with a field name.",
+    "how": "'leakage', then [ leakage economics ] in Scholar.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Seek contrasting studies from other places for context.",
+    "how": "[ how well do plastic bag bans work ].",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2343485996257732005",
+  "url": "https://searchresearch1.blogspot.com/2020/03/answer-when-do-you-need-to-provide.html",
+  "date": "2020-03-18",
+  "title": "Answer: When do you need to provide context?",
+  "kind": "answer",
+  "question": "How do definitions and counting rules change answers to simple factual questions?",
+  "lessons": [
+   {
+    "strategy": "Define the terms in the question (what counts as a country, a language) before accepting a number; different bodies count differently.",
+    "how": "Compared UN count, partially recognized states, self-declared states.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Counts of states, languages or groups depend on definitions and who recognizes whom."
+   },
+   {
+    "strategy": "State the source, date and method with any answer; give context rather than a bare figure.",
+    "how": "'According to the UN there are 195...'",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Reports should say who counted what and when."
+   },
+   {
+    "strategy": "Check different engines; direct answer boxes may be wrong or use a different definition.",
+    "how": "Google, Bing and Wolfram Alpha gave different counts for languages in India.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Featured answers should not be taken at face value."
+   },
+   {
+    "strategy": "Use 'People also ask' items to spot hidden ambiguity in a question.",
+    "how": "",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ }
+]

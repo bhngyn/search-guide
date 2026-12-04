@@ -1,0 +1,808 @@
+[
+ {
+  "id": "3603578605806785532",
+  "url": "https://searchresearch1.blogspot.com/2016/03/answer-do-you-know-way.html",
+  "date": "2016-03-14",
+  "title": "Answer: Do you know the way...",
+  "kind": "answer",
+  "question": "Which country does a straight NE flight from Vancouver reach first?",
+  "lessons": [
+   {
+    "strategy": "A straight line on a flat web map is not a straight path on the globe; bearings and routes must be computed as great-circle paths.",
+    "how": "Learn the terms (azimuth, great circle), then use a great-circle mapping tool with a start point and initial heading; cross-check with a second tool.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Bearing and line-of-sight claims in geolocation fail if map projection is ignored."
+   },
+   {
+    "strategy": "When a question's wording is odd or technical, search for the underlying concept first, then look for a tool that does the computation for you.",
+    "how": "Query the concept definitions, then find calculators (great circle mappers, unit converters, search-bar calculator).",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Avoids intuiting spatial answers by eye."
+   },
+   {
+    "strategy": "Watch units and conversions when pulling figures from text (statute vs nautical miles) before concluding feasibility.",
+    "how": "Use the search box's built-in conversion and arithmetic.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5818740748799242521",
+  "url": "https://searchresearch1.blogspot.com/2016/03/pollen-and-geology-leads-to.html",
+  "date": "2016-03-18",
+  "title": "Pollen and geology leads to SearchResearch",
+  "kind": "other",
+  "question": "Personal curiosity about rain patterns linked to terrain gaps and pollen.",
+  "lessons": [
+   {
+    "strategy": "Finding the right map can hinge on using the specialist vocabulary: a precipitation map worked where a rainfall map did not.",
+    "how": "Swap lay terms for field terms; note new words (e.g., palynology) that open a literature.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "9058299377046273796",
+  "url": "https://searchresearch1.blogspot.com/2016/03/answer-finding-out-about-technical.html",
+  "date": "2016-03-21",
+  "title": "Answer: Finding out about a technical conference...",
+  "kind": "answer",
+  "question": "Find best paper, past keynotes and other facts about an academic conference.",
+  "lessons": [
+   {
+    "strategy": "Late-breaking facts (awards) may be absent from an official site but present on social media; search the event hashtag plus the topic.",
+    "how": "Search the conference hashtag with 'best paper'; confirm on the official site afterward.",
+    "category": "verification-and-provenance",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Event outcomes often surface first on social posts."
+   },
+   {
+    "strategy": "Organizations merge, split and rename; follow predecessor events to find older records.",
+    "how": "Read the 'about' page for lineage; check Google Scholar for the name transition.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Entities you research may exist under earlier names."
+   },
+   {
+    "strategy": "Image file names and embedded metadata can contain the clue you need.",
+    "how": "Inspect the file name and EXIF of supplied images.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Basic image triage step."
+   },
+   {
+    "strategy": "To identify a plant or animal, search for the kind of thing plus 'identification' and use a specialist ID tool, filtering by location and colour.",
+    "how": "Wildflower ID site with coordinates and colour filter.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Flora can help date and place photos."
+   },
+   {
+    "strategy": "Superlative claims ('largest') are marketing; collect several sources and compare what exactly is being measured.",
+    "how": "Vary query wording (largest, biggest, international) and add 'attendees' to surface counts.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Self-promotional claims need independent corroboration."
+   },
+   {
+    "strategy": "Check word origins with historical corpora and dictionaries; wrong dates on book records can come from multivolume sets.",
+    "how": "Etymology dictionary, Google Books, Ngram viewer.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Dating hazards in book metadata."
+   }
+  ]
+ },
+ {
+  "id": "2228233264387730025",
+  "url": "https://searchresearch1.blogspot.com/2016/03/answer-whats-unexpected-connection.html",
+  "date": "2016-03-28",
+  "title": "Answer: What's the unexpected connection between these two?",
+  "kind": "answer",
+  "question": "Identify two historical figures from gravestone and statue photos and the story linking them.",
+  "lessons": [
+   {
+    "strategy": "Read carefully and build a timeline; a plausible assumed sequence of events can contradict dates in the sources.",
+    "how": "Compare death date against the event date; consult a detailed chronology in a book source.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Chronology errors are a common failure in event reconstruction."
+   },
+   {
+    "strategy": "Writing a short mini-essay laying out all facts exposes gaps and contradictions in your reasoning.",
+    "how": "Draft a narrative with dates and sources before concluding.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Forces consistency checks on a case file."
+   },
+   {
+    "strategy": "Photo EXIF coordinates plus a map lookup identify where a picture was taken, which in turn identifies the subject.",
+    "how": "Read lat/long from metadata, paste into a map.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Basic metadata geolocation."
+   },
+   {
+    "strategy": "Search both names together in quotes, then turn to Google Books for detailed accounts when web pages are shallow.",
+    "how": "[ \"Name A\" \"Name B\" ], then book search.",
+    "category": "people-and-organizations",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finding links between persons."
+   }
+  ]
+ },
+ {
+  "id": "4365093312069628069",
+  "url": "https://searchresearch1.blogspot.com/2016/04/answer-body-modifications.html",
+  "date": "2016-04-04",
+  "title": "Answer: Body modifications?",
+  "kind": "answer",
+  "question": "Find names for tooth wear patterns and the most commonly modified bone.",
+  "lessons": [
+   {
+    "strategy": "Use the AROUND(n) proximity operator to find pages where two concepts appear near each other without being adjacent.",
+    "how": "[ tailor AROUND(5) tooth ]; also for two person names in one document.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Co-occurrence of names or terms within a document."
+   },
+   {
+    "strategy": "When the engine does not equate your lay phrase with the technical one, supply your own synonym, then confirm the jargon with a quoted-phrase search.",
+    "how": "Try 'tailor' for 'habitual sewer'; then search the discovered term in quotes.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Technical terms unlock authoritative sources."
+   },
+   {
+    "strategy": "Start with an umbrella term to learn the category structure, then compare subtypes to answer 'which is most common'.",
+    "how": "Read an overview article, then rank the listed items.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8396122062857132656",
+  "url": "https://searchresearch1.blogspot.com/2016/04/answer-when-you-want-just-headlines.html",
+  "date": "2016-04-12",
+  "title": "Answer: When you want just the headlines...",
+  "kind": "answer",
+  "question": "Search news headlines only, within a region and date range, on a local government topic.",
+  "lessons": [
+   {
+    "strategy": "Use the news advanced search to restrict terms to headlines, set date range and publisher location; default news search also matches body text.",
+    "how": "Hidden advanced news search dropdown: terms in headline, date range, location.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Systematic media monitoring on a topic and period."
+   },
+   {
+    "strategy": "The location filter reflects where the publisher is based, not where the story is set; widen region if results are thin and then filter manually.",
+    "how": "Retry with state or country scope.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Filter semantics can silently mislead coverage counts."
+   }
+  ]
+ },
+ {
+  "id": "5638259218077707762",
+  "url": "https://searchresearch1.blogspot.com/2016/04/answer-part-2-when-you-want-just.html",
+  "date": "2016-04-13",
+  "title": "Answer (part 2): When you want just the headlines...",
+  "kind": "answer",
+  "question": "Turn a set of news results into a count of articles over time.",
+  "lessons": [
+   {
+    "strategy": "Work backwards from the desired output (a histogram) and plan the pipeline of steps before collecting data.",
+    "how": "Plan: collect, copy results to text, extract dates, clean, sort, chart.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Structures media-coverage analysis."
+   },
+   {
+    "strategy": "Raise results per page to capture up to 100 results, copy the page as plain text, then extract dates with grep and awk or a spreadsheet.",
+    "how": "Search settings for 100 results; regex for year; awk to print last fields; Google Sheets for monthly counts.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Quantifying coverage over time from search results."
+   },
+   {
+    "strategy": "Counting items over time reveals how much attention a topic receives.",
+    "how": "Month or week bins in a spreadsheet.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Detect spikes in coverage."
+   }
+  ]
+ },
+ {
+  "id": "8816851396646180385",
+  "url": "https://searchresearch1.blogspot.com/2016/04/answer-how-well-do-medical-results.html",
+  "date": "2016-04-18",
+  "title": "Answer: How well do medical results stand the test of time?",
+  "kind": "answer",
+  "question": "How many 1920s Nobel Medicine results are still believed true?",
+  "lessons": [
+   {
+    "strategy": "Treat well-regarded findings as provisional: check each claim against later literature rather than trusting the original acclaim.",
+    "how": "List the awards from the prize body, then research each topic's current status.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Old authoritative sources may be superseded."
+   },
+   {
+    "strategy": "Read beyond first results; context of the time explains why a result was accepted.",
+    "how": "Read multiple accounts per item.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5868630918905603441",
+  "url": "https://searchresearch1.blogspot.com/2016/04/answer-architectural-plant.html",
+  "date": "2016-04-25",
+  "title": "Answer: An architectural plant?",
+  "kind": "answer",
+  "question": "What links a plant at the base of columns to the columns?",
+  "lessons": [
+   {
+    "strategy": "To find the connection between two ideas, start with a generic query naming both and read for links; avoid queries that ask for the most common pairing when you want the surprising one.",
+    "how": "[ plant column ], then add context.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Add a context term for the domain (here 'architecture') to disambiguate and narrow results; use 'define' to learn unfamiliar terms.",
+    "how": "[ plants columns architecture ]; [ define acanthus ].",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Disambiguation of terms in specialist fields."
+   },
+   {
+    "strategy": "Identifying a specific style (Corinthian) lets you search a sharper query.",
+    "how": "[ Corinthian column plants ]",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2491744949518844844",
+  "url": "https://searchresearch1.blogspot.com/2016/05/answer-what-are-those-smoke-plumes.html",
+  "date": "2016-05-03",
+  "title": "Answer: What are those smoke plumes?",
+  "kind": "answer",
+  "question": "Explain smoke plumes seen from an airliner window given date, rough place and flight number.",
+  "lessons": [
+   {
+    "strategy": "Do not trust stated time and place; reconstruct them. Use a flight number and archived flight tracks to compute where the plane was at a given time.",
+    "how": "Flight tracker with history (FlightAware), interpolate position by elapsed fraction of flight.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Placing a photo taken in flight."
+   },
+   {
+    "strategy": "Check the event against dated satellite imagery and fire/smoke data layers for that day.",
+    "how": "NASA Worldview with corrected-reflectance layer; NOAA hazard mapping smoke/fire KML into Google Earth.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Corroborating fires, smoke and burns on a given date."
+   },
+   {
+    "strategy": "Use news search with required terms to test hypotheses, and adopt the vocabulary the articles use (controlled burn, permits).",
+    "how": "intext: operator with place and date; add 'permits' to find agency burn records.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Triangulate: independent sources (flight path, satellite, fire data, news) should agree; ask what to do if they do not.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Core verification habit."
+   },
+   {
+    "strategy": "Read data-set descriptions closely; they point to other resources.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7043745141346120321",
+  "url": "https://searchresearch1.blogspot.com/2016/05/answer-which-animals-are-associated.html",
+  "date": "2016-05-10",
+  "title": "Answer: Which animals are associated with what professions?",
+  "kind": "answer",
+  "question": "Find animals symbolically tied to professions.",
+  "lessons": [
+   {
+    "strategy": "When a concept is hard to describe, imagine the phrasing authors would use and search that pattern, using wildcards inside quotes.",
+    "how": "[ \"symbol of *\" profession ]",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Cycle through synonyms on both sides of the relationship (emblem, mascot, symbol; job, profession, vocation).",
+    "how": "",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Switch result types: image search was more productive than web for symbols.",
+    "how": "",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Visual symbols and insignia."
+   },
+   {
+    "strategy": "Replace vague category terms with specific instances, and ask your network, which can supply what search cannot.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7206252411604149830",
+  "url": "https://searchresearch1.blogspot.com/2016/05/answer-in-middle-of-nowhere.html",
+  "date": "2016-05-17",
+  "title": "Answer: In the middle of nowhere?",
+  "kind": "answer",
+  "question": "Identify and research an unlabeled site from its coordinates in Greenland.",
+  "lessons": [
+   {
+    "strategy": "Identify an unlabeled installation by trying a category list for the region, or the Photos layer in Google Earth, which can carry names.",
+    "how": "[ list of research stations in Greenland ]; Earth Photos option.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Naming unknown facilities at coordinates."
+   },
+   {
+    "strategy": "Check the operator's own site and blogs, and note which are stale; read carefully, since misreading is the main error source.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Assess currency of official sources."
+   },
+   {
+    "strategy": "Pull weather for a past date from the station's data, and convert units before computing wind chill.",
+    "how": "Station weather data page; conversion and wind-chill calculators.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Weather at time of an event."
+   }
+  ]
+ },
+ {
+  "id": "6159777506341102903",
+  "url": "https://searchresearch1.blogspot.com/2016/05/answer-questions-that-come-up-fair-bit.html",
+  "date": "2016-05-23",
+  "title": "Answer: Questions that come up during travel...",
+  "kind": "answer",
+  "question": "Identify a flowering tree, where to see it, and a person depicted on a teapot.",
+  "lessons": [
+   {
+    "strategy": "If a full-image reverse search fails, crop to the key subject; this can match images other people reuse.",
+    "how": "Crop the face, run search by image, then reverse-search a recurring avatar.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Standard tactic for identifying a person or object in a photo."
+   },
+   {
+    "strategy": "Add a guessed role or context to an image query, use 'visually similar', then verify with a text+image query and a comparison search on the candidate.",
+    "how": "[ teapot Naser al-Din Shah Qajar ]",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Confirm tentative identification before accepting."
+   },
+   {
+    "strategy": "Plain-language questions sometimes work well when many pages answer them.",
+    "how": "[ where can I see jacarandas in San Diego ]",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Try multiple paths; one failing path should not end the search.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3576768284344723884",
+  "url": "https://searchresearch1.blogspot.com/2016/05/answer-whats-in-common.html",
+  "date": "2016-05-30",
+  "title": "Answer: What's in common?",
+  "kind": "answer",
+  "question": "Find what links several floods and several flowers.",
+  "lessons": [
+   {
+    "strategy": "Search each item separately and compare results side by side to see the shared factor; use large or multiple screens.",
+    "how": "Open results in adjacent windows.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Comparing incidents for common causes."
+   },
+   {
+    "strategy": "Start broad and omit exact dates in early queries; add precision only if needed.",
+    "how": "",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Date inexactness in reports can exclude relevant hits."
+   },
+   {
+    "strategy": "Someone may already have worked out the connection; search all items together.",
+    "how": "[ bougainvillea dogwood poinsettia ]",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "36660737028763946",
+  "url": "https://searchresearch1.blogspot.com/2016/06/answer-how-much-background-knowledge.html",
+  "date": "2016-06-06",
+  "title": "Answer: How much background knowledge should you have?",
+  "kind": "answer",
+  "question": "How much must a researcher know without looking it up?",
+  "lessons": [
+   {
+    "strategy": "Background knowledge and quick estimation let you spot errors and connections; a few base facts enable sanity checks.",
+    "how": "Estimate orbit distance per day, upload time; check units (bits vs bytes).",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Sanity-checking claims and data."
+   },
+   {
+    "strategy": "Learn field-specific terms so you can pose sensible questions; look up basics like dates quickly when in doubt.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5919772903459327989",
+  "url": "https://searchresearch1.blogspot.com/2016/06/answer-looking-up-tilts.html",
+  "date": "2016-06-14",
+  "title": "Answer: Looking up TILTs?",
+  "kind": "answer",
+  "question": "Follow up on odd things noticed in a day (eels, X-ray uses, a church carving).",
+  "lessons": [
+   {
+    "strategy": "Keep a tagged note of things you want to look up, so you can find them later.",
+    "how": "Hashtag label in notes.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "For broad overview, run several differently-worded versions of a query; results differ markedly.",
+    "how": "[ fish leaping to attack ] and variants.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Wider coverage before narrowing."
+   },
+   {
+    "strategy": "Use OR for spelling variants and a time word to get at historical practice.",
+    "how": "[ historic xray OR \"x-ray\" uses ]",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Try reverse image search even on poor photos; describe iconography in words to identify an object, then a date-range search for events.",
+    "how": "[ Virgin Mary heart seven swords ]; number range 1..7 in date.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4655446489401115888",
+  "url": "https://searchresearch1.blogspot.com/2016/06/why-searchresearch-skills-matter-in.html",
+  "date": "2016-06-17",
+  "title": "Why SearchResearch skills matter in education",
+  "kind": "other",
+  "question": "Why research skills matter more as information access grows.",
+  "lessons": [
+   {
+    "strategy": "Knowing how to find, verify and synthesize across sources matters more than holding facts, yet some background is still needed to recognise what you find.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4281226968584927526",
+  "url": "https://searchresearch1.blogspot.com/2016/06/answer-what-was-that-word-again.html",
+  "date": "2016-06-21",
+  "title": "Answer: What was that word again?  Effective searching with old terms.",
+  "kind": "answer",
+  "question": "Find period-appropriate terms for diseases and places when searching historic sources.",
+  "lessons": [
+   {
+    "strategy": "Old documents use different vocabulary; find period synonyms, then verify each is attested in the right era.",
+    "how": "[ diarrhea during the us civil war ], slang dictionaries, Ngram chart, Google Books by date range.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Searching historical records under era terms."
+   },
+   {
+    "strategy": "Read period newspapers directly (and their advertisements) to learn how things were described.",
+    "how": "Library of Congress newspaper collection, restrict dates, search a known place name.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Primary-source language discovery."
+   },
+   {
+    "strategy": "Restrict book search to a date range to test whether a term existed then; Ngram only covers 1800 onward.",
+    "how": "Google Books with custom range for 1700-1799.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Expect several terms for one concept and spelling variants.",
+    "how": "",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6675605122190551263",
+  "url": "https://searchresearch1.blogspot.com/2016/06/answer-intriguing-way-lake-can-be.html",
+  "date": "2016-06-27",
+  "title": "Answer: The intriguing way a lake can be dangerous",
+  "kind": "answer",
+  "question": "Identify a lake disaster killing about 2000 people and its details.",
+  "lessons": [
+   {
+    "strategy": "Describe the event in plain obvious words first; it can work if you have a target in mind.",
+    "how": "[ killer lake ]",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Go to recognised expert sites (e.g., a geological survey) for in-depth sources, and adopt specialist terms you learn.",
+    "how": "",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Figures can differ by orders of magnitude between sources (feet vs metres); triangulate.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Numerical discrepancies need reconciliation."
+   }
+  ]
+ },
+ {
+  "id": "3557754364670236353",
+  "url": "https://searchresearch1.blogspot.com/2016/07/hats-badges-cloth.html",
+  "date": "2016-07-05",
+  "title": "Answer: Finding out what hats, badges, and patterns mean...",
+  "kind": "answer",
+  "question": "Identify headwear, badges and patterns and their meaning.",
+  "lessons": [
+   {
+    "strategy": "Reverse image search often works even on cropped or edited images; run it before text guessing.",
+    "how": "",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Identifying uniforms and insignia."
+   },
+   {
+    "strategy": "Learn the exact term for an object (tartan, kepi) to focus later queries; narrow a too-broad query by adding the specific noun.",
+    "how": "[ Casablanca police hats ]",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Insignia vocabulary helps attribute units and origins."
+   }
+  ]
+ },
+ {
+  "id": "9003618630819785045",
+  "url": "https://searchresearch1.blogspot.com/2016/07/answer-wheres-ship-in-pic.html",
+  "date": "2016-07-11",
+  "title": "Answer: Where's the ship in the pic?",
+  "kind": "answer",
+  "question": "Locate a wreck in a beach photo and research its history.",
+  "lessons": [
+   {
+    "strategy": "Zoom into photos to spot small features; read EXIF location, then align Street View and map to determine camera direction.",
+    "how": "EXIF lat/long; Street View compass heading.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Standard photo geolocation workflow."
+   },
+   {
+    "strategy": "Use geotagged community maps (Maps place photos, Wikimapia), but trace claims back to origin using a rare quoted phrase.",
+    "how": "Quote a low-frequency sentence to find the source.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Detect copied or misattributed text."
+   },
+   {
+    "strategy": "Seek mutually independent sources, not re-use of one source.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Corroboration standard."
+   }
+  ]
+ },
+ {
+  "id": "6816382563601846401",
+  "url": "https://searchresearch1.blogspot.com/2016/07/answer-tools.html",
+  "date": "2016-07-18",
+  "title": "Answer: Tools!",
+  "kind": "answer",
+  "question": "Identify unusual specialist tools and their uses.",
+  "lessons": [
+   {
+    "strategy": "Add context terms that capture use or domain to resolve ambiguous names; sometimes drop the odd word and use the domain.",
+    "how": "[ fid use stained glass ], [ languid organ ]",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use video search for how-to demonstrations.",
+    "how": "",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "When a term fails, discover how people talk about the target and iterate query wording; inurl: can bias toward a site type like museums.",
+    "how": "[ \"kelp kiln\" ] to [ inurl:museum \"kelp burning\" ]",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2472674461376821786",
+  "url": "https://searchresearch1.blogspot.com/2016/07/answer-finding-connections-between_25.html",
+  "date": "2016-07-25",
+  "title": "Answer: Finding connections between people",
+  "kind": "answer",
+  "question": "Find relationships between pairs of people, companies and places.",
+  "lessons": [
+   {
+    "strategy": "Search both entities together in one query and open several results in tabs to compare accounts.",
+    "how": "[ Thomas Blake Glover Mitsubishi ]",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Linking people to organizations."
+   },
+   {
+    "strategy": "Use reverse image search to identify logos, places and people first.",
+    "how": "",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Read around the target; clues can appear in odd places, and spurious links are easy so require multiple sources.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Avoid false associations."
+   },
+   {
+    "strategy": "Be open to the possibility there is no connection.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ }
+]

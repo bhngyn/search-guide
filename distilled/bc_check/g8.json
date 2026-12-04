@@ -1,0 +1,8 @@
+{
+ "id": "g8",
+ "verdict": "fix",
+ "problems": [
+  "'slightly different angles' is not supported: the article says the off-nadir angle varies with each capture and recommends imagery taken at a large angle."
+ ],
+ "replacement": "Satellite images are not always taken straight down, and the angle changes from one capture to the next. Stepping through Google Earth's historical imagery can show the sides of buildings and the shadows of tall, thin objects that are hard to see from straight above."
+}

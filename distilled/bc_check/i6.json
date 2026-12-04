@@ -1,0 +1,8 @@
+{
+ "id": "i6",
+ "verdict": "fix",
+ "problems": [
+  "'Check your measuring tool against something you can measure yourself first' is not taught as a step; the author tested the tools against tape measurements to show accuracy. The article's advice is to corroborate results, for example by averaging several satellite measurements or asking the local authority or manufacturer."
+ ],
+ "replacement": "The reference object must be in the same image, at the same distance and angle from the camera, and its size must be known independently. Treat the result as an estimate and confirm it another way, for example by averaging measurements from several satellite images or asking the local authority or manufacturer."
+}

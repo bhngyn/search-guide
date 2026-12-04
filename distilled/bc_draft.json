@@ -1,0 +1,443 @@
+[
+ {
+  "id": "v1",
+  "chapter": "Verification & provenance",
+  "kind": "tech",
+  "name": "Test an analysis tool on quiet dates before trusting it",
+  "body": "Before you treat an automated layer, such as burn detection, damage detection or a classifier, as evidence, run it on the same area on dates when nothing happened. In one case, a satellite burn-detection script also flagged fires over the open water of Lake Chad on quiet dates, which undid a finding of scorched-earth attacks.",
+  "src": [
+   14
+  ]
+ },
+ {
+  "id": "v2",
+  "chapter": "Verification & provenance",
+  "kind": "tech",
+  "name": "Find the first uploader, not the aggregator",
+  "body": "Before you analyse footage that reached you second-hand, trace it to the account that first posted it. Popular aggregator accounts and livestream restreamers often recycle old clips, and some add explosion sounds to silent camera feeds.",
+  "src": [
+   37,
+   33
+  ]
+ },
+ {
+  "id": "v3",
+  "chapter": "Verification & provenance",
+  "kind": "tech",
+  "name": "A correct location does not prove the event",
+  "body": "Geolocating a clip to the claimed spot shows where it was filmed, not when. Places in conflict zones are often hit more than once, so date the footage as well. A quick first check is a reverse image search on stills from the video. A video shared in October 2023 as new rocket fire had been filmed in Gaza, but in May 2023.",
+  "src": [
+   32
+  ]
+ },
+ {
+  "id": "i1",
+  "chapter": "Images & video",
+  "kind": "tech",
+  "name": "Treat manipulation detectors as weak evidence",
+  "body": "Error level analysis and similar forensic tools often flag areas that were never edited. Look for an innocent explanation and an earlier copy first, and run several tools before you call an image doctored. When Bellingcat ran 13 tools on one disputed photo, only one flagged the edit that was claimed. Recycled old images are far more common than edited ones.",
+  "src": [
+   24
+  ]
+ },
+ {
+  "id": "i2",
+  "chapter": "Images & video",
+  "kind": "tech",
+  "name": "Date a photo from things that change",
+  "body": "List the features in the photo that change over time: shop signs, event banners, posters and building work. Search the event or campaign named on a banner to find its date, and collect other people's dated photos of the same front to bracket when a sign changed.",
+  "src": [
+   25
+  ]
+ },
+ {
+  "id": "i3",
+  "chapter": "Images & video",
+  "kind": "tech",
+  "name": "Gather every video of an event, starting with livestreams",
+  "body": "After a major event, search livestream platforms first, because they carry the earliest footage. Then search that day's uploads with the words and hashtags locals use, in their language. Reverse-search thumbnails and stills to find the original upload of each clip.",
+  "src": [
+   5,
+   4
+  ]
+ },
+ {
+  "id": "i4",
+  "chapter": "Images & video",
+  "kind": "tech",
+  "name": "Decode licence-plate formats",
+  "body": "Plate colour and format often show the type of vehicle and who issued the plate. In Russia, for example, black plates belong to military vehicles. A plate may not identify the owner, but it can show which ministry or branch is moving equipment. Formats differ by country, so look up the local scheme.",
+  "src": [
+   17
+  ]
+ },
+ {
+  "id": "i5",
+  "chapter": "Images & video",
+  "kind": "tech",
+  "name": "Read a symbol in context before labelling it",
+  "body": "Symbols used by extremists are often ambiguous or ironic, and many have innocent uses. Search the symbol and its variants, see where else it appears, and read what the poster wrote around it before you call it extremist.",
+  "src": [
+   22
+  ]
+ },
+ {
+  "id": "i6",
+  "chapter": "Images & video",
+  "kind": "extend",
+  "anchor": "**Measure using a known object in the frame.**",
+  "add": "The reference object must be in the same image, at the same distance and angle from the camera, and its size must be known independently. Check your measuring tool against something you can measure yourself first.",
+  "src": [
+   30
+  ]
+ },
+ {
+  "id": "i7",
+  "chapter": "Images & video",
+  "kind": "extend",
+  "anchor": "**Mine the file before searching the pixels.**",
+  "add": "Many Android phones name photos by date and time, for example `PXL_YYYYMMDD_HHMMSS`, and photos uploaded to Google Maps can keep those names, which date the photo.",
+  "src": [
+   40
+  ]
+ },
+ {
+  "id": "g1",
+  "chapter": "Geolocation & maps",
+  "kind": "tech",
+  "name": "Get the time from a shadow's length ratio",
+  "body": "The ratio of a shadow's length to the height of the object that casts it gives the sun's height in the sky, and so the time of day. You do not need the object's real size. It works best when the object and its shadow are side-on to the camera, on flat ground, and the lens is not a fisheye.",
+  "src": [
+   16
+  ]
+ },
+ {
+  "id": "g2",
+  "chapter": "Geolocation & maps",
+  "kind": "tech",
+  "name": "Use a known time and a shadow to narrow where",
+  "body": "If you know when a photo was taken and can measure an object against its shadow, the sun's height limits the possible locations to a band around the globe. That can cut a worldwide search to a few countries.",
+  "src": [
+   39
+  ]
+ },
+ {
+  "id": "g3",
+  "chapter": "Geolocation & maps",
+  "kind": "tech",
+  "name": "Use the sun to rule out candidate spots",
+  "body": "With a timestamp and a visible sun or shadows, the sun's direction shows which way the camera faced. Drop any candidate location where that geometry cannot match.",
+  "src": [
+   15
+  ]
+ },
+ {
+  "id": "g4",
+  "chapter": "Geolocation & maps",
+  "kind": "tech",
+  "name": "Search with big details, confirm with small ones",
+  "body": "Big details, such as the type of building, the brick pattern or a distinctive staircase, tell you where to look. Small details, such as cracks, a sign or a drain, confirm the match.",
+  "src": [
+   20
+  ]
+ },
+ {
+  "id": "g5",
+  "chapter": "Geolocation & maps",
+  "kind": "tech",
+  "name": "Search the map for combinations of features",
+  "body": "When nothing in a photo is unique on its own, query OpenStreetMap for places where several features sit close together, such as a fountain, tram tracks and a shop within 100 metres.",
+  "src": [
+   26
+  ]
+ },
+ {
+  "id": "g6",
+  "chapter": "Geolocation & maps",
+  "kind": "tech",
+  "name": "Grid a large search area and mark what you have checked",
+  "body": "Before you scan imagery by eye, lay a grid of squares over the area and mark each square as you clear it. You and anyone working with you can then see what has been covered.",
+  "src": [
+   38
+  ]
+ },
+ {
+  "id": "g7",
+  "chapter": "Geolocation & maps",
+  "kind": "tech",
+  "name": "Match the ridgeline where there is no street imagery",
+  "body": "In mountains and remote areas, render a 3D panorama from candidate coordinates and compare its skyline with the photo.",
+  "src": [
+   27,
+   18
+  ]
+ },
+ {
+  "id": "g8",
+  "chapter": "Geolocation & maps",
+  "kind": "tech",
+  "name": "Step through historical imagery to see the sides of things",
+  "body": "Satellite images are taken at slightly different angles. Stepping through Google Earth's historical imagery can show the sides of buildings and the shadows of tall, thin objects that are hard to see from straight above.",
+  "src": [
+   11
+  ]
+ },
+ {
+  "id": "g9",
+  "chapter": "Geolocation & maps",
+  "kind": "tech",
+  "name": "Check a satellite image's claimed date against dated imagery",
+  "body": "Compare field patterns and other changing features in a disputed satellite image with dated imagery of the same place. Bellingcat used this to argue that satellite images released by Russia's Ministry of Defence about the downing of flight MH17 were older than claimed. Google Earth can join strips taken on different dates, so check the date of each part of the view.",
+  "src": [
+   1,
+   0
+  ]
+ },
+ {
+  "id": "g10",
+  "chapter": "Geolocation & maps",
+  "kind": "tech",
+  "name": "Read the ground with more than true colour, then confirm",
+  "body": "Burnt villages show in satellite imagery as patches of ash where houses stood, blackened ground and exposed foundations. Infrared bands and band ratios such as NDVI, a vegetation index, show burning, crop health and other changes that true colour hides. Switch back to true colour to rule out cloud. NASA FIRMS heat detections point to fires, but routine and planned burning gives the same signal. Radar imagery from Sentinel-1 sees through cloud and darkness and can flag likely damage across a whole area, which you then confirm with optical imagery.",
+  "src": [
+   8,
+   19,
+   42,
+   46
+  ]
+ },
+ {
+  "id": "p1",
+  "chapter": "People, organizations & specialized collections",
+  "kind": "tech",
+  "name": "Link anonymous sites through shared tracking IDs",
+  "body": "Sites run by the same operator often share an analytics or advertising ID in their page source. Search the ID in quotes and in reverse-lookup services, then confirm each match in the page source yourself. Google retired its older Universal Analytics IDs, which start with UA-, so look for them in Wayback Machine copies of the pages.",
+  "src": [
+   35,
+   2
+  ]
+ },
+ {
+  "id": "p2",
+  "chapter": "People, organizations & specialized collections",
+  "kind": "tech",
+  "name": "Find out who processes a site's payments",
+  "body": "Go to the site's checkout and look in the page source or the browser's developer tools for the payment provider's script, for example one loaded from `js.stripe.com`. Mainstream processors ban many abusive services, so the processor is both a lead and a point of pressure.",
+  "src": [
+   36
+  ]
+ },
+ {
+  "id": "p3",
+  "chapter": "People, organizations & specialized collections",
+  "kind": "tech",
+  "name": "Read company filings, not just the summary",
+  "body": "Company registries hold filing histories that name officers and owners. The UK's Companies House is free to search. OpenCorporates searches registries in many countries at once. EDGAR full-text search finds a name across US securities filings.",
+  "src": [
+   3,
+   29,
+   34
+  ]
+ },
+ {
+  "id": "p4",
+  "chapter": "People, organizations & specialized collections",
+  "kind": "tech",
+  "name": "Search ad libraries for who pays to reach whom",
+  "body": "Meta's Ad Library shows ads by advertiser or keyword, with spending details for political ads. It shows ads that are running now unless you choose all ads, which includes past campaigns.",
+  "src": [
+   41
+  ]
+ },
+ {
+  "id": "p5",
+  "chapter": "People, organizations & specialized collections",
+  "kind": "tech",
+  "name": "Track aircraft by serial number and registration, then rule out the routine",
+  "body": "An aircraft keeps its registration, while its call sign can change from flight to flight. Look it up by registration, and use more than one tracker and plane-spotter photo site, because each covers different aircraft. Before you read meaning into a flight, rule out the ordinary explanation.",
+  "src": [
+   13,
+   45,
+   37
+  ]
+ },
+ {
+  "id": "p6",
+  "chapter": "People, organizations & specialized collections",
+  "kind": "tech",
+  "name": "On censored internets, search domestic platforms and archive at once",
+  "body": "In China, many foreign platforms are blocked and some official records have been removed. Domestic platforms such as Xiaohongshu, also called Rednote, are often the best source. Archive what you find straight away. Many mainland platforms need a Chinese phone number tied to a real identity.",
+  "src": [
+   47,
+   23
+  ]
+ },
+ {
+  "id": "q1",
+  "chapter": "Query craft & operators",
+  "kind": "tech",
+  "name": "Look for words that mix two alphabets",
+  "body": "In Kyrgyzstan, tenders were hidden from searches by typing Latin letters that look the same as Cyrillic ones. In procurement and registry databases, search for words that mix two alphabets, or try every look-alike spelling.",
+  "src": [
+   9
+  ]
+ },
+ {
+  "id": "q2",
+  "chapter": "Query craft & operators",
+  "kind": "tech",
+  "name": "In a language you don't read, build a glossary first",
+  "body": "Start with an overview of who the actors are. Then list the names of groups, factions and places in the original script, and search with those terms. Use text recognition (OCR) and machine translation on posters, banners and text in videos.",
+  "src": [
+   7
+  ]
+ },
+ {
+  "id": "a1",
+  "chapter": "Archives & the past",
+  "kind": "tech",
+  "name": "Archive at the moment you first see it",
+  "body": "Save every post you rely on when you first see it, to more than one archive. Bellingcat recommends archive.today alongside the Wayback Machine for social media posts. At the European Court of Human Rights, archived copies from 2014 answered a claim that Bellingcat had doctored a soldier's photo.",
+  "src": [
+   21,
+   6
+  ]
+ },
+ {
+  "id": "s1",
+  "chapter": "Sensemaking & the research process",
+  "kind": "tech",
+  "name": "Don't let your research tip off the subject",
+  "body": "Messaging apps fetch a preview of any link you paste, and that request can show a site's owner that the site is being discussed. Avoid pasting target links into chats. On platforms that show who viewed a profile, such as LinkedIn, switch on private viewing first.",
+  "src": [
+   10,
+   12
+  ]
+ },
+ {
+  "id": "ai1",
+  "chapter": "Searching with AI — and checking it",
+  "kind": "tech",
+  "name": "Treat an AI-image detector as weak on compressed images",
+  "body": "In Bellingcat's 2023 test, a detector did well on large original images but missed many compressed AI images, and compressed copies are what investigators usually have. Treat a detector's verdict as one signal, never as proof.",
+  "src": [
+   31
+  ]
+ },
+ {
+  "id": "ai2",
+  "chapter": "Searching with AI — and checking it",
+  "kind": "tech",
+  "name": "Use a language model to narrow a geolocation, never to finish it",
+  "body": "In Bellingcat's tests from 2023 to 2026, models often named the right region or city but often missed the exact spot, and stated wrong answers with confidence. A newer model sometimes did worse than an older one. Treat the model's answer as a search area to check yourself.",
+  "src": [
+   48,
+   43,
+   44,
+   28
+  ]
+ },
+ {
+  "id": "t1",
+  "chapter": "Archives & the past",
+  "kind": "tool",
+  "text": "**archive.today (archive.ph) for saving social media posts** (2018): [unverified]. Use it alongside the Wayback Machine.",
+  "src": [
+   6
+  ]
+ },
+ {
+  "id": "t2",
+  "chapter": "Images & video",
+  "kind": "tool",
+  "text": "**InVID-WeVerify browser plugin for video keyframes and thumbnails** (2017): [unverified].",
+  "src": [
+   4
+  ]
+ },
+ {
+  "id": "t3",
+  "chapter": "Images & video",
+  "kind": "tool",
+  "text": "**Bellingcat Filename Finder for Google Maps photo file names** (2024): [unverified].",
+  "src": [
+   40
+  ]
+ },
+ {
+  "id": "t4",
+  "chapter": "Searching with AI — and checking it",
+  "kind": "tool",
+  "text": "**AI or Not image detector** (2023): [unverified]. The accuracy figures are from 2023, and newer detectors exist.",
+  "src": [
+   31
+  ]
+ },
+ {
+  "id": "t5",
+  "chapter": "Geolocation & maps",
+  "kind": "tool",
+  "text": "**Bellingcat OpenStreetMap Search** (2023), **Search Grid Generator** (2024) and **ShadowFinder** (2024): [unverified].",
+  "src": [
+   26,
+   38,
+   39
+  ]
+ },
+ {
+  "id": "t6",
+  "chapter": "Geolocation & maps",
+  "kind": "tool",
+  "text": "**PeakVisor for ridgeline panoramas** (2023): [unverified]. Some features are paid.",
+  "src": [
+   27
+  ]
+ },
+ {
+  "id": "t7",
+  "chapter": "Geolocation & maps",
+  "kind": "tool",
+  "text": "**Bellingcat radar damage map from Sentinel-1** (2026): [unverified].",
+  "src": [
+   46
+  ]
+ },
+ {
+  "id": "t8",
+  "chapter": "People, organizations & specialized collections",
+  "kind": "tool",
+  "text": "**Companies House** (2017) and **OpenCorporates** (2023) company registries: [unverified]. Check OpenCorporates' current terms for API access.",
+  "src": [
+   3,
+   29
+  ]
+ },
+ {
+  "id": "t9",
+  "chapter": "People, organizations & specialized collections",
+  "kind": "tool",
+  "text": "**EDGAR full-text search of US securities filings** (2023): [unverified].",
+  "src": [
+   34
+  ]
+ },
+ {
+  "id": "t10",
+  "chapter": "People, organizations & specialized collections",
+  "kind": "tool",
+  "text": "**Meta Ad Library** (2024): [unverified]. Exporting results needs a logged-in account.",
+  "src": [
+   41
+  ]
+ },
+ {
+  "id": "t11",
+  "chapter": "People, organizations & specialized collections",
+  "kind": "tool",
+  "text": "**ADS-B Exchange flight tracking** (2019): [unverified]. Bellingcat's Turnstone (2026) searches many flights at once; the hosted version is by request.",
+  "src": [
+   13,
+   45
+  ]
+ }
+]

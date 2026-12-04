@@ -1,0 +1,11 @@
+{
+ "nn": "20",
+ "verdict": "pass",
+ "remaining": [
+  "All first-round failures are fixed and backed by the post. 'Funerary cults' is defined where it first appears (it is ChatGPT's term in the post). Horemheb and Akhenaten are identified. The unsupported claim 'which the chatbot had blended' is replaced by the post's own 'several generations ... looked doubtful' and Russell's remark that he had not thought about it. The Lesson no longer claims the chatbot blended the two. ChatGPT's 'few hundred years' for state cults is added. The 'later steps use' sentence is removed.",
+  "No new problem found. Optional: 'free account' (step 3) is slightly more than the post ('login') and the tool note (lessons.md 334: 'account needed for lending')."
+ ],
+ "fixes": [
+  "(optional) Step 3: 'where a free account lets you borrow a book' -> 'where an account lets you borrow a book'"
+ ]
+}

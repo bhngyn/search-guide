@@ -1,0 +1,9 @@
+{
+ "id": "g1",
+ "verdict": "fix",
+ "problems": [
+  "Omits a stated condition: the location and date must be known to turn sun height into a time.",
+  "Omits the article's warning that a shadow reaches a given length twice a day, so its direction must be checked."
+ ],
+ "replacement": "If you know the place and date, the ratio of a shadow's length to the height of the object that casts it gives the sun's height, and so the time of day. You do not need the object's real size. Check the shadow's direction, since each length occurs morning and afternoon. It works best with the object side-on to the camera, flat ground and no fisheye lens."
+}

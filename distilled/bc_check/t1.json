@@ -1,0 +1,8 @@
+{
+ "id": "t1",
+ "verdict": "fix",
+ "problems": [
+  "The article names archive.today and its mirrors archive.is, archive.li and archive.ch, not archive.ph."
+ ],
+ "replacement": "**archive.today (archive.is) for saving social media posts** (2018): [unverified]. Use it alongside the Wayback Machine."
+}

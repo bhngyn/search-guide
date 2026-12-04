@@ -1,0 +1,28 @@
+{
+ "nn": "03",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "fail: the hint refers to 'the events in the story' before any story is told (first in Path steps 1-2); step 2 says 'the frozen lake' before Delavan Lake is named and never says what happened to the body, yet steps 4 and 7 speak of 'the lake burial'; step 2's 'lake bone thought to be a mastodon's' does not say how it connects to Juliet",
+  "3": "fail: 'Look for sources written in the same weeks as the events' states the key move (reports from the time) rather than pointing to it",
+  "4": "pass",
+  "5": "fail: step 6 'Russell checked and found Jacobs was the model for both stamp and statue' does not say what he checked or what it returned",
+  "6": "pass",
+  "7": "pass",
+  "8": "pass",
+  "9": "fail: 'an Arcadia local-history book' uses a publisher name without saying it is one",
+  "10": "pass",
+  "13": "pass: Newspapers.com and Google Books have [still works] notes"
+ },
+ "fixes": [
+  "Hint: point without stating the key move, and do not refer to 'the story' before it is told (e.g. 'Ask who first wrote each detail down, and when').",
+  "Step 2: 'her body was pulled onto the frozen lake' -> name the lake and say, from the source, what happened to the body, so 'lake burial' in steps 4 and 7 is introduced.",
+  "Step 2: say, from the source, how the 1931 'lake bone thought to be a mastodon's' relates to Juliet.",
+  "Step 6: replace 'Russell checked and found' with what source he checked and what it said.",
+  "Step 4: 'an Arcadia local-history book' -> 'a local-history book from Arcadia Publishing'.",
+  "Steps 6: 'A reader explained the clown' -> say a reader of the blog.",
+  "Answer (optional): add that the Mabie poster (step 5) confirms both elephants were real.",
+  "Note (not scored): 'Russell' is never described within the case; acceptable only if the page intro introduces him."
+ ]
+}

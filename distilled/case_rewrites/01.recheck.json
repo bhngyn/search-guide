@@ -1,0 +1,18 @@
+{
+ "nn": "01",
+ "verdict": "pass",
+ "remaining": [
+  "All first-round failures are fixed. Arithmetic rechecked: 90 kg = 198.4 lb (book prints 190 lb; case says about 198, correct); 2,300 kg/ha = 2,052 lb/acre (case 'about 2,050', matches post 2052.0); 300 g x 365 = 109.5 kg = 241.4 lb (post says 204 lb; case 'about 241', correct); 2,000/200 = 10 fish needed (matches post); 4,046.86 / 300 = 13.49 plots per acre, x 4 fish = 54.0 fish per acre, 5.4 times the 10 needed (case 'about 54', 'five times', correct). The post does label 13.5 as fish per acre, so the case's correction is accurate.",
+  "Criterion 11: step 7 'That figure first appears in the 1984 textbook' adds a claim the post does not make. The post shows only that Wikipedia and EOL cite the textbook and that the textbook gives no source; it does not establish the textbook as the first appearance.",
+  "Criterion 5: step 4 ends with the conversion to about 2,050 lb per acre but does not say why it mattered: it matches the museum's ton (2,000 lb) per acre.",
+  "Criterion 10 (minor): 'the post' in steps 4, 5 and 6 refers to the source as an object; elsewhere the case uses Russell. 'divides an acre by 300' must be read twice (an acre in square metres)."
+ ],
+ "fixes": [
+  "Step 7: 'That figure first appears in the 1984 textbook, which gives no source.' -> 'That figure traces back to the 1984 textbook, which gives no source.'",
+  "Step 4: 'He converted 2,300 kg per hectare to about 2,050 lb per acre.' -> 'He converted 2,300 kg per hectare to about 2,050 lb per acre, which matches the museum's ton per acre.'",
+  "Step 4: 'The sentence the post quotes gives no time period.' -> 'The sentence Russell quotes from it gives no time period.'",
+  "Step 5: 'The post calls this 204 lb.' -> 'Russell calls this 204 lb.'",
+  "Step 6: 'The post divides an acre by 300 and calls the result, 13.5, fish per acre. That is plots per acre.' -> 'Russell divides the 4,047 square metres in an acre by 300 and calls the result, 13.5, fish per acre. But 13.5 is the number of plots in an acre.'"
+ ],
+ "lead": "remaining fixes applied verbatim by lead"
+}

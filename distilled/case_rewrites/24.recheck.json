@@ -1,0 +1,9 @@
+{"nn": "24", "verdict": "pass",
+ "remaining": [
+  "All first-round failures fixed and backed by posts 6591895360367910435 and 4731918391054342729: the spoiling 'Later steps use... a model-airplane club's website' sentence is gone; the Hint points only at the car-like shapes as a scale; the Key move is now conditional ('If the strip is too small...'); step 6 says 'a followup post'; the answer says the club moved onto the site in 1999 (club history) and the field was torn up on September 30, 2008 (Pete Johnson's blog, cited in the followup); 'track bed' and 'ran south from San Francisco' are gone and the Daly City line matches the post; step 3 keeps Russell's VTOL/STOL hedge and staging-area point; step 1 says Google Earth Pro, matching the [still works] note.",
+  "No new facts outside the posts; new title does not give away the answer; thin-line dates correctly marked as not given.",
+  "Minor, not failing (criterion 10): step 3 'Russell allowed only for aircraft that take off vertically or in a very short distance.' is slightly hard to parse."
+ ],
+ "fixes": [
+  "Optional, step 3: 'Russell allowed only for aircraft that take off vertically or in a very short distance. He said the staging area and ramps were too small even for those.' -> 'Russell noted that only aircraft that take off vertically or in a very short distance might use a strip that size, and that its staging area and ramps were too small even for those.'"
+ ]}

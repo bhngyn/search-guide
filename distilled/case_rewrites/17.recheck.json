@@ -1,0 +1,11 @@
+{
+ "nn": "17",
+ "verdict": "pass",
+ "remaining": [
+  "All five first-round failures fixed and backed by the posts: coordinates in a comment (answer post: 'the lat/long that I left in the comment'), Hint now points to the map and local documents without telling the move, H piles glossed, height 2 to 2.4 m, 'no readable text' removed. The First instinct no longer contains a 'later steps use' line.",
+  "No new problem found. One optional item, not a reason to fail: step 4 says the Goleta History page and Wikipedia 'agree'. The post says only that Wikipedia added 'a bit more colorful details'."
+ ],
+ "fixes": [
+  "(optional) Step 4: 'The Goleta History page on the attack and a Wikipedia article agree.' -> 'The Goleta History page on the attack gives the dates and events, and a Wikipedia article adds detail.'"
+ ]
+}

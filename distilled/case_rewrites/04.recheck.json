@@ -1,0 +1,3 @@
+{"nn": "04", "verdict": "pass",
+ "remaining": [],
+ "fixes": ["optional wording, not blocking: step 3 'He found the tower and turned on its 3D buildings.' -> 'He found the tower and turned on the 3D buildings layer.' (the post describes a map layer, not the tower's own buildings)"]}

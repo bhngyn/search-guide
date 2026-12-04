@@ -1,0 +1,12 @@
+{"nn": "23", "role": "facts", "verdict": "pass",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order follows the three answer posts (Wikipedia list, GNIS lakes file, 'planting' schedule export, join on name and date filter, map shows Alameda quarry, six Horseshoe Lakes, DDMMSS via [GNIS latitude longitude definition], reservoir found and reservoir list added, non-unique key copies one row onto 11, rejoin on LakeCounty, lat > 39, trout filter, two lakes, surface areas). Minor: step 5 places the identical-coordinates symptom 'After the next join', which follows the part 3 recap (step 12), but parts 1 and 2 show the symptom in Fig 10 of the first join; the posts themselves are inconsistent",
+  "7": "pass: parts 1 and 2 answered (none qualify; Lake Almanor named as likeliest), part 3 answered (acetazolamide)",
+  "11": "pass: rucksack contents, three questions, 'roughly forever' warning, ~420 of ~3,000 waters, [USGS database California lakes reservoirs], 2,000 lakes with lat-long and elevation, stocking vs planting, [California Department of Fish and Wildlife fish planting schedule], Jan 1 2014 to Jan 31 2015 filter, four lakes (9 rows) above 8,000 ft, Alameda quarry at about 10 feet, six Horseshoe Lakes none in Alameda, [GNIS latitude longitude definition], DDMMSS, [Horseshoe Lake Alameda County] reservoir, 11 rows, name plus county key, latitude 39 'roughly the centerline', trout filter, two lakes, Lake Almanor 4,505 ft, 43.75 sq mi, Baum Lake 89 acres, Plumas County all match. 'Northern California' scoping of the negative result correctly narrows the post's broader 'in California' claim to what the filter showed",
+  "12": "pass: no quotations beyond queries and the post's terms 'stocking' / 'planting'",
+  "13": "pass: Fusion Tables (gone) not named; joining tables is covered by the [still works] 'Merging two datasets on a shared column' note; the USGS place-names database ([unverified] note) and the CDFW schedule appear only as past-tense sources; no gone tool"
+ },
+ "fixes": [
+  "Optional, step 5: change 'After the next join every Horseshoe Lake had the same coordinates.' to 'He also saw that every Horseshoe Lake in the joined table had the same coordinates.' so the step does not depend on which join showed it"
+ ]}

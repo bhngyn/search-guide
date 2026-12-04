@@ -1,0 +1,12 @@
+{
+ "nn": "12",
+ "verdict": "pass",
+ "remaining": [
+  "No-spoiler: the First instinct's last sentence, 'A 1918 page matches only if it uses the query's units.', states the key move (convert to period units) before the Hint, so the Hint ('Look at the units') and the Key move reveal nothing new."
+ ],
+ "fixes": [
+  "First instinct: 'There they returned nothing useful. A 1918 page matches only if it uses the query's units.' -> 'There they returned nothing useful.'"
+ ],
+ "notes": "All first-round items fixed: archive described generically (Google News Archive keyword search is limited per lessons.md), tölt now found in step 6, Chester vs Doncaster explained, index sentence removed, AROUND not named and flagged as unconfirmed. 8.8 furlongs is correct arithmetic (post says 8.7). No new unsupported facts.",
+ "lead": "remaining fixes applied verbatim by lead"
+}

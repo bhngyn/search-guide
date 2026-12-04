@@ -1,0 +1,16 @@
+{
+ "nn": "14",
+ "role": "facts",
+ "verdict": "pass",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order matches 864384845927578015: registration-number queries -> ASR overview -> Measure distance 7.9 mi -> ASR database (2nd result) -> owner Susquehanna -> full record -> reader's [Susquehanna radio corp antenna San Francisco airport] fybush -> [hexagon AM radio transmitting antenna] + Commons -> HAZ -> KNBR/KNBC 680 -> [Susquehanna Radio Corporation] Cumulus, owner vs contact -> Waymarking",
+  "7": "pass: history, top hat reason, and current user/purpose answered in step 7",
+  "11": "pass: coordinates 37.5469956,-122.2338807, numbers 1016438/1016439, 200 ft criterion, 7.9 mi (12.7 km), second result, Susquehanna Radio Corp, top-hat electrical height extender, mast radiator, squares also used, HAZ required by FCC, KNBR/KNBC 680 AM, Cumulus takeover with owner field vs contact field, 50,000 watts near Belmont, NBC West Coast flagship, CBS Sports Radio from 2013 all match. Numbers being on the fence sign supported by the post's lesson ('given the numbers on the signs'). 'That is why it is registered' is Russell's implied reasoning (criteria followed by the distance), acceptable",
+  "12": "pass: only 'top hat' and 'HAZ', single terms from the post",
+  "13": "pass: Measure distance [still works] (lessons.md 232); FCC ASR lookup by registration number [still works] (404); other sites named as 2017 sources only"
+ },
+ "fixes": [
+  "Optional, step 7: 'Cumulus Media now owns the station, which has aired CBS Sports Radio since 2013' -> add 'As of 2017,' since the post's present is 2017."
+ ]
+}

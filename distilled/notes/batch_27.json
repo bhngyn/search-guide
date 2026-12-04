@@ -1,0 +1,738 @@
+[
+ {
+  "id": "5883055495525335669",
+  "url": "https://searchresearch1.blogspot.com/2025/04/follow-up-can-you-extract-and-summarize.html",
+  "date": "2025-04-13",
+  "title": "Follow-up: Can you extract and summarize a blog?",
+  "kind": "other",
+  "question": "Comparing Claude and Grok on retrieving and summarizing recent blog posts with working links",
+  "lessons": [
+   {
+    "strategy": "LLM agents asked to fetch pages and give links can return broken or wrong URLs; a model claiming it rechecked links does not mean it did.",
+    "how": "Compare each returned link against reality (open it, check for 404s); rate results per item; a follow-up prompt demanding accurate links did not fix it.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Fabricated or dead citations are a core risk when using AI output in evidence-based work."
+   },
+   {
+    "strategy": "Iterating on a prompt helps in principle, but you still have to validate the result of each iteration.",
+    "how": "Re-prompt with explicit quality requirements, then re-audit every link.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Reminds researchers that re-prompting is not verification."
+   }
+  ]
+ },
+ {
+  "id": "1273422397948034167",
+  "url": "https://searchresearch1.blogspot.com/2025/04/answer-whats-lemon-in-lemon-called.html",
+  "date": "2025-04-24",
+  "title": "Answer: What's a lemon in a lemon called?",
+  "kind": "answer",
+  "question": "What is a lemon fully enclosed in another lemon called, and who wrote about it in the 18th century?",
+  "lessons": [
+   {
+    "strategy": "When a common word swamps results (lemon = recipes), generic queries fail; shift to the technical or historical term and to different source types.",
+    "how": "Tried many phrasings; found a Reddit post for the image, then learned the botanical terms internal proliferation / carpelloid formation and the Latin 'citrum in citro'.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finding the correct term of art is often the key step in obscure topics."
+   },
+   {
+    "strategy": "Use LLMs for leads and vocabulary, but check every claim against grounded texts; ChatGPT and Claude gave wrong terms and misattributed sources, Gemini was closer.",
+    "how": "Run the same pasted question in several LLMs, then verify each cited book, term and Latin phrase through ordinary search and the actual text.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Shows how plausible LLM citations to real authors can be wrong; verify against the cited work."
+   },
+   {
+    "strategy": "For historical phrasing, use Google Books restricted to a date range and iterate through many guesses about how a period writer would phrase it.",
+    "how": "Google Books > Tools > custom date range (18th century); query variants until [lemon enclosed within lemon] hit Cook's voyage account.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Date-limited book search finds period primary sources that web search misses."
+   },
+   {
+    "strategy": "Corroborate a find by locating a second, independent historical user of the same term, and trace who actually authored a posthumously published text.",
+    "how": "Found Bligh's log using the same term; checked that Cook's voyage volume was written up by James King.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Attribution of historical texts to authors needs checking."
+   }
+  ]
+ },
+ {
+  "id": "4564432034956107016",
+  "url": "https://searchresearch1.blogspot.com/2025/05/searchresearch-5125-how-good-are-those.html",
+  "date": "2025-05-01",
+  "title": "SearchResearch (5/1/25): How good are those AI summaries anyway? Let us know!",
+  "kind": "challenge",
+  "question": "Reader stories of AI summarization failures; author's example of a hallucinated citation to a real publication",
+  "lessons": [
+   {
+    "strategy": "A plausible citation (right author, venue, topic, date) from an AI can be entirely invented; check the publication's own searchable archive rather than hunting through general search.",
+    "how": "Go to the journal or publisher archive and search by title/author/date to confirm existence before relying on it.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Fake citations have caused real harm in legal filings; confirming at the source is the control."
+   }
+  ]
+ },
+ {
+  "id": "5180170376964783198",
+  "url": "https://searchresearch1.blogspot.com/2025/05/special-why-are-ais-so-bad-at.html",
+  "date": "2025-05-13",
+  "title": "Special: Why are AIs so bad at diagramming?",
+  "kind": "other",
+  "question": "Why AI image generators fail at simple explanatory diagrams",
+  "lessons": [
+   {
+    "strategy": "Do not rely on generative AI for factual diagrams of things you do not already understand; labels and elements come out hallucinated, so use classic image search for real diagrams.",
+    "how": "Prompted several AI tools for a baseball positions diagram and others; compared with a known Wikipedia diagram.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6141948473131790579",
+  "url": "https://searchresearch1.blogspot.com/2025/05/answer-how-good-are-those-ai-summaries.html",
+  "date": "2025-05-15",
+  "title": "Answer: How good are those AI summaries anyway?",
+  "kind": "answer",
+  "question": "How well do LLMs summarize a technical paper?",
+  "lessons": [
+   {
+    "strategy": "Give the LLM context for the summary (who you are, what the summary is for) and expect different tools to emphasize different findings.",
+    "how": "Prompt such as 'I am a PhD computer scientist, summarize this paper'; compared six tools against a human-written abstract.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Role/purpose context shapes summaries of reports and documents."
+   },
+   {
+    "strategy": "Treat an AI summary as an extended abstract for triage, then read the source slowly; summaries cannot be trusted for deep or literary analysis and tools often fail to extract figures from PDFs.",
+    "how": "Use summary to decide what to read; always read figures/captions yourself, since only one tool extracted the figure.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Triage use is reasonable; reliance on summaries for evidence is not."
+   },
+   {
+    "strategy": "LLMs are language models, not knowledge databases; hallucination remains a threat, so verify summaries.",
+    "how": "Compare summary claims line by line with the paper.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6497224094235703286",
+  "url": "https://searchresearch1.blogspot.com/2025/06/answer-whats-story-of-rosamond-lake.html",
+  "date": "2025-06-07",
+  "title": "Answer: What's the story of Rosamond Lake?",
+  "kind": "answer",
+  "question": "What is the story of Rosamond Lake, a California dry lake bed?",
+  "lessons": [
+   {
+    "strategy": "For an unfamiliar place, start with several aerial and satellite sources to see the context, then use historical imagery to explain odd features.",
+    "how": "Compared USGS topo, Bing, Google Earth, Wikimapia, HERE WeGo; used Google Earth historical imagery slider back to 1985 to see graded runway marks.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Multi-source imagery and time-slider review is standard geolocation and site-history practice."
+   },
+   {
+    "strategy": "A repeatable checklist for uncovering stories about a place: news archives, quoted-phrase web search with a story keyword, Google Books, YouTube, and AI with a role-and-citations prompt.",
+    "how": "Newspapers.com or Google News Archive; [stories \"Place name\"]; Google Books; YouTube; AI prompt giving a role and asking for references.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Gives a systematic multi-source sweep for background on a location."
+   },
+   {
+    "strategy": "Follow surprising features on the map (ponds, mines, solar farms) to find secondary stories, and ask a person or check reader leads.",
+    "how": "Zoom out on satellite view; check each anomaly against local sources and agency pages.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3150051532910776827",
+  "url": "https://searchresearch1.blogspot.com/2025/07/answer-mysteries-in-zurich.html",
+  "date": "2025-07-02",
+  "title": "Answer: Mysteries in Zürich?",
+  "kind": "answer",
+  "question": "Travel-triggered questions: why IIII on clocks, a community-center logo, a hummingbird-like moth, and the source of a quote",
+  "lessons": [
+   {
+    "strategy": "Do not bake location-based assumptions into queries or LLM prompts; start generic and add filters later, since an LLM will echo a biased premise back.",
+    "how": "Compared [IIII on a clock face] with a Swiss-specific phrasing; viewed image results to see the pattern was worldwide.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Leading premises in queries or prompts can produce confirmation of a false local explanation."
+   },
+   {
+    "strategy": "Search the text on a logo or sign directly, and set the browser to auto-translate to read local-language pages.",
+    "how": "Search the visible text; use Chrome's translate setting.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Quickly identifies unfamiliar local organizations."
+   },
+   {
+    "strategy": "Search by image to name an unknown organism, then search the name in the local language for richer video and sources.",
+    "how": "Image search to Wikipedia species page; search German common name.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "To trace a quote's origin, go first to a specialist quote-research site and paste the quote without quotation marks, since a slightly wrong copy will mislead.",
+    "how": "Query [Quote Investigator + quote text]; read the dated antecedents.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Misattributed quotes are common; the earliest verifiable appearance matters."
+   },
+   {
+    "strategy": "Plausible LLM explanations without authoritative citations remain speculation.",
+    "how": "Note that no explanation could be sourced, and say so.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1491679095158232420",
+  "url": "https://searchresearch1.blogspot.com/2025/07/answer-so-what-are-llms-good-at-what.html",
+  "date": "2025-07-17",
+  "title": "Answer: So what ARE LLMs good at? What are they bad at?",
+  "kind": "answer",
+  "question": "When should you use a regular search engine versus an LLM?",
+  "lessons": [
+   {
+    "strategy": "Use a search engine for navigation, current events, results from a specific source, and specialized result types (maps, images, books); use LLMs for synthesis and open-ended exploration, with files you have vetted.",
+    "how": "site: operator for known sources; dedicated maps and image tools; LLMs for how/why/what-if questions.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Helps pick the right tool and avoid asking LLMs for current or verifiable facts."
+   },
+   {
+    "strategy": "LLMs are weak at novel multi-step logic, real-time facts, citing sources reliably, spatial reasoning and personalized advice; knowledge cut-offs and invented citations are the main hazards.",
+    "how": "Check any news-type answers against live sources; a cited study found high error rates on news queries.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Defines the known failure modes to test for when judging AI search output."
+   }
+  ]
+ },
+ {
+  "id": "7554036427706337517",
+  "url": "https://searchresearch1.blogspot.com/2025/07/answer-wake-up-and-smell-19th-century.html",
+  "date": "2025-07-30",
+  "title": "Answer: Wake up and smell the 19th century coffee?",
+  "kind": "answer",
+  "question": "Were there really Prussian coffee-sniffer officials, and when/why?",
+  "lessons": [
+   {
+    "strategy": "The premise of a question can contain errors (wrong century, wrong state); verify the premise itself.",
+    "how": "Found it was 18th-century Prussia, not 19th-century Germany.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Claims reaching you secondhand often carry altered details."
+   },
+   {
+    "strategy": "For a topic rooted in another language, search in that language and restrict results to that language to find original sources.",
+    "how": "Search the German term Kaffeeriecher; Advanced Search language restriction; read German Wikipedia and primary edict text.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Local-language searching surfaces primary and regional sources absent in English results."
+   },
+   {
+    "strategy": "Pasting the whole challenge into an LLM can work, but verify the cited links; also check image results for leads, noting AI images may mislead.",
+    "how": "Open each cited link; image search the native term.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1362753480465199343",
+  "url": "https://searchresearch1.blogspot.com/2025/08/answer-best-ways-to-do-just-in-time.html",
+  "date": "2025-08-15",
+  "title": "Answer: Best ways to do just-in-time learning. Part 1 - search for tutorial content",
+  "kind": "answer",
+  "question": "Fast self-directed learning of a new topic using search and AI (part 1)",
+  "lessons": [
+   {
+    "strategy": "Before searching, write down your learning goal and sub-questions; this exposes knowledge gaps and gives you terms to search.",
+    "how": "Pen-and-paper goal statement listing sub-topics, then a first search with AI overview for orientation.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Scoping a topic quickly helps in rapid onboarding to new subject areas."
+   },
+   {
+    "strategy": "Look for existing tutorials, lectures, or courses first; checking a video's transcript with in-page find confirms relevance before investing time.",
+    "how": "Add words like lesson, university, class to queries; open the YouTube transcript and Ctrl-F key terms.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Self-test with an LLM-generated quiz from a document or video you have actually read.",
+    "how": "Give the AI a URL and ask for a study quiz.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "526109889588568731",
+  "url": "https://searchresearch1.blogspot.com/2025/08/answer-best-ways-to-do-just-in-time_21.html",
+  "date": "2025-08-21",
+  "title": "Answer: Best ways to do just-in-time learning. Part 2: conversation with a chatbot",
+  "kind": "answer",
+  "question": "Fast learning via spoken chatbot conversation (part 2)",
+  "lessons": [
+   {
+    "strategy": "Ask a chatbot for a short essay of a set length on a narrowly worded topic, then ask follow-up questions; different bots will emphasize different content, so compare and validate.",
+    "how": "Prompt with explicit topic and word count; compare two essays for omissions.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "724162831148401755",
+  "url": "https://searchresearch1.blogspot.com/2025/08/answer-best-ways-to-do-just-in-time_27.html",
+  "date": "2025-08-27",
+  "title": "Answer: Best ways to do just-in-time learning. Part 3: getting a teaching summary with NotebookLM",
+  "kind": "answer",
+  "question": "Fast learning using NotebookLM with hand-picked sources (part 3)",
+  "lessons": [
+   {
+    "strategy": "Source-grounded tools restrict summaries to documents you chose, which are easier to trust than a general LLM; they still do not replace reading and may mishandle duplicates or mapping of citations.",
+    "how": "Collect papers via Google Scholar, load into NotebookLM, ask for summaries; check which source each reference maps to.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Closed-corpus analysis suits document-review work where you control the sources."
+   },
+   {
+    "strategy": "Explain-and-find-gaps loop: have the tool explain a concept simply, note what you cannot follow, and return to the sources.",
+    "how": "Feynman-style prompts over the loaded sources.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3534935696275915551",
+  "url": "https://searchresearch1.blogspot.com/2025/08/update-what-are-those-bright-patches-of.html",
+  "date": "2025-08-31",
+  "title": "Update: What are those bright patches of water without ripples?",
+  "kind": "other",
+  "question": "What are the bright, ripple-free patches of water on the sea?",
+  "lessons": [
+   {
+    "strategy": "Multimodal AI gave confident but wrong identifications of a natural phenomenon, while a plain descriptive search found the answer.",
+    "how": "Search [light patches on ocean], follow a Reddit thread to the term surface slicks, confirm with NOAA and Google Scholar.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Weak sources can supply the right term, which you then confirm in authoritative sources."
+   },
+   {
+    "strategy": "Even low-quality forums can supply the vocabulary; then confirm with an authoritative source.",
+    "how": "Take the name from Reddit, check the NOAA page and Scholar.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Getting the name unlocks proper sources; verify before citing."
+   },
+   {
+    "strategy": "Having a name for a thing is the key to learning about it.",
+    "how": "Search by description first to learn the name.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6080522907145315154",
+  "url": "https://searchresearch1.blogspot.com/2025/09/answer-what-kind-of-art-is-this.html",
+  "date": "2025-09-11",
+  "title": "Answer: What kind of art is this?",
+  "kind": "answer",
+  "question": "What is a 360-degree painting installation called, and where do examples exist?",
+  "lessons": [
+   {
+    "strategy": "Search by image to identify a place or object, then read the bottom of the Wikipedia page for categories, which expose terms you did not know.",
+    "how": "Image search to Wikipedia article; click Categories to reach Cyclorama.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Category links reveal related terms and entities."
+   },
+   {
+    "strategy": "Precise terminology matters; a near-synonym can send map searches to unrelated businesses (cyc walls), so re-run in ordinary web search and distrust single lists, which can be incomplete.",
+    "how": "[cyclorama building near me] on web search instead of Maps; compare Wikipedia list with search results.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "LLMs suit cross-source synthesis of historical significance; asking several models and checking sources where they agree is reasonable, with citations requested.",
+    "how": "Ask four AIs the same question including 'give citations'.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3309859115636460997",
+  "url": "https://searchresearch1.blogspot.com/2025/09/searchresearch-challenge-91725-new.html",
+  "date": "2025-09-17",
+  "title": "SearchResearch Challenge (9/17/25): New agentic ways to get regular updates on a topic",
+  "kind": "challenge",
+  "question": "Setting up scheduled AI agents and alerts to track a topic",
+  "lessons": [
+   {
+    "strategy": "Standing queries (alerts, scheduled AI tasks) let you monitor a topic; write the instruction with scope, time window, source types and output format.",
+    "how": "Google/Scholar/YouTube alerts, Semantic Scholar queries; ChatGPT Schedules and Gemini Scheduled Actions with a specific prompt.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Ongoing monitoring of subjects, people or events is a routine investigative need."
+   },
+   {
+    "strategy": "Audit your feeds periodically so monitoring does not become overload.",
+    "how": "Review time spent per topic roughly quarterly and prune feeds.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "9176460176984840163",
+  "url": "https://searchresearch1.blogspot.com/2025/10/answer-whats-story-with-greenhouses.html",
+  "date": "2025-10-03",
+  "title": "Answer: What's the story with the greenhouses?",
+  "kind": "answer",
+  "question": "History of greenhouses, what grows in Weifang's greenhouses, and how well greenhouse robots and vertical farms are doing",
+  "lessons": [
+   {
+    "strategy": "Start with a simple history query and cross-read several sources, preferring the scholarly paper over summaries; use before/after satellite comparisons to see scale of change.",
+    "how": "[history of greenhouses]; NASA Earth Observatory image slider; Horticultural Science paper.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Refine LLM prompts as you learn: add the angle (economics), ask for citations, and limit to recent years; first answers lacked citations and used stale sources.",
+    "how": "Re-prompt with 'give citations' and 'include 2024-2025'; compare several AIs.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Fast-moving topics need date-bounded, cited prompts."
+   },
+   {
+    "strategy": "Treat industry and promotional sources skeptically; look for downsides, scoping reviews, and failures of companies, not forecasts.",
+    "how": "Use AI-found review paper and compare with upbeat vendor pages.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Self-serving sources are a standard bias to discount."
+   }
+  ]
+ },
+ {
+  "id": "203092687827101440",
+  "url": "https://searchresearch1.blogspot.com/2025/10/answer-how-can-same-locust-look-so.html",
+  "date": "2025-10-17",
+  "title": "Answer: How can the same locust look so different?",
+  "kind": "answer",
+  "question": "How can the same locust look so different, and other cases of species that were split or merged?",
+  "lessons": [
+   {
+    "strategy": "When you lack the term, describe the concept in a natural-language question to learn the field's word (synonymization, polyphenism), then search with it.",
+    "how": "Ask the descriptive question in an LLM or search engine, then verify via papers.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Identifying specialist vocabulary opens the right literature."
+   },
+   {
+    "strategy": "LLMs do well in uncontroversial domains with little incentive for manipulated content, but still check every claim and distinguish common usage from terms of art.",
+    "how": "Verify each example against a paper or reputable page.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Reliability depends on how contested or manipulated the topic is."
+   }
+  ]
+ },
+ {
+  "id": "1959829097267318609",
+  "url": "https://searchresearch1.blogspot.com/2025/10/searchresearch-102925-1-trick-you-need.html",
+  "date": "2025-10-29",
+  "title": "SearchResearch (10/29/25): The 1 trick you need to know to use AI for deeper, better reading",
+  "kind": "other",
+  "question": "Using an LLM to explain obscure period slang and phrases while reading",
+  "lessons": [
+   {
+    "strategy": "Ask an LLM to explain a puzzling phrase in the context of the named work; this helps with obscure idiom, but the explanation can contain invented background that must be checked.",
+    "how": "Give the title and passage; verify the factual claims, like an invented person who was not in the book.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Useful for reading period or coded language; verify."
+   }
+  ]
+ },
+ {
+  "id": "3988211681620802791",
+  "url": "https://searchresearch1.blogspot.com/2025/11/searchresearch-11525-pro-tips-on-using.html",
+  "date": "2025-11-07",
+  "title": "SearchResearch (11/5/25): Pro tips on using AI for deep research",
+  "kind": "other",
+  "question": "Practical methods for using AI deep-research modes",
+  "lessons": [
+   {
+    "strategy": "Specify the topic, number and type of sources, and the fields to return per source (title, URL, relevance, source type) in the prompt.",
+    "how": "Prompt template with placeholders: topic, n credible sources, prioritize books/papers/case studies.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Structured source requests make AI output easier to audit."
+   },
+   {
+    "strategy": "Open every returned link; deep-research lists are of mixed quality (tangential, Wikipedia, inaccessible).",
+    "how": "Click through all citations before using them.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Ask explicitly for contrary views and alternative explanations, and compare multiple AIs.",
+    "how": "Prompt: give different explanations and other points of view in the literature.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Counters confirmation bias."
+   },
+   {
+    "strategy": "Apply a checklist: source quality, use only approved sources, two independent sources per claim, trace to the original publication, and sweep the final draft for unsupported claims.",
+    "how": "Credited to another researcher's checklist.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Mirrors standard verification practice."
+   }
+  ]
+ },
+ {
+  "id": "3141348246304064129",
+  "url": "https://searchresearch1.blogspot.com/2025/11/searchresearch-111325-how-good-is-ai-at.html",
+  "date": "2025-11-13",
+  "title": "SearchResearch (11/13/25): How good is AI at recognizing images? What should you know?",
+  "kind": "challenge",
+  "question": "Four photos to identify with different image-recognition tools",
+  "lessons": [
+   {
+    "strategy": "Image tools differ greatly; when testing them, record which tool you used, whether it worked, and whether the answer is believable.",
+    "how": "Try several reverse and AI image tools on full-resolution originals that still contain metadata.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Encourages documenting tool performance."
+   }
+  ]
+ },
+ {
+  "id": "4486203582701608205",
+  "url": "https://searchresearch1.blogspot.com/2025/11/answer-how-good-is-ai-at-recognizing.html",
+  "date": "2025-11-24",
+  "title": "Answer: How good is AI at recognizing images? What should you know?",
+  "kind": "answer",
+  "question": "How good are AI image-recognition tools at identifying cafes, places, clouds, bridges?",
+  "lessons": [
+   {
+    "strategy": "Modern Google image search is an analysis tool and not a reverse search; use the Visual matches section, or a different engine such as Bing, to get true near-duplicate matches.",
+    "how": "Scroll to Visual matches; compare Bing image search.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Matching an image to its earlier web appearances is core provenance work."
+   },
+   {
+    "strategy": "AI-generated image answers hallucinate, including invented text in images and wrong places, and can differ between runs; the AI overview was often worse than the visual matches below it.",
+    "how": "Compare AI overview with the Visual matches; check text claims against the zoomed image.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Direct evidence of confident wrong geolocation from AI."
+   },
+   {
+    "strategy": "A location match may come from a similar image on a web page (such as Reddit) and not from reasoning or metadata; test by altering EXIF GPS and re-running.",
+    "how": "Edit lat/long in metadata, rerun, see if answer changes.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Shows how to test what a tool is using."
+   },
+   {
+    "strategy": "Read GPS from EXIF yourself, then confirm in maps and follow with a normal text search for the place's history.",
+    "how": "EXIF lat/long into Google Maps; [place name] search; local-history sites.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Searching in the local language finds the municipality's own pages; a rebuilt landmark may not have a single construction date.",
+    "how": "[ville-semur-en-auxois pont pinard]; read the city history page.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Distinctive, widely photographed subjects work best; check results with follow-up searches.",
+    "how": "Confirm cloud type with further searches.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3263406515668375648",
+  "url": "https://searchresearch1.blogspot.com/2025/11/searchresearch-method-control-f-for.html",
+  "date": "2025-11-26",
+  "title": "SearchResearch Method: Control-F for reality (finding books on your shelves)",
+  "kind": "other",
+  "question": "Using Gemini to search photos of bookshelves like Control-F",
+  "lessons": [
+   {
+    "strategy": "A vision-capable AI can find text in photos of physical shelves and give location directions, and can list all items; check the list.",
+    "how": "Upload shelf photos, ask for a given title, then for a full inventory, and compare with reality.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Applies to scanning photographed documents, shelves or evidence for names."
+   },
+   {
+    "strategy": "Keep text unobstructed in photos; occluded spines were missed.",
+    "how": "Take clean, well-lit shots.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "213457010008465653",
+  "url": "https://searchresearch1.blogspot.com/2025/12/searchresearch-121725-control-f-for.html",
+  "date": "2025-12-17",
+  "title": "SearchResearch (12/17/25): Control-F for reality--when it works / when it doesn't work",
+  "kind": "other",
+  "question": "Reliability of AI reading a shelf photo of teas",
+  "lessons": [
+   {
+    "strategy": "Different AIs, and different phrasings of the same ask, give different counts; asking for a full list in table form yielded fuller results than a direct question.",
+    "how": "Prompt for every item with columns, then paste CSV into a sheet; compare tools side by side.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Comparing outputs exposes unstable extraction."
+   },
+   {
+    "strategy": "Use high-resolution images; AIs often do not warn when they cannot read labels, so ask 'did you capture everything?' and check misses by zooming in.",
+    "how": "Retake photo at higher resolution; follow-up validation prompt.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Silent omission is a risk when extracting from photos of documents or signs."
+   },
+   {
+    "strategy": "Be wary of asking AI to infer categories (decaf versus caffeine-free), since the model may not flag its assumptions.",
+    "how": "Request raw attributes and decide inferences yourself.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "894222320009473735",
+  "url": "https://searchresearch1.blogspot.com/2025/12/searchresearch-122425-living-in-ai.html",
+  "date": "2025-12-24",
+  "title": "SearchResearch (12/24/25): Living in an AI world that kinda, sorta works for OCR",
+  "kind": "other",
+  "question": "Re-testing AI OCR on a bookshelf photo",
+  "lessons": [
+   {
+    "strategy": "For AI OCR, use high-resolution images, tell the model to write 'Can't read' for uncertain items, and request tabular output; still expect misses and hallucinated entries and verify.",
+    "how": "Prompt for a spreadsheet with a Can't read marker; compare with a manual list.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Gives a concrete protocol for extracting text from photos while exposing uncertainty."
+   },
+   {
+    "strategy": "Heuristic: if you cannot read it when zoomed in, the OCR cannot either.",
+    "how": "Zoom to check legibility.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ }
+]

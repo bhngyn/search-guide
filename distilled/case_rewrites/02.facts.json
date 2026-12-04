@@ -1,0 +1,17 @@
+{
+ "nn": "02",
+ "role": "facts",
+ "verdict": "pass",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order per site matches the answer post (male pregnancy -> [RYT Hospital] -> hoax lists and suggestions -> Maps -> Preatner in two books; hostile text -> WHOIS -> NRCC -> Donate button; name decoded -> Klein bottles -> footer -> press kit)",
+  "7": "pass: step 7 answers all three sites",
+  "11": "pass: RYT Hospital, Avenue of the Americas/6th Ave, Elizabeth Preatner, MIT Press case book, Teaching Information Fluency, NRCC, Kirkpatrick a Democrat, Donate page, H2O, Klein bottles, 'Content veracity not implied' (paraphrased), Tom Way late 1997, sub-second first impressions (Lindgaard 2006) all match 3938045654192117402 and challenge 5504574538660605999. Minor: 'the address was not real' (step 2) slightly overstates 'couldn't find a legit street address'; 'The candidate site teaches the most' (Key move) is the rewriter's judgment, not the post's",
+  "12": "pass: only quote is \"male pregnancy\" (2 words), attributed to the site via Russell",
+  "13": "pass: 'domain registration lookup' has a [still works] note (lessons.md line 88) and the registrant result is past tense; WHOIS not named; Google Books has a [still works] note (line 86); web search, a map and autocomplete are narrated as 2014 actions"
+ },
+ "fixes": [
+  "Optional, step 2: change 'so the address was not real' to 'so he could not find a real hospital at that address'.",
+  "Optional, Key move: drop or soften 'The candidate site teaches the most.' (not stated in the post)."
+ ]
+}

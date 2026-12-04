@@ -1,0 +1,23 @@
+{
+ "nn": "21",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "fail: step 4 names the Hughes Borehole and the Butler Water Tunnel at Pittston, which no earlier step introduces or finds",
+  "3": "pass",
+  "4": "pass",
+  "5": "fail: step 4 does not say how Russell knew of the Hughes and Butler sites. Step 3 says the Askam Borehole 'is real' without saying how this was checked",
+  "6": "fail: the scale changes without a step: step 5 finds 'hundreds of such sites', and the answer then gives 'about 9,000' with no Path step as its source",
+  "7": "pass: name, place, tributary, reason and colour are all given",
+  "8": "pass",
+  "9": "pass: point source and acid mine drainage are defined",
+  "10": "pass: 'The problem is what it leaves out.' is slightly mannered but clear",
+  "13": "pass: the chatbot and map steps are narrated as past events"
+ },
+ "fixes": [
+  "Step 4: say where the Hughes Borehole and Butler Water Tunnel came from (e.g. 'from his own earlier searching' or the query that found them).",
+  "Step 3: add how the Askam and Shamokin claims were checked (e.g. 'a search confirmed...').",
+  "Reconcile the counts: either move the '9,000' figure into step 5 or 6 with its source, or make the answer match 'hundreds ... at least 100 draining into the Susquehanna'."
+ ]
+}

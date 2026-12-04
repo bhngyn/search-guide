@@ -1,0 +1,918 @@
+[
+ {
+  "id": "6641728164079456744",
+  "url": "https://searchresearch1.blogspot.com/2026/01/searchresearch-123125-review-of-year-at.html",
+  "date": "2026-01-01",
+  "title": "SearchResearch (12/31/25): Review of the year at the SearchResearch Rancho",
+  "kind": "other",
+  "question": "Year review; test of having AI summarize 55 posts from a list of links",
+  "lessons": [
+   {
+    "strategy": "When asking an LLM to batch-process a list of links, check the first outputs AND a sample of the rest; the model may silently mangle URLs and then summarize pages that do not exist.",
+    "how": "Compare extracted URLs against the real ones; hand-check each summary against the linked page.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Fabricated or corrupted source links are a core risk in AI-assisted evidence handling."
+   },
+   {
+    "strategy": "Different AI systems differ sharply on the same data-transformation task; try more than one and keep the one that works.",
+    "how": "Same spreadsheet and prompt run through Gemini, ChatGPT and Claude; only one extracted URLs correctly at first.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Tool choice affects reliability of bulk processing of collected material."
+   },
+   {
+    "strategy": "Answer engines compress context and can give plausible but incomplete narratives; classic retrieval remains better when you must see the shape of the problem and its tradeoffs.",
+    "how": "Use ranked result lists to survey the space, AI for synthesis.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Avoids tunnel vision from a single synthesized answer."
+   }
+  ]
+ },
+ {
+  "id": "937741017494399798",
+  "url": "https://searchresearch1.blogspot.com/2026/01/searchresearch-1226-update-review-of.html",
+  "date": "2026-01-02",
+  "title": "SearchResearch (1/2/26): (UPDATE) A Review of the year",
+  "kind": "other",
+  "question": "Follow-up: do stronger AI models fix the batch URL/summarization failure?",
+  "lessons": [
+   {
+    "strategy": "For a complicated task, use the strongest model tier available and retest; weaker or default tiers may fail where premium ones succeed.",
+    "how": "Reran the same prompt with Gemini Pro and ChatGPT Thinking; both then produced correct URLs. Ask explicitly for all items if the model stops partway.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Model tier changes accuracy of extraction tasks."
+   },
+   {
+    "strategy": "The same prompt yields very different outputs by model, so compare several side by side.",
+    "how": "Build a side-by-side sheet of each model's output per item.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Cross-model comparison exposes errors in any one output."
+   }
+  ]
+ },
+ {
+  "id": "5556238360778842656",
+  "url": "https://searchresearch1.blogspot.com/2026/01/searchresearch-answer-where-why-what-is.html",
+  "date": "2026-01-15",
+  "title": "SearchResearch Answer: Where / why / what is causing point source pollution of the Susquehanna?",
+  "kind": "answer",
+  "question": "Find the dramatic acid mine drainage point source (a borehole) turning a Susquehanna tributary orange",
+  "lessons": [
+   {
+    "strategy": "Pasting a whole question into several AI tools and comparing answers is a quick lead generator, but the answers can disagree or be hallucinated, so confirm each against independent pages.",
+    "how": "Ran same prompt in Gemini, ChatGPT, Claude, Grok, DeepSeek; confirmed the Old Forge Borehole via a mining-history site and Wikipedia; one tool invented a mine.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Shows how to triage conflicting AI answers on a place-based fact."
+   },
+   {
+    "strategy": "An AI answers the question you posed but may miss that many other candidates exist; read results critically for what is absent.",
+    "how": "A plain Google search for a list of such boreholes revealed hundreds of similar sites that no AI mentioned.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Single-answer bias can hide the real scope of a pattern."
+   },
+   {
+    "strategy": "Use official or institutional map layers to scope a phenomenon across a region.",
+    "how": "Search led to a state abandoned-mines map where each site can be clicked for discharge details; Google Earth used to see color change downstream.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Environmental and infrastructure investigations rely on such registries and imagery."
+   }
+  ]
+ },
+ {
+  "id": "4925511238956958441",
+  "url": "https://searchresearch1.blogspot.com/2026/01/searchresearch-12226-searching-for.html",
+  "date": "2026-01-22",
+  "title": "SearchResearch (1/22/26): Searching for insights with AI (NotebookLM for sensemaking)",
+  "kind": "other",
+  "question": "Using NotebookLM to make sense of a document collection",
+  "lessons": [
+   {
+    "strategy": "View one collection through several lenses (mind map, key dimensions, infographic) to see different structures and gaps in the material.",
+    "how": "Load sources into NotebookLM; generate mind map, ask for key dimensions of the collection, create an infographic; use Gemini to turn an image of a map into a text outline.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Helps organize large document sets collected during an investigation."
+   },
+   {
+    "strategy": "When a tool refuses to load a web page as a source, route the URL through a text-to-markdown converter.",
+    "how": "Prepend the pure.md prefix to the URL before adding it to NotebookLM.",
+    "category": "other",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3716172633013057151",
+  "url": "https://searchresearch1.blogspot.com/2026/02/searchresearch-2426-be-careful-about.html",
+  "date": "2026-02-05",
+  "title": "SearchResearch (2/4/26): Be careful about using image search--it hallucinates too!",
+  "kind": "other",
+  "question": "How accurate are reverse image search and LLM image identification on photos of buildings",
+  "lessons": [
+   {
+    "strategy": "For identifying a place from a photo, Google Lens is generally the most accurate option; LLM chatbots and Bing often give confident but wrong identifications.",
+    "how": "Right-click image to use Lens (or from Google Photos); compare to Gemini and Bing results.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Core geolocation and provenance step, with a warning about which tools to trust."
+   },
+   {
+    "strategy": "Tools from the same company can disagree on the same image, and an LLM may ignore available EXIF location data; always verify the match visually against reference photos of the claimed place.",
+    "how": "Compare distinctive features (e.g. wall patterns) with images of the candidate building.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Prevents false location attribution."
+   },
+   {
+    "strategy": "Lens refuses or performs poorly on faces and sensitive content categories.",
+    "how": "",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Know tool limits before planning a face or sensitive-image workflow."
+   }
+  ]
+ },
+ {
+  "id": "640608232508243015",
+  "url": "https://searchresearch1.blogspot.com/2026/02/searchresearch-21926-your-path-to.html",
+  "date": "2026-02-19",
+  "title": "SearchResearch (2/19/26): Your path to deeper reading with AI tools",
+  "kind": "other",
+  "question": "Using an AI as a reading companion",
+  "lessons": [
+   {
+    "strategy": "Ask narrow, specific background questions while reading (what is X, how are A and B connected); these are easy retrieval-style tasks with lower hallucination risk than open summarization.",
+    "how": "Ask the AI a spoiler-safe or context question mid-book or mid-paper.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Quickly fills background gaps in dense reports or foreign contexts."
+   },
+   {
+    "strategy": "Do not follow every tempting rabbit hole; keep the original reading task in view.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4099005962838033674",
+  "url": "https://searchresearch1.blogspot.com/2026/03/searchresearch-3626-why-you-still.html",
+  "date": "2026-03-06",
+  "title": "SearchResearch (3/6/26): Why you STILL need to know how to search",
+  "kind": "other",
+  "question": "Why search skill matters more in the AI era; adversarial prompting",
+  "lessons": [
+   {
+    "strategy": "Generating a plausible hypothesis is now far cheaper than verifying it, so research effort shifts from gathering to critical evaluation.",
+    "how": "Assume hallucination by default; treat AI output as a lead.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Frames why verification discipline is the investigator's main job."
+   },
+   {
+    "strategy": "Ask the AI to argue against its own answer, name experts who would disagree, and explain why, to break the consensus default.",
+    "how": "Prompts like: three strongest arguments against your conclusion; three experts who would disagree; or I believe X, convince me I am wrong using verifiable data.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Surfaces dissent and weak points in a synthesized finding."
+   },
+   {
+    "strategy": "Use negative constraints to avoid availability bias, for example exclude recent headline talking points and demand niche or academic data.",
+    "how": "Add an explicit exclusion instruction to the prompt.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Pushes past the most repeated narrative."
+   },
+   {
+    "strategy": "Return to primary sources: find the original, check the DOI and methodology rather than relying on the map the AI draws.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Primary-source discipline underpins evidentiary standards."
+   }
+  ]
+ },
+ {
+  "id": "2480186277895758658",
+  "url": "https://searchresearch1.blogspot.com/2026/03/searchresearch-3426-how-to-do-long-term.html",
+  "date": "2026-03-11",
+  "title": "SearchResearch (3/4/26): How to do long term research with an AI partner",
+  "kind": "other",
+  "question": "Sustaining critical rigor over weeks or months of AI-assisted research",
+  "lessons": [
+   {
+    "strategy": "Keep a persistent workspace and write a periodic state-of-the-thesis summary that lists the best evidence and the weakest link.",
+    "how": "End each research sprint with a saved summary prompt inside the same project workspace.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Gives long investigations an auditable record of evolving conclusions."
+   },
+   {
+    "strategy": "Log how conclusions shift: when adding new sources, ask the AI to compare them to prior conclusions and list every contradiction rather than just summarizing.",
+    "how": "Weekly reconciliation prompt.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Prevents quiet goalpost drift."
+   },
+   {
+    "strategy": "Spend a set share of time hunting contradicting or fringe evidence and have the AI act as a hostile peer reviewer.",
+    "how": "Red-team prompt targeted at the current case file.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Counters confirmation bias in case building."
+   },
+   {
+    "strategy": "Periodically audit the source set for missing disciplines, regions or viewpoints and ask what searches would fill the gaps.",
+    "how": "Monthly meta-audit prompt.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Detects structural bias in what you collected."
+   }
+  ]
+ },
+ {
+  "id": "566212212213258173",
+  "url": "https://searchresearch1.blogspot.com/2026/03/answer-who-designed-this-stained-glass.html",
+  "date": "2026-03-27",
+  "title": "Answer: Who designed this stained glass?",
+  "kind": "answer",
+  "question": "Identify the location and designer of a stained glass window from a photo",
+  "lessons": [
+   {
+    "strategy": "When reverse image search returns wrong top hits, inspect the wrong results for clues; a secondary result pointing to the right institution can narrow the search.",
+    "how": "Click through each Lens result and note the building or collection they relate to.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Partial matches can still lead to the right location."
+   },
+   {
+    "strategy": "Once the candidate venue is known, browse its catalog (for example a Wikimedia Commons category for the building) and page through until the image matches.",
+    "how": "Search for stained glass windows of the venue; browse the Commons category.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Efficient method for confirming a site from a candidate list."
+   },
+   {
+    "strategy": "Confirm with an independent institutional source, such as the venue's own site or a docent video with a timestamped slide.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Corroboration from the owner of the object."
+   },
+   {
+    "strategy": "AI Mode and chat AIs gave confident wrong answers; only checking the actual match image exposed that.",
+    "how": "Open the proposed match and compare it with the target.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Visual comparison of candidate vs target is the decisive step."
+   }
+  ]
+ },
+ {
+  "id": "7471279216885325061",
+  "url": "https://searchresearch1.blogspot.com/2026/04/searchresearch-3326-4-key-ideas-to-keep.html",
+  "date": "2026-04-03",
+  "title": "SearchResearch (3/3/26): 4 key ideas to keep in mind when doing research with an AI",
+  "kind": "other",
+  "question": "How to scope, hand off, evaluate and iterate AI research prompts",
+  "lessons": [
+   {
+    "strategy": "Scope the question at the right altitude: too broad yields platitudes, too granular invites invented numbers; ask for synthesis plus pointers to archives and datasets holding the raw figures.",
+    "how": "Include role, topic, time frame, and a request to name databases or archives to query.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Directs AI toward finding sources rather than acting as the source."
+   },
+   {
+    "strategy": "State your goal, audience and what to ignore; treat the AI as a literal-minded colleague without context.",
+    "how": "Hand-off prompt with purpose, extraction criteria, and exclusions.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Better-targeted extraction from document sets."
+   },
+   {
+    "strategy": "When ground truth is noisy, ask the AI to map contradictions and flag discrepancies rather than produce one definitive figure, and request references that you then check exist.",
+    "how": "Ask it to standardize units, flag impossible claims, and cite sources.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Fits messy records common in investigations."
+   },
+   {
+    "strategy": "Expect to iterate; use the first answer as a diagnostic for calibrating the next prompt.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3767971278306751207",
+  "url": "https://searchresearch1.blogspot.com/2026/04/searchresearch-4926-how-bespoke-tools.html",
+  "date": "2026-04-09",
+  "title": "SearchResearch (4/9/26): How Bespoke Tools are Changing the Game for Sensemaking",
+  "kind": "other",
+  "question": "Building disposable custom tools via AI-assisted coding for exploring documents",
+  "lessons": [
+   {
+    "strategy": "Quickly vibe-code a throwaway interactive tool for a single analysis, for example one that reads a set of PDFs, summarizes each, and extracts a requested field such as place names.",
+    "how": "Upload documents, describe the desired table or visualization, iterate on flaws.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Rapid triage and entity extraction across document dumps."
+   },
+   {
+    "strategy": "Custom exploratory visualizations are for finding insights; for presenting to others use familiar chart types.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1855746917232870720",
+  "url": "https://searchresearch1.blogspot.com/2026/04/searchresearch-42326-ai-image-gen-tools.html",
+  "date": "2026-04-22",
+  "title": "SearchResearch (4/23/26): AI image gen tools are great, as long as you don't ask for accuracy",
+  "kind": "other",
+  "question": "Accuracy of AI-generated explanatory diagrams",
+  "lessons": [
+   {
+    "strategy": "Do not rely on AI-generated diagrams or illustrations as factual evidence; they often contain subtle errors in details and mechanisms.",
+    "how": "Compare generated diagrams against authoritative references.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Synthetic images can pass as documentation and mislead."
+   }
+  ]
+ },
+ {
+  "id": "3272128164957240753",
+  "url": "https://searchresearch1.blogspot.com/2026/05/answer-what-is-this-called-and-why-do.html",
+  "date": "2026-05-13",
+  "title": "Answer: What is this called and why do they do that?",
+  "kind": "answer",
+  "question": "Name and explain the behavior of two different fish species swimming in close formation",
+  "lessons": [
+   {
+    "strategy": "Adding specific names and details to a descriptive query moved results from a generic concept to the correct specialized term; refine from a generic description to the specific case.",
+    "how": "Generic query yielded schooling and shoaling; naming the species pair returned an AI overview with the term for the behavior.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Describe, learn the vocabulary, then re-query with it."
+   },
+   {
+    "strategy": "Once you have the term, search scholarly literature for primary studies to confirm.",
+    "how": "Google Scholar for the behavior term.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Move from overview to peer-reviewed source."
+   },
+   {
+    "strategy": "Similar-looking observations can have different explanations; use a frame grab with Lens, then validate with a search.",
+    "how": "",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7064190206214002519",
+  "url": "https://searchresearch1.blogspot.com/2026/06/changes-to-google-search-post-io-dont.html",
+  "date": "2026-06-03",
+  "title": "Changes to Google search post I/O -- don't panic about it",
+  "kind": "other",
+  "question": "What changed in Google Search after I/O 2026",
+  "lessons": [
+   {
+    "strategy": "The classic results list and operators are still present beneath AI Overview; AI Mode is a separate conversational path you can opt out of.",
+    "how": "Scroll past the overview to organic results; use operators as before.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Standard operator workflows still work as interfaces change."
+   }
+  ]
+ },
+ {
+  "id": "8066332939418601693",
+  "url": "https://searchresearch1.blogspot.com/2026/06/searchresearch-celebrating-ai-search.html",
+  "date": "2026-06-20",
+  "title": "SearchResearch (6/20/26): Celebrating AI search / Specialty search tools",
+  "kind": "other",
+  "question": "Where AI search helps; specialty identification tools",
+  "lessons": [
+   {
+    "strategy": "A search engine is not a database returning all matches; it ranks probable hits. For AI search, longer, detail-rich questions often work better than terse keywords.",
+    "how": "Write the question in full sentences with context.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Corrects the completeness assumption in negative findings."
+   },
+   {
+    "strategy": "Pasting a past hard question verbatim into current AI search often reproduces answers that once needed manual work; use AI output as leads and check specifics, such as addresses that may be outdated.",
+    "how": "Verify with a quick regular search.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Fast leads, but errors remain."
+   },
+   {
+    "strategy": "Specialty identification apps can outperform general search for narrow domains, but their output needs human verification (for example, audio ID confusing mimics).",
+    "how": "Merlin Bird ID for birds; check repeated calls rather than a single snippet.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1547158473210809385",
+  "url": "https://searchresearch1.blogspot.com/2026/06/searchresearch-062426-new-kind-of.html",
+  "date": "2026-06-27",
+  "title": "SearchResearch (06/24/26): A new kind of research tool--agent systems working for you",
+  "kind": "other",
+  "question": "Multi-agent research assistants",
+  "lessons": [
+   {
+    "strategy": "Agentic research systems split a goal into a plan, search, reflection and meta-review stages and rank competing hypotheses; the user's role shifts to directing and reviewing.",
+    "how": "Expect an interview step, supervisor, literature agents and critique agents.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Helps assess outputs of deep-research products; still audit citations."
+   },
+   {
+    "strategy": "These tools are positioned as augmenting human judgment, not replacing it.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "389563908792680407",
+  "url": "https://searchresearch1.blogspot.com/2026/07/searchresearch-7126-what-you-need-to.html",
+  "date": "2026-07-01",
+  "title": "SearchResearch (7/1/26): What you need to know about image search (1/3)",
+  "kind": "other",
+  "question": "Cautions and date filters for image search",
+  "lessons": [
+   {
+    "strategy": "Never trust image-search identification of safety-critical items (mushrooms, plants); lookalikes differ in consequences.",
+    "how": "Cross-check with authoritative references.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "High-stakes identification needs separate confirmation."
+   },
+   {
+    "strategy": "Use before: and after: date operators in image search to find the earliest appearances of an image or meme, then step the date range forward to trace evolution.",
+    "how": "Add before:/after: dates in the search box over image results.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Establishes first publication and origin of a viral image."
+   }
+  ]
+ },
+ {
+  "id": "5099712618527888146",
+  "url": "https://searchresearch1.blogspot.com/2026/07/searchresearch-7226-what-you-need-to.html",
+  "date": "2026-07-02",
+  "title": "SearchResearch (7/2/26): What you need to know about image search (2/3)",
+  "kind": "other",
+  "question": "Identifying an unfamiliar symbol in a medieval manuscript image",
+  "lessons": [
+   {
+    "strategy": "Use image search to get a candidate term, then ask a follow-up question about the specific detail you care about, and verify the answer with separate reference searches and illustrated comparisons.",
+    "how": "Lens/AI Mode for the question; searches for the term and the Wikipedia article on the notation; compare glyph shapes.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Combines identification with independent corroboration."
+   },
+   {
+    "strategy": "Always obtain a separate source agreeing with your interpretation; Bing misread the image entirely.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4579911772678225794",
+  "url": "https://searchresearch1.blogspot.com/2026/07/searchresearch-7326-what-you-need-to.html",
+  "date": "2026-07-03",
+  "title": "SearchResearch (7/3/26): What you need to know about image search (3/3)",
+  "kind": "other",
+  "question": "Failures of image search on plants and text",
+  "lessons": [
+   {
+    "strategy": "Check an identification against context the model lacks, such as season or location; a fall-looking leaf in early July was the clue the ID was wrong.",
+    "how": "Search for the species' seasonal behavior and confirm on a botanical authority.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Contextual consistency checks (date, season) are core to verification."
+   },
+   {
+    "strategy": "Follow-up questions to the AI about an image can induce hallucination; a language guess may be contaminated by other information it saw. Ask a human who reads the language.",
+    "how": "Ask a fluent human.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Do not accept AI language ID for evidentiary text."
+   },
+   {
+    "strategy": "Image search does well on commercial products, poorly on fine-detail natural identification, and generally will not name people.",
+    "how": "",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Know where tool capabilities stop."
+   }
+  ]
+ },
+ {
+  "id": "2071970827312699140",
+  "url": "https://searchresearch1.blogspot.com/2026/07/searchresearch-71026-capture-that.html",
+  "date": "2026-07-10",
+  "title": "SearchResearch (7/10/26): Capture that content... or lose lots of great stuff",
+  "kind": "other",
+  "question": "Capturing and preserving web material and AI sessions",
+  "lessons": [
+   {
+    "strategy": "Web pages change, vanish or move; capture what you need at the time rather than bookmarking.",
+    "how": "Print to PDF with a descriptive file name, web clipper, scrolling screenshot, or archive via Wayback Machine Save Page Now for a citable record.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Preserving evidence before it disappears or is edited."
+   },
+   {
+    "strategy": "AI answers are not reproducible, so export the full session or save prompt and response together.",
+    "how": "Use native export and copy the prompt along with the result.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Documents the exact output relied on."
+   },
+   {
+    "strategy": "Add a note on why each item was captured and review captured notes regularly to avoid a junk drawer.",
+    "how": "Weekly review; email-to-self with topic and reason.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "315194776653530292",
+  "url": "https://searchresearch1.blogspot.com/2026/07/searchresearch-72926-mental-models-why.html",
+  "date": "2026-07-29",
+  "title": "SearchResearch (7/29/26): Mental models: Why you have them... and why they sometimes mislead you",
+  "kind": "other",
+  "question": "Common mental models of web search and their flaws",
+  "lessons": [
+   {
+    "strategy": "A database model of search (expecting complete, exact results) is wrong; search indexes a churning web and returns ranked probable matches, so absence of hits is weak evidence.",
+    "how": "Test models by checking whether predictions hold.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Prevents over-reading a negative search result."
+   },
+   {
+    "strategy": "Remember in-page Control-F (including synonyms) as a basic operation; many people do not think of it as available.",
+    "how": "",
+    "category": "operators-and-filters",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7577347783575861055",
+  "url": "https://searchresearch1.blogspot.com/2026/07/searchresearch-073126-mental-models-of.html",
+  "date": "2026-07-31",
+  "title": "SearchResearch (07/31/26): Mental models of data needed as well",
+  "kind": "other",
+  "question": "What data web search can and cannot reach",
+  "lessons": [
+   {
+    "strategy": "Know what is indexed: crawlable pages, certain document types, structured data and media metadata; but not paywalled databases, form-generated records, unlinked pages, blocked pages, ephemeral messaging, or old page versions.",
+    "how": "Use specialized databases, archives and direct portal search where Google cannot reach.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Defines when to leave the web index for registries, archives and records."
+   },
+   {
+    "strategy": "Not finding something in a search engine does not mean it does not exist; people over-trust top rank and rarely go beyond page one.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Guards against false negatives."
+   },
+   {
+    "strategy": "Search indexing is not archiving; use the Wayback Machine for historical versions. Lens will not find an image inside a video frame.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "524920011802841062",
+  "url": "https://searchresearch1.blogspot.com/2026/08/searchresearch-8106-what-can-your-ai.html",
+  "date": "2026-08-10",
+  "title": "SearchResearch 8/10/6: What can your AI system do? (1/2)",
+  "kind": "other",
+  "question": "Uneven capabilities across AI systems",
+  "lessons": [
+   {
+    "strategy": "AI capability is jagged, varying by task and by system; test the same task on several tools and independently check results, because impressive technical presentation can mask inaccurate output.",
+    "how": "Counted tree rings by hand to compare three AIs' counts.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Never assume one tool's competence transfers to another or to similar tasks."
+   },
+   {
+    "strategy": "A good tool should signal uncertainty on low-resolution inputs; treat precise-looking annotations on images skeptically.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "196893574064656127",
+  "url": "https://searchresearch1.blogspot.com/2026/08/searchresearch-81126-what-can-your-ai.html",
+  "date": "2026-08-12",
+  "title": "SearchResearch (8/11/26): What can your AI system do? (2/2)",
+  "kind": "other",
+  "question": "Lesser-known LLM capabilities",
+  "lessons": [
+   {
+    "strategy": "LLMs can transform content, such as converting file types, building chaptered summaries or transcripts of YouTube videos with links to timestamps, and giving scheduled topic digests.",
+    "how": "Provide a YouTube URL or upload a file and ask for the conversion.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Faster triage of long videos, while still checking against the video."
+   },
+   {
+    "strategy": "Capabilities vary by vendor and version and can appear or disappear; track what works now.",
+    "how": "",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3775345423891204447",
+  "url": "https://searchresearch1.blogspot.com/2026/08/searchresearch-82626-what-else-can-your.html",
+  "date": "2026-08-27",
+  "title": "SearchResearch (8/26/26): What ELSE can your AI do?",
+  "kind": "other",
+  "question": "Why knowing AI boundaries matters; show-the-picture trick",
+  "lessons": [
+   {
+    "strategy": "When you lack the vocabulary for something, upload a screenshot or photo and ask how to do or name it.",
+    "how": "Image plus question to a multimodal assistant.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Gets the term to use in follow-up searches."
+   },
+   {
+    "strategy": "Establish AI reliability empirically, per task and model version, against independent ground truth; fabricated legal citations show the cost of not doing so.",
+    "how": "Verify cited cases and outputs independently.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Direct lesson for evidentiary and legal work."
+   },
+   {
+    "strategy": "Users misjudge AI's impact on their own work; do not trust a felt sense of speed or accuracy.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1401883569805958129",
+  "url": "https://searchresearch1.blogspot.com/2026/09/searchresearch-91126-new-ai-ways-of.html",
+  "date": "2026-09-11",
+  "title": "SearchResearch (9/11/26): New AI ways of finding hard-to-find things",
+  "kind": "other",
+  "question": "Re-finding half-remembered sources",
+  "lessons": [
+   {
+    "strategy": "Describe a half-remembered study in loose, plain terms to an AI search tool to locate it, but keep the description generic rather than over-specific, then open the linked originals.",
+    "how": "Include the key concepts; do not add uncertain specifics.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Tip-of-the-tongue search for documents or reports."
+   },
+   {
+    "strategy": "Always verify AI retrieval by reaching the original source.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8333099837642057013",
+  "url": "https://searchresearch1.blogspot.com/2026/09/searchresearch-925-2026-decoding.html",
+  "date": "2026-09-26",
+  "title": "SearchResearch (9/25, 2026): Decoding the Inscrutable",
+  "kind": "other",
+  "question": "Using AI to learn dense technical material and test your understanding",
+  "lessons": [
+   {
+    "strategy": "Give the AI the actual dense passage and your background and ask for analogy, step-by-step Socratic explanation, and adjustable complexity.",
+    "how": "Prompts specify your expertise and request one step at a time.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Quickly gets investigators up to speed on technical domains."
+   },
+   {
+    "strategy": "Guard against the illusion of understanding: explain the concept back and ask the AI to list your errors, missing nuance and a hard test question.",
+    "how": "Close the source windows first.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2047443825276388131",
+  "url": "https://searchresearch1.blogspot.com/2026/10/searchresearch-101226-how-to-verify.html",
+  "date": "2026-10-11",
+  "title": "SearchResearch (10/12/26): How to Verify Assertions in an Age of Infinite Noise",
+  "kind": "other",
+  "question": "A routine for verifying claims, including AI output",
+  "lessons": [
+   {
+    "strategy": "Separate three questions: is it true (happened or exists), correct (details accurate), and valid (conclusion follows)?",
+    "how": "Name which one you are checking.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Clear taxonomy for claim assessment."
+   },
+   {
+    "strategy": "Follow a six-step routine: restate the claim precisely and note who gains, notice your emotional reaction, trace upstream to the original, read laterally, triangulate with independent sources and seek disconfirmation, then calibrate.",
+    "how": "Open new tabs about the source; ten copies of one press release count as one source.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Standard provenance and verification workflow."
+   },
+   {
+    "strategy": "Report confidence in graded terms such as confirmed, likely, unsupported, false, or could not verify.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Honest calibration in reporting."
+   },
+   {
+    "strategy": "For AI answers, open every citation, scrutinize specifics (dates, names, quotes, figures), do not ask the AI to grade itself, and ask for the upstream source.",
+    "how": "",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Catches invented citations."
+   }
+  ]
+ },
+ {
+  "id": "8574257463547386103",
+  "url": "https://searchresearch1.blogspot.com/2026/10/searchresearch-102826-how-do-you-know.html",
+  "date": "2026-10-18",
+  "title": "SearchResearch (10/28/26): How do you know when the AI is wrong? What then?",
+  "kind": "other",
+  "question": "Heuristics for deciding when to verify AI output",
+  "lessons": [
+   {
+    "strategy": "Spend verification effort on load-bearing facts, those on which the whole argument depends.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Triage under limited time."
+   },
+   {
+    "strategy": "Flag answers that conflict with physical context such as season, time or place, or that are too tidy for a messy topic.",
+    "how": "Domain knowledge sharpens this instinct.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Context mismatches reveal fabrication."
+   },
+   {
+    "strategy": "Treat strong emotional validation as a trigger to pause and triangulate; the same image query returned different wrong answers months apart, so results are not stable.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3799616041256270754",
+  "url": "https://searchresearch1.blogspot.com/2026/11/searchresearch-111326-new-series-on.html",
+  "date": "2026-11-13",
+  "title": "SearchResearch (11/13/26): Getting the most out of your AI-powered searches #1 - Be careful of those summaries",
+  "kind": "other",
+  "question": "Omissions in AI summaries",
+  "lessons": [
+   {
+    "strategy": "AI summaries can drop the decisive nuance or the key authorship detail; if a decision depends on the paper, compare the summary to the actual text of the results section.",
+    "how": "Check the original passage for caveats and exact effect sizes.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Summary distortion can change conclusions in reports and evidence review."
+   }
+  ]
+ }
+]

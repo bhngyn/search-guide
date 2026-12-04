@@ -1,0 +1,10 @@
+{
+ "id": "i1",
+ "verdict": "fix",
+ "problems": [
+  "The article never names error level analysis; it covers Ghost, FotoForensics and 13 unnamed tools.",
+  "The 13 tools were run on two disputed photos by a Bellingcat contributor, not on one photo.",
+  "Article says recycling is 'more common' than sophisticated manipulation, not 'far more common'."
+ ],
+ "replacement": "Manipulation-detection tools often flag areas that were never edited. Look for an innocent explanation and an earlier copy first, and run several tools before you call an image doctored. When a Bellingcat contributor ran 13 tools on two disputed photos, only one result matched the edit that was claimed. Recycling old images is a more common trick than editing them."
+}

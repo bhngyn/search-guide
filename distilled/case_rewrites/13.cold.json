@@ -1,0 +1,23 @@
+{
+ "nn": "13",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "pass",
+  "3": "fail: the First instinct already says 'The sources that settled it come later: the city's traffic department, and the city's own purchasing documents', which states the key move before the Hint and makes the Hint and Key move reveal nothing",
+  "4": "pass",
+  "5": "pass (minor: step 6 does not say where the phrase \"video detection\" came from)",
+  "6": "pass (minor: no stated reason for moving from the county map in step 4 to phoning the city in step 5)",
+  "7": "pass",
+  "8": "pass",
+  "9": "pass",
+  "10": "pass",
+  "13": "pass"
+ },
+ "fixes": [
+  "First instinct: replace 'The sources that settled it come later: the city's traffic department, and the city's own purchasing documents on its website.' with a neutral line such as 'Later steps use sources that are not about the camera's appearance at all.'",
+  "Step 5: begin 'Since the county's cameras looked different, he phoned the City of Palo Alto traffic department.'",
+  "Step 6: say the phrase \"video detection\" came from the request for quotation, e.g. 'Using the request's term, he searched [site:cityofpaloalto.org \"video detection\"]'."
+ ]
+}

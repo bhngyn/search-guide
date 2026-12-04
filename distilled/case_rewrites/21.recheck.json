@@ -1,0 +1,7 @@
+{"nn": "21", "verdict": "pass",
+ "remaining": [
+  "All first-round failures fixed and backed by post 5556238360778842656: step 4 now says the post does not explain how the Hughes and Butler sites were found and names what it links for each; step 3 names the Wikipedia support; the 9,000 figure is attributed to Russell's closing lessons with its missing source noted, while step 5 keeps the post's 'hundreds, at least 100 into the Susquehanna'. Drainage area now matches the challenge text (27,500 sq mi, nearly half the land area of Pennsylvania).",
+  "No new problems: the 'Later steps use...' sentence is gone; First instinct, Hint and Key move name no site and do not give the answer; new title no longer gives away the colour. The added challenge-post citation (829754557498293819) is in data/posts.json. Facts in the new text (Grok/Askam/Nanticoke Creek, DeepSeek 'Audubon Mine'/Shamokin Creek, EPA page for the Butler tunnel, Pittston) all match the post.",
+  "Minor, not failing: step 3 says the post links the Askam Borehole Wikipedia article 'as support'; that link actually sits in the later list of four sites (step 4). Harmless."
+ ],
+ "fixes": []}

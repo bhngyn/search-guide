@@ -1,0 +1,8 @@
+{"nn": "02", "verdict": "pass",
+ "remaining": [
+  "All first-round failures fixed: Hint no longer names the method; Key move is an idea and names its part; registration-record caveat in step 4 matches the [still works] tool note (lessons.md line 88); step 3 says what the two books show; step 5 no longer invents the page's stated goal; step 2 softened per facts fix. No spoilers in First instinct, Hint or Key move (registration record described by kind). New facts checked against the posts: Lindgaard 2006 study, sub-second impressions, 'gorgeous graphics' impression, MIT Press case book, Teaching Information Fluency, NRCC, Democrat, Klein bottles, footer disclaimer, Tom Way late 1997. All supported.",
+  "Minor, not failing: step 5 'though the post does not quote it' is a meta aside that adds nothing for the reader."
+ ],
+ "fixes": [
+  "Optional, step 5: 'It led straight to a page clearly identified as the opposition's, though the post does not quote it.' -> 'It led straight to a page clearly identified as the opposition's.'"
+ ]}

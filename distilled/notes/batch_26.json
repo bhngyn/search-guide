@@ -1,0 +1,716 @@
+[
+ {
+  "id": "1510865268583658422",
+  "url": "https://searchresearch1.blogspot.com/2024/08/answer-can-you-find-shellmounds.html",
+  "date": "2024-08-02",
+  "title": "Answer: Can you find the shellmounds?",
+  "kind": "answer",
+  "question": "Find maps of Native American shellmounds near a given Bay Area town and images of them.",
+  "lessons": [
+   {
+    "strategy": "Learn the meaning of structured identifier codes you encounter and reuse them as search terms; they unlock inventories and assessments that plain-language queries miss.",
+    "how": "Decoded a site number into the Smithsonian trinomial pattern (state-county-number), then searched the exact quoted code to reach a cultural resource assessment.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Site/record codes and exact-ID queries pull up official reports on places and artifacts."
+   },
+   {
+    "strategy": "Look for maps early: people make maps of nearly every phenomenon, and a historic map's numbering can be bridged to modern records.",
+    "how": "Searched [map shellmound region], found a 1909 survey map, matched its numbered dot to the modern code, then searched that code.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Historic maps plus identifiers let you locate vanished or undocumented sites."
+   },
+   {
+    "strategy": "Your search terms may not match the indexers' terms; adopt period and database vocabulary (shell heap, midden, 'Indian mound') even if dated or offensive today.",
+    "how": "Tried synonyms and then the archive's own index term after [mound] and [shellmound] failed in a local photo archive.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Archives index with historical terminology; matching it is the difference between zero and relevant hits."
+   },
+   {
+    "strategy": "Pre-construction cultural resource assessments are a rich, often overlooked source of site detail and history; read them for location, size and survey chronology.",
+    "how": "Followed the code search to a development-project cultural assessment and read its survey history.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Environmental and heritage reports document sites and changes that never reach news."
+   },
+   {
+    "strategy": "Historic newspaper archives give the same facts from different angles and surface local detail (ranch names, finds); combine several sources to triangulate.",
+    "how": "Searched Newspapers.com by place and date for the mound and ranch names.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Local press often records events and locations that official sources omit."
+   },
+   {
+    "strategy": "For old aerial photos, combine a local historical-association photo archive with a university map librarian and aerial-photo flight collections; expect that the object may be too small to confirm visually.",
+    "how": "Searched the neighboring town's historical association photo collection, then flight-frame collections (e.g. FrameFinder).",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Helps date landscape change; also shows the limits of validating from low-res historic frames."
+   }
+  ]
+ },
+ {
+  "id": "2110896440283106614",
+  "url": "https://searchresearch1.blogspot.com/2024/08/even-more-can-you-find-shellmounds.html",
+  "date": "2024-08-09",
+  "title": "Even more: Can you find the shellmounds?",
+  "kind": "other",
+  "question": "Follow-up on shellmound research: more sources and mapping method.",
+  "lessons": [
+   {
+    "strategy": "Some key sources exist only offline in local archives; a reference found via search may point to material you must visit in person.",
+    "how": "Found a reference to a 1937 survey map in a county historical association archive that was not digitized.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Records of local history often require an in-person archive visit."
+   },
+   {
+    "strategy": "Combine physical-geography reasoning with map work to find sites not on any list: features like streams predicted where sites would be, so mapping those revealed more.",
+    "how": "Overlaid located sites on a creek guide map and used measured distances on historic maps (known landmarks as scale) to estimate sizes.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Using terrain logic and known landmarks to scale and locate features on old maps."
+   },
+   {
+    "strategy": "Restrict newspaper-archive searches by location and date range to find historical reporting on a site; new construction digs keep revealing sites, so look for recent excavation news too.",
+    "how": "Newspapers.com with location filter and pre-1960 date limit; 2013 article on construction-site discovery.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Date/location-scoped archive queries find contemporaneous accounts."
+   }
+  ]
+ },
+ {
+  "id": "4128053955815636396",
+  "url": "https://searchresearch1.blogspot.com/2024/08/answer-finding-earliest-aerial-photo-in.html",
+  "date": "2024-08-23",
+  "title": "Answer: Finding the earliest aerial photo in your area?",
+  "kind": "answer",
+  "question": "General method for finding the earliest aerial photographs of a place.",
+  "lessons": [
+   {
+    "strategy": "To find historic aerial imagery, work out where (jurisdiction), when, which organization holds it, and which company or agency created it; then search for that named collection and use its own interface.",
+    "how": "Searched [place aerial photograph] to discover collections and photographers (e.g. aerial survey firms), then searched within each collection.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Historic imagery is held in scattered collections; identifying the creator and holder is the route in."
+   },
+   {
+    "strategy": "Know the history of the technology: very early images came from balloons, kites and pigeons, and mass aerial photography began after WWI with commercial survey firms, which tells you what to search for and what era to expect.",
+    "how": "Added terms like kite, balloon, or pigeon to location searches for pre-1900 images.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Dating expectations help judge whether an image is plausible for a time and place."
+   },
+   {
+    "strategy": "Look for plausible institutions (local history museum, university, city library, archive) and search their sites; a site: search on image results combined with a black-and-white color filter can surface early images, but do not trust date filters since dates are often scan or upload dates.",
+    "how": "site:city-domain aerial in Google Images, color filter set to black-and-white.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Useful for isolating old imagery; reminds that image metadata dates can be misleading."
+   },
+   {
+    "strategy": "Nationwide tools exist (USGS Earth Explorer, OpenAerialMap, commercial historic-aerial services, Google Earth's time slider), but each has coverage, cost, or download limits; check what you can actually retrieve.",
+    "how": "Compared Earth Explorer, OpenAerialMap, Historic Aerials, Google Earth historical imagery.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Historical imagery is core to geolocation, site change analysis and before/after verification."
+   },
+   {
+    "strategy": "Not everything is online and relevant images may sit in an unexpected collection elsewhere; call or visit librarians and archivists, who can translate your need into a working search and know uncatalogued holdings.",
+    "how": "Phoned archivists and map librarians; found 1920s San Francisco aerials in a distant university's collection.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Human experts and in-person visits open material that search cannot reach."
+   },
+   {
+    "strategy": "Learn the field's terms of art (such as orthoquad) because image search vocabulary is technical.",
+    "how": "",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1488252779461602838",
+  "url": "https://searchresearch1.blogspot.com/2024/09/answer-how-can-you-find-search-phrases.html",
+  "date": "2024-09-05",
+  "title": "Answer: How can you find search phrases beyond your own brain's power to imagine?",
+  "kind": "answer",
+  "question": "How to discover alternate terms and phrases for a big, hard-to-name topic, and how to find the best books on it.",
+  "lessons": [
+   {
+    "strategy": "Expand a topic's vocabulary with several methods: autocomplete suggestions, a thesaurus (e.g. a phrase-level thesaurus site), and Wikipedia-based concept tools; quote the phrase so the engine does not substitute synonyms of your own words.",
+    "how": "Quoted the phrase in Google, read autocomplete suggestions, used PowerThesaurus and Wikipedia-guided search front ends.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Expanding vocabulary avoids missing documents that use different wording."
+   },
+   {
+    "strategy": "Ask multiple LLMs for equivalent terms and compare their lists; use the model as a vocabulary generator rather than an authority, and probe with follow-ups for terms you expect to see missing.",
+    "how": "Prompted five LLMs for ten equivalent terms, tabulated in a spreadsheet; asked a follow-up about an omitted term.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "A safe, checkable use of AI: generating search terms, not facts."
+   },
+   {
+    "strategy": "Find the language experts use by searching the topic in subject-specialist databases and reading the controlled subject headings assigned to relevant records; reuse those headings as search terms.",
+    "how": "Searched a psychology database, read the subject terms on the top hit.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Expert and controlled vocabularies retrieve higher-quality professional sources."
+   },
+   {
+    "strategy": "Judge books by where they were reviewed and how often cited (Google Scholar citation counts, reviews in serious outlets) and distrust bestseller lists, which are easily gamed; YouTube and Reddit can also add leads.",
+    "how": "Looked up a title in Google Scholar to see citations and reviews; searched YouTube for the topic.",
+    "category": "verification-and-provenance",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Quick credibility checks on sources before relying on them."
+   }
+  ]
+ },
+ {
+  "id": "7618472716345144213",
+  "url": "https://searchresearch1.blogspot.com/2024/09/answer-what-is-oldest-city-in-americas.html",
+  "date": "2024-09-18",
+  "title": "Answer: What is the oldest city in the Americas?",
+  "kind": "answer",
+  "question": "Determine the oldest city in the Americas, comparing search engines and LLM chatbots.",
+  "lessons": [
+   {
+    "strategy": "Define your terms before answering a superlative question (what counts as a city, what counts as oldest) and state those definitions so results are comparable.",
+    "how": "Chose explicit population, function and duration thresholds.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Ambiguous definitions produce conflicting claims; stating criteria makes findings defensible."
+   },
+   {
+    "strategy": "Build a comparison table of the answers from many engines and chatbots, then check each claim individually; wide disagreement is a signal to be skeptical.",
+    "how": "Posed one question to eight systems, tabulated claimed cities and dates, checked each.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Cross-system comparison exposes errors and unstated assumptions."
+   },
+   {
+    "strategy": "Wrong AI answers can be traced to wrong source data (here a scraped Wikipedia list) rather than invention; trace claims back to their origin, and note when the model denies saying what it said.",
+    "how": "Pushed a chatbot on a date, found it came from a Wikipedia list article; kept screen captures.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Tracing a claim to its origin and keeping screenshots matter for evidence."
+   },
+   {
+    "strategy": "Search results and AI answers can omit the true candidate; notice unfamiliar names appearing while reading and follow them up.",
+    "how": "Spotted an unlisted site's name in reading about another, then searched it and found a dated scholarly paper.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Serendipitous leads from deep reading cover gaps in systems' coverage."
+   }
+  ]
+ },
+ {
+  "id": "532476572661901524",
+  "url": "https://searchresearch1.blogspot.com/2024/10/answer-how-literate-are-people-wrt-road.html",
+  "date": "2024-10-02",
+  "title": "Answer: How literate are people wrt road signs?",
+  "kind": "answer",
+  "question": "Find studies on how many common road signs people actually understand.",
+  "lessons": [
+   {
+    "strategy": "Trace a news or marketing summary back to the original study and check who ran it, the sample, method and publisher; a survey by a party with no relevant expertise and no methodology is weak, so seek the authors.",
+    "how": "Followed an article to a company report, found no methods, emailed the authors who confirmed none existed.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Secondhand statistics often have no verifiable methodology."
+   },
+   {
+    "strategy": "Switch to Google Scholar for studies and, as you read, adopt the field's terminology (comprehension rather than literacy, traffic sign rather than road sign) and re-query.",
+    "how": "Scholar query then re-query with preferred terms.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Field vocabulary finds peer-reviewed work."
+   },
+   {
+    "strategy": "Persist beyond the first plausible result and read several studies to see the overall pattern, including surprising findings such as opposite interpretations.",
+    "how": "Compared studies from several countries and decades.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5350265172411310660",
+  "url": "https://searchresearch1.blogspot.com/2024/10/answer-finding-similar-content.html",
+  "date": "2024-10-16",
+  "title": "Answer: Finding similar content?",
+  "kind": "answer",
+  "question": "Find sites similar or related to a given website.",
+  "lessons": [
+   {
+    "strategy": "Do not trust search engines or LLMs on how software features work: the volume of pages describing an old operator can outweigh the few noting it was removed. Verify features by testing them.",
+    "how": "Found Google's related: operator still described widely though retired; confirmed via the company's statement.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Outdated tool guidance wastes time and can silently produce wrong results."
+   },
+   {
+    "strategy": "To find related sites, use similar-site tools, and also summarize the site's content with an LLM and search on the summary phrases; long descriptive queries now work well when the question is broad.",
+    "how": "Pasted several posts into an LLM for a summary, ran sentences from it as long queries.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Content-based lookalike discovery helps map networks of related sites."
+   },
+   {
+    "strategy": "Look for 'more like X' recommendation threads on Reddit and ask colleagues; communities often have curated lists.",
+    "how": "Searched Reddit for the channel name.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2987253989200588833",
+  "url": "https://searchresearch1.blogspot.com/2024/10/answer-how-is-it-made-flannel-and-snake.html",
+  "date": "2024-10-30",
+  "title": "Answer: How is it made? (flannel and snake oil)",
+  "kind": "answer",
+  "question": "How flannel's nap is made and whether snake oil really exists.",
+  "lessons": [
+   {
+    "strategy": "Use words learned in a first answer (here 'napped') to find the technical process term, then search the process vocabulary to reach industry documents.",
+    "how": "Moved from [how is flannel made] to [process of raising the nap on cloth].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Iterating to technical vocabulary finds authoritative documents."
+   },
+   {
+    "strategy": "Finding video of an actual process is hard; search with machine/process wording and skim carefully for the moment that actually shows it.",
+    "how": "YouTube query for the machine making the cloth.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Video evidence of processes needs manual scanning."
+   },
+   {
+    "strategy": "Use an LLM as a lead generator, not a final source, since it can surface pages missing from regular search.",
+    "how": "Another reader's Perplexity query found additional pages.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1393874159793274548",
+  "url": "https://searchresearch1.blogspot.com/2024/11/answer-how-long-did-they-last.html",
+  "date": "2024-11-15",
+  "title": "Answer: How long did they last?",
+  "kind": "answer",
+  "question": "How long offerings were brought to Egyptian tombs after a pharaoh's death.",
+  "lessons": [
+   {
+    "strategy": "Use an LLM for orientation and to get a reading list, but go to the actual books to verify claims; here the books contradicted the chatbot's 'several generations'.",
+    "how": "Asked ChatGPT for references, obtained the books by library, interlibrary loan and Internet Archive.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "AI summaries need checking against primary scholarly sources."
+   },
+   {
+    "strategy": "Full-text search inside online books finds passages the index misses; choose keywords for the concept (cult, offering, generation) and read the matching passages in context.",
+    "how": "Searched within Archive.org books and Google Books for key terms.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Full-text book search is a strong way to find evidence in historical works."
+   },
+   {
+    "strategy": "Distinguish categories (state-supported vs. family-run) because the answer differs by type; and keep notes and follow accidental discoveries, such as neighboring books on a digital shelf.",
+    "how": "Archive.org related-books browsing; noted differences between official and family cults.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2516352566566865381",
+  "url": "https://searchresearch1.blogspot.com/2024/11/answer-how-to-look-at-more-trend-data.html",
+  "date": "2024-11-27",
+  "title": "Answer: How to look at more trend data?",
+  "kind": "answer",
+  "question": "Compare more than five Google Trends queries and interpret relative values.",
+  "lessons": [
+   {
+    "strategy": "When a tool's built-in limits block your analysis, export the data (CSV) and combine it elsewhere; to merge separate Trends runs, include one common anchor term that peaks highest in every run.",
+    "how": "Downloaded CSVs, kept the same top-scoring term in each run, merged columns in a spreadsheet and charted.",
+    "category": "other",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Combining tool exports is a general workaround for UI caps."
+   },
+   {
+    "strategy": "Google Trends values are relative to the maximum, not absolute; calibrate by adding a flat reference query you understand to judge scale.",
+    "how": "Compared against a flat query like aspirin.",
+    "category": "other",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Prevents misreading relative search interest as volume."
+   }
+  ]
+ },
+ {
+  "id": "6333235473901923809",
+  "url": "https://searchresearch1.blogspot.com/2024/12/answer-whats-most-significant-thing.html",
+  "date": "2024-12-28",
+  "title": "Answer: What's the most significant thing going on here? (part 1/3)",
+  "kind": "answer",
+  "question": "Find the most important changes around Lake Nasser since 1970.",
+  "lessons": [
+   {
+    "strategy": "For an open-ended regional question, start with time-lapse and historical satellite imagery for an overview of changes, then check surprises against text sources.",
+    "how": "Used Google Earth Timelapse (and NASA Worldview) and compared high- and low-water years.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Time-lapse imagery documents land-use change and construction over time."
+   },
+   {
+    "strategy": "Measure features on a map (such as canal length built versus planned) to quantify progress, and be wary of tidy retellings of origin stories.",
+    "how": "Measured canal length in Google Maps; noted revisionist-sounding accounts.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Direct measurement from imagery tests official claims."
+   }
+  ]
+ },
+ {
+  "id": "3035482255398874105",
+  "url": "https://searchresearch1.blogspot.com/2024/12/answer-whats-most-significant-thing_30.html",
+  "date": "2024-12-30",
+  "title": "Answer: What's the most significant thing going on here? (2/3)",
+  "kind": "answer",
+  "question": "Compare how LLMs answer a broad effects question.",
+  "lessons": [
+   {
+    "strategy": "Compare several LLMs' answers side by side in a table; they emphasize different factors, so do not treat how often a point is mentioned as importance, and verify each distinctive claim.",
+    "how": "Tabulated factors across four systems and flagged claims made by only one.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Divergence between AI outputs reveals what needs ground-truth checking."
+   }
+  ]
+ },
+ {
+  "id": "3396916794618949319",
+  "url": "https://searchresearch1.blogspot.com/2025/01/answer-whats-most-significant-thing.html",
+  "date": "2025-01-03",
+  "title": "Answer: What's the most significant thing going on here? (3/3)",
+  "kind": "answer",
+  "question": "Compare 'deep research' AI tools on ecological and disease effects of Lake Nasser.",
+  "lessons": [
+   {
+    "strategy": "Test AI deep-research tools on questions you can partly check; they differ in depth, in which papers they cite (little overlap), and in source quality, so inspect the cited sources' reputability.",
+    "how": "Ran two questions through three tools and compared reports and references.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Citation lists of AI reports must be vetted for quality and bias."
+   },
+   {
+    "strategy": "Treat such tools as complements and check for contradictions, tool refusals, and padding rather than replacing human research.",
+    "how": "Noted a tool failing on a medical question and contradictory statements.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3540368090775620663",
+  "url": "https://searchresearch1.blogspot.com/2025/01/answer-earliest-photograph-from-cozumel.html",
+  "date": "2025-01-15",
+  "title": "Answer: Earliest photograph from Cozumel, Mexico?",
+  "kind": "answer",
+  "question": "Find the earliest photograph taken on Cozumel.",
+  "lessons": [
+   {
+    "strategy": "Search engines and AI overviews can repeat satire as fact; click through to the source of an extraordinary claim and check its date and nature.",
+    "how": "Traced a bizarre claim to a tourist site's April Fools post.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Satire and joke content gets laundered into confident summaries."
+   },
+   {
+    "strategy": "Use names found in alternative AI answers as leads, then search them with 'OR' variants and read the books written by or about them.",
+    "how": "Query on explorer names plus Cozumel photographs OR photo.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Following people to their publications is a core research move."
+   },
+   {
+    "strategy": "Use full-text search over Internet Archive books (an account is needed for lending) to locate dated photographs and letters; verify a photo's date by cross-checking a book's dates and context.",
+    "how": "Archive.org full-text search; compared biography and letters to infer the photo date.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Dating images from published context."
+   }
+  ]
+ },
+ {
+  "id": "2218724999221937068",
+  "url": "https://searchresearch1.blogspot.com/2025/01/answer-what-building-is-this.html",
+  "date": "2025-01-29",
+  "title": "Answer: What building is this?",
+  "kind": "answer",
+  "question": "Identify a building from a photo using image search and AI.",
+  "lessons": [
+   {
+    "strategy": "Do not trust AI identifications of images; they are often confidently wrong, and results vary by model, so ordinary reverse image search (Google, Bing) often beats chat assistants.",
+    "how": "Compared Google and Bing image search with Copilot, ChatGPT, Claude and several Gemini versions; one search engine (TinEye) found nothing.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Wrong but confident identifications of locations are a major risk in verification."
+   },
+   {
+    "strategy": "Different reverse-image engines have different coverage; run several, and give any model a location hint only when it is true, noting that a wrong hint made answers worse.",
+    "how": "Added a city hint to ChatGPT.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8064862668210418682",
+  "url": "https://searchresearch1.blogspot.com/2025/02/searchresearch-262025-searchresearch.html",
+  "date": "2025-02-06",
+  "title": "SearchResearch (2/6/2025): SearchResearch, Search, and Deep Research",
+  "kind": "other",
+  "question": "What deep research AI systems are and their limits.",
+  "lessons": [
+   {
+    "strategy": "Deep research tools plan multi-step searches then synthesize; they often include off-topic but true material, and will produce polished nonsense from a nonsensical question, so make sure the question makes sense and evaluate the output critically.",
+    "how": "Tested a deliberately absurd question in ordinary and deep-research modes.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Fluent reports can be hollow; question framing determines output quality."
+   },
+   {
+    "strategy": "Do not outsource your thinking: doing the research yourself gives context and understanding that a delegated answer lacks.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1830244029713340328",
+  "url": "https://searchresearch1.blogspot.com/2025/02/searchresearch-commentary-21325-using.html",
+  "date": "2025-02-13",
+  "title": "SearchResearch Commentary (2/13/25): Using NotebookLM to help with DeepResearch",
+  "kind": "other",
+  "question": "Using NotebookLM on a curated set of sources.",
+  "lessons": [
+   {
+    "strategy": "Source-grounded tools such as NotebookLM answer from documents you upload, with citations to passages; curate high-quality sources first, since poor sources yield poor answers, and include the citation and URL at the top of each source.",
+    "how": "Collected papers via Google Scholar, uploaded them, and asked focused questions; checked against own reading.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Closed-corpus retrieval keeps AI answers tied to documents you selected and can audit."
+   },
+   {
+    "strategy": "Verify the quality of journals and papers before relying on them; stay on topic for the uploaded corpus, and map numbered citations back to sources manually.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5844071075906317215",
+  "url": "https://searchresearch1.blogspot.com/2025/02/answer-asking-questions-of-images-with-ai.html",
+  "date": "2025-02-27",
+  "title": "Answer: Asking questions of images with AI?",
+  "kind": "answer",
+  "question": "How well multimodal AIs describe and identify photos.",
+  "lessons": [
+   {
+    "strategy": "Generic 'describe' prompts yield varying detail and hallucinated specifics (e.g., wrong currency); ask specific follow-ups and verify details that matter.",
+    "how": "Ran one prompt across four assistants and compared.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "AI image descriptions can invent details."
+   },
+   {
+    "strategy": "Check the image's embedded EXIF/GPS metadata yourself, which assistants often do not read.",
+    "how": "Opened a downloaded photo's info panel in a preview app to see coordinates.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Metadata can establish where and when a photo was taken (when intact)."
+   },
+   {
+    "strategy": "Reverse image search and assistants complement each other, with different strengths per image type.",
+    "how": "",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5716987560416302183",
+  "url": "https://searchresearch1.blogspot.com/2025/03/answer-mimicry-in-plants.html",
+  "date": "2025-03-14",
+  "title": "Answer: Mimicry in plants?",
+  "kind": "answer",
+  "question": "Find a plant that mimics another plant and the mechanism.",
+  "lessons": [
+   {
+    "strategy": "Learn new terms as you go and reuse them (mimetic polymorphism, heteroblasty, heterophylly) to deepen searches.",
+    "how": "",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Interleave ordinary search with LLM brainstorming for concepts, then verify LLM claims in Google Scholar.",
+    "how": "Asked a model for plants with a related mechanism, then confirmed in Scholar.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "508893161500486977",
+  "url": "https://searchresearch1.blogspot.com/2025/03/answer-to-search-or-to-ai-that-is.html",
+  "date": "2025-03-28",
+  "title": "Answer: To search, or to AI? That is the question...",
+  "kind": "answer",
+  "question": "Identify emblems and flowers from photos using reverse image search versus AI.",
+  "lessons": [
+   {
+    "strategy": "Add location context to reverse image search and to LLM prompts; it greatly improves identification of symbols and objects (though it helped Google but not Bing).",
+    "how": "Added city name to Lens search and told chatbots where the photo was taken.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Context turns unidentifiable local symbols into identifiable ones."
+   },
+   {
+    "strategy": "Crop or zoom to the object of interest, resize, and rerun; a different crop can change the outcome completely.",
+    "how": "Used Lens crop handles; downsized a large image.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Iterating on crops is routine in image verification."
+   },
+   {
+    "strategy": "Use the AI's output to extract a term (e.g. crosier), then search that term conventionally; AIs also invent plausible links (a made-up chocolate-company connection), so check with ordinary search.",
+    "how": "Searched the produced term and a simple query for the product.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Treat AI answers as leads needing confirmation."
+   },
+   {
+    "strategy": "Prompt specifically (identify X) instead of vague (describe); AIs rarely signal uncertainty, especially for plants and heraldry.",
+    "how": "",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6228861434072261063",
+  "url": "https://searchresearch1.blogspot.com/2025/04/answer-can-you-extract-and-summarize-blog.html",
+  "date": "2025-04-10",
+  "title": "Answer: Can you extract and summarize a blog?",
+  "kind": "answer",
+  "question": "Test whether AI systems with live web access can list a blog's latest posts.",
+  "lessons": [
+   {
+    "strategy": "Test AI tools' claims on tasks you can verify: they returned fabricated URLs and summaries, and results differed between runs.",
+    "how": "Asked several systems for the ten most recent posts and checked each link and date by spreadsheet.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "AI outputs with links must be checked; fake URLs look plausible."
+   },
+   {
+    "strategy": "Validate every URL and cited detail, and rerun to see if answers are stable.",
+    "how": "Checked links for validity; reran in new chats.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Instability across runs is a red flag."
+   },
+   {
+    "strategy": "Find vendor claims about capabilities with site: searches on the vendor domain.",
+    "how": "site:openai.com live web access",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ }
+]

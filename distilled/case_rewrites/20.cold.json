@@ -1,0 +1,22 @@
+{
+ "nn": "20",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "fail: First instinct says ChatGPT said 'the cults lasted for centuries', but 'cults' (mortuary cults) are never introduced. The challenge speaks only of offerings and the people who brought them",
+  "3": "pass",
+  "4": "pass",
+  "5": "pass",
+  "6": "pass",
+  "7": "pass: both questions are answered. The missing Khufu figure and organization names are marked open",
+  "8": "pass",
+  "9": "fail: 'cult' or 'mortuary cult' is used in its specialist sense (regular offerings to a dead person) and never defined, so a lay reader will read it as a sect. Horemheb and Akhenaten in step 6 are not identified",
+  "10": "pass",
+  "13": "pass: Internet Archive search-inside and Google Books preview both have [still works] notes"
+ },
+ "fixes": [
+  "First instinct: define the term at first use: 'It said the mortuary cults (the regular bringing of offerings to a dead person's tomb) lasted for centuries...'",
+  "Step 6: 'as Horemheb did' -> 'as the later pharaoh Horemheb did when he set out to erase the earlier pharaoh Akhenaten from the record'."
+ ]
+}

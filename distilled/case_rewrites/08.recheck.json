@@ -1,0 +1,4 @@
+{"nn": "08", "verdict": "pass",
+ "remaining": [],
+ "fixes": [],
+ "notes": "Key move now says '360-degree user photo'; step 4 defines aerial view and uses 'A grassy field in the photo' (post: straight-edged grassy field); step 6 explains the parking-lot entrance has Street View coverage. All facts check against post 5731316158607431244. First instinct no longer previews the nearby user photos; Hint refers only to the map already shown. Earth-tilt method correctly left out ([unverified]). Plain prose."}

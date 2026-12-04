@@ -1,0 +1,24 @@
+{
+ "nn": "19",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "fail: step 4 says 'A reader corrected his first citation', but no first citation was shown before. Step 3 only names Topoi as the publisher",
+  "3": "pass: it refers to the AI answer from First instinct and points to authorship and independence",
+  "4": "fail: the last sentence of the key move, 'Some AI footnotes turn out to be anonymous or circular', gives away the result of Path step 5",
+  "5": "pass: most steps give the action, the result and why it matters. In step 3 it is unclear why he went to Google Scholar",
+  "6": "pass",
+  "7": "pass: both parts are answered in the last step",
+  "8": "pass",
+  "9": "pass: Calcarium, Topoi and quicklime are explained",
+  "10": "fail: First instinct, 'The answer was correct, but its footnotes were not checked.', has to be read twice (checked by whom?) and does not say why the approach stalls",
+  "13": "pass: the Google Scholar and AI-tool steps are narrated as past events. No gone feature is prescribed"
+ },
+ "fixes": [
+  "First instinct: replace 'The answer was correct, but its footnotes were not checked.' with 'Its answer was right, but you cannot tell from the answer alone whether its footnotes are good evidence.'",
+  "Key move: delete 'Some AI footnotes turn out to be anonymous or circular.'",
+  "Step 3/4: state the first citation before the correction, e.g. 'He first cited it as a Topoi publication by [author/date given in Scholar]. A reader corrected this: ...'",
+  "Step 3: add why he looked in Google Scholar, e.g. 'To find who wrote the PDF, he looked it up in Google Scholar.'"
+ ]
+}

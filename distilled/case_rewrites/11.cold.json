@@ -1,0 +1,23 @@
+{
+ "nn": "11",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "fail: the Answer's 'after defeating St. Clair the year before' uses St. Clair (a general/battle) who is never introduced in the Path (only the map label 'Ft. St. Clair'); 'the Indian towns' in step 2 is not identified (which nations, where)",
+  "3": "fail: 'treat each helpful modern page as a pointer to an older record' states the key move ('Follow the citations on modern pages back to the government records')",
+  "4": "pass",
+  "5": "pass",
+  "6": "fail: the reason he was killed (Indians refused to negotiate after defeating St. Clair) appears only in the Answer; no Path step finds the St. Clair defeat",
+  "7": "pass",
+  "8": "pass",
+  "9": "pass",
+  "10": "fail: the First instinct ends with a list of sources the later steps use ('Later steps use a Slate magazine article...'), which is not about why the instinct stalls and reads as an index",
+  "13": "pass"
+ },
+ "fixes": [
+  "Hint: keep only 'First work out which state the map shows.' or replace the second sentence with something that does not state the move, e.g. 'Notice what the pages you find cite.'",
+  "Add to step 5 (or wherever the source supports it) the fact that Arthur St. Clair's army was defeated in 1791, and name the Indian nations in step 2; then the Answer's 'why' follows from the Path.",
+  "First instinct: delete 'Later steps use a Slate magazine article ... RootsWeb (a genealogy site).' and give the short definitions where each first appears (Find a Grave in step 5, RootsWeb in step 6)."
+ ]
+}

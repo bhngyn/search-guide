@@ -1,0 +1,14 @@
+{
+ "nn": "11",
+ "verdict": "pass",
+ "remaining": [
+  "Criterion 2: step 2 says 'After beating St. Clair the year before', but St. Clair the person is not described until step 5 ('General Arthur St. Clair's army in 1791'). The only earlier St. Clair is the map label 'Ft. St. Clair', so a cold reader cannot tell who St. Clair is at step 2. The first-round fix moved the reason into the Path but left the name undescribed at first use.",
+  "Cold criterion 2 also flagged 'the Indian towns' in step 2 (which nations, where). The fixlog keeps it as the report's wording, but the post's own summary names them: Washington sent Truman to offer peace to 'the Indians in that part of Ohio (the Miami tribe)'. A post-backed fix exists, so the keep does not stand."
+ ],
+ "fixes": [
+  "Move the step 5 sentence 'A note in the post adds that Indian forces defeated General Arthur St. Clair's army in 1791.' into step 2, directly after 'After beating St. Clair the year before, the Indians refused and killed both men.', and delete it from step 5. This keeps the report's own wording and introduces St. Clair at first use.",
+  "Step 2: after 'to invite the Indian towns to make peace', add: 'Russell's summary says these were the Miami tribe in that part of Ohio.'"
+ ],
+ "notes": "Other first-round items fixed and backed by post 4500529977549568909: the 'Later steps use' list is gone from the First instinct; the Hint now points without stating the move; Find a Grave and RootsWeb are defined where they first appear; the Answer hedges the location ('probably near present-day Ottawa, Ohio'). Committee report wording ('Indian towns', 1792, 1793 and 1800 laws, $2,100) and the Hamilton-papers reading match the post. No gone-tool instructions. Plain prose.",
+ "lead": "remaining fixes applied by lead"
+}

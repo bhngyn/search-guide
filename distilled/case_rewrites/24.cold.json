@@ -1,0 +1,24 @@
+{
+ "nn": "24",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "pass: 'the followup' in step 6 refers only to the header link and would read better as 'a followup post'",
+  "3": "fail: First instinct lists 'a model-airplane club's website' among later sources, which gives the answer away before the hint. The hint's 'Check whether it is the right size for a runway' also states the key move",
+  "4": "fail: the key move states the result, 'The strip turned out far too small for real aircraft'",
+  "5": "pass",
+  "6": "pass",
+  "7": "pass: the rectangle's identity and both dates are given. The missing dates for the thin line are marked open",
+  "8": "pass",
+  "9": "pass: RC, FAA and GeoHack are explained",
+  "10": "pass",
+  "13": "pass: the Google Earth historical slider, the ruler and GeoHack have [still works] notes. The California Coastline Project is [unverified] in lessons.md but is narrated as a past step"
+ },
+ "fixes": [
+  "First instinct: 'a model-airplane club's website' -> 'a local club's website'.",
+  "Hint: drop 'Check whether it is the right size for a runway.' and keep 'Compare the strip with the cars beside it.'",
+  "Key move: 'The strip turned out far too small for real aircraft, so \"runway\" was the wrong category.' -> 'Measure it: if it is too small for real aircraft, \"runway\" is the wrong category.'",
+  "Step 6: 'In the followup' -> 'In a followup post'."
+ ]
+}

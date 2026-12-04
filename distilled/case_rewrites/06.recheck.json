@@ -1,0 +1,3 @@
+{"nn": "06", "verdict": "pass",
+ "remaining": [],
+ "fixes": ["optional precision, not blocking: answer 'Nobody knows how, or exactly when, it disappeared' -> 'Nobody knows where it went, or exactly when it disappeared' (the post says nobody knows where or exactly when; 'how' is implied by 'mysteriously vanished' but not stated)"]}

@@ -1,0 +1,22 @@
+{
+ "nn": "07",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "pass",
+  "3": "pass",
+  "4": "pass",
+  "5": "fail: step 5 says 'He then looked up the church's history' but not how; only the reader's site: search is given",
+  "6": "pass",
+  "7": "fail: the 'when built' part is incoherent: step 5 gives 1130 (first church) and 1270 (tower), then the Answer gives 'about 1287' with no explanation of what 1287 refers to or why it differs",
+  "8": "pass",
+  "9": "pass",
+  "10": "pass",
+  "13": "pass"
+ },
+ "fixes": [
+  "Step 5: say how Russell found the history (or say the reader's [history site:...] search is the method), and state what the 1130 and 1270 dates come from.",
+  "Answer: explain 'about 1287' (what event it dates, and where it comes from) or reconcile it with 1130/1270; if the sources disagree, say so and mark the build date as uncertain."
+ ]
+}

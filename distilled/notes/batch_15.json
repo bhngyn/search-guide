@@ -1,0 +1,906 @@
+[
+ {
+  "id": "9150443677501734504",
+  "url": "https://searchresearch1.blogspot.com/2017/01/answer-few-natural-history-challenges.html",
+  "date": "2017-01-02",
+  "title": "Answer: A few Natural History Challenges (ears, embryonic nutrition, and virgin births)",
+  "kind": "answer",
+  "question": "Natural history puzzles: bird ears, embryo nutrition without placenta, virgin births in vertebrates.",
+  "lessons": [
+   {
+    "strategy": "Start with a plain-language query, then harvest the specialist vocabulary (e.g. oophagy, adelphophagy, parthenogenesis) from the first good results and re-search with those exact terms.",
+    "how": "Plain query, read top SERP, extract terms, search terms together (e.g. [oophagy adelphophagy]), reach books/papers.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Technical jargon is the key that unlocks specialist and primary literature in unfamiliar domains."
+   },
+   {
+    "strategy": "Use a hit's own sources and citations (a book snippet, a paper) as the next stage to get detail beyond the overview article.",
+    "how": "Follow press-release article to Google Books and journal sources.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Chasing the cited source avoids relying on secondhand summaries."
+   },
+   {
+    "strategy": "Writing your research notes as questions, as if you were teaching someone, is a way to learn and to generate searchable queries.",
+    "how": "Keep a notes file of curiosities phrased as questions.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4418508071014442874",
+  "url": "https://searchresearch1.blogspot.com/2017/01/update-more-about-farallons-what-is.html",
+  "date": "2017-01-08",
+  "title": "Update: More about the Farallons -- \"What IS that below?\"",
+  "kind": "other",
+  "question": "Correction to an earlier line-of-sight calculation after checking ground truth.",
+  "lessons": [
+   {
+    "strategy": "Ground-truth your calculations: an earlier visibility estimate assumed the target at sea level, but the islands are tall, so the real answer differed. Re-read your own diagram and assumptions and test against a real photo or viewpoint.",
+    "how": "Compared a photo from a known elevation with satellite and 3D Google Maps views; reviewed the geometry diagram.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Line-of-sight and visibility claims in geolocation depend on target height, not just observer height."
+   },
+   {
+    "strategy": "Be willing to publish corrections when ground truth contradicts your earlier answer; checking reality redefines what the question was really about.",
+    "how": "Visit or find independent imagery to compare against the model.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Error-correction habits matter for credible investigative work."
+   }
+  ]
+ },
+ {
+  "id": "6879050389877475774",
+  "url": "https://searchresearch1.blogspot.com/2017/01/answer-phases-and-more-of-moon.html",
+  "date": "2017-01-09",
+  "title": "Answer: The phases (and more!) of the moon",
+  "kind": "answer",
+  "question": "Why Apollo landed only on the Earth-facing side; why the Moon's visible face varies slightly.",
+  "lessons": [
+   {
+    "strategy": "For complex concepts a long, descriptive query using the vocabulary documents would actually use (e.g. 'landing sites', 'earth-facing') can work better than a short one.",
+    "how": "Long natural-language query with domain terms; avoid popular misnomers like 'dark side'.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Choosing the term experts use filters out folklore-heavy pages."
+   },
+   {
+    "strategy": "Do not skip Q&A sites such as Quora automatically; they can contain well-cited material and useful leads, but second-source anything learned there.",
+    "how": "Treat as a lead generator, then confirm with authoritative pages.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Forum answers can point to primary sources but need verification."
+   },
+   {
+    "strategy": "When you suspect an official process document exists, restrict to government domains to find the primary documentation.",
+    "how": "site:.gov plus topic words to locate NASA history documents on site-selection constraints.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Domain restriction finds official records instead of commentary."
+   },
+   {
+    "strategy": "A single unusual word from a result (libration) can be searched on its own when it has essentially one meaning.",
+    "how": "Search the bare term, then read Wikipedia and a NASA video.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5835145260568719811",
+  "url": "https://searchresearch1.blogspot.com/2017/01/answer-finding-immersive-experiences.html",
+  "date": "2017-01-18",
+  "title": "Answer: Finding immersive experiences",
+  "kind": "answer",
+  "question": "How to find 360 images/videos, and find panoramas/Photospheres near a given location.",
+  "lessons": [
+   {
+    "strategy": "When a content type has no distinctive file type, tag, or naming, you cannot search for it directly; instead identify the known collections or channels and search inside each one.",
+    "how": "Use channel-specific search boxes (YouTube channels, news outlets) with terms like '360 video'.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Some media (e.g. 360 video) cannot be found by general search; knowing where it lives is the method."
+   },
+   {
+    "strategy": "To find user-contributed panoramas around a place, find the place on the map, then enable the street-level/Photosphere layer and look at nearby circles, including at nearby high points with terrain view.",
+    "how": "Google Maps: search place, drag Pegman to show blue lines/circles, enable Terrain to find peaks to the west, open photospheres there.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Crowdsourced 360 photos give extra viewpoints for verifying a location."
+   },
+   {
+    "strategy": "Check for tool terminology ambiguity: the same thing is called panorama, VR image, 360, immersive, so try several names.",
+    "how": "Query variants for the same content type.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5397452609748833875",
+  "url": "https://searchresearch1.blogspot.com/2017/01/finding-immersive-experiences-part-2.html",
+  "date": "2017-01-19",
+  "title": "Finding immersive experiences (Part 2)",
+  "kind": "other",
+  "question": "Reader correction: YouTube has a 360 filter and other places to find immersive content.",
+  "lessons": [
+   {
+    "strategy": "Before publishing an answer, search the meta question ('how to find X') because tool filters and how-to posts may already exist.",
+    "how": "Search [how to find 360 videos]; use the video site's Filters menu to limit to 360.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Checking basics first avoids missing built-in filters."
+   },
+   {
+    "strategy": "Use the platform's own search filters (type, features) to narrow results rather than relying on keywords alone.",
+    "how": "YouTube Filters pull-down, choose 360.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Platform filters are often the only way to narrow media types."
+   }
+  ]
+ },
+ {
+  "id": "6968750460090331675",
+  "url": "https://searchresearch1.blogspot.com/2017/01/answer-searching-by-not-overthinking-it.html",
+  "date": "2017-01-27",
+  "title": "Answer: Searching by not overthinking it...",
+  "kind": "answer",
+  "question": "Identify an animal, a snow-light phenomenon and an extra eyelid using the simplest searches.",
+  "lessons": [
+   {
+    "strategy": "Use your first, ordinary-language reaction as the query (e.g. what it looks like to you); others had the same reaction and wrote about it, so folk names lead to the technical term.",
+    "how": "Queries like [Oreo cow], [towers of light in snow], [extra eyelid]; then use the technical name (nictitating membrane) for deeper search.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "When you do not know the term for something, describing it plainly is the fastest route to the formal name."
+   },
+   {
+    "strategy": "Once you learn the specialized term, switch to it for precise follow-up searches.",
+    "how": "Plain description first, then technical term.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Technical terms retrieve more authoritative documents."
+   }
+  ]
+ },
+ {
+  "id": "5382878632789962418",
+  "url": "https://searchresearch1.blogspot.com/2017/02/answer-whats-common-thread.html",
+  "date": "2017-02-07",
+  "title": "Answer: What's the common thread?",
+  "kind": "answer",
+  "question": "Identify a Washington DC fountain, its odd inscription, and its link to a Petaluma fountain and soda fountains.",
+  "lessons": [
+   {
+    "strategy": "Image metadata (EXIF GPS) gives a quick location; then verify against satellite and street-level views and reconcile small offsets by looking at shadows and angles.",
+    "how": "Read EXIF coordinates, compare pin to satellite image and Street View.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Location from metadata must still be checked against imagery."
+   },
+   {
+    "strategy": "When reverse image search on a whole image fails, add a distinctive word read off the object to the image query to steer results.",
+    "how": "Google search-by-image with an added keyword (the rarest visible word).",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Combining image and text clues rescues failed reverse image searches."
+   },
+   {
+    "strategy": "Autocomplete suggestions can reveal missing words in a partially seen phrase or inscription.",
+    "how": "Type the known words and watch suggestions.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Helps reconstruct partial text from an image."
+   },
+   {
+    "strategy": "Zoom into photo details; incidental details (bottles in a grate) add context.",
+    "how": "Inspect image at full resolution.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Details can carry the real story or contradict the setting."
+   },
+   {
+    "strategy": "Use Google Books and HathiTrust with date limits for historical context, and flag claims you cannot trace to the original issue as unverified.",
+    "how": "Google Books date-limited search; HathiTrust full-text; note when a 1915 magazine quote could not be found.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Archival digitized books give period sources; admit where a citation could not be confirmed."
+   },
+   {
+    "strategy": "Identify an unknown acronym by searching it directly to find the organization that links two seemingly unrelated objects.",
+    "how": "Search [WCTU].",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7986911772875687040",
+  "url": "https://searchresearch1.blogspot.com/2017/02/answer-large-numbers-of-ladybugs-and.html",
+  "date": "2017-02-15",
+  "title": "Answer: Large numbers of ladybugs and dogfish?",
+  "kind": "answer",
+  "question": "Find largest ladybug aggregations, mass die-offs, and largest dogfish school reports.",
+  "lessons": [
+   {
+    "strategy": "Vary synonyms and intensifiers (swarm vs aggregation; huge, gigantic, immense) because each yields different sources; keep varying until a productive variant appears.",
+    "how": "Systematically swap one term at a time.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Different wording surfaces different documents, including historical ones."
+   },
+   {
+    "strategy": "Double-source claims, and do not count copy-pasted text as independent confirmation; independent sources paraphrase differently.",
+    "how": "Compare multiple reputable university/agency pages.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Independence of sources is central to verification."
+   },
+   {
+    "strategy": "Add a technical term (genus name) to remove commercial or unrelated hits that share a common name.",
+    "how": "[squalus] added to dogfish queries to exclude beer and pubs.",
+    "category": "operators-and-filters",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Scientific or technical disambiguators filter out namesakes."
+   },
+   {
+    "strategy": "Search within a specific site for a topic term, and follow author names and cited papers from a good hit through Scholar to archives and agency repositories.",
+    "how": "site:lostladybug.org swarm; Google Scholar title search; archive.org text.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Citation chasing gets to primary literature and older accounts."
+   },
+   {
+    "strategy": "Historical newspaper quotes cited in agency reviews are a way to find old eyewitness reports.",
+    "how": "Read government review PDFs for quoted newspapers.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7841215570679627372",
+  "url": "https://searchresearch1.blogspot.com/2017/02/answer-weather-causes-pain.html",
+  "date": "2017-02-27",
+  "title": "Answer: Weather causes pain?",
+  "kind": "answer",
+  "question": "Does weather change cause joint pain, and by what mechanism?",
+  "lessons": [
+   {
+    "strategy": "When popular and scientific sources disagree, move to the primary studies in Google Scholar and tabulate what each actually found; conflict among studies is itself a finding.",
+    "how": "Scholar query [joint pain weather]; read five studies; compare conclusions and direction of effects.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Health or contested claims need direct reading of studies, not websites that hedge."
+   },
+   {
+    "strategy": "Sanity-test a causal claim by looking for the same effect in other situations with similar conditions (elevators, aircraft cabin pressure) and noting absence of reports.",
+    "how": "Queries with AROUND(5) proximity or plain terms for analogous exposures.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Testing implications of a claim is a good plausibility check."
+   },
+   {
+    "strategy": "Proximity operator keeps two terms near each other without exact phrase rigidity.",
+    "how": "[\"joint pain\" AROUND(5) weather]",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Be alert to confirmation bias in anecdotal evidence and accept a conclusion of 'unresolved, leaning one way' rather than forcing certainty.",
+    "how": "Report the state of the evidence honestly.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Calibrated uncertainty is a core habit."
+   }
+  ]
+ },
+ {
+  "id": "1796959062215024462",
+  "url": "https://searchresearch1.blogspot.com/2017/03/answer-looking-up-quotes.html",
+  "date": "2017-03-13",
+  "title": "Answer: Looking up quotes",
+  "kind": "answer",
+  "question": "Verify the origin of four quotations.",
+  "lessons": [
+   {
+    "strategy": "Search for a short, distinctive 'nugget' of a quote in quotation marks rather than the whole sentence, because wording drifts and long exact phrases produce zero hits.",
+    "how": "Pick the least likely-to-change, rare fragment; fix spelling errors first.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Quote verification is routine in fact-checking."
+   },
+   {
+    "strategy": "Do not put the suspected author in the query; it biases results toward the assumed attribution.",
+    "how": "Search only the quote text.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Avoids leading the search."
+   },
+   {
+    "strategy": "Do not accept attribution from quote pages; find the original text (speech, newspaper, book) and check which version came first. Use reputable quote-research sites as leads, then confirm in primary scans.",
+    "how": "Quote Investigator, Newspapers.com scan, HathiTrust and Google Books full-text search; use wildcard * in phrase.",
+    "category": "verification-and-provenance",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Primary-source confirmation and date ordering settle attribution."
+   },
+   {
+    "strategy": "Quotes typically get shorter, punchier and attached to more famous people over time, so expect variants.",
+    "how": "Compare earliest version with popular version.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Helps explain misattributions."
+   }
+  ]
+ },
+ {
+  "id": "7034657817517034291",
+  "url": "https://searchresearch1.blogspot.com/2017/03/answer-scandinavia.html",
+  "date": "2017-03-21",
+  "title": "Answer: Scandinavia?",
+  "kind": "answer",
+  "question": "Scandinavia vs Nordic; why drainpipes have wires; why Helsinki has animal plaques.",
+  "lessons": [
+   {
+    "strategy": "Ask the question as a natural-language question and use 'People also ask' for refinements.",
+    "how": "Query phrased as a question, expand related questions.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use a specific instance to stand for the general (a country name for a region) because people write about specifics; near-miss results provide new terms (heating cable) for reformulating.",
+    "how": "[wires in drainpipe Norway] then Images, then [downspout heating cable ice].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Reformulating from near-misses is how unknown objects get identified."
+   },
+   {
+    "strategy": "Decode unfamiliar-language signs by recognizing word roots, translating, and checking the place name on a map and street view to find where the sign is.",
+    "how": "Search the odd word, map the street name, then Street View of the corner.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Local-language clues localize photos."
+   },
+   {
+    "strategy": "intext: forces a term on the destination page, useful with image search to reach relevant pages.",
+    "how": "[intext:term street sign] in Images.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Find the municipal or official document explaining a local practice via a blog or secondary page that links to it.",
+    "how": "Followed a blog link to a city planning PDF.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Official local documents settle local-custom claims."
+   }
+  ]
+ },
+ {
+  "id": "42605457692627422",
+  "url": "https://searchresearch1.blogspot.com/2017/03/answer-theres-fly-in-my.html",
+  "date": "2017-03-27",
+  "title": "Answer: There's a fly in my...",
+  "kind": "answer",
+  "question": "Why urinals have insects etched in; how waterless urinals work; evaluate scary phone pop-up; translate Norwegian tram sign.",
+  "lessons": [
+   {
+    "strategy": "Check a suspicious warning before acting: examine the wording, the domain and its top-level-domain operator, and search the exact catch phrase to find if it is a known scam.",
+    "how": "Look up the TLD registry operator; search operator name; search the quoted warning phrase.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Same triage applies to suspicious links and domains in investigations."
+   },
+   {
+    "strategy": "Use Google Patents to date an idea and trace its history; patents include prior-art background.",
+    "how": "Search [waterless urinal] in Google Patents.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Patents document who invented what and when."
+   },
+   {
+    "strategy": "Follow a vendor claim to the underlying technical letter or study it links to, to learn the real mechanism.",
+    "how": "Open the PDF linked from the company page.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Translate foreign text with a machine translator, then search brand names and place names in the sign to resolve ambiguous translations.",
+    "how": "Translate with auto-detect; search brand (Swix) and the next stop.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Context from brand and stop names confirms meaning and place."
+   }
+  ]
+ },
+ {
+  "id": "6365919685574720595",
+  "url": "https://searchresearch1.blogspot.com/2017/04/answer-where-in-world-am-i.html",
+  "date": "2017-04-03",
+  "title": "Answer: Where in the world am I?",
+  "kind": "answer",
+  "question": "Geolocate three photos.",
+  "lessons": [
+   {
+    "strategy": "Reverse image search first; the photo may already exist online with an answer.",
+    "how": "Right-click, search image.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Treat old imagery or clues as potentially outdated; business signs may have moved, so find a surviving sign.",
+    "how": "Compare photo to current Street View.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Photo dating affects which clues remain valid."
+   },
+   {
+    "strategy": "Use map search autocomplete as a partial-word matcher: type the visible letters, iterate over possible next letters, and check each candidate's street view against the photo, centred on a known landmark.",
+    "how": "Centre map on nearby landmark, type partial name, vary last letter.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Partially visible business names can pin down a spot."
+   },
+   {
+    "strategy": "Crop the reverse image query to the most photographed feature (e.g. a tower), because whole-scene matching may fail.",
+    "how": "Crop to the tower and search by image.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Cropping improves matches for landmarks."
+   },
+   {
+    "strategy": "Always check whether EXIF metadata survived; read lat/long and timestamp, then compare map, satellite and street view, and use date and time to look up local events.",
+    "how": "EXIF viewer, map/satellite, side-by-side comparison; search event at the place and month.",
+    "category": "verification-and-provenance",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Metadata gives location, time and context if preserved."
+   }
+  ]
+ },
+ {
+  "id": "5682472430739696022",
+  "url": "https://searchresearch1.blogspot.com/2017/04/answer-you-mean-they-explode.html",
+  "date": "2017-04-13",
+  "title": "Answer: You mean.. they explode?",
+  "kind": "answer",
+  "question": "Trees that explosively eject seeds; ballistic dispersal mechanisms.",
+  "lessons": [
+   {
+    "strategy": "Search for a parallel phenomenon you already know, learn its technical term (ballistichory, dehiscence), then use that term for the original question.",
+    "how": "Query on grass projectile seeds, then [bauhinia ballistichory].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Analogy-based search discovers vocabulary."
+   },
+   {
+    "strategy": "Pay attention to technical terms that appear mid-search; once confirmed to be central, adopt them.",
+    "how": "Look up the definition before reuse.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use image search or tag-based photo collections to confirm that a specific item is present at a specific place when no official list is online.",
+    "how": "Image search of species plus location, hashtags such as arboretum.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "User photos with tags can corroborate presence at a location."
+   },
+   {
+    "strategy": "Ask the people who know (e.g. email the institution's director); a direct inquiry can beat web search.",
+    "how": "Write to the arboretum.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Contacting custodians is a standard investigative step."
+   }
+  ]
+ },
+ {
+  "id": "3779820619393480097",
+  "url": "https://searchresearch1.blogspot.com/2017/04/answer-is-that-true.html",
+  "date": "2017-04-17",
+  "title": "Answer: Is that true?",
+  "kind": "answer",
+  "question": "Check three claims: single-ovary sharks, tinnunculite mineral, Science and Nature merging journal.",
+  "lessons": [
+   {
+    "strategy": "To test a broad claim, check a specific case (one genus) because if true someone will have documented it for that group.",
+    "how": "Query [Carcharhinus ovary] after finding general paper.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Check the publication date and tone of a surprising article; an item posted on April 1 and with absurd details was a joke.",
+    "how": "Look at date, quotes, details.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Satire and hoaxes are caught by date and implausible detail."
+   },
+   {
+    "strategy": "Quote a single rare word to turn off spelling correction.",
+    "how": "[\"tinnunculite\"]",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Consult authoritative registries (mineral database) when Wikipedia seems suspicious, and read comment threads for experts' summaries.",
+    "how": "Mindat page checked.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Check the domain registry that decides naming or status."
+   }
+  ]
+ },
+ {
+  "id": "8674439414301651397",
+  "url": "https://searchresearch1.blogspot.com/2017/04/searchresearch-challenge-continued-can.html",
+  "date": "2017-04-24",
+  "title": "SearchResearch Challenge CONTINUED! (interactive widget for island viewing)",
+  "kind": "challenge",
+  "question": "Find a tool to build an interactive horizon distance widget.",
+  "lessons": [
+   {
+    "strategy": "Describe what you want to a friend in everyday language; that reframing (animation tool, not widget) gave better search terms.",
+    "how": "Searches such as [interactive animation tools].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Reframing the task by the goal rather than the jargon finds tools."
+   }
+  ]
+ },
+ {
+  "id": "5154642377459069967",
+  "url": "https://searchresearch1.blogspot.com/2017/05/answer-can-you-build-interactive-widget.html",
+  "date": "2017-05-03",
+  "title": "Answer: Can you build an interactive widget for the island viewing problem?",
+  "kind": "answer",
+  "question": "Find tools showing distance to horizon vs height.",
+  "lessons": [
+   {
+    "strategy": "Search for the underlying math or physics category (graphing calculator) rather than the app you imagine; reader solutions came from reframing the problem.",
+    "how": "Found GeoGebra by treating it as a trig problem.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use horizon-distance and line-of-sight calculators, and map tools that draw the visible-horizon circle from a chosen spot and height, to test whether a distant place could be seen.",
+    "how": "Cactus2000 and rechneronline calculators (refraction option); freemaptools horizon finder.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Checks visibility claims in photos and videos of distant objects."
+   },
+   {
+    "strategy": "Search for existing tools first and test several; some will lack export features.",
+    "how": "Tried about fifteen packages.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6839526356260984399",
+  "url": "https://searchresearch1.blogspot.com/2017/05/answer-things-i-had-to-look-up-this-week.html",
+  "date": "2017-05-15",
+  "title": "Answer: Things I had to look up this week",
+  "kind": "answer",
+  "question": "Define placket, locker loop, and whether red-winged blackbird songs change over years.",
+  "lessons": [
+   {
+    "strategy": "For everyday unknowns use a define: query then Images tab to see the thing, then Wikipedia for history of the word.",
+    "how": "[define placket], Images tab.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "When top hits are informal blogs, look for a consensus across several independent hits before accepting it.",
+    "how": "Check next three results.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Generalize the query (a broader category) to find literature on the principle when the specific case is thin; and watch for confounders (region, season) in your own observation.",
+    "how": "[bird song changes over time].",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use the scientific name to avoid ambiguity, and open papers then use browser find to locate your term.",
+    "how": "Latin name queries; Ctrl+F.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8811952940337323197",
+  "url": "https://searchresearch1.blogspot.com/2017/05/answer-finding-cartoons-despite-their.html",
+  "date": "2017-05-22",
+  "title": "Answer: Finding cartoons despite their descriptions",
+  "kind": "answer",
+  "question": "Identify cartoons from vague, partly wrong descriptions.",
+  "lessons": [
+   {
+    "strategy": "Search the plain description of the plot or scene; it often works, and near-misses of your memory are documented by others.",
+    "how": "[cartoon where character pushed the end out of frame].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Works for identifying works from half-remembered details."
+   },
+   {
+    "strategy": "Treat your own recollection as fallible; if search results contradict a detail, read the snippets for the correct fact.",
+    "how": "Snippet revealed fictional town name.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Witness memory contains errors; verify details."
+   },
+   {
+    "strategy": "For tip-of-the-tongue items use crowdsourcing communities.",
+    "how": "Subreddit for tip-of-my-tongue.",
+    "category": "research-process-and-mindset",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6609481604241271625",
+  "url": "https://searchresearch1.blogspot.com/2017/05/answer-finding-tweets-from-particular.html",
+  "date": "2017-05-29",
+  "title": "Answer: Finding tweets from a particular place",
+  "kind": "answer",
+  "question": "Find tweets by location and date, map them, estimate share geotagged.",
+  "lessons": [
+   {
+    "strategy": "Use the service's own advanced search syntax for geographic and date restriction: a geocode operator with lat, long, radius, and since/until dates.",
+    "how": "geocode:LAT,LONG,5km since:YYYY-MM-DD until:YYYY-MM-DD (no spaces).",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Geographic and time-bounded social media search is a core OSINT technique."
+   },
+   {
+    "strategy": "Read and edit search URLs: use the advanced search form, inspect the generated URL, then add operators the form lacks.",
+    "how": "Decode %3A and %20 in URL parameters.",
+    "category": "operators-and-filters",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "URL surgery unlocks hidden filters."
+   },
+   {
+    "strategy": "Know the limits of location data: only a small fraction (about 1-2%) of tweets carry a geotag, and profile location is coarse, so searches sample a small, biased subset.",
+    "how": "Search for [fraction geocoded tweets].",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Geotag scarcity limits conclusions about absence."
+   },
+   {
+    "strategy": "Pipeline: collect results into a spreadsheet via an add-on, then import CSV with coordinates into a map tool to plot pins.",
+    "how": "Twitter Archiver to Sheets to My Maps.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Basic social-media mapping workflow."
+   },
+   {
+    "strategy": "Test tools against data you can validate; a scraper silently ignored the geocode filter.",
+    "how": "Compare output with known results.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Unvalidated tools give wrong results without warning."
+   }
+  ]
+ },
+ {
+  "id": "3775841610285508789",
+  "url": "https://searchresearch1.blogspot.com/2017/06/answer-nautical-mysteries.html",
+  "date": "2017-06-05",
+  "title": "Answer: Nautical mysteries?",
+  "kind": "answer",
+  "question": "Check odd claims: whales in Lake Superior, ships in the air, a Swiss navy.",
+  "lessons": [
+   {
+    "strategy": "Run one query and examine the whole results page including skeptical sources; check suspicious source sites by clicking to find a 'confused' or about page, and check Snopes-type debunks.",
+    "how": "[whales in Lake Superior] results compared; hoax disclosed on university page.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "A polished site can be a hoax; find the disclaimers."
+   },
+   {
+    "strategy": "Check the reliability of an unfamiliar source by searching the outlet itself; but even unreliable sources can supply a key term to search elsewhere.",
+    "how": "Search the newspaper name; extract 'fata morgana'.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Use weak sources for leads, not as proof."
+   },
+   {
+    "strategy": "Split a complicated question into the historical record part and the explanatory mechanism part, and search each.",
+    "how": "Separate searches for Irish tale and optical phenomenon.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Check against a military or country-profile reference when asked about unusual institutions.",
+    "how": "Wikipedia and GlobalSecurity.org.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "269019790412637150",
+  "url": "https://searchresearch1.blogspot.com/2017/06/search-results-sorted-by-date.html",
+  "date": "2017-06-15",
+  "title": "Search results sorted by date?",
+  "kind": "other",
+  "question": "Order or date-restrict results within one site.",
+  "lessons": [
+   {
+    "strategy": "Google does not sort by date, but you can restrict by date range through search tools, and use site: to list all pages from one blog beyond what its internal search shows.",
+    "how": "site:domain term; Tools, custom date range.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Date-restricted results help build timelines."
+   },
+   {
+    "strategy": "A site's archive index is the simplest route to chronological order.",
+    "how": "Use blog archive sidebar.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6992887307464540696",
+  "url": "https://searchresearch1.blogspot.com/2017/06/answer-finding-shadows-in-ball-parks.html",
+  "date": "2017-06-12",
+  "title": "Answer: Finding shadows in ball parks?",
+  "kind": "answer",
+  "question": "Predict sun and shade in any stadium at a date and time.",
+  "lessons": [
+   {
+    "strategy": "When your task is tool-like (computing sun or shade), search for the tool by basic task words plus 'tool' rather than looking for tables made by others.",
+    "how": "[finding shadows tool].",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Model sun and shadows for a place: set coordinates, date, timezone and building height, overlay an aerial image or seating chart, and see shadow direction at a time of day. This is the same reasoning used to check shadow-based time claims in photos.",
+    "how": "FindMyShadow web tool.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Shadow analysis helps date and verify imagery."
+   },
+   {
+    "strategy": "Fan-written guides exist for popular venues; generalize beyond them with a method.",
+    "how": "[sun shade yankee stadium].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8017225576186207504",
+  "url": "https://searchresearch1.blogspot.com/2017/02/benjamin-franklin-problem-of-18th.html",
+  "date": "2017-02-28",
+  "title": "Benjamin Franklin / the problem of 18th century fake news / ladybugs",
+  "kind": "other",
+  "question": "A historical forged news supplement and where its analysis can be found.",
+  "lessons": [
+   {
+    "strategy": "Historical disinformation can be traced through national archive editions and annotated scholarly papers (Founders Online) and period reprints in Google Books that show how a fabricated item spread.",
+    "how": "Founders Online essay; Google Books reprints.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Shows forged press has long precedent and where editorial notes expose it."
+   }
+  ]
+ }
+]

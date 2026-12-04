@@ -1,0 +1,10 @@
+{
+ "id": "i4",
+ "verdict": "fix",
+ "problems": [
+  "'who issued the plate' is not what the article says: the last two digits show the region of registration, or for black plates the branch of the security apparatus.",
+  "Black plates are for military and state security vehicles, not only military.",
+  "'Formats differ by country' is not in the article, which covers Russia only; it points to the Russian Wikipedia page on registration numbers for the scheme."
+ ],
+ "replacement": "Plate colour and format can show the type of vehicle and where or by whom it is registered. In Russia, for example, black plates mark military and state security vehicles, and their last two digits show which branch, such as the National Guard. A plate may not identify the owner, but it can show which ministry or branch is moving equipment. Look up the local scheme before you read a plate."
+}

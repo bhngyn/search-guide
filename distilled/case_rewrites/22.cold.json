@@ -1,0 +1,25 @@
+{
+ "nn": "22",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "fail: the answer says 'The Census counts doctorates in all fields', but no step links the Census to the NCES all-fields totals. Step 2 also says the Census data are people at each level, not degrees per year, so it is unclear which Census figure gives '100,000 doctorates' a year",
+  "3": "pass: the hint points to notes and definitions. It is close to the key move, but it does not name the field split",
+  "4": "pass",
+  "5": "fail: step 3 plots 'NSF and Census doctorate counts' without saying which Census table gives doctorates awarded per year, which contradicts step 2's stock-not-flow note",
+  "6": "fail: a step is missing between the adjusted NCES matching NSF and the conclusion about the Census",
+  "7": "pass: part 1 (chart) and part 2 (definition) are answered",
+  "8": "pass",
+  "9": "fail: OECD and CSV are never expanded. 'postdoctorates' in step 4 is used oddly for doctorate holders and is not explained",
+  "10": "pass",
+  "13": "pass: Google Books search has a [still works] note. The other steps are narrated as past events"
+ },
+ "fixes": [
+  "First instinct: 'an OECD report' -> 'a report by the OECD (Organisation for Economic Co-operation and Development)'.",
+  "Step 1: 'a CSV file' -> 'a CSV file (plain-text table that a spreadsheet can open)'.",
+  "Step 3: name the Census source for doctorates per year, or reword the comparison so it is clear that like is compared with like.",
+  "Step 4: replace 'NSF defines postdoctorates as people with science and engineering doctorates' with 'NSF counts only doctorates in science and engineering'.",
+  "Step 6/7: add a sentence showing that the unadjusted NCES all-fields totals match the Census numbers, so that the conclusion about the Census follows."
+ ]
+}

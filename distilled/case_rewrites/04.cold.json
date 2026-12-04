@@ -1,0 +1,24 @@
+{
+ "nn": "04",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "pass",
+  "3": "pass: the window is part of the challenge, so pointing at the glass is a pointer, not the key move",
+  "4": "fail: the key move reports results: 'Faint blue marks on the photo were writing reflected backwards', 'It was the logo of the company whose office the photo was taken from'",
+  "5": "fail: step 1 'The city was clearly not in Egypt' gives no reason; step 4's 15th-floor estimate is contradicted by the answer's 10th floor without comment",
+  "6": "pass",
+  "7": "pass",
+  "8": "pass",
+  "9": "pass",
+  "10": "pass",
+  "13": "pass: reverse image search and Google Earth (Pro historical imagery) have [still works] notes; the 3D-buildings layer has no tool note but is only narrated as the 2012 method"
+ },
+ "fixes": [
+  "Key move: rewrite as an idea, e.g. 'Look for reflections in the window glass. Copy faint marks, flip them horizontally and read them; a logo there may name whose office you are in.'",
+  "Step 1: say what in the photo showed the city was not in Egypt.",
+  "Step 4 or 6: note that the 15th-floor estimate did not match the 10th floor from the office listing.",
+  "Note (not scored): 'Russell' is never described within the case; acceptable only if the page intro introduces him."
+ ]
+}

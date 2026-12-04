@@ -1,0 +1,727 @@
+[
+ {
+  "nn": "01",
+  "chapter": "Verification & provenance",
+  "title": "The parrotfish sand figure",
+  "indent": "",
+  "block": "- **Case: The parrotfish sand figure** ([Parrotfish and sand production (part 2), 2013](https://searchresearch1.blogspot.com/2013/09/parrotfish-and-sand-production-part-2.html))\n- *The challenge:* How much sand does one parrotfish produce in a year? Some sources say about 200 pounds and others say about 2,000.\n- *First instinct (and why it stalls):* Choose the source that looks more authoritative, such as an encyclopedia or a museum page. Both figures are widely repeated, though, and neither page cites a usable original. Even respected aggregators had copied the encyclopedia's dead link.\n- *Hint:* Read the larger figure's sentence word by word. What is it a rate of?\n- *Key move:* The 2,000-pound figure is per acre of reef for all the fish together, not per fish. Following that number's citations back reached a 1961 *Science* paper that measured reef-wide totals.\n- *Path to the answer:* (1) Exact-phrase search on the museum sentence shows that every hit copies it. (2) Inter-library loan the uncited textbook behind the 200-pound figure, which turns out to have no source either. (3) Find the 2,000-pound figure in a regional fish handbook, despite a citation mangled by bad character encoding, and follow its reference to the 1961 paper. (4) Convert the units and confirm that roughly 2,300 kg per hectare matches about a ton per acre. (5) Use Scholar to find a bite-rate study, read its figure for about 300 g per fish per day, and multiply to roughly 200 lb a year. (6) Check this against a fish-density paper, which gives about 13 fish per acre. That is consistent.\n- *Lesson:* A disagreement between numbers is often a units or denominator error. You resolve it by reaching the measurement itself, not by voting between the sources that repeat it.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2013/09/parrotfish-and-sand-production-part-2.html"
+  ],
+  "posts": [
+   {
+    "id": "6081426328310316004",
+    "title": "Parrotfish and sand production (part 2) ",
+    "url": "https://searchresearch1.blogspot.com/2013/09/parrotfish-and-sand-production-part-2.html",
+    "kind": "other",
+    "text": "data/text/6081426328310316004.txt"
+   }
+  ],
+  "no_paired_challenge": true,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "02",
+  "chapter": "Verification & provenance",
+  "title": "Three slick websites",
+  "indent": "",
+  "block": "- **Case: Three slick websites** ([Notice anything odd about these sites?, 2014](https://searchresearch1.blogspot.com/2014/10/answer-notice-anything-odd-about-these.html))\n- *The challenge:* A polished private hospital, a candidate's re-election page and a warning about a dangerous chemical. What makes each one suspicious, and who is really behind it?\n- *First instinct (and why it stalls):* Judging by design quality. All three look professional, and first impressions form in a fraction of a second.\n- *Hint:* What does the site's tone suggest about who wrote it, and is that the same person as the owner the site implies?\n- *Key move:* The candidate page used a donation layout but hostile language. A domain registration lookup showed it was registered by the opposing party's campaign committee, and the Donate button led to a page that disclosed this.\n- *Path to the answer:* (1) Flag the extraordinary claim, here \"male pregnancy\" services. (2) Search the organization's name alone and watch the autocomplete suggestions, which surface \"hoax\". (3) Check the street address on a map: no hospital exists there. (4) Look up the only named doctor, who appears only in books about teaching people to spot hoaxes. (5) Run WHOIS on the political site and look up the registrant. (6) Decode the chemical's name (two hydrogens and one oxygen make water) and find the creator's own admission in the press kit.\n- *Lesson:* Check whether the voice of a site matches the owner it presents. Then look the owner up somewhere the site does not control.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2014/10/answer-notice-anything-odd-about-these.html"
+  ],
+  "posts": [
+   {
+    "id": "3938045654192117402",
+    "title": "Answer: Notice anything odd about these sites? ",
+    "url": "https://searchresearch1.blogspot.com/2014/10/answer-notice-anything-odd-about-these.html",
+    "kind": "answer",
+    "text": "data/text/3938045654192117402.txt"
+   },
+   {
+    "id": "5504574538660605999",
+    "title": "Search Challenge (10/29/14): See anything odd about these sites?",
+    "url": "https://searchresearch1.blogspot.com/2014/10/search-challenge-102914-see-anything.html",
+    "kind": "challenge",
+    "text": "data/text/5504574538660605999.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": [
+   "WHOIS"
+  ]
+ },
+ {
+  "nn": "03",
+  "chapter": "Verification & provenance",
+  "title": "The drowned circus elephant",
+  "indent": "",
+  "block": "- **Case: The drowned circus elephant** ([Why is there an elephant statue in this Wisconsin park?, 2022](https://searchresearch1.blogspot.com/2022/07/answer-why-is-there-elephant-statue-in.html))\n- *The challenge:* Why is there a life-sized elephant and clown statue in Delavan, Wisconsin, and is the local story true that a female elephant's body was dragged onto the frozen lake in 1864?\n- *First instinct (and why it stalls):* Read the top results and a local-history book. They all agree, including the detail about bones later pulled from the lake, but they agree because they retell each other.\n- *Hint:* Which sources could have recorded the death in the same week it happened?\n- *Key move:* Search a historical newspaper archive for reports dated close to the event, then compare those reports with the later legend.\n- *Path to the answer:* (1) Open the top ten results side by side and list each claim. (2) Search period newspapers for the elephant's name and the town. (3) Find 1864 notices of her death at the circus's winter quarters, with no mention of the lake. (4) Search for the claimed 1931 bone story, which turns up nothing. (5) Confirm what is verifiable, the elephants' existence and the male's violent record, from a circus poster and other accounts. (6) Report the lake burial as plausible but unverified.\n- *Lesson:* Agreement among later retellings is not confirmation. The absence of any contemporary record is itself a finding, so state it.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2022/07/answer-why-is-there-elephant-statue-in.html"
+  ],
+  "posts": [
+   {
+    "id": "7671941047449553743",
+    "title": "Answer: Why is there an elephant statue in this Wisconsin park?",
+    "url": "https://searchresearch1.blogspot.com/2022/07/answer-why-is-there-elephant-statue-in.html",
+    "kind": "answer",
+    "text": "data/text/7671941047449553743.txt"
+   },
+   {
+    "id": "2836649798083863716",
+    "title": "SearchResearch Challenge (6/22/22): Why is there an elephant statue in this Wisconsin park?",
+    "url": "https://searchresearch1.blogspot.com/2022/06/searchresearch-challenge-62222-why-is.html",
+    "kind": "challenge",
+    "text": "data/text/2836649798083863716.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "04",
+  "chapter": "Images & video",
+  "title": "The amnesiac's window view",
+  "indent": "  ",
+  "block": "- **Case: The amnesiac's window view** ([Where are you?, 2012](https://searchresearch1.blogspot.com/2012/02/answer-where-are-you.html))\n  - *The challenge:* Using only one photo of a city skyline, work out the city, the building the photo was taken from, and the floor.\n  - *First instinct (and why it stalls):* Reverse-search the whole skyline, or follow the national flag visible in a corner. Skyline searches rarely match unless the view is famous, and the flag here was Egyptian, which led nowhere.\n  - *Hint:* Look at the glass in the foreground, not at the buildings beyond it.\n  - *Key move:* A faint blue squiggle in the window was a reflected logo. Copying it out and flipping it horizontally showed it was the logo of the company whose office the photo was taken from.\n  - *Path to the answer:* (1) Search a building logo as text plus \"office building\" to identify the tower, Telekomunikacja Polska in Warsaw. (2) Fly around it in Google Earth with 3D buildings on until the view matches the photo, then turn the camera round to identify the vantage building, the Warsaw Financial Center. (3) Estimate the floor from the altitude reading. (4) Flip the reflection, read the logo, and look up that company's office address, which gives the exact floor.\n  - *Lesson:* Drop a dead-end clue quickly. The decisive detail is often small, distorted or mirrored, and it only becomes readable once you isolate and transform it.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2012/02/answer-where-are-you.html"
+  ],
+  "posts": [
+   {
+    "id": "8802359530272845765",
+    "title": "Answer: Where are you?",
+    "url": "https://searchresearch1.blogspot.com/2012/02/answer-where-are-you.html",
+    "kind": "answer",
+    "text": "data/text/8802359530272845765.txt"
+   },
+   {
+    "id": "8619597214149490668",
+    "title": "Wednesday search challenge (Feb 1, 2011):  Where are you?",
+    "url": "https://searchresearch1.blogspot.com/2012/02/wednesday-search-challenge-feb-1-2011.html",
+    "kind": "challenge",
+    "text": "data/text/8619597214149490668.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "05",
+  "chapter": "Images & video",
+  "title": "The two cakes",
+  "indent": "  ",
+  "block": "- **Case: The two cakes** ([Fake or real? How would you know?, 2015](https://searchresearch1.blogspot.com/2015/11/answer-fake-or-real-how-would-you-know.html))\n  - *The challenge:* Two near-identical photos of a slice of cake, one with a fork and one without. Which one is the original?\n  - *First instinct (and why it stalls):* Find the edited one and declare the other original. The one without the fork even carried GPS metadata, which made it look authentic.\n  - *Hint:* Question the premise that one of the two must be the original.\n  - *Key move:* Blink-comparing the two as an animated GIF showed changes to the crumbs as well as the fork. Neither image was original, and both were edits of a third photo.\n  - *Path to the answer:* (1) Zoom on the fork. It has a light halo all round and casts no shadow, while the cake does cast one. (2) Run both files through a metadata checker, which shows editing software in each. (3) Note that metadata on one file does not make it the original. (4) Overlay the two and flip between them to expose every altered pixel. (5) Error-level analysis was also tried, and it missed these edits.\n  - *Lesson:* The way a question is framed narrows your hypotheses. Check the whole frame for edits, not just the obvious one, and treat forensic tools as aids rather than verdicts.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2015/11/answer-fake-or-real-how-would-you-know.html"
+  ],
+  "posts": [
+   {
+    "id": "5725469268355429771",
+    "title": "Answer: Fake or real?  How would you know? ",
+    "url": "https://searchresearch1.blogspot.com/2015/11/answer-fake-or-real-how-would-you-know.html",
+    "kind": "answer",
+    "text": "data/text/5725469268355429771.txt"
+   },
+   {
+    "id": "3626043456331330495",
+    "title": "Search Challenge (10/28/15): Fake or real?  How would you know? ",
+    "url": "https://searchresearch1.blogspot.com/2015/10/search-challenge-102815-fake-or-real.html",
+    "kind": "challenge",
+    "text": "data/text/3626043456331330495.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "06",
+  "chapter": "Images & video",
+  "title": "The pastry case that \"read\" a fake sign",
+  "indent": "  ",
+  "block": "- **Case: The pastry case that \"read\" a fake sign** ([How good is AI at recognizing images?, 2025](https://searchresearch1.blogspot.com/2025/11/answer-how-good-is-ai-at-recognizing.html))\n  - *The challenge:* Identify the café shown in a photo of a dessert display, and the site of an empty statue pedestal seen on a walk.\n  - *First instinct (and why it stalls):* Ask Google's AI image analysis or a chatbot. They gave confident, varying and wrong locations. One invented reflected letters that were not in the image.\n  - *Hint:* Work out why a correct answer appeared before you trust it.\n  - *Key move:* Change the photo's EXIF GPS and re-run the search. The answer did not change, which showed the tool was not using location data at all. It was matching a near-identical photo posted on Reddit.\n  - *Path to the answer:* (1) Scroll past the AI overview to the \"Visual matches\" section, which works like the old near-duplicate search. (2) Run Bing as a second near-duplicate engine. (3) Pull the GPS yourself and drop it into a map. (4) Search the place name to get the history, for example the vanished statue at San Francisco's Mount Olympus.\n  - *Lesson:* Test where an AI's answer actually came from. The plain matches and the metadata were reliable, and the fluent narrative was not.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2025/11/answer-how-good-is-ai-at-recognizing.html"
+  ],
+  "posts": [
+   {
+    "id": "4486203582701608205",
+    "title": "Answer: How good is AI at recognizing images? What should you know?",
+    "url": "https://searchresearch1.blogspot.com/2025/11/answer-how-good-is-ai-at-recognizing.html",
+    "kind": "answer",
+    "text": "data/text/4486203582701608205.txt"
+   }
+  ],
+  "no_paired_challenge": true,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "07",
+  "chapter": "Geolocation & maps",
+  "title": "The church on Grainger Street",
+  "indent": "",
+  "block": "- **Case: The church on Grainger Street** ([Where is this church?, 2013](https://searchresearch1.blogspot.com/2013/11/answer-where-is-this-church.html))\n- *The challenge:* A deliberately unremarkable snapshot shows an old stone church, a street, a bus and a taxi. Name the church and say when it was built.\n- *First instinct (and why it stalls):* Search for the church itself, by description or image. Thousands of medieval churches look alike, and a generic snapshot gives an image matcher little to latch onto.\n- *Hint:* The church is the least distinctive thing in the frame. What in the picture could only exist in a handful of cities?\n- *Key move:* Ignore the subject and read the background vehicles. The bus's destination display reads \"via Metrocentre\", and searching that phrase in quotes turns up Newcastle again and again.\n- *Path to the answer:* (1) List every legible string: bus destination, operator, shop names, taxi number. (2) Search the bus phrase in quotes, adding \"northeast\" to confirm Newcastle. (3) Image-search Newcastle churches and match on the weathervanes atop the four pinnacles. (4) Confirm the address in Street View. (5) Use a site: search on the church's own website for its medieval history. Readers found the taxi number worked too.\n- *Lesson:* The most distinctive clue is rarely the subject. Incidental text (transit signs, phone numbers, shop names) often carries more location information than the landmark; still confirm through a second channel.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2013/11/answer-where-is-this-church.html"
+  ],
+  "posts": [
+   {
+    "id": "151223710358104931",
+    "title": "Answer:  Where is this church? ",
+    "url": "https://searchresearch1.blogspot.com/2013/11/answer-where-is-this-church.html",
+    "kind": "answer",
+    "text": "data/text/151223710358104931.txt"
+   },
+   {
+    "id": "407299036333370646",
+    "title": "Wednesday search challenge (11/13/13):  Where is this church?",
+    "url": "https://searchresearch1.blogspot.com/2013/11/wednesday-search-challenge-111313-where.html",
+    "kind": "challenge",
+    "text": "data/text/407299036333370646.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "08",
+  "chapter": "Geolocation & maps",
+  "title": "The thing on the horizon",
+  "indent": "",
+  "block": "- **Case: The thing on the horizon** ([What's that thing on the horizon?, 2014](https://searchresearch1.blogspot.com/2014/03/answer-whats-that-thing-on-horizon.html))\n- *The challenge:* You are given a photo's exact coordinates. Identify a white object in the middle distance, a row of trees and a large mountain on the horizon.\n- *First instinct (and why it stalls):* Open Street View at the coordinates. There is no coverage (it is a private preserve), and coordinates alone don't give the camera's direction.\n- *Hint:* Someone else has probably stood within a few steps of this spot and left a picture.\n- *Key move:* Recover the heading from a nearby user photosphere, then extend a straight foreground feature as a sighting line across a zoomed-out map.\n- *Path to the answer:* (1) Paste the coordinates into Maps and open the nearby-images strip. (2) Turn a photosphere a few steps away until it matches: the camera faced due north. (3) Trace north to the white object, the Stanford radio-telescope dish; the white blur in front is the freeway. (4) Align the field's straight edge with the mountain, copy that arrow unrotated onto a zoomed-out map, and read off Mount Diablo (or tilt 3D Earth view and click the peak). (5) For the trees, search the preserve's name plus \"trees\", compare the few species listed, and confirm in Street View at the preserve entrance.\n- *Lesson:* Location without orientation is half an answer. Paper-map bearing tricks still work on web maps.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2014/03/answer-whats-that-thing-on-horizon.html"
+  ],
+  "posts": [
+   {
+    "id": "5731316158607431244",
+    "title": "Answer: What's that thing on the horizon? ",
+    "url": "https://searchresearch1.blogspot.com/2014/03/answer-whats-that-thing-on-horizon.html",
+    "kind": "answer",
+    "text": "data/text/5731316158607431244.txt"
+   },
+   {
+    "id": "2499920477499293970",
+    "title": "Wednesday search challenge (3/19/14): What's that thing on the horizon?",
+    "url": "https://searchresearch1.blogspot.com/2014/03/wednesday-search-challenge-31914-whats.html",
+    "kind": "challenge",
+    "text": "data/text/2499920477499293970.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "09",
+  "chapter": "Geolocation & maps",
+  "title": "When was the Skytree's shadow there?",
+  "indent": "",
+  "block": "- **Case: When was the Skytree's shadow there?** ([Time and date from a shadow? (1), 2021](https://searchresearch1.blogspot.com/2021/10/answer-time-and-date-from-shadow.html); [(2), 2021](https://searchresearch1.blogspot.com/2021/10/answer-2-time-and-date-from-shadow.html); [(3), 2021](https://searchresearch1.blogspot.com/2021/10/answer-3-can-you-get-time-and-date-from.html))\n- *The challenge:* A satellite image shows the shadow of Tokyo Skytree reaching just past a bridge over the Sumida river. Work out the date and time it was taken.\n- *First instinct (and why it stalls):* Plug the tower's height and the shadow's length and bearing into a published trigonometric method. The spreadsheet confidently said March, but two independent shadow tools put that date's shadow about 65 degrees away; the posts never resolve why.\n- *Hint:* Stop solving for the answer and start searching for it.\n- *Key move:* Use an interactive sun-position tool as a search space. Fix the location, slide the date and time until the modelled shadow tip lands on the bridge, then check the tool against a real shadow you have photographed yourself.\n- *Path to the answer:* (1) Gather inputs: tower coordinates and height (634 m), shadow length (about 900 m via the Maps distance tool) and bearing. (2) Hunt for timestamped ground truth; Street View dates and Flickr EXIF times proved too vague or unreliable. (3) In SunCalc, slide date and time until the shadow matches: late January and mid-November. (4) Shadowmap agrees on the dates but runs about 30 minutes later. (5) Photograph a local shadow at a known time; Shadowmap fit better, giving about 11:12 on Jan 29 or 10:44 on Nov 12. The year stayed undetermined.\n- *Lesson:* When model and tools disagree, switch methods and get ground truth. Shadow dating yields two candidate dates, and time precision depends on the tool, so test the tools too.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2021/10/answer-time-and-date-from-shadow.html",
+   "https://searchresearch1.blogspot.com/2021/10/answer-2-time-and-date-from-shadow.html",
+   "https://searchresearch1.blogspot.com/2021/10/answer-3-can-you-get-time-and-date-from.html"
+  ],
+  "posts": [
+   {
+    "id": "643684953281119508",
+    "title": "Answer (1): Time and date from a shadow?",
+    "url": "https://searchresearch1.blogspot.com/2021/10/answer-time-and-date-from-shadow.html",
+    "kind": "answer",
+    "text": "data/text/643684953281119508.txt"
+   },
+   {
+    "id": "82775214875949550",
+    "title": "SearchResearch Challenge (9/22/21): Time and date from a shadow?  ",
+    "url": "https://searchresearch1.blogspot.com/2021/09/searchresearch-challenge-92221-time-and.html",
+    "kind": "challenge",
+    "text": "data/text/82775214875949550.txt"
+   },
+   {
+    "id": "2016279459974741701",
+    "title": "Answer (2): Time and date from a shadow? ",
+    "url": "https://searchresearch1.blogspot.com/2021/10/answer-2-time-and-date-from-shadow.html",
+    "kind": "answer",
+    "text": "data/text/2016279459974741701.txt"
+   },
+   {
+    "id": "7347510131919579637",
+    "title": "Answer (3):  Can you get the time and date from a shadow? ",
+    "url": "https://searchresearch1.blogspot.com/2021/10/answer-3-can-you-get-time-and-date-from.html",
+    "kind": "answer",
+    "text": "data/text/7347510131919579637.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": true,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "10",
+  "chapter": "Archives & the past",
+  "title": "The commodore's graffiti",
+  "indent": "",
+  "block": "- **Case: The commodore's graffiti** ([The Greek Islands: Birth and Graffiti?, 2016](https://searchresearch1.blogspot.com/2016/11/answer-greek-islands-birth-and-graffiti.html))\n- *The challenge:* A carved inscription on Delos reads, in part, \"Cap. M. C. Perry, USN, 1826\". Is this the Matthew Perry who later opened Japan to trade, and can you prove it?\n- *First instinct (and why it stalls):* Search the name and stop at \"famous man, plausible date.\" A matching name is not proof, and the general biography is vague about where he was in 1826.\n- *Hint:* You cannot easily trace Perry himself. Who else must have been on the same voyage, and is that person better documented?\n- *Key move:* Run a parallel search on a person who was necessarily with him: his commanding officer, Commodore John Rodgers. Rodgers' biography records the squadron's stops.\n- *Path to the answer:*\n  1. Search [\"Matthew C Perry\" Greece 1826]. The Navy history timeline puts him aboard USS North Carolina in the Mediterranean, 1824–27.\n  2. Note his promotion date, 21 March 1826. A carving made after it would probably carry the new rank.\n  3. Search Google Books for [Navy John Rodgers Delos]. A Rodgers biography describes a 1826 squadron cruise that stopped at Milos, Paros and Delos, with time spent at the temples of Apollo and Diana.\n  4. The inscription is at the Apollo temple, so place and date agree.\n  5. A reader found the 1826 Naval Register, which lists the other carved names (Cook, Cooper) as officers in the same squadron.\n  6. For the logbook, a book search turns up an archival finding guide held in a nearby library.\n- *Lesson:* To verify an attribution, test whereabouts against records, and go through a better-documented companion when the subject is thin.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2016/11/answer-greek-islands-birth-and-graffiti.html"
+  ],
+  "posts": [
+   {
+    "id": "4299282948751819815",
+    "title": "Answer: The Greek Islands:  Birth and Graffiti? ",
+    "url": "https://searchresearch1.blogspot.com/2016/11/answer-greek-islands-birth-and-graffiti.html",
+    "kind": "answer",
+    "text": "data/text/4299282948751819815.txt"
+   },
+   {
+    "id": "7394293129774666456",
+    "title": "SearchResearch Challenge (11/23/16): The Greek islands: birth and graffiti?",
+    "url": "https://searchresearch1.blogspot.com/2016/11/searchresearch-challenge-112316-greek.html",
+    "kind": "challenge",
+    "text": "data/text/7394293129774666456.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "11",
+  "chapter": "Archives & the past",
+  "title": "Major Truman's widow",
+  "indent": "",
+  "block": "- **Case: Major Truman's widow** ([Who was Major Truman?, 2013](https://searchresearch1.blogspot.com/2013/10/answer-who-was-major-truman.html))\n- *The challenge:* An 1820s schoolgirl's map of Ohio marks the place where a Major Truman was killed. Who was he, where and why did he die, and how much did Congress pay his family?\n- *First instinct (and why it stalls):* [Major Truman killed] is too generic, and a modern map of Ohio hides the period labels (\"Army Lands\", \"Cincinata\") that place the event.\n- *Hint:* Treat every helpful web page as a pointer to an older document, and assume the old document spells things differently.\n- *Key move:* Follow citations off secondary pages into the government record, and search for the \"Trueman\" and \"Harding\" spellings as well as the modern ones.\n- *Path to the answer:*\n  1. Confirm the region on a map, then search [Major Truman killed Ohio] to find a magazine piece about the map.\n  2. The article links to a Congressional Serial Set volume on Google Books. It records 1793 relief of $300 a year for seven years for Truman's widow and child.\n  3. The 1793 statute list spells him \"Trueman\", so add variant spellings to every later query.\n  4. A genealogy page's note cites American State Papers, Indian Affairs, vol. 1, p. 243. The Library of Congress page image gives the original account of the failed 1792 peace mission.\n  5. A reader's quoted-name search finds Hamilton's papers listing the payment, hinting at more children.\n- *Lesson:* Secondary sources are maps to primary ones. Each original document changed the answer, and variant spellings decided whether a record was found at all.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2013/10/answer-who-was-major-truman.html"
+  ],
+  "posts": [
+   {
+    "id": "4500529977549568909",
+    "title": "Answer: Who was Major Truman?",
+    "url": "https://searchresearch1.blogspot.com/2013/10/answer-who-was-major-truman.html",
+    "kind": "answer",
+    "text": "data/text/4500529977549568909.txt"
+   },
+   {
+    "id": "3983043806641395333",
+    "title": "Wednesday search challenge (10/30/13): Who was Major Truman?",
+    "url": "https://searchresearch1.blogspot.com/2013/10/wednesday-search-challenge-103013-who.html",
+    "kind": "challenge",
+    "text": "data/text/3983043806641395333.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "12",
+  "chapter": "Archives & the past",
+  "title": "The two-metre horse",
+  "indent": "",
+  "block": "- **Case: The two-metre horse** ([Horses, 2014](https://searchresearch1.blogspot.com/2014/05/answer-horses_5.html))\n- *The challenge:* Find a 1918 US newspaper ad for a horse about 2 metres tall and its price. Then find the oldest racecourse about 5,800 feet long.\n- *First instinct (and why it stalls):* Searching archives for \"2 meters\" or \"5800 feet\" gets nothing from the period. Modern pages mention metric horse heights, but 1918 papers never did.\n- *Hint:* When an archive returns nothing, ask what has changed between then and now, apart from the thing itself.\n- *Key move:* Convert to the period's unit: hands for horse height and furlongs for race distance.\n- *Path to the answer:*\n  1. [horse measurement] shows height is given in hands. Two metres is about 19.7 hands.\n  2. The number-range operator failed in the newspaper archive, so step down by hand: \"20 hands\", \"19 hands\", \"18 hands\" and finally \"17 hands\", which hits a 1918 Gettysburg paper.\n  3. The ad, for a Percheron, cites comparable sales near $250. Other ads suggest $200–500.\n  4. Record the negative finding: horses of 19–20 hands do not seem to appear in the 1918 record.\n  5. For the racecourse, 5,800 feet is about 8.7 furlongs. Chester (17th century) is listed as 1 mile 1 furlong, about 5,940 feet, in mixed units.\n- *Lesson:* Silence in an archive is evidence that your query does not match the era. Translate units, names and phrasing into period form, and report what does not exist as a finding.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2014/05/answer-horses_5.html"
+  ],
+  "posts": [
+   {
+    "id": "3623259100551420718",
+    "title": "Answer: Horses",
+    "url": "https://searchresearch1.blogspot.com/2014/05/answer-horses_5.html",
+    "kind": "answer",
+    "text": "data/text/3623259100551420718.txt"
+   },
+   {
+    "id": "518895159301698428",
+    "title": "Wednesday Search Challenge (4/30/14): Horses!",
+    "url": "https://searchresearch1.blogspot.com/2014/04/wednesday-search-challenge-43014-horses.html",
+    "kind": "challenge",
+    "text": "data/text/518895159301698428.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "13",
+  "chapter": "People, organizations & specialized collections",
+  "title": "The cameras on the streetlights",
+  "indent": "",
+  "block": "- **Case: The cameras on the streetlights** ([Answer: What do these cameras do?, 2014](https://searchresearch1.blogspot.com/2014/07/answer-what-do-these-cameras-do.html))\n- *The challenge:* White cylindrical cameras sit on streetlights at Palo Alto intersections, one facing each direction. What do they do, who installed them, and where does the footage go?\n- *First instinct (and why it stalls):* Searching [Palo Alto traffic camera] yields convincing near-misses: temporary bicycle-counting cameras, a crowdsourced red-light list, the county's live camera map. Each proves to be a different device.\n- *Hint:* Who would have had to pay for these cameras, and who keeps them running?\n- *Key move:* Go to the operator instead of describing the object. Russell phoned the city traffic department. A reader independently found the city's request for quotation and its contract award, which named the camera model and its streaming specifications.\n- *Path to the answer:* (1) Rule out look-alike devices by comparing their shape against photos. (2) Pick up the term of art \"video detection\" from reading about traffic cameras. (3) Skim reader comments on local-news stories. They pointed to the county's cameras, which turned out to be a different system, but checking that ruled it out. (4) Call the city traffic department, which said the cameras trigger signal changes and record only to the curbside box. (5) Search the city's domain for the quoted phrase \"video detection\" to find the RFQ and the contract award.\n- *Lesson:* Officials tell you how equipment is used; procurement specs tell you what it can do. The RFQ (2011) postdates cameras up since about 2004, and Russell called his answer partial, so treat it as evidence of capability, not a record of these units. Note any gap between the two.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2014/07/answer-what-do-these-cameras-do.html"
+  ],
+  "posts": [
+   {
+    "id": "103060820435464921",
+    "title": "Answer: What do these cameras do? ",
+    "url": "https://searchresearch1.blogspot.com/2014/07/answer-what-do-these-cameras-do.html",
+    "kind": "answer",
+    "text": "data/text/103060820435464921.txt"
+   },
+   {
+    "id": "6884875648945938269",
+    "title": "Wednesday Search Challenge (6/25/14):  What do these cameras do?",
+    "url": "https://searchresearch1.blogspot.com/2014/06/wednesday-search-challenge-62514-what.html",
+    "kind": "challenge",
+    "text": "data/text/6884875648945938269.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "14",
+  "chapter": "People, organizations & specialized collections",
+  "title": "The antenna on the approach path",
+  "indent": "",
+  "block": "- **Case: The antenna on the approach path** ([Answer: What's that thing on the ground?, 2017](https://searchresearch1.blogspot.com/2017/09/we-see-strange-odd-interesting-every-day.html))\n- *The challenge:* A tall mast with an odd hexagonal frame on top stands near the SFO approach path, with a sign on its fence. What is it, who owns it, and why is it shaped that way?\n- *First instinct (and why it stalls):* Describing it ([strange antenna hexagon top]) and reading enthusiast pages can get you close, but yields hearsay, not an ownership record.\n- *Hint:* Look closely at the fence sign. What would a number like that be registered in?\n- *Key move:* Search the tower registration numbers. They lead to the FCC's Antenna Structure Registration database, which exists because structures near airports are flight hazards. The record has owner and contact fields that disagree with each other.\n- *Path to the answer:* (1) Search [tower registration <number>]. (2) Open the federal registry record. (3) Note that the owner field shows a defunct radio company while the contact field names its acquirer. (4) Search the defunct company's name to confirm the acquisition. (5) Search the owner name plus the location to find an engineering write-up explaining that the top-hat lets a shorter AM mast radiate more efficiently.\n- *Lesson:* Any identifier printed on an object is a key to a registry. Registries lag behind changes in corporate ownership, so read every field and resolve the corporate chain yourself.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2017/09/we-see-strange-odd-interesting-every-day.html"
+  ],
+  "posts": [
+   {
+    "id": "864384845927578015",
+    "title": "Answer: What's that thing on the ground?",
+    "url": "https://searchresearch1.blogspot.com/2017/09/we-see-strange-odd-interesting-every-day.html",
+    "kind": "answer",
+    "text": "data/text/864384845927578015.txt"
+   },
+   {
+    "id": "7806150451270188252",
+    "title": "SearchResearch Challenge (9/6/17):  What's that thing on the ground?",
+    "url": "https://searchresearch1.blogspot.com/2017/09/searchresearch-challenge-9617-whats.html",
+    "kind": "challenge",
+    "text": "data/text/7806150451270188252.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "15",
+  "chapter": "People, organizations & specialized collections",
+  "title": "The front group with the familiar acronym",
+  "indent": "",
+  "block": "- **Case: The front group with the familiar acronym** ([Answer: Who backs the site?, 2016](https://searchresearch1.blogspot.com/2016/10/answer-who-backs-site.html))\n- *The challenge:* A polished article says the EPA is suing a farmer just for plowing. Is it credible, and who is behind the site?\n- *First instinct (and why it stalls):* Trusting the familiar acronym and logo, or fact-checking only the farmer story. Arguing the claim never answers who is speaking.\n- *Hint:* Look at the domain and the footer before you read the article.\n- *Key move:* Treat the publisher as the thing to investigate. The site is a .com run by a group with the same initials, whose own about page describes it as a critic of the agency. Its footer address matches the address of a Washington lobbying and PR firm, down to the suite number.\n- *Path to the answer:* (1) Notice that the commercial domain and the headlines do not fit a government agency. (2) Read the site's top-level page for its self-description. (3) Search the group's full name to find watchdog and press coverage that calls it a front for a PR firm. (4) Compare the group's postal address with the firm's address. (5) Weigh the article as advocacy.\n- *Lesson:* Lookalike names and similar logos are a deliberate tactic. A shared physical address, confirmed by independent reporting, ties a front to its sponsor faster than arguing over its content.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2016/10/answer-who-backs-site.html"
+  ],
+  "posts": [
+   {
+    "id": "2410845368034287991",
+    "title": "Answer: Who backs the site?",
+    "url": "https://searchresearch1.blogspot.com/2016/10/answer-who-backs-site.html",
+    "kind": "answer",
+    "text": "data/text/2410845368034287991.txt"
+   },
+   {
+    "id": "3976167091702241760",
+    "title": "SearchResearch Challenge (10/11/16): Who backs the site? ",
+    "url": "https://searchresearch1.blogspot.com/2016/10/searchresearch-challenge-101116-who.html",
+    "kind": "challenge",
+    "text": "data/text/3976167091702241760.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "16",
+  "chapter": "Query craft & operators",
+  "title": "Two \"independent\" death counts",
+  "indent": "",
+  "block": "- **Case: Two \"independent\" death counts** ([How many people die each year in the US?, 2017](https://searchresearch1.blogspot.com/2017/11/answer-how-many-people-die-each-year-in.html))\n- *The challenge:* How many people die each year in the US, what are the top causes, and why should you trust your source?\n- *First instinct (and why it stalls):* Typing the question gives quick answer boxes, but slightly different phrasings return totals about 250,000 apart. One came via a health-news site citing 2014 CDC data, the other via Quora citing 2008 UN figures. You end up comparing different years from second-hand pages.\n- *Hint:* Government statistical reports are produced from templates every year.\n- *Key move:* Copy the boilerplate sentence from the 2014 CDC report, change the year, and swap the number for a wildcard: `\"In 2015, a total of * resident deaths\"`. That lands directly on the next edition.\n- *Path to the answer:* (1) Trace each answer box to its underlying source and year. (2) Find the 2014 CDC vital statistics report through a plain query. (3) Run the fill-in-the-blank query for the 2015 report. (4) Compare the CDC and UN figures for matching years: they are identical. (5) Read the UN footnotes and find that its US figures come from the NCHS, which is part of the CDC. (6) Read the data notes on what is excluded (for example, deaths abroad).\n- *Lesson:* Template phrasing makes recurring documents easy to find. Two sources that agree to the last digit probably share an origin, so trace the provenance before you count them as corroboration.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2017/11/answer-how-many-people-die-each-year-in.html"
+  ],
+  "posts": [
+   {
+    "id": "8231649808637369039",
+    "title": "Answer:  How many people die each year in the US? ",
+    "url": "https://searchresearch1.blogspot.com/2017/11/answer-how-many-people-die-each-year-in.html",
+    "kind": "answer",
+    "text": "data/text/8231649808637369039.txt"
+   },
+   {
+    "id": "5780914276447171879",
+    "title": "SearchResearch Challenge (10/11/17): How many people die each year in the US?",
+    "url": "https://searchresearch1.blogspot.com/2017/10/searchresearch-challenge-101117-how.html",
+    "kind": "challenge",
+    "text": "data/text/5780914276447171879.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "17",
+  "chapter": "Query craft & operators",
+  "title": "Steel beams on a California beach",
+  "indent": "",
+  "block": "- **Case: Steel beams on a California beach** ([What's the story? Steel in the sand, 2019](https://searchresearch1.blogspot.com/2019/02/answer-whats-story-steel-in-sand-new.html))\n- *The challenge:* What is the story behind two rusted steel posts sticking out of the sand on a beach near Goleta?\n- *First instinct (and why it stalls):* A descriptive query explains what the steel is (leftover oil-pier piling) but not why it matters. History searches under the first names you find (Coal Oil Point, Haskell's Beach) return dull local material.\n- *Hint:* The same stretch of beach goes by several names. Try each one.\n- *Key move:* Collect every place name from the map and from a city cleanup report, then run `history <name>` for each. Only \"Ellwood\" surfaced the 1942 Japanese submarine shelling of the oil field.\n- *Path to the answer:* (1) Drop a pin and zoom out on the map to read nearby names and features (oil tanks, Coal Oil Point, Ellwood Mesa). (2) A generic query finds the city's cleanup PDF, which supplies the historical name \"Ellwood coastline\" and the terms \"H pile\" and \"H beam\". (3) Query `history` plus each alternate name. (4) Corroborate the attack in archival newspapers. (5) Follow the thread to the next night's panic in Los Angeles.\n- *Lesson:* Place names work as search keys. Each variant indexes a different slice of the record, and local-government documents are a good source for both history and vocabulary.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2019/02/answer-whats-story-steel-in-sand-new.html"
+  ],
+  "posts": [
+   {
+    "id": "3566353695399479366",
+    "title": "Answer: What's the story? Steel in the sand (A new series)",
+    "url": "https://searchresearch1.blogspot.com/2019/02/answer-whats-story-steel-in-sand-new.html",
+    "kind": "answer",
+    "text": "data/text/3566353695399479366.txt"
+   },
+   {
+    "id": "3265487165800831964",
+    "title": "SearchResearch Challenge (1/30/19):  What's the story?  Steel in the sand (A new series) ",
+    "url": "https://searchresearch1.blogspot.com/2019/01/searchresearch-challenge-13019-whats.html",
+    "kind": "challenge",
+    "text": "data/text/3265487165800831964.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "18",
+  "chapter": "Query craft & operators",
+  "title": "What links New Haven to San José?",
+  "indent": "",
+  "block": "- **Case: What links New Haven to San José?** ([What's this architecture all about?, 2023](https://searchresearch1.blogspot.com/2023/04/answer-whats-this-architecture-all-about.html))\n- *The challenge:* After identifying the campus in some photos as Yale, find one big historical connection between New Haven and San José, California.\n- *First instinct (and why it stalls):* Putting both city names in one query returns flight deals, law firms and job listings, because the two names co-occur all over the commercial web.\n- *Hint:* Connections usually show up in the same sentence, not just on the same page.\n- *Key move:* Require the two names to appear close together with `New Haven CT AROUND(3) \"San Jose\"`, then skim the snippets for a story rather than a service.\n- *Path to the answer:* (1) Reverse-image search the tower photo to fix the location. (2) Run the proximity query. (3) Skim past the commercial hits. (4) Spot the snippet about Sarah Winchester, who moved from New Haven to San José in 1885. (5) Confirm her move and later reburial in New Haven.\n- *Lesson:* Proximity turns \"both terms somewhere on the page\" into \"both terms in one claim\". Skimming a results page quickly is a skill in its own right.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2023/04/answer-whats-this-architecture-all-about.html"
+  ],
+  "posts": [
+   {
+    "id": "402805340541964931",
+    "title": "Answer: What's this architecture all about?",
+    "url": "https://searchresearch1.blogspot.com/2023/04/answer-whats-this-architecture-all-about.html",
+    "kind": "answer",
+    "text": "data/text/402805340541964931.txt"
+   },
+   {
+    "id": "3645279620980890287",
+    "title": "SearchResearch Challenge (4/5/23):  What's this architecture all about?",
+    "url": "https://searchresearch1.blogspot.com/2023/04/searchresearch-challenge-4523-whats.html",
+    "kind": "challenge",
+    "text": "data/text/3645279620980890287.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "19",
+  "chapter": "Searching with AI — and checking it",
+  "title": "The marble that became mortar",
+  "indent": "  ",
+  "block": "- **Case: The marble that became mortar** ([Did they really burn Roman statues?, 2023](https://searchresearch1.blogspot.com/2023/06/answer-did-they-really-burn-roman.html))\n  - *The challenge:* A magazine essay says that for centuries Rome burned excavated ancient statues to make lime for mortar. Is that true?\n  - *First instinct (and why it stalls):* Ask a chat search tool. A GPT-4-based chat search gave a fluent, essentially correct answer with footnotes, and it is tempting to stop there. But the footnotes are the evidence, and nobody has checked them yet.\n  - *Hint:* Look at who stands behind each footnote, and whether any of them is downstream of the question itself.\n  - *Key move:* Grade the citations one by one. One was an anonymous forum answer with no credentials. Another was a syndicated copy of the very blog post posing the challenge, so the tool was citing the question as its own evidence. Then find independent support with a specialist term picked up while reading: the name of the Roman lime-burning district.\n  - *Path to the answer:* (1) A plain search finds an art historian's article built on Lanciani's 1899 survey. (2) Search the lime-district term with \"burn marble\". (3) Reach a German academic study of Renaissance reuse of Roman monuments; use its footnote metadata to identify the publication (later corrected to a 2017 article plus a 2018 book). (4) Check the author's record. (5) Compare with the AI's footnotes and discard the circular and anonymous ones.\n  - *Lesson:* A correct AI answer can rest on worthless or self-referential sources. Treat the conclusion as unproven until you have rebuilt its support from independent, attributable sources.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2023/06/answer-did-they-really-burn-roman.html"
+  ],
+  "posts": [
+   {
+    "id": "1810522353118286481",
+    "title": "Answer: Did they really burn Roman statues? ",
+    "url": "https://searchresearch1.blogspot.com/2023/06/answer-did-they-really-burn-roman.html",
+    "kind": "answer",
+    "text": "data/text/1810522353118286481.txt"
+   },
+   {
+    "id": "4610310116783288054",
+    "title": "SearchResearch Challenge (5/31/23): Did they really burn ancient Roman statues?",
+    "url": "https://searchresearch1.blogspot.com/2023/05/searchresearch-challenge-53123-did-they.html",
+    "kind": "challenge",
+    "text": "data/text/4610310116783288054.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "20",
+  "chapter": "Searching with AI — and checking it",
+  "title": "How long did the offerings last?",
+  "indent": "  ",
+  "block": "- **Case: How long did the offerings last?** ([How long did they last?, 2024](https://searchresearch1.blogspot.com/2024/11/answer-how-long-did-they-last.html))\n  - *The challenge:* After an Egyptian tomb-owner died, for how many years did people keep bringing offerings? Who organized it?\n  - *First instinct (and why it stalls):* Ask a chatbot. It answers confidently (\"several generations\" to \"centuries\") in one blended range that sounds authoritative but cannot be sourced.\n  - *Hint:* Don't ask the chatbot for the answer. Ask it where the answer would be written down.\n  - *Key move:* Use the chatbot only for a reading list, get the actual books (library, interlibrary loan, Internet Archive's borrowable full text), and search inside them for the words *cult*, *offering* and *generation*.\n  - *Path to the answer:* (1) Ask for scholarly references and receive three plausible Egyptology titles. (2) Obtain them, plus a fourth spotted on Archive.org's related shelf. (3) Full-text search each book for the three keywords. (4) Find that family mortuary cults seldom lasted beyond one or two generations, (5) while state-backed royal cults could run far longer: a follow-up search on Ramesses II turned up offerings at Abydos about a thousand years after his death.\n  - *Lesson:* The AI flattened two different regimes into one vague span. Primary texts brought back the distinction (family against state, and who paid), and the investigative finding sits in that distinction.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2024/11/answer-how-long-did-they-last.html"
+  ],
+  "posts": [
+   {
+    "id": "1393874159793274548",
+    "title": "Answer: How long did they last? ",
+    "url": "https://searchresearch1.blogspot.com/2024/11/answer-how-long-did-they-last.html",
+    "kind": "answer",
+    "text": "data/text/1393874159793274548.txt"
+   },
+   {
+    "id": "3727773428009806442",
+    "title": "SearchResearch Challenge (11/6/24): How long did they last?  ",
+    "url": "https://searchresearch1.blogspot.com/2024/11/searchresearch-challenge-11624-how-long.html",
+    "kind": "challenge",
+    "text": "data/text/3727773428009806442.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "21",
+  "chapter": "Searching with AI — and checking it",
+  "title": "The orange river",
+  "indent": "  ",
+  "block": "- **Case: The orange river** ([Point source pollution of the Susquehanna, 2026](https://searchresearch1.blogspot.com/2026/01/searchresearch-answer-where-why-what-is.html))\n  - *The challenge:* Find the dramatic point source that turns a Susquehanna tributary from clear to another colour. What is it called, where is it, why does it exist, and what colour does the water turn?\n  - *First instinct (and why it stalls):* Paste the whole challenge into an AI. Several tools named the Old Forge Borehole on the Lackawanna River, an engineered relief hole for flooded coal mines that turns the river orange, and independent pages confirmed it. It looks solved.\n  - *Hint:* Two of the tools \"got it wrong\". Were they wrong, or were they answering a question with more than one right answer?\n  - *Key move:* Treat disagreement between tools as data. One tool named a different borehole that is real and also turns a creek orange. Another invented a mine but correctly flagged a third polluted creek. Then run an ordinary list query to measure how many such sites exist.\n  - *Path to the answer:* (1) Run the pasted prompt through five AIs. (2) Confirm each named site, separating real (Old Forge, Askam) from invented. (3) Search for a list of Pennsylvania boreholes that discharge acid mine water. (4) Find a state map of abandoned mines that shows hundreds of discharge points, at least 100 of them into the Susquehanna. (5) Report the target site and the larger pattern.\n  - *Lesson:* AIs answer the question as posed and rarely mention that it has many answers. The systemic story (thousands of discharge sites) was something only the human noticed.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2026/01/searchresearch-answer-where-why-what-is.html"
+  ],
+  "posts": [
+   {
+    "id": "5556238360778842656",
+    "title": "SearchResearch Answer: Where / why / what is causing point source pollution of the Susquehanna?",
+    "url": "https://searchresearch1.blogspot.com/2026/01/searchresearch-answer-where-why-what-is.html",
+    "kind": "answer",
+    "text": "data/text/5556238360778842656.txt"
+   }
+  ],
+  "no_paired_challenge": true,
+  "multi_post": false,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "22",
+  "chapter": "Sensemaking & the research process",
+  "title": "The 3x doctorate gap",
+  "indent": "  ",
+  "block": "- **Case: The 3x doctorate gap** ([How many students, how many years of school?, 2014](https://searchresearch1.blogspot.com/2014/02/answer-how-many-students-how-many-years.html); resolved in [The next day... How many students?, 2014](https://searchresearch1.blogspot.com/2014/02/the-next-day-how-many-students.html))\n  - *The challenge:* Chart US educational attainment over time, including doctorates. Census figures and National Science Foundation figures for doctorates awarded each year differ by roughly a factor of three (about 100,000 vs. about 30,000 in 1986).\n  - *First instinct (and why it stalls):* Decide that one agency is wrong, or blame survey non-response. NSF reports a near-complete response rate, so the missing few percent cannot account for a threefold gap. Staring at the two tables longer gets you nowhere.\n  - *Hint:* Both agencies are counting correctly. Ask what each one counts as a \"doctorate\".\n  - *Key move:* Bring in a third source, then read the footnotes and definitions. NSF's series is limited to science and engineering, while Census counts every doctorate. A footnote in the third table (from NCES) lists the fields grouped under \"Other\".\n  - *Path to the answer:* (1) Plot both series on one chart to make the gap concrete. (2) Change venue: a book search turns up an OECD report noting that NSF's definition is restricted to science and engineering. (3) Pull NCES degree data as an independent third series. (4) Read its footnote listing what falls under \"Other\" (law, health, public administration and so on). (5) Subtract \"Other\" from NCES; the adjusted series closely tracks NSF, while Census matches all fields.\n  - *Lesson:* A discrepancy between credible sources is a finding to explain, not a tie to break. The explanation usually sits in the metadata. The author also lost a night's work because he had not recorded where each table came from.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2014/02/answer-how-many-students-how-many-years.html",
+   "https://searchresearch1.blogspot.com/2014/02/the-next-day-how-many-students.html"
+  ],
+  "posts": [
+   {
+    "id": "7495563219005486918",
+    "title": "Answer: How many students, how many years of school? ",
+    "url": "https://searchresearch1.blogspot.com/2014/02/answer-how-many-students-how-many-years.html",
+    "kind": "answer",
+    "text": "data/text/7495563219005486918.txt"
+   },
+   {
+    "id": "6268559347867384004",
+    "title": "Wednesday search challenge (2/12/14): How many students, how many years of school?",
+    "url": "https://searchresearch1.blogspot.com/2014/02/wednesday-search-challenge-21214-how.html",
+    "kind": "challenge",
+    "text": "data/text/6268559347867384004.txt"
+   },
+   {
+    "id": "3228913764162490471",
+    "title": "The next day... How many students?  ",
+    "url": "https://searchresearch1.blogspot.com/2014/02/the-next-day-how-many-students.html",
+    "kind": "other",
+    "text": "data/text/3228913764162490471.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": true,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "23",
+  "chapter": "Sensemaking & the research process",
+  "title": "The lake that sat at 10 feet, not 10,000",
+  "indent": "  ",
+  "block": "- **Case: The lake that sat at 10 feet, not 10,000** ([Where's the lake with the..., 2015](https://searchresearch1.blogspot.com/2015/01/answer-wheres-lake-with-the.html); [part 2](https://searchresearch1.blogspot.com/2015/01/answer-wheres-lake-part-2-of-3_19.html); [part 3](https://searchresearch1.blogspot.com/2015/01/answer-wheres-lake-part-3-of-3.html))\n  - *The challenge:* In a mock missing-person scenario, find every Northern California lake or reservoir that was stocked with fish in 2014, lies above 8,000 feet and covers more than 500 acres.\n  - *First instinct (and why it stalls):* Run a series of keyword searches for high-altitude stocked lakes. That never yields a complete list and cannot prove that something is absent. A naive merge of two downloaded tables produces \"high\" lakes that plot onto a bayside quarry.\n  - *Hint:* Many lakes in the state share the same name.\n  - *Key move:* Treat the problem as data wrangling. Download the full gazetteer and the full stocking schedule, join them on a unique key (lake name plus county), and filter. Then trace the one absurd record back through every step.\n  - *Path to the answer:* (1) Get the federal place-name file for lakes, and later for reservoirs too, since one target turned out to be a reservoir missing from the lake list. (2) Learn the agency's own term (\"planting\" rather than \"stocking\") and export its schedule. (3) Notice the coordinates are wrong, look up the file-format documentation, and find they are degrees-minutes-seconds, not decimal. (4) See that every \"Horseshoe Lake\" carries identical coordinates, because the join on a non-unique name copied one row everywhere. (5) Rebuild the join on name plus county, filter, and find that no stocked lake meets the criteria. The most plausible destination is the largest high lake that was planted.\n  - *Lesson:* Only the full-data approach can establish a negative result. Each error surfaced through one absurd record that was followed back to its source.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2015/01/answer-wheres-lake-with-the.html",
+   "https://searchresearch1.blogspot.com/2015/01/answer-wheres-lake-part-2-of-3_19.html",
+   "https://searchresearch1.blogspot.com/2015/01/answer-wheres-lake-part-3-of-3.html"
+  ],
+  "posts": [
+   {
+    "id": "1642173475495223115",
+    "title": "Answer:  Where's the lake with the... ",
+    "url": "https://searchresearch1.blogspot.com/2015/01/answer-wheres-lake-with-the.html",
+    "kind": "answer",
+    "text": "data/text/1642173475495223115.txt"
+   },
+   {
+    "id": "3998871121026940457",
+    "title": "Search Challenge (12/24/14): Where's the lake with the... ",
+    "url": "https://searchresearch1.blogspot.com/2014/12/search-challenge-122414-wheres-lake.html",
+    "kind": "challenge",
+    "text": "data/text/3998871121026940457.txt"
+   },
+   {
+    "id": "3524679450661519220",
+    "title": "Answer:   Where's the lake... (part 2 of 3) ",
+    "url": "https://searchresearch1.blogspot.com/2015/01/answer-wheres-lake-part-2-of-3_19.html",
+    "kind": "answer",
+    "text": "data/text/3524679450661519220.txt"
+   },
+   {
+    "id": "4311890979584488367",
+    "title": "Answer: Where's the lake... (Part 3 of 3) ",
+    "url": "https://searchresearch1.blogspot.com/2015/01/answer-wheres-lake-part-3-of-3.html",
+    "kind": "answer",
+    "text": "data/text/4311890979584488367.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": true,
+  "gone_tool_hits": []
+ },
+ {
+  "nn": "24",
+  "chapter": "Sensemaking & the research process",
+  "title": "The runway too small to land on",
+  "indent": "  ",
+  "block": "- **Case: The runway too small to land on** ([What made that mark on the land?, 2013](https://searchresearch1.blogspot.com/2013/09/answer-what-made-that-mark-on-land.html); [Followup, 2013](https://searchresearch1.blogspot.com/2013/09/followup-what-made-that-mark-on-land.html))\n  - *The challenge:* Explain a long rectangle, now gone, on a coastal bluff south of Half Moon Bay: what it was, when it was built and when it was removed.\n  - *First instinct (and why it stalls):* Historical imagery shows something like a runway marked with closure X's. That prompts half an hour of searching for abandoned airstrips, which turns up nothing locally.\n  - *Hint:* Measure the strip and compare it with the cars parked beside it.\n  - *Key move:* Doubt the category. The ruler tool shows a strip of roughly 380 by 40 feet, far too small for real aircraft. A coastal photo archive labels the site as an \"RC airport\", which means a field for model planes. With the correct category you can identify the club, and the club's own history page gives the dates.\n  - *Path to the answer:* (1) Use the imagery time slider to bracket when the feature existed (absent in 1993, present 2003–2008). (2) Measure the feature. (3) Look at a different imagery source, an aerial coastline archive, and spot the label. (4) Search for a model-airplane field on the local coast and find the club. (5) Read the club's history page: it moved onto the bluff in 1999 and lost the site to a change of ownership in 2008. (6) Confirm with a crowd-mapped layer.\n  - *Lesson:* When the right vocabulary returns nothing, the category itself may be wrong. Measuring is a cheap test of a premise, and an organization's own history page often supplies dates that no news coverage has.",
+  "urls": [
+   "https://searchresearch1.blogspot.com/2013/09/answer-what-made-that-mark-on-land.html",
+   "https://searchresearch1.blogspot.com/2013/09/followup-what-made-that-mark-on-land.html"
+  ],
+  "posts": [
+   {
+    "id": "6591895360367910435",
+    "title": "Answer: What made that mark on the land? ",
+    "url": "https://searchresearch1.blogspot.com/2013/09/answer-what-made-that-mark-on-land.html",
+    "kind": "answer",
+    "text": "data/text/6591895360367910435.txt"
+   },
+   {
+    "id": "6487594873746459609",
+    "title": "Wednesday search challenge (9/4/13):  What made that mark on the land?",
+    "url": "https://searchresearch1.blogspot.com/2013/09/wednesday-search-challenge-9413-what.html",
+    "kind": "challenge",
+    "text": "data/text/6487594873746459609.txt"
+   },
+   {
+    "id": "4731918391054342729",
+    "title": "Followup:  What made that mark on the land?",
+    "url": "https://searchresearch1.blogspot.com/2013/09/followup-what-made-that-mark-on-land.html",
+    "kind": "other",
+    "text": "data/text/4731918391054342729.txt"
+   }
+  ],
+  "no_paired_challenge": false,
+  "multi_post": true,
+  "gone_tool_hits": []
+ }
+]

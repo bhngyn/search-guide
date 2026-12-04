@@ -1,0 +1,24 @@
+{
+ "nn": "18",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "fail: the First instinct says 'Even Russell's narrower search returned mostly flight offers' before any narrower search has been described (it is the proximity search in step 4)",
+  "3": "pass",
+  "4": "pass (but the reader is not told how to ask for nearby words; see 13)",
+  "5": "fail: step 3 'Russell reports that the style reached American colleges in 1829 at Kenyon College' does not say what was searched or which source gave this; step 2 says The Atlantic and The New York Times 'give slightly different accounts' without saying what they are or why it matters",
+  "6": "pass",
+  "7": "pass",
+  "8": "pass",
+  "9": "pass",
+  "10": "pass",
+  "13": "fail: the Key move, step 4 and the Lesson rely on a proximity search. The only Google proximity operator, AROUND(n), is marked [unverified] in lessons.md, and the case presents the method as current with no caveat"
+ },
+ "fixes": [
+  "First instinct: change 'Even Russell's narrower search returned mostly flight offers, law firms and job listings.' to 'Even the narrower search used later returned mostly flight offers, law firms and job listings.'",
+  "Step 3: name the source(s) for the 1829 Kenyon and 1894 Bryn Mawr facts (e.g. 'The Atlantic article says ...').",
+  "Step 2: either say in a clause how the Atlantic and NYT accounts differ, or drop the sentence.",
+  "Step 4 / Lesson: add a dated caveat, e.g. 'Google's AROUND(3) operator did this in 2023; it is undocumented and may not work consistently. A quoted phrase such as \"New Haven to San Jose\" is a fallback.'"
+ ]
+}

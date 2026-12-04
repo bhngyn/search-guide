@@ -1,0 +1,18 @@
+{
+ "nn": "03",
+ "role": "facts",
+ "verdict": "fail",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order matches 7671941047449553743 (two queries, top ten side by side, Roadside America, tripod page, kuhmann PDF, Newspapers.com, Google Books Arcadia, poster, reader comment on the clown)",
+  "7": "fail: step 7 says 'The post gives no source for Romeo's killings' but omits that Russell's lesson states he found Romeo 'was in fact a killer'; the reader is not told the post's own conclusion on that part of the story",
+  "11": "fail: step 3 'None mentioned the lake' overstates the post, which says only that there is 'no mention of her burial in the lake' (the winter quarters at Lake Lawn are on the lake). Minor additions: 'a paid archive ... free in many libraries' (post: 'available in many public libraries'); 'none of them cites anything written at the time' is said in the post only of the books. All other facts check: queries, 5 people in 15 years, Mabie Brothers, February 1864, 1931 mastodon bone, Semi-Weekly of Milwaukee 16 March 1864, Arcadia 'Lake Lawn', poster wording, 5-cent clown commemorative issued at Delavan PO, [clown commemorative Delavan], Linn's, Lou Jacobs, 'plausible'",
+  "12": "pass: \"the gymnastic elephants, Romeo and Juliet\" is 6 words, attributed to the Mabie poster",
+  "13": "pass: Newspapers.com and Google Books covered by [still works] note (lessons.md line 86); no gone tool named"
+ },
+ "fixes": [
+  "Step 3: change 'None mentioned the lake.' to 'None mentioned a lake burial.'",
+  "Step 7: replace 'The post gives no source for Romeo's killings.' with 'Russell concludes Romeo was a killer, but the post does not show which source confirmed it.'",
+  "First instinct (minor): change 'a paid archive of scanned old newspapers, free in many libraries' to 'an archive of scanned old newspapers, available through many public libraries'."
+ ]
+}

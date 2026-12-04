@@ -1,0 +1,13 @@
+{"nn": "12", "role": "facts", "verdict": "pass",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order matches the post (metric searches fail, [horse measurement], range query, 20/19/18/17-hand step-down, Gettysburg Times ad, absence finding, furlongs, [oldest racecourse], gait searches)",
+  "7": "pass: all three parts answered; no 2-metre horse found is stated",
+  "11": "pass: 1 hand = 4 in = 101.6 mm; 19.68 -> 19.7 hands; queries verbatim; Gettysburg Times 27 April 1918; stud services, Percheron, Franklin County PA, about $250; $200-$500 middle, thousands for the best; no 19-20 hh horses; 17 hh about 1.7 m at the withers; furlong 660 ft; 8.7 furlongs (the post's figure); Doncaster 2 miles, Chester 1 mile 1 furlong = 5,940 ft, both 1600s, Chester claims oldest; Peruvian Paso, Tennessee Walking Horse, 'only one breed' within 4 words of gait, Icelandic horse, tolt - all match 3623259100551420718. Minor softening: step 6 'Many results were not about gaits' (post: 'all of my results'); step 3 'most prices' (post: 'middle of the price distribution'). Not failed.",
+  "12": "pass: no quotes",
+  "13": "pass: Google Books named ([still works]); news archive described generically, consistent with the 'keyword search is limited' note; number-range and AROUND operators not named"
+ },
+ "fixes": [
+  "Optional: 5,800 / 660 = 8.79, so 'about 8.7 furlongs' (the post's figure) is better written 'nearly 9 furlongs' or 'about 8.8 furlongs'.",
+  "Optional: step 6 'Many results were not about gaits' -> 'The results drifted away from gaits' to match the post ('all of my results were about something other than gaits')."
+ ]}

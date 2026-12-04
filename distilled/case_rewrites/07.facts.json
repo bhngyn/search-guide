@@ -1,0 +1,14 @@
+{"nn": "07", "role": "facts", "verdict": "fail",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order matches the answer post (list text, [\"via metrocentre\"], [northeast \"via metrocentre\"], image search [Newcastle churches], Street View, history, Ramon's site: query, taxi-number readers)",
+  "7": "pass: church, place and date all stated; the post's own c.1287 vs 1130/1270 tension is reported faithfully",
+  "11": "fail: step 2 says 'He added the bus company's name' but the post only says he added northeast 'just to check'; the motive is not in the post. Minor unsupported details: 'four corner towers' (post: weathervanes on the 4 towers), 'The page named it as St John the Baptist' (post: clicking through showed it was St. John's), and step 1 presents the contrast/brightness adjustment as part of reading the text, while the post mentions it only in the lessons, crediting Judith, as a way to bring out details",
+  "12": "pass: no quotes beyond short query strings and sign text",
+  "13": "pass: Google image search by keyword, Street View and site: are current (site: [still works] tool note; Street View notes [still works]); reverse image search appears only as the first instinct"
+ },
+ "fixes": [
+  "Step 2: change 'He added the bus company's name: [northeast \"via metrocentre\"]. Even more results mentioned Newcastle.' to 'To check, he added the word northeast: [northeast \"via metrocentre\"]. Even more results mentioned Newcastle.'",
+  "Step 3: change 'on its four corner towers' to 'on its four towers', and 'The page named it as St John the Baptist and gave a street address' to 'Clicking through showed it was St John's in Newcastle, and the page gave a street address'",
+  "Step 1: change 'Raising the contrast and brightness in a photo editor made the small text easier to read.' to 'Russell later noted that raising the contrast and brightness in a photo editor helps bring out small details.'"
+ ]}

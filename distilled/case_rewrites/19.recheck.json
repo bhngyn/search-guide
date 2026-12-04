@@ -1,0 +1,12 @@
+{
+ "nn": "19",
+ "verdict": "pass",
+ "remaining": [
+  "First-round items are fixed: the first citation is now stated in step 3 before the correction in step 4, and the correction comes last, dated four days after the post (the update is dated 12 June 2023 and the post 8 June). The Key move no longer gives away the step 5 result. Step 3 says why Russell used Google Scholar. The First instinct is now plain, and Medium, Deprez and Lanciani are introduced in step 1.",
+  "New problem (no spoilers in the First instinct): 'A friend tried it after he had searched. Its answer was right.' gives away the part 1 verdict before the Path. The Path already shows the AI said yes (step 5) and that this was correct (step 6 answer), so the Lesson still follows without this sentence."
+ ],
+ "fixes": [
+  "First instinct: 'Its answer was right. But the answer alone does not show whether its footnotes are good evidence, so it cannot be trusted without checking them.' -> 'Its answer sounded confident and came with footnotes. But the answer alone does not show whether those footnotes are good evidence, so it cannot be trusted without checking them.'"
+ ],
+ "lead": "remaining fixes applied verbatim by lead"
+}

@@ -1,0 +1,24 @@
+{
+ "nn": "23",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "fail: 'GNIS' in step 4's query is never introduced (the database is called 'the USGS place-names database'). 'USGS' is first used in step 1 without being tied to 'US Geological Survey'. In step 7 'Baum Lake' appears, but step 6 names only one of the 'two' lakes left. 'all 11' in step 5 does not follow from the 'six Horseshoe Lakes' in step 4",
+  "3": "pass",
+  "4": "fail: the key move's 'Only complete data can show that no lake fits' gives away the answer (no lake fits). First instinct does the same with 'can never show that no lake fits'",
+  "5": "pass",
+  "6": "pass: steps run in order, apart from the unnamed second lake",
+  "7": "pass: all three parts are answered",
+  "8": "pass",
+  "9": "fail: GNIS is an undefined acronym",
+  "10": "fail: step 5, 'After the next join every Horseshoe Lake had the same coordinates. The name was not unique, so one planting row was copied onto all 11.', has to be read twice",
+  "13": "pass: the GNIS download steps are narrated as past events. Note that lessons.md marks the GNIS download [unverified] and moved to the National Map, so do not present it as current"
+ },
+ "fixes": [
+  "First instinct: 'a US Geological Survey database' -> 'a US Geological Survey (USGS) database of official place names, the Geographic Names Information System (GNIS)'.",
+  "First instinct: 'many searches can never show that no lake fits' -> 'many searches can never show that the list of matches is complete'. Key move: 'Only complete data can show that no lake fits' -> 'Only complete data can show that no other lake fits'.",
+  "Step 5: 'With reservoirs added there were 11 Horseshoe Lakes. Because the join used the name alone, one Horseshoe Lake planting record was attached to all 11, so they showed the same data.'",
+  "Step 6: name both lakes: 'Only two were left, Lake Almanor (4,505 feet) and Baum Lake.'"
+ ]
+}

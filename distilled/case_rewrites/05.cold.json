@@ -1,0 +1,23 @@
+{
+ "nn": "05",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "fail: First instinct already states findings and the answer before they are introduced: 'The question assumes one photo is the original. Signs of editing in one file, or location data in the other, do not prove that.'",
+  "3": "pass",
+  "4": "pass",
+  "5": "pass",
+  "6": "pass",
+  "7": "pass",
+  "8": "pass",
+  "9": "pass",
+  "10": "pass",
+  "13": "pass: FotoForensics ELA has a [still works] note; the unnamed metadata checker (ImageEdited.com, [unverified]) is only narrated"
+ },
+ "fixes": [
+  "First instinct: cut 'The question assumes one photo is the original. Signs of editing in one file, or location data in the other, do not prove that.' and give a reason that does not reveal the answer, e.g. 'Finding the edited photo does not by itself show the other is untouched.'",
+  "Steps 1-2: 'A reader' -> say a reader of the blog.",
+  "Answer: 'Russell took the original' depends on knowing Russell is the blog's author; make sure that is introduced."
+ ]
+}

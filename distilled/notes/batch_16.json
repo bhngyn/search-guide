@@ -1,0 +1,780 @@
+[
+ {
+  "id": "281751901012494279",
+  "url": "https://searchresearch1.blogspot.com/2017/06/answer-whats-difficult-for-you-to-find.html",
+  "date": "2017-06-19",
+  "title": "Answer: What's difficult for YOU to find?",
+  "kind": "answer",
+  "question": "What kinds of research tasks do readers find hard, and why?",
+  "lessons": [
+   {
+    "strategy": "Hard searches tend to share four traits: the goal is fuzzy, the data sits in specialist databases rather than the open web, no single source covers it, or the thing sought has no easy name.",
+    "how": "Diagnose which of the four applies before searching, then pick a different tactic for each (learn vocabulary first, go to a specialist database, combine sources).",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Company, genealogical and quantitative questions are typical investigative work where general search falls short."
+   },
+   {
+    "strategy": "For business, genealogical and chemical questions, accept that the best data is often held by a specific provider and may be paywalled; free sources involve tradeoffs.",
+    "how": "Identify the data owner/aggregator for the domain instead of repeating general web queries.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Corporate and records research depends on knowing which database holds the data."
+   }
+  ]
+ },
+ {
+  "id": "5732140293333540247",
+  "url": "https://searchresearch1.blogspot.com/2017/06/answer-seeing-things.html",
+  "date": "2017-06-27",
+  "title": "Answer: Seeing things?",
+  "kind": "answer",
+  "question": "Identify unnamed visual phenomena (scotoma, floaters, phosphenes) from a plain description.",
+  "lessons": [
+   {
+    "strategy": "When you lack the technical name for something, describe it plainly, then harvest the professional vocabulary from the first results and re-query with it.",
+    "how": "Plain-language query ('C-shaped blur vision') -> note term 'scotoma' -> refine with 'head trauma' -> adopt new descriptors like 'unilateral temporal crescent scotoma'; use 'define X' to confirm meanings.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Specialist terms unlock authoritative sources on unfamiliar technical or regional topics."
+   },
+   {
+    "strategy": "Use the domain's formal terminology (e.g. 'trauma' not 'hit my head') to steer results toward expert sources, but verify the term means what you think.",
+    "how": "Swap lay words for clinical ones; check with a define-style query.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Same principle applies to legal, military and technical jargon."
+   },
+   {
+    "strategy": "Read the language of results you consider low quality too: they can still supply a keyword that gets you to better pages.",
+    "how": "Scan weak results for new terms rather than discarding them outright.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3315441475710880794",
+  "url": "https://searchresearch1.blogspot.com/2017/06/how-to-sort-google-search-results-by.html",
+  "date": "2017-06-30",
+  "title": "How to sort Google search results by date",
+  "kind": "other",
+  "question": "How to sort Google results by date.",
+  "lessons": [
+   {
+    "strategy": "Restrict by time range, then switch the sort from relevance to date to see the newest items first; combine with site: to track fresh coverage from one outlet.",
+    "how": "Tools > time range > 'Sorted by relevance' menu > date; or append tbs=cdr:1,cd_min:1/1/0,sbd:1 to the results URL.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Useful for monitoring recent reporting on a source or topic; the interface may have changed since 2017."
+   }
+  ]
+ },
+ {
+  "id": "5786330792861221096",
+  "url": "https://searchresearch1.blogspot.com/2017/07/answer-how-can-you-see-across-time.html",
+  "date": "2017-07-06",
+  "title": "Answer: How can you see across time?",
+  "kind": "answer",
+  "question": "Compare two images of the same place across time, and find a worldwide aerial time-lapse tool.",
+  "lessons": [
+   {
+    "strategy": "To compare an old and a new photo of one place, use a swipe slider, a presentation-transition video recorded with a scrubber, or rapid back/forward 'blink' flipping between images.",
+    "how": "Slider JavaScript (found by searching 'javascript slider image compare'); PowerPoint transition screen-recorded to MP4; open images in browser tabs and flip with back/forward keys.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Blink comparison of before/after imagery reveals changes at a site, as in damage or construction verification."
+   },
+   {
+    "strategy": "A time-lapse viewer of satellite imagery gives roughly decade-long change history for almost any location, but dates and seasons vary between frames.",
+    "how": "Search 'earth time lapse' to find Google Earth Timelapse; mind clouds and seasonal differences when interpreting.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Establishes when a structure, clearing or camp appeared; always check frame dates."
+   },
+   {
+    "strategy": "Automated image-difference tools flag nearly everything when aerial images differ in season and lighting, so they suit only similar image pairs.",
+    "how": "Reserve diff tools for near-identical images; otherwise compare by eye.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7819838871099904024",
+  "url": "https://searchresearch1.blogspot.com/2017/07/you-really-cant-see-farallons-from-beach.html",
+  "date": "2017-07-07",
+  "title": "You really can't see the Farallons from the beach...",
+  "kind": "other",
+  "question": "Follow-up: confirming that the Farallon Islands cannot be seen from the beach.",
+  "lessons": [
+   {
+    "strategy": "Check a calculation against a physical or photographic ground truth when you can: a photo from low elevation confirmed that the islands fall below the horizon.",
+    "how": "Compare viewpoint photos from two elevations against the earlier line-of-sight calculation.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Line-of-sight and horizon arguments are used to test whether a claimed vantage point is plausible."
+   }
+  ]
+ },
+ {
+  "id": "6741992179883839330",
+  "url": "https://searchresearch1.blogspot.com/2017/07/answer-important-plant-thats-now-extinct.html",
+  "date": "2017-07-10",
+  "title": "Answer: An important plant that's now extinct?",
+  "kind": "answer",
+  "question": "What was the extinct, valuable Roman plant, and what could substitute for its flavor?",
+  "lessons": [
+   {
+    "strategy": "A short, specific keyword query combining the era, the status and the kind of thing can land directly on the answer; vague variants may not.",
+    "how": "'Roman extinct spice' succeeded where 'Roman extinct plant' did not trigger the same related-questions panel.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Related-question and related-search panels are cheap sources of new concepts and vocabulary to steer the next query.",
+    "how": "Read 'People also ask' and 'Related searches' for connected terms (extinction, contraceptive, laser).",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Treat ancient or credulous authors as evidence of what people believed, not of what was true, and be wary when multiple retellings diverge.",
+    "how": "Cross-read primary text (Pliny via Perseus) with modern secondary sources.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Source criticism of accounts of unverifiable events; retellings drift over time."
+   },
+   {
+    "strategy": "Archaic meanings of modern words can hide old sources: restrict book searches to a pre-modern date range to find period usage.",
+    "how": "Google Books with a date filter for 'laser' before 1900 found historical lexicons.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Date-bounded book search helps with historical documents using older vocabulary."
+   }
+  ]
+ },
+ {
+  "id": "4446137459329798346",
+  "url": "https://searchresearch1.blogspot.com/2017/07/answer-digging-into-past-of-long.html",
+  "date": "2017-07-20",
+  "title": "Answer: Digging into the past of long-vanished towns",
+  "kind": "answer",
+  "question": "Identify two vanished 19th-century mining towns at given coordinates: origins, churches, disease.",
+  "lessons": [
+   {
+    "strategy": "Drop coordinates into a map first: place names and park features near the point give search terms for later queries.",
+    "how": "Paste lat/long into the map, note labels such as 'English Town' and a museum.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Coordinate-to-place-name is the first step of most geolocation and site-history work."
+   },
+   {
+    "strategy": "When a name is too generic, add the locality; and expect the same place to carry several names (Camp/Town, Spanishtown/Spanish Camp/Mexican Camp) and spellings.",
+    "how": "Query with quotes plus locality; rerun with each variant, or join variants with OR.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Name variants cause missed hits when searching old or foreign-language records."
+   },
+   {
+    "strategy": "Use a cached copy to recover a dead government page.",
+    "how": "cache: operator on the broken URL (a web archive is the more reliable modern equivalent).",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Link rot on official sites is common; recover pages from caches and archives."
+   },
+   {
+    "strategy": "If a book snippet mentions an image you cannot view, search for the caption text as an exact phrase to find the digitized image in a library collection.",
+    "how": "Quoted caption ('bird's-eye view of English Camp') led to a university photo album.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Captions and titles often locate the original archival image and its provenance."
+   },
+   {
+    "strategy": "Use full-text search inside digitized period reports (census/industry reports) for institutional details like churches and hospitals, and look up odd words (calomel, salivate) that reveal the underlying cause.",
+    "how": "Google Books search-inside; 'define' queries on strange verbs.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Old official reports are rich primary sources for community and health conditions."
+   }
+  ]
+ },
+ {
+  "id": "4875608272658187880",
+  "url": "https://searchresearch1.blogspot.com/2017/08/answer-milking-milk-topic.html",
+  "date": "2017-08-03",
+  "title": "Answer: Milking the milk topic...",
+  "kind": "answer",
+  "question": "Find the right names for old milk containers, delivery closets, and dog carts, and animal-milk facts.",
+  "lessons": [
+   {
+    "strategy": "When you cannot name an object, run an image search or reverse-image search, then look for a Wikipedia Category page that groups its synonyms.",
+    "how": "Reverse image search -> generic text query -> Wikipedia 'Category: Milk containers' -> compare 'milk churn' vs 'milk can'.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finding the correct term is often the main obstacle to finding documents."
+   },
+   {
+    "strategy": "The same object has different names in different communities (collectors say jug, others say churn or can); test synonyms by comparing result sets.",
+    "how": "Run each term as its own query and compare image results.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use the * wildcard in a quoted phrase to enumerate unknown members of a set.",
+    "how": "'milk cart \"pulled by *\"' surfaced horses, donkeys, camels, pigs.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Phrase wildcards help enumerate unknown names, places or entities."
+   },
+   {
+    "strategy": "Starting broad and refining with terms found along the way works, even if early attempts were off-target.",
+    "how": "Try 'milk door', then add 'history' to reach 'milk chute' in magazine scans; check both for result volume.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2478560318094725978",
+  "url": "https://searchresearch1.blogspot.com/2017/08/the-difficulty-of-searching-for.html",
+  "date": "2017-08-08",
+  "title": "The difficulty of searching for something dimly remembered...",
+  "kind": "other",
+  "question": "Why was it so hard to re-find a half-remembered Facebook post?",
+  "lessons": [
+   {
+    "strategy": "Long, multi-term queries fail on picky site search; start with one term you are sure appears and add more only as needed.",
+    "how": "On Facebook, the single rare word 'millennials' put the post at position 5; the long query failed.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Re-finding a social post you saw earlier is a common investigative need; simplify the query."
+   },
+   {
+    "strategy": "Different sites' internal search behaves differently from Google, so learn each one's limits, and use Google with site: when the native search is weak (except where the platform is not indexed, such as Facebook posts).",
+    "how": "site:theatlantic.com with a short quoted phrase and * wildcard worked in several variants.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Site-restricted web search is often better than a platform's native search."
+   },
+   {
+    "strategy": "Persist by varying the query and the resource, not by piling on terms.",
+    "how": "Alternate quoted, unquoted and wildcard versions; scroll the feed manually as a last resort.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6373331122164548797",
+  "url": "https://searchresearch1.blogspot.com/2017/08/detecting-photo-manipulation-classic-way.html",
+  "date": "2017-08-14",
+  "title": "Detecting photo manipulation--the classic way",
+  "kind": "other",
+  "question": "How Errol Morris determined which of two Crimean War photographs came first.",
+  "lessons": [
+   {
+    "strategy": "Compare near-identical photographs with a blink comparator to find small changes, then reason about physical cause and direction (stones moved downhill) to infer which came first.",
+    "how": "Rapid alternation between the two images to spot moved stones.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Sequencing two versions of an image reveals staging or manipulation; a classic provenance method."
+   }
+  ]
+ },
+ {
+  "id": "8906133739215999492",
+  "url": "https://searchresearch1.blogspot.com/2017/08/answer-questions-about-yucatan-1000.html",
+  "date": "2017-08-17",
+  "title": "Answer:  Questions about the Yucatán?  (#1000)",
+  "kind": "answer",
+  "question": "Patterns of Yucatán cenotes, Quintana Roo naming, statehood date, and the chewing-gum tree.",
+  "lessons": [
+   {
+    "strategy": "For a question about spatial patterns, search for maps in image mode to scan many at once and spot which show full coverage; then find the cause in the map's source credit.",
+    "how": "'map Yucatan cenotes' in Images; credit led to the Chicxulub crater USGS page.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Image-mode scanning plus source-credit tracing surfaces authoritative base maps."
+   },
+   {
+    "strategy": "Missing data is hard to find; infer it by searching adjacent entities (neighboring states), academic literature, and a single known example checked on satellite imagery.",
+    "how": "Google Scholar query found a hydrogeology review with a map; spot-check one cenote in the map view.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Absence of data can be a coverage gap rather than a real absence; test before concluding."
+   },
+   {
+    "strategy": "When an old page's URL has moved, search its filename with inurl: restricted by site:.",
+    "how": "site:uqac.ca inurl:chicxulub.htm",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Recovers relocated documents without archive tools."
+   },
+   {
+    "strategy": "Trace a surname through a genealogy site and the parents' lines to explain an unusual name's origin.",
+    "how": "Search the mother's name directly to land on a genealogy page.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Genealogy sites supply family lineage for people research."
+   },
+   {
+    "strategy": "Compare English and Spanish Wikipedia versions for local history; the native-language article is often more detailed.",
+    "how": "Read both language versions.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Non-English sources often carry detail missing from English ones."
+   },
+   {
+    "strategy": "Keep notes of queries and useful results while researching, or you will redo work.",
+    "how": "Log each query and finding.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Reproducible search logs support auditability of findings."
+   },
+   {
+    "strategy": "For pronunciation or other physical knowledge, search video platforms for a native speaker.",
+    "how": "Query 'pronunciation of X' on YouTube.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6550614714785231769",
+  "url": "https://searchresearch1.blogspot.com/2017/08/the-search-power-of-social-network.html",
+  "date": "2017-08-21",
+  "title": "The search power of a social network",
+  "kind": "other",
+  "question": "How a team found a flag's location from tiny clues.",
+  "lessons": [
+   {
+    "strategy": "Collaborative teams with different expertise beat individuals, especially when they improvise with whatever data streams exist.",
+    "how": "Combined last-known tweet location, a live webcam, and flight tracking of planes crossing the view to narrow location.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Crowdsourced geolocation using webcams and flight trackers mirrors OSINT practice."
+   },
+   {
+    "strategy": "Sometimes research needs real-world probing, such as having a local make a noise or observation that the live feed can confirm.",
+    "how": "Local searcher drove around sounding a horn heard on the stream.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Field confirmation can settle what remote analysis cannot."
+   },
+   {
+    "strategy": "Plan in the moment: fit the data sources to the clues, rather than expecting a master plan.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5387063041645290363",
+  "url": "https://searchresearch1.blogspot.com/2017/08/be-bold-in-your-reading-you-have-tools.html",
+  "date": "2017-08-25",
+  "title": "Be bold in your reading!  You have the tools to read anything...",
+  "kind": "answer",
+  "question": "How to read an unfamiliar technical paper by looking up terms and simplifying the text.",
+  "lessons": [
+   {
+    "strategy": "Read laterally: open new tabs to look up each unfamiliar term while keeping your place in the document.",
+    "how": "Search the term, check a definition and an image search; repeat for sub-terms.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Lets non-experts digest technical or scientific documents quickly."
+   },
+   {
+    "strategy": "Rewrite dense abstracts sentence by sentence into plain language, striking non-essential text, then a short summary you could explain.",
+    "how": "Paste abstract into an editor, break into lines, annotate and condense.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Produces checkable plain-language summaries of expert sources."
+   }
+  ]
+ },
+ {
+  "id": "2737539495873991604",
+  "url": "https://searchresearch1.blogspot.com/2017/08/answer.html",
+  "date": "2017-08-31",
+  "title": "Answer: How can we find place names even after they've changed?",
+  "kind": "answer",
+  "question": "Find historical and alternate names of places (LA, Point Conception, Óbuda, Zaire).",
+  "lessons": [
+   {
+    "strategy": "For questions framed with a present-day name for a past era, work out what the place was actually called then, and check whether the question's premise is coherent.",
+    "how": "Zaire did not exist in 1900; trace successive polities (Congo Free State, Boma capital).",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Historical records are filed under period names and borders."
+   },
+   {
+    "strategy": "A first search result or answer box may be right for today but wrong for the requested date; confirm the date applies.",
+    "how": "Compared Google, Bing and Wolfram Alpha answers and checked each against history.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Answer boxes can ignore date constraints."
+   },
+   {
+    "strategy": "Check the citation behind each name: a repeated claim may trace to one unsourced page, and a quoted search on the name shows how widespread but poorly sourced it is.",
+    "how": "Searched '\"yang-na\"' plus the explorer's name; looked up the cited book's authors.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Source tracing separates repeated claims from independent confirmation."
+   },
+   {
+    "strategy": "Contact a real expert; scholars often reply quickly with specialist answers.",
+    "how": "Found the linguist's email and asked directly.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Expert outreach is a legitimate research move."
+   },
+   {
+    "strategy": "Historical gazetteers and place-name dictionaries record name changes and variants over time.",
+    "how": "Search 'historical gazetteers', 'dictionary place-names [region]'.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Core reference for resolving old or variant place names."
+   },
+   {
+    "strategy": "Confirm each finding with a second independent source.",
+    "how": "Re-query with the explorer or the city's history for confirmation.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "864384845927578015",
+  "url": "https://searchresearch1.blogspot.com/2017/09/we-see-strange-odd-interesting-every-day.html",
+  "date": "2017-09-13",
+  "title": "Answer: What's that thing on the ground?",
+  "kind": "answer",
+  "question": "Identify an odd antenna near an airport: its history, owner, and purpose.",
+  "lessons": [
+   {
+    "strategy": "Search identifiers printed on signs (tower registration numbers) to reach the official registry.",
+    "how": "Searched the registration numbers to find the FCC Antenna Structure Registration database, which names owner and contact.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Posted numbers on infrastructure lead to regulatory records of owners."
+   },
+   {
+    "strategy": "Registry owner names can be stale; compare the owner and contact fields and look up corporate succession.",
+    "how": "Susquehanna listed but Cumulus in contact data; searched the company name.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Ownership records lag corporate mergers."
+   },
+   {
+    "strategy": "Measure distances on the map to explain why a feature is visible from certain places (flight path).",
+    "how": "Google Maps measure-distance tool.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Search a description of the object's shape and function to learn the technical term (top-hat, mast radiator).",
+    "how": "'hexagon AM radio transmitting antenna' and Wikipedia category pages.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "886827887843431216",
+  "url": "https://searchresearch1.blogspot.com/2017/10/answer-story-behind-these-bodies-of.html",
+  "date": "2017-10-06",
+  "title": "Answer: The story behind these bodies of water... (Part 1)",
+  "kind": "answer",
+  "question": "Why do certain bodies of water look odd (cooling canals, spirulina ponds, salt ponds)?",
+  "lessons": [
+   {
+    "strategy": "Zoom the satellite view out and in: labels and features appear at different zoom levels, and a nearby building often identifies the site.",
+    "how": "Found a nuclear plant at the corner of striped water; autocomplete hinted 'canals'.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Context at the edge of a site identifies its purpose."
+   },
+   {
+    "strategy": "Query autocomplete suggestions can reveal what a thing is.",
+    "how": "Watch suggestions while typing the facility name.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "To work out which company owns adjacent facilities, match fences, gates and entrances in the map to photos on company sites, then confirm via a video tour.",
+    "how": "Matched site photo view angles in the 3D map; YouTube visit footage showed paddle wheels matching the ponds.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Matching ground photos or video to satellite view assigns ownership and confirms location."
+   },
+   {
+    "strategy": "Image search of typical flight-path photos supplies the viewing direction for something seen from a plane.",
+    "how": "'flight path landing SFO'.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Sightline reasoning narrows locations of aerial photos."
+   }
+  ]
+ },
+ {
+  "id": "4716511955004390878",
+  "url": "https://searchresearch1.blogspot.com/2017/10/answer-story-behind-these-bodies-of_10.html",
+  "date": "2017-10-10",
+  "title": "Answer: The story behind these bodies of water?  (Part 2)",
+  "kind": "answer",
+  "question": "What was beneath a reservoir, and what lay under the North Sea 10,000 years ago?",
+  "lessons": [
+   {
+    "strategy": "Reverse image search a satellite or map picture to name the location, then add a concept query ('underwater town lake X') to find the history.",
+    "how": "Search-by-image then 'underwater town lake Altus'.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Identifies unknown places from imagery and then fetches their history."
+   },
+   {
+    "strategy": "Verify claims across sources: validate ownership and attributions, not only the first match; zoom levels expose different information.",
+    "how": "Cross-check map labels with company information.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Frame a deep-time question as a plain concept query and let the entity name (Doggerland) emerge.",
+    "how": "'North sea 10000 years ago'.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6264382590037760488",
+  "url": "https://searchresearch1.blogspot.com/2017/10/about-those-fish.html",
+  "date": "2017-10-12",
+  "title": "About those fish...",
+  "kind": "other",
+  "question": "Locating a dive from underwater fish photos.",
+  "lessons": [
+   {
+    "strategy": "Locate a photo by species: identify each organism, check its geographic range, and intersect the ranges; also look at co-occurring species such as the host anemone.",
+    "how": "Compare image searches like 'anthias fiji' against other island groups.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Biological range intersection geolocates photos lacking metadata."
+   },
+   {
+    "strategy": "Save images and inspect their filenames and metadata, as they can carry identifying information.",
+    "how": "Look at the file names of downloaded images.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "File names and metadata are quick provenance clues."
+   }
+  ]
+ },
+ {
+  "id": "8231649808637369039",
+  "url": "https://searchresearch1.blogspot.com/2017/11/answer-how-many-people-die-each-year-in.html",
+  "date": "2017-11-08",
+  "title": "Answer:  How many people die each year in the US?",
+  "kind": "answer",
+  "question": "How many people die each year in the US and from what causes; which sources can be trusted?",
+  "lessons": [
+   {
+    "strategy": "Different search tools return different figures for one question because of different sources and dates; always check the source and the year.",
+    "how": "Compared answer boxes: a news site (CDC 2014) against Quora citing UN data.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Statistics quoted without source year mislead."
+   },
+   {
+    "strategy": "To find the next edition of a report, search a quoted sentence from the old one with a wildcard replacing the number.",
+    "how": "'\"In 2015, a total of * resident deaths\"'.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Templated reports can be found by their boilerplate."
+   },
+   {
+    "strategy": "Two sources that agree are not independent if one republishes the other; follow footnotes to the original collector.",
+    "how": "UN figures were identical to CDC's because they are sourced from CDC's statistics center.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "False corroboration is a key risk in verification."
+   },
+   {
+    "strategy": "Read the data notes and footnotes for what is included or excluded (e.g. deaths abroad).",
+    "how": "Check footnotes under tables.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Definitions determine what a number means."
+   },
+   {
+    "strategy": "Slice data by relevant factors such as age; also write down your own guesses first to find your bias.",
+    "how": "site:cdc.gov causes of death by age.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6551759028691347136",
+  "url": "https://searchresearch1.blogspot.com/2017/11/answer-what-causes-such-crazy-cone-and.html",
+  "date": "2017-11-23",
+  "title": "Answer: What causes such crazy cone and flower production?",
+  "kind": "answer",
+  "question": "Why do stressed pines produce abnormal cone crops, and does this happen in other plants?",
+  "lessons": [
+   {
+    "strategy": "Stay alert for unusual terms in weak sources; a term like 'stress crop' can be the key to better queries.",
+    "how": "Search the exact term with the topic, then add 'hormone', then the hormone name found.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "New vocabulary reframes a search that had stalled."
+   },
+   {
+    "strategy": "Chain queries: each result supplies a term (stress crop, gibberellin) for the next narrower query.",
+    "how": "Move from news-style pages to technical papers.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use Google Scholar for technical questions needing authoritative references.",
+    "how": "Repeated the plant query in Scholar and found journal articles.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Peer-reviewed sources corroborate web claims."
+   },
+   {
+    "strategy": "Write down your research questions first, so you notice side answers while reading.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Generalize by re-running the query without the specific instance to see if the pattern holds elsewhere.",
+    "how": "Dropped 'bougainvillea' from the query.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8919951643550827519",
+  "url": "https://searchresearch1.blogspot.com/2017/12/answer-what-kind-of-horn-is-that-is.html",
+  "date": "2017-12-05",
+  "title": "Answer: What kind of horn is that?  Is that for real?",
+  "kind": "answer",
+  "question": "Is this horn illustration a real instrument, and what is its original source?",
+  "lessons": [
+   {
+    "strategy": "Reverse image search even partial images; then iterate through results until a fuller, higher-quality copy with a caption or border text appears.",
+    "how": "Search-by-image, then image search for the instrument's name, selecting a better version.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Finding the fullest copy is the route to the original publication."
+   },
+   {
+    "strategy": "Use text found in the image (even foreign-language captions) as an exact search query to find the source book, then search for a better scan.",
+    "how": "Searched the Italian caption, then 'gabinetto armonico bonanni pdf'.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Embedded captions identify the original source."
+   },
+   {
+    "strategy": "Compare the depiction with physical or contemporaneous evidence to judge whether it is accurate or a later invention.",
+    "how": "Compared with museum finds and mosaics showing plain bells.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "An illustration may be a later artist's interpretation, not evidence."
+   }
+  ]
+ }
+]

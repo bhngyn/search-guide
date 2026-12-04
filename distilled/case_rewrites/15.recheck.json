@@ -1,0 +1,7 @@
+{
+ "nn": "15",
+ "verdict": "pass",
+ "remaining": [],
+ "fixes": [],
+ "notes": "All first-round items fixed: challenge post linked, 'connection to the firm', ranking reason, 'public relations firm' throughout, Key move address claim corrected, spoiler sentence removed. No new facts beyond the post. Note for the lead: the case title in 15.md ('The article about the plowing farmer') differs from manifest.json ('The front group with the familiar acronym'); check lessons.md/build use the intended title."
+}

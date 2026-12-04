@@ -1,0 +1,14 @@
+{"nn": "04", "role": "facts", "verdict": "fail",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order matches the answer post (flag dropped, [tp logo] then [tp office building], TP building and address, Maps fails, Earth 3D match to WFC, 120 m altitude ~15th floor, blue squiggles flipped to Google logo, [google offices warsaw], 10th floor)",
+  "7": "pass: city, address, building, floor and phone given; office number marked as not given; floor source marked as not shown",
+  "11": "fail: (a) step 2 'owned by the Polish telecoms company' is not in the post (post only names the Telekomunikacja Polska building and its site); (b) challenge 'the nearest, newest tower' - post says the building is 'clearly pretty new', not the newest; (c) Key move 'That company's published office address gives the building and the floor' contradicts step 6, which correctly says the reproduced address listing shows no floor",
+  "12": "pass: no quotes beyond bracketed queries",
+  "13": "pass: Google Earth 3D buildings layer, double-click info and altitude readout have no [still works] note, but they appear only as past-tense narration of what Russell did in 2012, not as instructions; reverse image search is covered by the [still works] Lens note; flipping text is generic"
+ },
+ "fixes": [
+  "Step 2: replace 'the Telekomunikacja Polska building, owned by the Polish telecoms company, in Warsaw, Poland' with 'the Telekomunikacja Polska (TP) building in Warsaw, Poland'",
+  "Challenge: replace 'the nearest, newest tower' with 'the nearest tower, a new one,'",
+  "Key move: replace 'That company's published office address gives the building and the floor.' with 'Looking up that company's office in the city gives the building, and Russell says the floor followed from it.'"
+ ]}

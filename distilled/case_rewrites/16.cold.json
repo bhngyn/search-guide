@@ -1,0 +1,24 @@
+{
+ "nn": "16",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "fail: the challenge asks three things but does not number them, yet the Path labels steps 'Part 1', 'Part 2', 'Part 3, trust'. It also gives only one Google total (2.47 million), while First instinct says Google gave two totals",
+  "2": "fail: Path step 1 says the CDC figure matches 'the first answer', but that answer's number (about 2.63 million) is never given before. 'Part 3' first appears in step 4 and is not defined in the challenge",
+  "3": "pass: 'Think about how a yearly report gets written' points to the template idea without stating the query",
+  "4": "pass: the template-sentence-with-a-wildcard idea can be tried before the Path. 'This solves part 1.' is an odd meta opener",
+  "5": "fail: step 6 does not say how the '2017 CDC health report' was found, and does not say why the by-age chart (accidents lead before 44) mattered to the question",
+  "6": "pass: the order is roughly complete, although step 5 goes back to Part 1 after Part 3",
+  "7": "pass: totals, the five causes with shares and the trust reasoning are given. The untraced Wolfram Alpha and Bing figures are marked",
+  "8": "pass",
+  "9": "pass: CDC, UN, site: and the wildcard are explained",
+  "10": "pass",
+  "13": "fail: the key move and step 3 present the quoted-phrase '*' wildcard as a current method, but lessons.md has no [still works] tool note for it. It appears only as a technique at line 422"
+ },
+ "fixes": [
+  "Challenge: number the parts: '(1) How many people die each year...? (2) What are the top five causes...? (3) For both, say where your data comes from and why you trust it.'",
+  "Challenge or First instinct: give both Google totals, e.g. 'one phrasing gave about 2.63 million (Medical News Today, 2014 CDC figures), the other 2.47 million (Quora, 2008 UN figures)'. Then 'matching the first answer' in step 1 is grounded.",
+  "Step 6: say how the 2017 CDC health report was found (query or link) and add why the by-age chart matters, or drop that sentence.",
+  "Add a dated tool note '[still works]' for the quoted-phrase '*' wildcard to lessons.md after verifying it, or hedge it in the case."
+ ]
+}

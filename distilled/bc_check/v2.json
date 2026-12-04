@@ -1,0 +1,9 @@
+{
+ "id": "v2",
+ "verdict": "fix",
+ "problems": [
+  "Art. 37 says aggregator accounts repost without naming the source and add watermarks, music or cuts; it does not say they recycle old clips.",
+  "Art. 33 says only 'a number of' YouTube restreamers were found replaying old footage or adding explosion sounds; 'often' is not supported."
+ ],
+ "replacement": "Before you analyse footage that reached you second-hand, trace it to the account that first posted it. Aggregator accounts often repost clips without naming the source and add watermarks, music or cuts, and some YouTube restreamers have been caught replaying old footage or adding explosion sounds to silent camera feeds."
+}

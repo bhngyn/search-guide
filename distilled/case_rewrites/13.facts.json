@@ -1,0 +1,16 @@
+{
+ "nn": "13",
+ "role": "facts",
+ "verdict": "pass",
+ "criteria": {
+  "5": "pass: each step gives query/action, what came back, and why it was a dead end or a lead",
+  "6": "pass: order matches answer 103060820435464921: [Palo Alto traffic/street camera] -> bike cameras -> [Palo Alto streetlight camera]/PhotoEnforced -> red-light camera features (Trapster) -> image search [traffic surveillance camera] -> [site:paloaltoonline.com traffic camera] forum + comment -> [site:www.sccgov.org traffic camera] map -> Street View square cameras -> phone call -> reader's 2011 RFQ -> [site:cityofpaloalto.org \"video detection\"] contract. Omitted dead-end queries [white streetlight camera] [cylindrical traffic camera] are fine",
+  "7": "pass: answers all three questions; installer and whether the RFQ covers these units marked open",
+  "11": "pass: Charleston/Nelson-area Palo Alto, white cylindrical, at least 7 years (6884875648945938269), PhotoEnforced only one camera in East Palo Alto, county cameras square not cylindrical, loops kept for redundancy, video kept at curbside box and not transmitted, RFQ 2011 names the camera model and requires MPEG4/H.264 streaming over Ethernet, $79K contract to Iteris June 1 2011, cameras installed since at least 2004 all match 103060820435464921. Minor: 'The City of Palo Alto owns and runs them' is inferred (traffic dept speaks of 'our fiber network'; post shows no ownership record), acceptable. Minor: Russell left a message and was called back; 'He phoned' is a fair compression",
+  "12": "pass: no quotes",
+  "13": "pass: site: operator has [still works] note (lessons.md 479); Street View time travel [still works] (335); image search, PhotoEnforced, county map and phone call narrated as 2014 actions, not instructions"
+ },
+ "fixes": [
+  "Optional, Answer: 'The City of Palo Alto owns and runs them' -> 'The City of Palo Alto's traffic department runs them' (ownership is inferred in the post)."
+ ]
+}

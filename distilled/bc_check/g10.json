@@ -1,0 +1,11 @@
+{
+ "id": "g10",
+ "verdict": "fix",
+ "problems": [
+  "'Radar imagery from Sentinel-1 sees through cloud and darkness' is not in any cited article; source 46 says the tool compares each pixel's radar backscatter with its own pre-war baseline, and the 'dark' in its title refers to restricted commercial imagery.",
+  "'routine and planned burning' is not how source 19 puts it; it names agricultural and seasonal fires, wildfires and industrial processes such as cement kilns.",
+  "'crop health' is not supported; source 42 uses NDVI to show vegetation loss and band ratios to show mining.",
+  "NDVI is described in source 42 as a band index, not a band ratio."
+ ],
+ "replacement": "Burnt villages show in satellite imagery as white patches of ash where houses stood, blackened ground and exposed foundations. Infrared bands and indices such as NDVI, a vegetation index, show burning, vegetation loss, mining and other changes that true colour hides. Switch back to true colour to rule out cloud. NASA FIRMS heat detections point to fires, but farm burning, wildfires and industry such as cement kilns give the same signal. Radar imagery from Sentinel-1 can flag likely building damage across a whole area, which you then confirm with optical imagery such as Sentinel-2."
+}

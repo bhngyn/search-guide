@@ -1,0 +1,14 @@
+{"nn": "22", "role": "facts", "verdict": "fail",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order matches the posts ([education data table by year] -> Census 'Educational Attainment' time series and CSV -> spreadsheet chart -> [number of doctorates awarded US] -> NSF table -> combined chart, 3x gap, unresolved (7495563219005486918); next day Google Books [number of doctorates awarded in US] -> OECD Scoreboard 2007 -> provenance lost, refound data, added NCES 318.20 -> footnote 5 -> subtract Other, PhDs only -> adjusted NCES tracks NSF (3228913764162490471))",
+  "7": "fail: the case's own Part 2 asks to add post-graduates to the chart. Step 7 answers only the discrepancy and never says what became of the post-graduate addition. The answer post says Russell found per-year 'degrees granted' tables but no numbers in the same format as the attainment chart, and switched to doctorates awarded per year; the case should mark that part as not done",
+  "11": "pass with minor note: 1986 Census ~100,000 vs NSF ~30,000, 98% return rate, third result Census.gov, NCES abandoned, 'Time series data' with graph and CSV, post-graduate numbers summed, NSF table back to the 1940s, OECD Science, Technology and Industry Scoreboard 2007 first hit, NSF postdoctorate definition limited to S&E, provenance not recorded, NCES Table 318.20, footnote fields (agriculture, health professions, legal professions, library science, public administration), master's excluded, slight variation remains, 2012 ~47K S&E vs ~170K all fields all match. Minor: step 6 'This matched the OECD definition' overstates the post's 'matches up (more or less)'",
+  "12": "pass: only short labels quoted ('Educational Attainment', 'Time series data', 'Other')",
+  "13": "pass: Google Books covered by [still works] notes (lessons.md lines 86, 323); Census/NSF/NCES tables and the spreadsheet are past-tense narration; the gone 'About this site' link and Fusion Tables are not mentioned"
+ },
+ "fixes": [
+  "Step 3: before 'For degrees awarded per year' add 'He found tables of degrees granted per year, but no post-graduate counts in the same format as the part 1 chart.'",
+  "Step 7: add a sentence such as 'The thin post-graduate line for part 2 was not added in the chart's format; Russell turned to doctorates awarded per year instead.'",
+  "Step 6: change 'This matched the OECD definition.' to 'This roughly matched the OECD definition.'"
+ ]}

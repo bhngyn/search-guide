@@ -1,0 +1,7 @@
+{
+ "nn": "16",
+ "verdict": "pass",
+ "remaining": [],
+ "fixes": [],
+ "notes": "All first-round items fixed or correctly handled: parts numbered, both Google totals given (2.63M supported by the post's 'exactly the same number' 2,626,418), 'Sources and trust' label, Hint no longer names the CDC report, step 6 says the post does not say how the health report was found and why the age chart matters, `*` wildcard hedged as 2017 behaviour. Note for the lead: title changed from manifest ('Two \"independent\" death counts') to 'Counting deaths in the US'; lessons.md still lacks a tool note for the quoted-phrase * wildcard."
+}

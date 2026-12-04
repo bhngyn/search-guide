@@ -1,0 +1,10 @@
+{
+ "id": "ai1",
+ "verdict": "fix",
+ "problems": [
+  "'did well on large original images' omits that the tool flagged 6 of 20 sharp prize-winning real photos as AI.",
+  "'Treat a detector's verdict as one signal, never as proof' is not stated in the cited article; its conclusion is that the high error rate on compressed images considerably reduces the tool's use for researchers.",
+  "Can be more concrete: compressed, 7 of 10 AI images were called real, including all 7 photorealistic ones."
+ ],
+ "replacement": "In Bellingcat's 2023 test, the detector AI or Not caught all 100 large original AI images. After compression it called 7 of 10 AI images real, including every photorealistic one. Investigators usually have compressed copies, so its verdict counts for little on its own."
+}

@@ -1,0 +1,1012 @@
+[
+ {
+  "id": "1607280469006132987",
+  "url": "https://searchresearch1.blogspot.com/2014/07/answer.html",
+  "date": "2014-07-04",
+  "title": "Answer: Why could I run on water?",
+  "kind": "answer",
+  "question": "Why does a GPS track appear to run over water, how fast was the run, what is the ground surface, and what is an unidentified graffiti-covered structure at the beach?",
+  "lessons": [
+   {
+    "strategy": "Compare several imagery sources of the same place; a map's apparent anomaly may just reflect the capture time (e.g. low tide) or a mapping convention such as the high-water line.",
+    "how": "Drew the track in a custom map tool, switched base map to satellite, compared Bing and Google satellite imagery side by side.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Imagery date/conditions change what you see; cross-checking sources avoids false conclusions about locations."
+   },
+   {
+    "strategy": "Identify an unknown structure by combining visual inspection (overhead, tilted 3D, street-level photosphere) with a search for the local feature type plus the city name, then follow hyperlocal news to an official report.",
+    "how": "Searched [sewer Ocean Beach San Francisco], found a hyperlocal paper's diagram, then refined to [sewer discharge Ocean Beach San Francisco] and reached a planning-agency report.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Hyperlocal outlets and municipal reports often name and explain local infrastructure."
+   },
+   {
+    "strategy": "Add the place name to disambiguate generic location names (many 'Ocean Beach' sites exist) and reuse vocabulary learned from early results to sharpen later queries.",
+    "how": "Query terms changed from generic to the specific term 'discharge' after reading a diagram label.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Disambiguation and iterative term-harvesting are core to location research."
+   },
+   {
+    "strategy": "Verify what the ground actually looks like by viewing street-level imagery at points where a route crosses roads, plus archival photos for historical context.",
+    "how": "Street View at trail crossings; archival image search for early park landscapes.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Ground-truth checking of terrain and surfaces supports geolocation and movement analysis."
+   }
+  ]
+ },
+ {
+  "id": "7052060968985898513",
+  "url": "https://searchresearch1.blogspot.com/2014/07/answer-wheres-statue-now.html",
+  "date": "2014-07-11",
+  "title": "Answer: Where's the statue now?",
+  "kind": "answer",
+  "question": "Which statue once stood between the fountains in Trafalgar Square, and where is it now?",
+  "lessons": [
+   {
+    "strategy": "When a database or secondary source seems to put an object in the wrong place, trace back to the original source of a photo or record and use its coordinates; databases can be incomplete.",
+    "how": "Followed the photo's Wikimedia page to the Geograph page, took its lat/long, dropped it into maps and Street View.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Provenance of a photo and its stated coordinates beats an incomplete secondary database."
+   },
+   {
+    "strategy": "Check the exact meaning of a place name: a named road or area may differ from the similarly named park or garden you assume.",
+    "how": "Looked up how 'Victoria Embankment' is defined and compared with the map.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Ambiguous toponyms are a common geolocation trap."
+   },
+   {
+    "strategy": "Use historical maps with an overlay slider to see what stood at a spot at a given date.",
+    "how": "Searched a map gallery for [London OS] (Ordnance Survey), opened the 1890s map and used the transparency slider against the current view.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Overlaying period maps reveals vanished structures and former land use."
+   },
+   {
+    "strategy": "Know the shorthand and the collection names of the relevant region (e.g. national mapping agency abbreviations) and the kinds of collections that hold the document type you need.",
+    "how": "'OS' for Ordnance Survey; Maps Gallery; National Library of Scotland map originals.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Knowing which collection holds the material is often the deciding factor."
+   },
+   {
+    "strategy": "Double-check an answer against independent descriptions before accepting it.",
+    "how": "Compared the statue's photo background with Street View.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Basic corroboration discipline."
+   }
+  ]
+ },
+ {
+  "id": "2396365311708862413",
+  "url": "https://searchresearch1.blogspot.com/2014/07/answer_18.html",
+  "date": "2014-07-18",
+  "title": "Answer: What can you find out about this property?",
+  "kind": "answer",
+  "question": "Find the studio address, street snow-removal status, and the former use, owner and sale price of a vacant lot nearby.",
+  "lessons": [
+   {
+    "strategy": "Explore a government map application's interface and URL structure on first use; trimming the URL parameters can expose an underlying master map with property-level data.",
+    "how": "Removed the 'template?applicationName=SNOW' portion of the city map URL to reach the base map with per-building information (owner, year built, area).",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Municipal GIS portals often expose ownership and building data to clickable queries."
+   },
+   {
+    "strategy": "For a property owned by a single-purpose LLC, search the exact company name in quotes to find press releases, legal-firm announcements and deal records revealing price and counsel.",
+    "how": "Searched [\"Corner Piece Astoria\"], found law-firm and real-estate press releases with price, buyer's lawyers and environmental remediation details.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Single-asset shell companies are a standard ownership structure; their names surface in deal announcements."
+   },
+   {
+    "strategy": "Use historical aerial imagery and the Street View time slider; the oldest image is not always the most informative, so check intermediate dates for readable signs.",
+    "how": "Compared 1996 aerials with Street View from 2007 and 2013 to identify a former gas station and its last operator.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Dated imagery establishes prior use of a site and its occupant."
+   },
+   {
+    "strategy": "A detail in a press release (removed underground tanks) can point to prior use; follow odd details back to imagery to confirm.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Incidental facts guide hypotheses about site history."
+   },
+   {
+    "strategy": "Identify the right layer or kind of data in a multi-layer map (e.g. designation vs tracker) before reading it.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1534403023042426651",
+  "url": "https://searchresearch1.blogspot.com/2014/07/answer-how-nuclear-blast-zones-like.html",
+  "date": "2014-07-25",
+  "title": "Answer: How are nuclear blast zones like choosing a good place to live?",
+  "kind": "answer",
+  "question": "Find the point in the middle of four state capitals.",
+  "lessons": [
+   {
+    "strategy": "Verify basic facts (here the correct capital cities) before building on them; memory is unreliable.",
+    "how": "Quick lookup queries for each state's capital.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Check the starting data to avoid solving the wrong problem."
+   },
+   {
+    "strategy": "When a plan hits a mathematical dead end, reframe the problem: an exactly equidistant point cannot exist for four non-concyclic points, so search for a midpoint/centre-of-gravity tool instead.",
+    "how": "Queried [center between four points] and used a geographic midpoint calculator offering centre of gravity, minimum distance, or average lat/long.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Search for a tool that does the task (e.g. equidistant or midpoint calculators, circle-drawing on maps) rather than doing it by hand; also note multiple valid definitions of 'middle', and clarify the meaning (straight line vs drive time).",
+    "how": "Queries such as [travel equidistant tool], [draw circles on Google Maps].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Tool discovery by task description is a recurring pattern."
+   }
+  ]
+ },
+ {
+  "id": "1825067137978083230",
+  "url": "https://searchresearch1.blogspot.com/2014/08/answer-three-classic-mistakes.html",
+  "date": "2014-08-01",
+  "title": "Answer: Three Classic Mistakes",
+  "kind": "answer",
+  "question": "Diagnose three failed searches: an over-narrowed site: search, Ctrl-F on a streaming page, and a missing chat thread.",
+  "lessons": [
+   {
+    "strategy": "Over-specific operators (site:, filetype:, exact phrases) can exclude the page you want; if the first constrained search fails, remove the operators and broaden.",
+    "how": "Dropped [site:NYTimes.com] in favour of a plain query with name and topic and found the article in a different newspaper.",
+    "category": "operators-and-filters",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Assumptions about the publisher or format silently exclude the target."
+   },
+   {
+    "strategy": "Ctrl-F only searches what the browser has loaded; on infinite-scroll or streaming pages, scroll further or use the site's own search before concluding something is absent.",
+    "how": "Scrolled until the 'Loading...' indicator stopped, then searched again.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Absence on a feed page is not evidence of absence; relevant for social media review."
+   },
+   {
+    "strategy": "When something seems missing, consider the other places it might be (other chat apps, accounts, retention settings) and start broad, narrowing to a source only when necessary.",
+    "how": "Found a conversation in a different messaging system after assuming Gmail chat.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Records are scattered across platforms with different retention rules."
+   }
+  ]
+ },
+ {
+  "id": "6332783368016685362",
+  "url": "https://searchresearch1.blogspot.com/2014/08/answer-earthquake-data.html",
+  "date": "2014-08-11",
+  "title": "Answer: Earthquake data?",
+  "kind": "answer",
+  "question": "Chart earthquake counts by US state over ten years to test whether Oklahoma is rising.",
+  "lessons": [
+   {
+    "strategy": "Find the authoritative primary data source via a plain discovery query, then query its own database directly; such back-end databases are not indexed by web search.",
+    "how": "Searched [earthquake data], saw most hits at the national geological survey, used its search form with date, magnitude and bounding box and exported CSV.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Official agency data portals are often the best evidence and are not reachable via ordinary search."
+   },
+   {
+    "strategy": "Record metadata (source, date, query, download time) with every dataset, never edit the original, and work on copies.",
+    "how": "Cell comment on A1; separate tabs for cleaned data and summaries.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Provenance of your own data is necessary for reproducible, defensible findings."
+   },
+   {
+    "strategy": "Derive helper columns (state from place string, year from timestamp) and aggregate with filters and counting functions to answer the question.",
+    "how": "Spreadsheet extraction of text after the last comma; countif by year; pivot into summary and chart.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Basic spreadsheet wrangling turns raw exports into evidence."
+   },
+   {
+    "strategy": "Check the literature (scholarly search) before inferring causation from a trend; correlation alone does not establish cause.",
+    "how": "Scholar search on the state's earthquakes led to a journal article on wastewater injection.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Keeps causal claims tied to expert sources."
+   }
+  ]
+ },
+ {
+  "id": "990184098115876226",
+  "url": "https://searchresearch1.blogspot.com/2014/08/handling-usgs-data-for-simple.html",
+  "date": "2014-08-12",
+  "title": "Handling USGS data for simple visualization",
+  "kind": "other",
+  "question": "Walkthrough of importing, labeling, cleaning and aggregating a CSV in a spreadsheet.",
+  "lessons": [
+   {
+    "strategy": "Keep an untouched, labelled import sheet and do all cleaning in copies; use regular expressions or string functions to pull structured fields out of free-text location columns.",
+    "how": "regexpextract or a last-word formula; filter; countif; chart.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Reproducible data cleaning for large exports."
+   },
+   {
+    "strategy": "Know that the built-in functions of your tool may lack what you need; look for workarounds or a different tool.",
+    "how": "Nested find/substitute trick to take the last token of a string.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2761552815847273143",
+  "url": "https://searchresearch1.blogspot.com/2014/08/answer-where-can-you-find-this-in-street.html",
+  "date": "2014-08-15",
+  "title": "Answer: Where can you find this in the street?",
+  "kind": "answer",
+  "question": "Locate a manhole cover of an unusual shape and explain the shape.",
+  "lessons": [
+   {
+    "strategy": "Run a reverse image search on your own source image before posing or solving a puzzle; it may lead to the original photographer and location.",
+    "how": "Readers found the original photographer, who recalled the intersection; Street View confirmed.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Original uploader can supply location and date; contact them for context."
+   },
+   {
+    "strategy": "Use every legible detail on an object, such as a foundry or manufacturer mark, and search it to reach a catalogue that explains the item.",
+    "how": "Searched the foundry name from the cover and found the catalogue entry.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Maker marks on street furniture and equipment help identify place and purpose."
+   },
+   {
+    "strategy": "A distinctive feature need not have the functional explanation you assume; check manufacturer documentation rather than the popular story.",
+    "how": "The catalogue showed the design was used as a visual marker and not for the geometric property.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Resist plausible but unverified narratives."
+   },
+   {
+    "strategy": "Text, language and symbols on covers (e.g. an inscription) and filenames can place an image geographically.",
+    "how": "Italian text and civic initials pointed to Rome; filename said Tokyo.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Cultural markers give quick geographic hypotheses."
+   }
+  ]
+ },
+ {
+  "id": "6189367816245334371",
+  "url": "https://searchresearch1.blogspot.com/2014/08/answer-shortest-and-flattest-route-there.html",
+  "date": "2014-08-22",
+  "title": "Answer: The shortest--and flattest--route there.",
+  "kind": "answer",
+  "question": "Compare cycling routes for least elevation gain in two regions, one outside the supported mapping coverage.",
+  "lessons": [
+   {
+    "strategy": "When your usual tool does not cover a region, search for an alternative tool by describing the function; compare outputs of several tools since they can disagree (e.g. maximum grade).",
+    "how": "Query [cycling routes elevation comparison] led to other route profilers; Strava and others gave different max grades.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Tool coverage and measurement methods vary; check more than one."
+   },
+   {
+    "strategy": "Explore less obvious UI features when first using a tool, and keep track of how the question evolves as you learn.",
+    "how": "A hidden 'get elevation image' option; the original criterion (flattest) was superseded by other factors.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Spot-check results with street-level imagery for realism (road type, shoulders).",
+    "how": "",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "311693861725696611",
+  "url": "https://searchresearch1.blogspot.com/2014/08/erratum-leon-czolgosz-did-not-live-in.html",
+  "date": "2014-08-25",
+  "title": "Erratum: Leon Czolgosz did NOT live in the Oneida Colony",
+  "kind": "other",
+  "question": "A published claim about an assassin's membership in a commune was wrong; reconstructing how the error arose.",
+  "lessons": [
+   {
+    "strategy": "Trace each claim to its original source; do not trust a secondary author's citation without reading the cited work, and treat spelling mistakes in a source as a warning sign.",
+    "how": "Found the claim in a book citing another book; reading the cited work showed it never made the claim.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Citation chains propagate errors; verify the cited page."
+   },
+   {
+    "strategy": "Keep notes of your searches and sources so you can reconstruct and correct errors later, and publish corrections; a source with no correction mechanism is less reliable.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Auditability of one's own research."
+   },
+   {
+    "strategy": "Use timeline plausibility (dates, ages, residences) and multiple biographies to test a claim.",
+    "how": "The community dissolved when the person was a child.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Chronological impossibility is a quick falsifier."
+   }
+  ]
+ },
+ {
+  "id": "9037882075413069819",
+  "url": "https://searchresearch1.blogspot.com/2014/08/what-are-those-plants-and-search-for.html",
+  "date": "2014-08-28",
+  "title": "What are those plants? (AND search-for-character now in Google Docs)",
+  "kind": "other",
+  "question": "Tool tip: finding special characters by drawing or name in a document editor.",
+  "lessons": [
+   {
+    "strategy": "Find an unknown character or symbol by drawing it or searching its name or code point in a character-picker tool.",
+    "how": "Drawing-based character lookup in a document editor's special characters dialog or a dedicated shape-search site.",
+    "category": "other",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7535396640531364769",
+  "url": "https://searchresearch1.blogspot.com/2014/08/answer-what-are-those-plants.html",
+  "date": "2014-08-29",
+  "title": "Answer: What are these plants?",
+  "kind": "answer",
+  "question": "Identify a mushroom, a stinkhorn and a shrub from photos and clues.",
+  "lessons": [
+   {
+    "strategy": "Describe the most distinctive observable feature in plain words (e.g. 'dissolving', 'stinky') and try the obvious search first; it often works.",
+    "how": "[mushroom dissolving], [stinky mushroom garden], [strawberry tree].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Natural-language descriptions of salient features can beat sophisticated queries."
+   },
+   {
+    "strategy": "Crop reverse-image-search inputs to the part other photographers would focus on.",
+    "how": "",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Cropping removes distracting context and improves matches."
+   },
+   {
+    "strategy": "Use a taxonomic identification key and treat pages that provide one as a mark of a serious reference source; corroborate with a binomial name search and images.",
+    "how": "MushroomExpert key; searching the Latin name for confirmations.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Expert-built keys are a credibility signal."
+   },
+   {
+    "strategy": "Check what a blended image row in the results tells you: it suggests the terms match image captions; click through it.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2208961254113909546",
+  "url": "https://searchresearch1.blogspot.com/2014/09/answer-part-1-to-can-you-find-places.html",
+  "date": "2014-09-17",
+  "title": "Answer (Part 1) to: Can you find the places Twain mentions in \"Around the Equator\"?",
+  "kind": "answer",
+  "question": "Extract all places mentioned in a book-length text.",
+  "lessons": [
+   {
+    "strategy": "Knowing that a technique exists (named-entity recognition) lets you search for a service that does it; split large texts into chunks to fit service limits and aggregate results in a spreadsheet.",
+    "how": "Searched [geo name text entity extraction]; split the text with a command-line tool; called an extraction API from spreadsheet import functions; filtered by entity type; deduplicated.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Entity extraction over large documents is directly applicable to document dumps and leaks."
+   },
+   {
+    "strategy": "Measure the accuracy of automated extraction by sampling: estimate false positives from output and false negatives from a manually checked sample section.",
+    "how": "About 3% false positives and roughly 5% false negatives.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Quantify error rates of automated tools before relying on them."
+   }
+  ]
+ },
+ {
+  "id": "1988226429990809238",
+  "url": "https://searchresearch1.blogspot.com/2014/09/answer-should-i-be-worried-about-this.html",
+  "date": "2014-09-26",
+  "title": "Answer: Should I be worried about this fish?",
+  "kind": "answer",
+  "question": "Identify a fish, determine whether it is aggressive, and whether the photo date coincided with risky conditions.",
+  "lessons": [
+   {
+    "strategy": "Use a classification key to narrow a category of thing, then confirm with images of the candidate and its Latin name.",
+    "how": "Fish database quick-identification key, then image searches.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Avoid leading terms: search neutral words like 'behavior' rather than 'aggressive' so results are not biased toward confirming your hypothesis.",
+    "how": "[behavior Balistoides viridescens].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Leading queries return confirmation; neutral ones reveal base rates."
+   },
+   {
+    "strategy": "Combine facts from several datasets (scholarly articles, moon phase calendar, tide and sunset tables) to test a time-specific hypothesis for a date and place.",
+    "how": "Checked full moon and high tide near sunset for the date.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Cross-referencing date-specific environmental data can corroborate or refute timing claims."
+   },
+   {
+    "strategy": "Know the geography; local variants matter.",
+    "how": "",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "870806808679637748",
+  "url": "https://searchresearch1.blogspot.com/2014/10/answer-you-make-up-challenge.html",
+  "date": "2014-10-03",
+  "title": "Answer: YOU make up the Challenge!",
+  "kind": "answer",
+  "question": "Design a challenge requiring the book-search subject: operator.",
+  "lessons": [
+   {
+    "strategy": "Scope a book search with the subject: operator using the full subject-heading string, found in a master list or in the book's metadata, to focus on a field.",
+    "how": "subject:\"SCIENCE / Life Sciences / Zoology / ...\" combined with topic words; codes do not work.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Subject headings pre-filter large book collections."
+   },
+   {
+    "strategy": "Browse book collections through 'Related books' and the Subjects list in the book's details page to find material you would not query directly.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7606293417532761848",
+  "url": "https://searchresearch1.blogspot.com/2014/10/answer-three-little-language-questions.html",
+  "date": "2014-10-10",
+  "title": "Answer: Three little language questions...",
+  "kind": "answer",
+  "question": "Find a word for slow recovery, decode a partially illegible Latin name, and find sentences in a given grammatical tense.",
+  "lessons": [
+   {
+    "strategy": "Use specialized language tools (reverse dictionary, pattern-matching dictionary, part-of-speech-tagged sentence search) for tasks general search engines cannot do; they work because they index smaller, structured corpora.",
+    "how": "Reverse dictionary lookup; wildcard queries such as [Neocl* *]; a sentence search with tense filters.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Partial-name or wildcard resolution helps with garbled or transliterated names."
+   },
+   {
+    "strategy": "Use wildcards in a word-pattern tool when you only know part of a name: * for any length and ? for exactly one character, choosing * when lengths are uncertain.",
+    "how": "",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Reconstructing an illegible or partial name."
+   },
+   {
+    "strategy": "Clarify what is being asked before searching (the reference interview); do not impose unstated constraints.",
+    "how": "Searchers wrongly restricted to the fish of one region.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Misreading scope wastes effort and misleads."
+   },
+   {
+    "strategy": "Library access can unlock paywalled specialist resources (a library card may grant access to scholarly dictionaries).",
+    "how": "",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2185720390640269044",
+  "url": "https://searchresearch1.blogspot.com/2014/10/5-reasons-you-should-have-library-card.html",
+  "date": "2014-10-16",
+  "title": "5 reasons you should have a library card",
+  "kind": "other",
+  "question": "Why a library card is a research tool.",
+  "lessons": [
+   {
+    "strategy": "Library cards (public, university, alumni, virtual) give remote access to paywalled databases, news archives, ebooks and local archives that search engines do not index; reference librarians will help with research questions.",
+    "how": "Ask for the list of online resources; look for virtual library cards; use ask-a-librarian services.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Access to newspaper, genealogical and journal databases is essential and often free via libraries."
+   },
+   {
+    "strategy": "Local library archives and digitized collections may be effectively invisible to web search but browsable via the library's portal.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7772436871422000035",
+  "url": "https://searchresearch1.blogspot.com/2014/10/answer-few-musical-questions.html",
+  "date": "2014-10-17",
+  "title": "Answer: A few musical questions",
+  "kind": "answer",
+  "question": "Define music-theory terms, find audio examples, test an urban legend, and resolve an ambiguous place name in song lyrics.",
+  "lessons": [
+   {
+    "strategy": "Start with a [define X] query to get vocabulary, then use video platforms for demonstrations of the concept.",
+    "how": "[define plagal cadence]; video search for examples.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Search the scholarly and medical literature for a claimed link; absence of any data in authoritative databases suggests an urban legend or at least no evidence.",
+    "how": "Scholar and PubMed searches found only unsupported repetitions.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Interpreting 'no results' in good databases."
+   },
+   {
+    "strategy": "Resolve an ambiguous place name by checking the speaker's biography and context.",
+    "how": "Singer's origin pointed to one of several places with the same name.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Context disambiguates toponyms."
+   }
+  ]
+ },
+ {
+  "id": "7109936380944942145",
+  "url": "https://searchresearch1.blogspot.com/2014/10/answer-where-are-these-places.html",
+  "date": "2014-10-24",
+  "title": "Answer: Where are these places?",
+  "kind": "answer",
+  "question": "Identify a flume, a church linked to a writer, and the length of a tunnel from photos with coordinates.",
+  "lessons": [
+   {
+    "strategy": "Use photo coordinates in maps, learn to recognise map symbols for features (a thin blue line beside a river suggests a flume), and look for place-name clues like road names.",
+    "how": "Satellite and Earth historical imagery revealed a weir; road named after a mill.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Reading map features and toponyms identifies installations."
+   },
+   {
+    "strategy": "Check satellite views and the archived imagery; only some images show the feature because of shadow and season.",
+    "how": "",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use the map list view for 'church' and similar category searches near a known point to find the nearest candidate, then search the name plus a topic.",
+    "how": "[Colinton Parish church author].",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Double-source measurements found on photo sites.",
+    "how": "Tunnel length agreed across pages.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3938045654192117402",
+  "url": "https://searchresearch1.blogspot.com/2014/10/answer-notice-anything-odd-about-these.html",
+  "date": "2014-10-31",
+  "title": "Answer: Notice anything odd about these sites?",
+  "kind": "answer",
+  "question": "Assess credibility of three websites: a hoax hospital, a covert political site, and a satirical chemistry hoax.",
+  "lessons": [
+   {
+    "strategy": "Extraordinary claims need independent confirmation; search the organization name alone and watch autocomplete suggestions, which may reveal hoax or scam associations.",
+    "how": "[RYT Hospital], suggestions in the search box; Maps check on the claimed address.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Fake entities often fail address and staff checks."
+   },
+   {
+    "strategy": "Run WHOIS on unfamiliar sites to learn who registered them; a site whose tone and apparent sponsor conflict may be operated by an opponent.",
+    "how": "WHOIS showed a party committee had created an attack site.",
+    "category": "verification-and-provenance",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Domain registration and tone mismatches expose covert campaign or influence sites."
+   },
+   {
+    "strategy": "Check named people on the site: verify their existence and standing, and be careful when a reputable publication appears to cite them; keep digging.",
+    "how": "Names found in both legitimate-looking and debunking books.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Fake staff and endorsements."
+   },
+   {
+    "strategy": "Explore the site's own pages (press kit, disclaimers, shop) and follow outward links like donation buttons to see where they lead.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2729325238612719344",
+  "url": "https://searchresearch1.blogspot.com/2014/11/answer-plausible-or-not-and-why.html",
+  "date": "2014-11-07",
+  "title": "Answer: Plausible or not, and why...?",
+  "kind": "answer",
+  "question": "Assess whether two popular stories (pirate eyepatches, sunglasses for glaucoma) are plausible.",
+  "lessons": [
+   {
+    "strategy": "Ask how we know: look for contemporary primary sources (period illustrations) and note their absence; the absence of evidence is itself a signal.",
+    "how": "Browsed period illustrations in digitized books and found no eyepatches.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Test claims against contemporary evidence, not later popular imagery."
+   },
+   {
+    "strategy": "Use proximity operators and a medical literature database to test a health claim; very few hits in an authoritative database for a supposed treatment indicates there is no support.",
+    "how": "[glaucoma AROUND(5) sunglasses]; PubMed advanced search gives two hits vs 28K for treatment.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Counting hits in specialist databases is a quick plausibility test."
+   },
+   {
+    "strategy": "Sometimes run the experiment yourself.",
+    "how": "Personal dark-adaptation test.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3587764367059444019",
+  "url": "https://searchresearch1.blogspot.com/2014/11/answer-digging-deeply.html",
+  "date": "2014-11-14",
+  "title": "Answer: Digging deeply",
+  "kind": "answer",
+  "question": "Find a company's org chart, a person's position, reports, boards, and career overlap with another person.",
+  "lessons": [
+   {
+    "strategy": "Find sites that collect org charts, using the related: style approach to discover similar sites when one is incomplete; note third-party charts may be incomplete.",
+    "how": "[org charts company]; related:cogmap.com led to a more complete site.",
+    "category": "people-and-organizations",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Third-party org-chart sites help map corporate structure; label as unofficial."
+   },
+   {
+    "strategy": "Use inurl: with the profile-directory pattern of a social platform to hit public professional profiles and learn career history and board seats.",
+    "how": "inurl:linkedin.com/pub/dir with name terms.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "URL structure of platforms can be used to focus search on profile pages."
+   },
+   {
+    "strategy": "Add OR synonyms (cv OR resume) and context terms (past employers) to find CVs and reduce namesakes.",
+    "how": "",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Disambiguating common names."
+   },
+   {
+    "strategy": "Collect multiple versions of a person's CV or profile and compare them over time; differences reveal omissions.",
+    "how": "Two CVs from different years.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Compare versions to detect edited histories."
+   }
+  ]
+ },
+ {
+  "id": "6207580404282352263",
+  "url": "https://searchresearch1.blogspot.com/2014/11/working-on-snowfall-challenge-over.html",
+  "date": "2014-11-21",
+  "title": "Working on the snowfall challenge over the weekend...",
+  "kind": "other",
+  "question": "Where to find weather and snowfall data.",
+  "lessons": [
+   {
+    "strategy": "Look for data in both commercial providers and government agencies, using searches for the data type plus agency.",
+    "how": "[snowfall data US weather service] etc.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7254708357651044349",
+  "url": "https://searchresearch1.blogspot.com/2014/11/answer-how-snowy-is-it-this-week.html",
+  "date": "2014-11-24",
+  "title": "Answer: How snowy is it this week?",
+  "kind": "answer",
+  "question": "Collect and visualize daily snowfall for several cities.",
+  "lessons": [
+   {
+    "strategy": "Go to the government climate data portals and download daily data; handle missing-value codes and unit conversion; track data origins as it moves between tools.",
+    "how": "Plain text files from national weather agencies; -9999 indicates missing.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Official climate data can verify weather claims for a location and date."
+   },
+   {
+    "strategy": "Test the full workflow on a tiny sample before processing the whole dataset.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "In small multiples keep axes identical across charts to make them comparable.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7293382366210361822",
+  "url": "https://searchresearch1.blogspot.com/2014/11/how-much-snow-was-there-part-2-mapping.html",
+  "date": "2014-11-25",
+  "title": "How much snow was there? Part 2--Mapping it out with choropleths and heatmaps",
+  "kind": "other",
+  "question": "Mapping point data with online mapping tools.",
+  "lessons": [
+   {
+    "strategy": "Do not over-interpret smoothed maps: blurring point measurements makes it look like a continuous surface, but the data are only point values.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Visualization can imply certainty not in the data."
+   },
+   {
+    "strategy": "Search for a task-named tool and prepare a lat/long column to upload.",
+    "how": "[heat map tool].",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7151084076501968412",
+  "url": "https://searchresearch1.blogspot.com/2014/12/answer-part-1-whats-going-on-in-this.html",
+  "date": "2014-12-05",
+  "title": "Answer--part 1: What's going on in this file?",
+  "kind": "answer",
+  "question": "Interpret an unlabelled file as a KML track and infer places visited.",
+  "lessons": [
+   {
+    "strategy": "Identify an unknown file type from its extension or content with a search, then open it in a viewer for that format; map tools can import KML tracks.",
+    "how": "[KML apps]; imported into a custom map.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Location-history exports are common evidence; you need to parse them."
+   },
+   {
+    "strategy": "Derive meaning from file properties (timestamps, coordinates) and match them to place names via map search.",
+    "how": "",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5353595596439820552",
+  "url": "https://searchresearch1.blogspot.com/2014/12/answer-part-2-whats-going-on-in-this.html",
+  "date": "2014-12-09",
+  "title": "Answer--part 2: What's going on in this file?",
+  "kind": "answer",
+  "question": "Analyze a KML track by computing speeds.",
+  "lessons": [
+   {
+    "strategy": "Open raw data in a text editor to understand its structure; note coordinate order is longitude, latitude; compute speed between points from timestamps and distance to infer mode of transport.",
+    "how": "Extracted timestamp, lon, lat, alt; computed distance, elapsed time, speed; charted speed against time.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Speed profiles from GPS logs infer walking, running, driving and flying, and expose gaps."
+   },
+   {
+    "strategy": "Use impossible speeds to find spurious points and an interactive plotting tool to zoom in.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Data cleaning for location evidence."
+   }
+  ]
+ },
+ {
+  "id": "8786240737702140369",
+  "url": "https://searchresearch1.blogspot.com/2014/12/answer-part-3-whats-going-on-in-this.html",
+  "date": "2014-12-11",
+  "title": "Answer--part 3: What's going on in this file?",
+  "kind": "answer",
+  "question": "Interpret a location-history file in Google Earth and infer the trip.",
+  "lessons": [
+   {
+    "strategy": "Use the time slider in a viewer to scrub through a track and read named places by switching to a map mode and listing places.",
+    "how": "Earth time slider; [ * ] search to show known places.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Reconstructing someone's movements from location history."
+   },
+   {
+    "strategy": "Logged data is not necessarily correct: GPS jitter creates impossible jumps; clean data and do not trust averages that include them.",
+    "how": "Speeds above 100 mph and negative altitude.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Always sanity-check device data."
+   },
+   {
+    "strategy": "A location track reveals home, work, routines and travel, so understand privacy settings and what your own device collects.",
+    "how": "",
+    "category": "other",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Privacy awareness for both subjects and researchers."
+   }
+  ]
+ },
+ {
+  "id": "7646589707523847528",
+  "url": "https://searchresearch1.blogspot.com/2014/12/answer-finding-measures-of-things.html",
+  "date": "2014-12-12",
+  "title": "Answer: Finding the measures of things",
+  "kind": "answer",
+  "question": "Resolve ambiguity in questions about elevation, distance and size.",
+  "lessons": [
+   {
+    "strategy": "Clarify what a question means before answering, as a reference librarian does; terms like elevation, distance and size have several valid meanings.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Ambiguous terms cause wrong conclusions."
+   },
+   {
+    "strategy": "Read search-result snippets carefully: the engine may synonymize terms (elevation/altitude) and the displayed answer may not mean what you assume.",
+    "how": "Bolded terms and grey caption under the answer box.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Featured answers can misstate the question."
+   },
+   {
+    "strategy": "Verify numbers against primary maps (topographic contours) and double-source, while watching for duplicated text across sources.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Check whether sources copy each other."
+   },
+   {
+    "strategy": "Read results carefully: misreading is the biggest source of errors.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ }
+]

@@ -1,0 +1,12 @@
+{"nn": "11", "role": "facts", "verdict": "pass",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order matches the post (Maps check, [Major Truman killed Ohio], Slate, Serial Set 1844, 1793 statute list, [Major Alexander Truman Washington] -> Wikipedia, Find a Grave, RootsWeb, LOC page; reader Fred's Hamilton papers find last, as in the post's notes)",
+  "7": "pass: who, nearest town, why, and amount all answered; daughter's total marked unknown",
+  "11": "pass: Frances Henshaw, Middlebury Female Academy, April 1823; Serial Set 1844; 1792 mission by Washington, Hardin and Truman; 27 Feb 1793 law $300/yr x 7 = $2,100; 14 May 1800 law $100/yr to daughter until 21, age unknown; 'Trueman' and 'Harding'; Northwest Indian War / Miami Campaign; Ottawa, Putnam County; ASP Indian Affairs vol. 1 p. 243; killed and scalped; Hamilton papers $300/yr, reader's three-children reading; St. Clair defeat the year before - all match 4500529977549568909. Reverse image search finding Slate matches search lesson 1.",
+  "12": "pass: no quotes",
+  "13": "pass: Google Books ([still works]) and reverse image search ([still works]) named; Google Maps, Find a Grave, RootsWeb and the LOC scan are past-tense sources, not instructions"
+ },
+ "fixes": [
+  "Optional: the post hedges the location ('apparently killed near Ottawa', resting on a Find a Grave page). Consider 'killed in 1792, probably near present-day Ottawa, Ohio' in the Answer."
+ ]}

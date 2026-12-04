@@ -1,0 +1,844 @@
+[
+ {
+  "id": "907150022823503295",
+  "url": "https://searchresearch1.blogspot.com/2020/04/answer-what-research-questions-are-you.html",
+  "date": "2020-04-01",
+  "title": "Answer: What research questions are YOU searching out these days? (COVID-19 edition)",
+  "kind": "answer",
+  "question": "How readers research COVID-19 claims and keep up with fast-changing information.",
+  "lessons": [
+   {
+    "strategy": "Assess a claimed treatment or rumor with two searches: one for the claim itself and one hunting for contraindications or debunking, adding context words such as hoax, credible or fraud.",
+    "how": "[treatment] plus [treatment hoax], [treatment fraud], [treatment contraindication]",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Cheap adversarial query pairing to test viral claims."
+   },
+   {
+    "strategy": "Drill into trusted outlets and fact-checkers with site: plus a fact-check term, and use the fact-checkers' own topic pages for fast-moving stories.",
+    "how": "site:X.Y factcheck COVID OR coronavirus; Snopes, FactCheck.org, Politifact, AFP Fact Check topic pages",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Targets known verifiers instead of sifting the open web."
+   },
+   {
+    "strategy": "Use the time filter to surface the most recent material when facts change quickly, and treat stories with no clear attribution cautiously.",
+    "how": "Search Tools > Any time > past week/month/custom range",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Stale guidance and old reposts are common in crisis events."
+   },
+   {
+    "strategy": "When data are biased by unknown sampling, prefer the least-biased metric (e.g. deaths over positive tests) and check how the data were collected before drawing conclusions.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Knowing who gets counted shapes what conclusions a dataset supports."
+   }
+  ]
+ },
+ {
+  "id": "2386041167261655577",
+  "url": "https://searchresearch1.blogspot.com/2020/04/using-google-trends-to-find-covid-data.html",
+  "date": "2020-04-09",
+  "title": "Using Google Trends to find COVID data",
+  "kind": "other",
+  "question": "Using search-volume data to detect emerging outbreaks and symptom signals.",
+  "lessons": [
+   {
+    "strategy": "Search-interest time series can reveal real-world events; look at a long baseline (5 years) so seasonal cycles are not mistaken for anomalies, and test in other languages and countries.",
+    "how": "Google Trends, compare 30-day vs 5-year ranges, query symptom terms in local languages (e.g. Italian for fever)",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Search trends can corroborate or hint at hidden local events, with seasonality caveats."
+   },
+   {
+    "strategy": "Trends data does not announce itself; you must go looking and interpret context. Breakout-query lists show what suddenly spiked.",
+    "how": "Trends 'breakout' queries, national vs worldwide",
+    "category": "research-process-and-mindset",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2384133361290819404",
+  "url": "https://searchresearch1.blogspot.com/2020/04/answer-what-are-names.html",
+  "date": "2020-04-15",
+  "title": "Answer: What are the names?",
+  "kind": "answer",
+  "question": "Identify things whose names are not what you assume (people-like names, pen names, symbols).",
+  "lessons": [
+   {
+    "strategy": "A name may refer to something other than what you expect (a seamount, a pen name used by many authors); dig one step further before assuming identity.",
+    "how": "Query the name, then read Wikipedia and Google Scholar for the referent",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Pseudonyms and shared bylines are classic identity traps in person research."
+   },
+   {
+    "strategy": "You can search for a single special character or symbol, and character-recognition tools can identify a symbol you can only draw.",
+    "how": "Query the symbol directly; draw it in shape-recognition sites such as Shapecatcher or Mausr",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Helps identify unfamiliar scripts, logos and marks seen in evidence."
+   },
+   {
+    "strategy": "The browser address bar and the search page box can treat the same query differently, so retry odd queries in the other box.",
+    "how": "Compare address-bar search vs search page query box",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Look up the meaning and alternative names of things you think you already know; a single object may carry many names that open up new search terms.",
+    "how": "",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Alias discovery widens recall."
+   }
+  ]
+ },
+ {
+  "id": "6032800886763826676",
+  "url": "https://searchresearch1.blogspot.com/2020/04/answer-future-through-past-using.html",
+  "date": "2020-04-29",
+  "title": "Answer: The Future Through the Past - Using archival news to see what's next in COVID",
+  "kind": "answer",
+  "question": "Use 1918-19 newspaper archives to understand how a past pandemic unfolded.",
+  "lessons": [
+   {
+    "strategy": "Start archival research from timelines and retrospective articles to get dates, names and period vocabulary before querying the archives.",
+    "how": "Search [timeline <event>] and [history of <event>]; mine results for key terms",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Orients you before digging into historical newspapers."
+   },
+   {
+    "strategy": "Find archives via a list of digitized newspaper archives, then use several in parallel; coverage differs sharply (one had no hits, another 100+ for the same query).",
+    "how": "Wikipedia list of online newspaper archives; Chronicling America, California Digital Newspaper Collection, Google News Archive, Newspapers.com",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "No single archive is complete; absence of hits in one proves little."
+   },
+   {
+    "strategy": "Use each archive's advanced search (date range, state, any/all/phrase) and test how it treats quotes, since archives behave differently.",
+    "how": "Advanced search, date-restrict to the period, phrase search",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Know the quirks of each archive before trusting negative results."
+   },
+   {
+    "strategy": "Learn the period's vocabulary (e.g. 'health board', 'sanitarian') and keep a running notes document of terms, links and ideas as you read.",
+    "how": "Notes bucket doc; search with era terms",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Historical sources use different language than today."
+   },
+   {
+    "strategy": "Finding the end of an event, or effects only visible in hindsight, is hard in contemporaneous news; use later retrospective analysis for these.",
+    "how": "Look for later scholarly or economic studies",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Contemporary coverage often cannot answer outcome questions."
+   },
+   {
+    "strategy": "Capture (screenshot, save, cite) any item you find while browsing archives immediately; re-finding it later is often impossible.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Evidence preservation and re-findability."
+   }
+  ]
+ },
+ {
+  "id": "1813589797279687989",
+  "url": "https://searchresearch1.blogspot.com/2020/05/comment-on-future-through-past-using.html",
+  "date": "2020-05-01",
+  "title": "Comment on... The Future Through the Past",
+  "kind": "other",
+  "question": "Addendum: parallels between 1918 and 2020 pandemic found in archives, plus a lesson on saving finds.",
+  "lessons": [
+   {
+    "strategy": "Save a copy of anything noteworthy the moment you find it in an archive; memory of an article is not enough to re-find it later.",
+    "how": "Bookmark, screenshot or paste into notes with citation",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Archive search results are hard to reproduce; capture and cite on discovery."
+   },
+   {
+    "strategy": "Historical newspaper accounts show recurring patterns in rumor and misinformation (miracle cures, scapegoat conspiracies); old reports can be checked against later data compilations.",
+    "how": "Compare period articles against later published datasets or curves",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5848650259699465967",
+  "url": "https://searchresearch1.blogspot.com/2020/05/how-to-fly-through-google-maps-in-3d.html",
+  "date": "2020-05-08",
+  "title": "How to fly through Google Maps in 3D",
+  "kind": "other",
+  "question": "How to use 3D satellite view in Google Maps.",
+  "lessons": [
+   {
+    "strategy": "Switch the map to satellite and enable 3D, then tilt and rotate the view to inspect terrain and buildings from oblique angles; hide labels for a clean view.",
+    "how": "Satellite layer > 3D button; Ctrl+drag to change viewpoint; menu toggle Labels",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Oblique 3D views help match photos or video to terrain and structures."
+   }
+  ]
+ },
+ {
+  "id": "4087219566975853981",
+  "url": "https://searchresearch1.blogspot.com/2020/05/answer-extramusical-sounds-that-people.html",
+  "date": "2020-05-13",
+  "title": "Answer: Extramusical sounds that people make during performances?",
+  "kind": "answer",
+  "question": "How to search for a hard-to-describe concept (shouts and sounds outside the music).",
+  "lessons": [
+   {
+    "strategy": "Begin with a Wikipedia overview of a known example, harvest new terms from it, then drill into each term to open new branches.",
+    "how": "[topic Wikipedia]; follow vocabulary like ululation",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Term harvesting from an overview page is a general bootstrap for unfamiliar domains."
+   },
+   {
+    "strategy": "Iteratively rephrase the query, adding context about when and where the thing happens, and broaden to more generic words to find neighbouring concepts.",
+    "how": "[shout at end of musical performance], [people shout during music]",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Reformulation when first wording hits the wrong sense of a word."
+   },
+   {
+    "strategy": "Refine the research question itself as you learn what you actually seek.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4611641349867936511",
+  "url": "https://searchresearch1.blogspot.com/2020/05/1mm-double-quotes-and-negative-transfer.html",
+  "date": "2020-05-22",
+  "title": "1MM: Double Quotes and Negative Transfer",
+  "kind": "other",
+  "question": "Search syntax habits do not transfer between search tools.",
+  "lessons": [
+   {
+    "strategy": "Search operators differ between engines and local search tools (a local desktop search treated quote marks as literal characters), so learn each tool's syntax and drop habits that fail.",
+    "how": "Test with and without quotes when a known item fails to appear",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "A failed search may be user error from syntax mismatch rather than absence of the item."
+   }
+  ]
+ },
+ {
+  "id": "4577626608823438342",
+  "url": "https://searchresearch1.blogspot.com/2020/05/answer-anthems.html",
+  "date": "2020-05-27",
+  "title": "Answer: Anthems?",
+  "kind": "answer",
+  "question": "Facts about state and national anthems, with attention to ambiguous terms like 'oldest'.",
+  "lessons": [
+   {
+    "strategy": "Define ambiguous terms before answering: 'oldest' could mean lyrics, tune, or adoption date, each with a different answer.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Ambiguity in the question can silently change the answer in evidence work."
+   },
+   {
+    "strategy": "Use the 'list of ...' query pattern to find ready-made compilations, but double-check list entries since they can be incomplete, out-of-date or wrong.",
+    "how": "[list of <things>]",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Lists give quick enumeration; verify each item."
+   },
+   {
+    "strategy": "Describe what you want in plain natural language (e.g. what song closes concerts in a place) and expect unexpected complexity.",
+    "how": "[song at end of concert in Hawaii]",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3217876732811391066",
+  "url": "https://searchresearch1.blogspot.com/2020/06/answer-why-do-beans-and-peas-grow-this.html",
+  "date": "2020-06-17",
+  "title": "Answer: Why do beans and peas grow this way?",
+  "kind": "answer",
+  "question": "How twining plants find supports; a vocabulary-discovery exercise.",
+  "lessons": [
+   {
+    "strategy": "Ask a plain question first; unknown technical terms in the result are your next queries. Define each one, then use it to find scholarly papers and videos.",
+    "how": "[define <term>], Google Scholar, YouTube time-lapse searches",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Vocabulary bootstrapping applies to any technical domain."
+   },
+   {
+    "strategy": "When reading a long paper, use find-in-page for a specific taxon or keyword and read around the matches.",
+    "how": "Ctrl-F on the species or family name",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Fast extraction from long technical documents."
+   },
+   {
+    "strategy": "To find who coined a term, search the term plus 'coined'.",
+    "how": "[<term> coined]",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Click through a featured snippet to the full page and read it in context rather than trusting the excerpt.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Snippets strip context."
+   }
+  ]
+ },
+ {
+  "id": "6316611341225235153",
+  "url": "https://searchresearch1.blogspot.com/2020/07/answer.html",
+  "date": "2020-07-01",
+  "title": "Answer: How to find collections of online content?",
+  "kind": "answer",
+  "question": "How to discover online collections and archives of a topic, including in other countries and languages.",
+  "lessons": [
+   {
+    "strategy": "Search for collections as such, not just for the item: add context words like list of, collection, museum, archive, catalog, and try synonyms (anthology, corpus, album, florilegium).",
+    "how": "[list of X], [X museum catalog], [archive X]; thesaurus tool for 'collection'",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Finds institutional holdings and specialist archives that general results hide."
+   },
+   {
+    "strategy": "Look for vertical (specialty) search engines for a domain, which expose far more than general search.",
+    "how": "[California flowers search] led to a dedicated plant database",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Domain databases hold records general search does not index."
+   },
+   {
+    "strategy": "To find collections in other countries, translate the search terms into that language and restrict to the country's domain.",
+    "how": "Translate 'doll museum' to Portuguese and use site: with the country code",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Local-language search is essential for non-Anglophone sources."
+   },
+   {
+    "strategy": "Ask expert communities (subreddits, hobby forums) to identify things; they act as an implicit collection of specialists.",
+    "how": "Reddit identification communities, Instructables groups",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Crowd identification of objects, insects and artifacts."
+   }
+  ]
+ },
+ {
+  "id": "6527988482457402128",
+  "url": "https://searchresearch1.blogspot.com/2020/07/even-more-collections-and-thought-about.html",
+  "date": "2020-07-03",
+  "title": "Even more collections... and a thought about Pasteur's Quadrant",
+  "kind": "other",
+  "question": "Searching for collections as a heuristic, and a curated list of online collections.",
+  "lessons": [
+   {
+    "strategy": "When researching a topic, also search for collections on that topic (lists, types); collection metadata reveals distinctions you didn't know to look for.",
+    "how": "[list of beans], [types of beans]",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Taxonomies expose categories that sharpen queries."
+   },
+   {
+    "strategy": "Keep a personal list of go-to collections (images, video, maps, news, sound) so you know where riches exist.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Maintaining a source list speeds later investigations."
+   }
+  ]
+ },
+ {
+  "id": "8103638498079893351",
+  "url": "https://searchresearch1.blogspot.com/2020/07/answer-gomphotheres-in-panama.html",
+  "date": "2020-07-15",
+  "title": "Answer: Gomphotheres.. in Panama?",
+  "kind": "answer",
+  "question": "Find the technical name for a phenomenon (animal migration after the Panama isthmus formed) and a surprising link to screwworm eradication.",
+  "lessons": [
+   {
+    "strategy": "When a topic probably has a specialized name, find that name first using the simplest plain words (as if seeking its Wikipedia page); subsequent searching gets much easier.",
+    "how": "[animal migration North and South America after Panama emerged] found the Great American Interchange",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Finding the canonical term unlocks authoritative sources."
+   },
+   {
+    "strategy": "Re-read earlier results once you know the term; the answer may have been present but not surfaced in snippets.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Don't abandon results on snippet alone."
+   },
+   {
+    "strategy": "Click through featured snippets and corroborate with another page or two.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Snippets hide caveats."
+   }
+  ]
+ },
+ {
+  "id": "3775953355201047985",
+  "url": "https://searchresearch1.blogspot.com/2020/08/answer-whats-latest-regulation-about.html",
+  "date": "2020-08-05",
+  "title": "Answer: What's the latest regulation about COVID-19?",
+  "kind": "answer",
+  "question": "Find current local official regulations when 'latest' queries fail.",
+  "lessons": [
+   {
+    "strategy": "Words like latest or current are useless; instead identify the official or agency that issues the guidance, search by their name and role, then filter by date.",
+    "how": "[health officer <jurisdiction>], then [official name + directive OR regulations] with time filter",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Finding the responsible office and signatory is the route to authoritative official documents."
+   },
+   {
+    "strategy": "Official titles vary by jurisdiction level (health director vs health officer), so broaden the title when a search fails.",
+    "how": "",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Role names differ across governments."
+   },
+   {
+    "strategy": "Use date filters (past week, custom range) to isolate current versions of frequently changing documents.",
+    "how": "Tools > Any time > Past week/Custom range",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Distinguishes superseded orders from current ones."
+   },
+   {
+    "strategy": "Proving something does not exist is very hard; show your work by listing what you searched, and trace secondhand claims back to the original speaker or document.",
+    "how": "Contact the journalist to learn their source",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Negative findings must be documented and sourced."
+   }
+  ]
+ },
+ {
+  "id": "6093519797927960520",
+  "url": "https://searchresearch1.blogspot.com/2020/08/answer-why-are-some-state-boundaries-so.html",
+  "date": "2020-08-19",
+  "title": "Answer: Why are some state boundaries so ... odd?",
+  "kind": "answer",
+  "question": "Historical reasons for odd US borders (Northwest Angle, Kentucky Bend, Michigan Upper Peninsula).",
+  "lessons": [
+   {
+    "strategy": "Carry over vocabulary learned in one search (e.g. exclave) into the next; precise terms find the right pages fast.",
+    "how": "[exclave of Kentucky]",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Term reuse speeds geographic and boundary research."
+   },
+   {
+    "strategy": "Compare multiple sources for a story and check original documents; a popular name (Frostbite Convention) had been altered from the original (Frostbitten).",
+    "how": "Check original treaties and documents",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Secondary sources propagate small errors."
+   },
+   {
+    "strategy": "River boundaries shift over time, and early surveys were based on poor maps; check treaty text and survey history when borders look odd.",
+    "how": "Treaty text, Wikipedia plus historical sources",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Border anomalies matter for jurisdiction and location questions."
+   }
+  ]
+ },
+ {
+  "id": "4060839009768899343",
+  "url": "https://searchresearch1.blogspot.com/2020/09/answer-find-time-lapse-map-of-wildfire.html",
+  "date": "2020-09-08",
+  "title": "Answer: Find a time-lapse MAP of wildfire growth in California?",
+  "kind": "answer",
+  "question": "Locate an animated map showing the progression of wildfires over time.",
+  "lessons": [
+   {
+    "strategy": "Find the precise term of art (progression map, perimeter map) rather than generic words like time-lapse or animated.",
+    "how": "",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Right terminology finds authoritative products."
+   },
+   {
+    "strategy": "Trace images or GIFs back to their original source (e.g. watermark pointing to NASA FIRMS/Worldview) to get better, time-resolved data you can reuse.",
+    "how": "Read watermarks, then search the source system",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Original data sources carry precise times and locations."
+   },
+   {
+    "strategy": "NASA Worldview/FIRMS lets you build time-lapse imagery for any region and date span, including fire detections and smoke.",
+    "how": "Worldview Snapshots, choose region and dates, download video",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Satellite fire and smoke data can corroborate or refute event claims."
+   },
+   {
+    "strategy": "Keep track of finds: search your own search history and leave useful tabs open until the work is done.",
+    "how": "google.com/history",
+    "category": "research-process-and-mindset",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Re-findability of sources."
+   }
+  ]
+ },
+ {
+  "id": "4927338539333464224",
+  "url": "https://searchresearch1.blogspot.com/2020/09/a-few-wildfire-monitoring-and-satellite.html",
+  "date": "2020-09-12",
+  "title": "A few wildfire monitoring and satellite image sites",
+  "kind": "other",
+  "question": "List of favourite sites for near-real-time fire monitoring and satellite imagery.",
+  "lessons": [
+   {
+    "strategy": "Use several complementary near-real-time satellite and fire map services, which differ in imagery frequency, layers and perimeter data.",
+    "how": "Zoom.earth (hourly imagery, fire spots), NASA Worldview, ArcGIS Fire Mapper, SDSC/NSF firemap, NWCG perimeter maps",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Satellite and thermal layers help verify fire events and their timing."
+   }
+  ]
+ },
+ {
+  "id": "4760411079690180382",
+  "url": "https://searchresearch1.blogspot.com/2020/09/answer-your-everyday-fact-checking-what.html",
+  "date": "2020-09-16",
+  "title": "Answer: Your everyday fact-checking? What do you do?",
+  "kind": "answer",
+  "question": "Personal practice for verifying assertions.",
+  "lessons": [
+   {
+    "strategy": "Think of verification as testing assertions, not checking 'facts'; be selective, prioritising consequential claims and those that conflict with what you know.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Triage framework for what to verify."
+   },
+   {
+    "strategy": "Give a number context: convert to a comparable scale and find historical baselines from official data.",
+    "how": "[site:.gov california wildfire acres history]",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "A figure means little without baselines."
+   },
+   {
+    "strategy": "Go to the source: trace the assertion back to its origin, and be skeptical if you cannot.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Core provenance habit."
+   },
+   {
+    "strategy": "Check established fact-checkers with site: and add the context phrase fact check to claim queries; beware fake fact-checking sites; do one more search before sharing.",
+    "how": "[claim site:snopes.com OR site:politifact.com], [claim fact check]",
+    "category": "verification-and-provenance",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Quick claim triage."
+   }
+  ]
+ },
+ {
+  "id": "2292898031909948571",
+  "url": "https://searchresearch1.blogspot.com/2020/09/fact-check-labels-in-search-results.html",
+  "date": "2020-09-25",
+  "title": "Fact check labels in search results",
+  "kind": "other",
+  "question": "Fact-check labels in search results and the term verification.",
+  "lessons": [
+   {
+    "strategy": "Watch for fact-check labels in web, news and image results; they derive from publishers using ClaimReview markup, and Bing and Google News also surface them.",
+    "how": "ClaimReview schema; Google News fact check section",
+    "category": "verification-and-provenance",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Quick pointer to existing fact checks; labels depend on partner coverage."
+   },
+   {
+    "strategy": "Frame the work as verification of assertions; the Verification Handbook is a free reference.",
+    "how": "DataJournalism.com Verification Handbook",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Standard journalism verification reference."
+   }
+  ]
+ },
+ {
+  "id": "3584799973946034978",
+  "url": "https://searchresearch1.blogspot.com/2020/09/searching-for-images-with-filetype-on.html",
+  "date": "2020-09-29",
+  "title": "Searching for images with filetype: on Google?",
+  "kind": "other",
+  "question": "Why filetype: returns nothing for image formats in regular search.",
+  "lessons": [
+   {
+    "strategy": "The filetype: operator for image formats works only in Google Images, not in All web search; Scholar likewise must be searched at its own site. Zero results can be a tool limitation.",
+    "how": "Use images.google.com with [query filetype:jpg/png/gif/ico/svg]",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Knowing why a search returns zero avoids false negatives."
+   },
+   {
+    "strategy": "When a result is surprising ('That's funny'), investigate why before concluding anything.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5626267985909029542",
+  "url": "https://searchresearch1.blogspot.com/2020/10/answer-digging-deeper-into-story-behind.html",
+  "date": "2020-10-02",
+  "title": "Answer: Digging deeper into the story behind a photo?",
+  "kind": "answer",
+  "question": "Explain odd features in two of the author's photos (contrail lobes; a concrete channel buttress).",
+  "lessons": [
+   {
+    "strategy": "When you lack terminology, start with descriptive words, harvest vocabulary from a good article, then search scholarly literature with the rarer term.",
+    "how": "[contrail puffy] to [mammatus contrail cause], Google Scholar",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Vocabulary discovery plus scholarly search."
+   },
+   {
+    "strategy": "Compare different base maps (Google, OpenStreetMap, Bing) because each shows different details; discrepancies hint at structures and need official documents to settle.",
+    "how": "Google Maps, OSM, Bing, county flood control maps and lists",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Layer comparison resolves ambiguous features on the ground."
+   },
+   {
+    "strategy": "Extract coordinates from a photo's location to anchor the search, then identify nearby infrastructure and its function.",
+    "how": "Lat/long in Google Maps; official agency maps",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Photo-to-place work."
+   },
+   {
+    "strategy": "Not all questions yield definitive answers; state confidence and note who you would call. Keep the research goal visible to avoid tangents, and keep discovery notes of terms and names.",
+    "how": "Sticky note with the goal",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Calibrated conclusions and time discipline."
+   }
+  ]
+ },
+ {
+  "id": "6035223921791383260",
+  "url": "https://searchresearch1.blogspot.com/2020/10/answer-how-are-kelp-forests-doing.html",
+  "date": "2020-10-21",
+  "title": "Answer: How are the kelp forests doing?",
+  "kind": "answer",
+  "question": "Assess the health of California kelp forests and find multiyear data.",
+  "lessons": [
+   {
+    "strategy": "Define your terms precisely before searching so comparisons are valid.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Scope control."
+   },
+   {
+    "strategy": "Use lateral browsing: open the top handful of credible results in parallel tabs and compare to see whether independent sources agree.",
+    "how": "Open 5 results in tabs; note whether they draw on independent studies",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Corroboration across independent sources."
+   },
+   {
+    "strategy": "To find long-term data, follow scientific papers' data links and agency survey pages, then search regionally; notice what is missing (a paper covered only the north).",
+    "how": "[kelp health California] then [kelp health southern California]",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Check geographic or temporal gaps in coverage."
+   },
+   {
+    "strategy": "Think one step ahead while reading, noting leads for the next question.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Planning improves efficiency."
+   }
+  ]
+ },
+ {
+  "id": "8455701810433551352",
+  "url": "https://searchresearch1.blogspot.com/2020/11/searchresearch-11420-looking-for-data.html",
+  "date": "2020-11-04",
+  "title": "SearchResearch (11/4/20): Looking for data? Here are 3 Google data set sources",
+  "kind": "other",
+  "question": "Three Google tools for finding datasets.",
+  "lessons": [
+   {
+    "strategy": "Use dataset search for breadth, a curated explorer for visualization, and a structured entity graph for depth and programmatic access; go to dataset providers' pages for metadata.",
+    "how": "Google Dataset Search, Public Data Explorer, Data Commons (Sheets add-on, APIs)",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finding official and statistical datasets for claims and context."
+   }
+  ]
+ },
+ {
+  "id": "3583143100623954344",
+  "url": "https://searchresearch1.blogspot.com/2020/11/answer-what-happened-here-over-past-40.html",
+  "date": "2020-11-18",
+  "title": "Answer: What happened here over the past 40 years?",
+  "kind": "answer",
+  "question": "Identify major land-use change in a valley using imagery history and documents.",
+  "lessons": [
+   {
+    "strategy": "Get a visual overview with maps and satellite view, then use historical imagery tools such as Google Earth Timelapse to see decades of change at a location.",
+    "how": "[time lapse Earth], Google Earth Timelapse, Earth historical imagery",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Historical imagery for change detection and dating."
+   },
+   {
+    "strategy": "Search for a tool to help your task, and widen regional terms (valley or county) to find regional planning and water documents.",
+    "how": "[land use change Indio California], [water use history Coachella Valley]",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Scope of official documents is often regional."
+   }
+  ]
+ },
+ {
+  "id": "3448017785807799945",
+  "url": "https://searchresearch1.blogspot.com/2020/11/srs-special-how-to-find-that-mysterious.html",
+  "date": "2020-11-30",
+  "title": "SRS Special: How to find that mysterious Utah monolith using SRS methods",
+  "kind": "other",
+  "question": "Analyzing how a Redditor geolocated a monolith from a news video.",
+  "lessons": [
+   {
+    "strategy": "Geolocate by combining visible terrain clues (rock type, color, shape, canyon features, cliffs) with context from the news story such as the aircraft type, takeoff point and flight time.",
+    "how": "Identify helicopter model from agency page to infer landing-area size",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Model of clue extraction for geolocation."
+   },
+   {
+    "strategy": "Use public flight tracking data to infer the flight path and where the aircraft dropped off radar, reducing the search area.",
+    "how": "FlightAware, Flightradar24",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Narrows area using public movement data."
+   },
+   {
+    "strategy": "Once the area is bounded, scan satellite imagery by eye; shadow and sun angle can reveal features.",
+    "how": "Google Earth",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Visual scan after constraint reduction."
+   },
+   {
+    "strategy": "Learn from geolocation and identification communities (GeoGuessr subreddit, what-is-this subreddits) to see which clues experts use.",
+    "how": "r/geoguessr, WhatBugIsThis",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Training source for geolocation skill."
+   }
+  ]
+ }
+]

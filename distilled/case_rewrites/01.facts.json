@@ -1,0 +1,17 @@
+{
+ "nn": "01",
+ "role": "facts",
+ "verdict": "fail",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order matches part 2 post (Wikipedia/EOL dead link, ILL of Thurman textbook p.310, museum sentence and exact-phrase search, Fishes of the Bahamas p.465, Bardach 1961 via Scholar, unit conversion, Bruggemann 1996 Fig. 5, Choat 2003 density)",
+  "7": "fail: the challenge asks which figure is right AND where each comes from; step 7 says which is right and what the 2,000 lb figure measures, but does not state the origin of either figure",
+  "11": "pass: all numbers checked (90 kg/190 lb p.310; 2,300 kg per hectare = 2,052 lb/acre; ~300 g/day x 365 = 109.5 kg = 204 lb; ~10 fish/acre needed; 4 per 300 m2 = 13.5/acre; query [\"Sparisoma viride\" sand OR sediment production] exact). Challenge biology (bite coral, digest algae, excrete coral as sand) is in 'Answer: What kind of fish?' (590403418308488247). Minor: step 4 'Its summary reports' adds a detail; the post only says the author writes it and that the full text cost $20",
+  "12": "pass: no quotations other than the search query",
+  "13": "pass: no gone or changed tool; Google Books snippet search and inter-library loan covered by the [still works] note (lessons.md line 86); Scholar, exact-phrase and OR are narrated as Russell's 2013 actions, not as current instructions"
+ },
+ "fixes": [
+  "Step 7: after the answer add the origins, e.g. 'The 200 lb figure traces to a 1984 marine biology textbook that gives no source. The 2,000 lb figure traces to a 1961 Science paper that measured about a ton per acre on a Bermuda study reef.'",
+  "Step 4 (minor): change 'Its summary reports at least 2,300 kg' to 'The paper reports at least 2,300 kg' (the post does not say the figure came from a summary)."
+ ]
+}

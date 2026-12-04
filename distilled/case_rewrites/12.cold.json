@@ -1,0 +1,24 @@
+{
+ "nn": "12",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "fail: the First instinct names only 'an archive of scanned historic newspapers', so step 2's 'the archive' is never identified; 'tölt' appears first in the Answer without having been found in the Path",
+  "3": "pass",
+  "4": "pass",
+  "5": "fail: step 6 does not give the query ('A query requiring the phrase \"only one breed\" within four words of \"gait\"'), so the reader cannot see or repeat it; step 5 does not say why Chester rather than Doncaster fits 8.7 furlongs",
+  "6": "pass",
+  "7": "pass",
+  "8": "pass",
+  "9": "pass",
+  "10": "fail: First instinct ends with an index sentence, 'The searches later use that newspaper archive and Wikipedia articles on racecourses.'",
+  "13": "fail: step 6's within-four-words query is Google's AROUND(n) operator, which lessons.md marks [unverified], not [still works]"
+ },
+ "fixes": [
+  "First instinct: name the newspaper archive (e.g. Google News Archive or whichever the post used) and delete the closing 'The searches later use...' sentence.",
+  "Step 6: give the query, e.g. [gait AROUND(4) \"only one breed\"], and add that AROUND is undocumented and may not work now; or describe a still-working alternative such as an exact-phrase query.",
+  "Step 5: add 'Chester's 9 furlongs is closest to 8.7; Doncaster's 2 miles is 16 furlongs.'",
+  "Step 6: say the Icelandic horse pages name its unique gait, the tölt."
+ ]
+}

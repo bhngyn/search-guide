@@ -1,0 +1,13 @@
+{"nn": "09", "role": "facts", "verdict": "pass",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: Instructables formulas (Answer 1), tool cross-check, ground-truth hunt and SunCalc search (Answer 2), Shadowmap, building-shadow test and analemma (Answer 3), in that order",
+  "7": "pass: two candidate dates and times given; year marked as not determinable from the shadow",
+  "11": "pass: [how to find time and date from shadow], Instructables 'Time and Date of Satellite Maps' worksheets, 35.7101 N 139.8107 E, 634 m, 899.7 m, 69 degrees west of north, 21 March 2020 8:22 AM, [sun shadow calculations], SunCalc and ShadowCalculator, Street View month/year only, Flickr EXIF 1 AM times, ~11 AM Tokyo time for the Flickr date, 10:42 AM 29 Jan 2020 and 10:14 AM 12 Nov (SunCalc), Shadowmap 11:12 AM, building shadow 9:03 AM 17 Oct 2021 vs SunCalc 8:42 AM (attributed as Russell's '30 minutes'), analemma reasoning, final Jan 29 11:12 / Nov 12 10:44 all match. No part 4 exists in the corpus, so 'The posts never find the error' holds (the 2021 year-in-review confirms the closed-form solution was still unposted)",
+  "12": "pass: no quotes",
+  "13": "pass: SunCalc [still works]; Google Maps measure distance [still works]; Shadowmap is named in past tense and lessons.md has a [still works] note for 'SunCalc and Shadowmap' (verification chapter), though the geolocation tool notes list Shadowmap as [unverified]; the protractor and ShadowCalculator are unnamed"
+ },
+ "fixes": [
+  "Optional, step 7: since step 4 gives 10:14 AM for 12 November, add '(SunCalc's 10:14 AM plus the 30-minute offset)' after '10:44 AM' so the reader sees where it comes from",
+  "Not a case fix: lessons.md tool notes disagree on Shadowmap ([still works] in the verification chapter, [unverified] in geolocation); reconcile them"
+ ]}

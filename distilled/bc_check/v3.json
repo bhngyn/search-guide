@@ -1,0 +1,8 @@
+{
+ "id": "v3",
+ "verdict": "fix",
+ "problems": [
+  "'Places in conflict zones are often hit more than once' is a generalisation the article does not make; it shows one area hit again later and says the same location does not mean the same incident."
+ ],
+ "replacement": "Geolocating a clip to the claimed spot shows where it was filmed, not when. The same place can be hit more than once, so date the footage as well. A quick first check is a reverse image search on stills from the video. A video shared in October 2023 as new rocket fire had been filmed in Gaza, but in May 2023."
+}

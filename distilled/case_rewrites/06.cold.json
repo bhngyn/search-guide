@@ -1,0 +1,25 @@
+{
+ "nn": "06",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "pass",
+  "3": "pass",
+  "4": "pass",
+  "5": "fail: step 2 'Google's linked café was not the nearest one to his home, so he asked how Google knew' does not explain why distance from his home bears on how Google chose the café; his home has not been mentioned before",
+  "6": "pass",
+  "7": "pass",
+  "8": "pass",
+  "9": "pass",
+  "10": "pass",
+  "13": "pass: Google Lens Visual matches, Bing Visual Search and copying coordinates into Google Maps have [still works] notes; Gemini and AI Mode outputs are narrated, not recommended"
+ },
+ "fixes": [
+  "Step 2: explain, from the source, why the café not being the nearest to his home made him ask how Google knew.",
+  "Challenge: 'with metadata intact' -> define metadata at first use (it is defined only in step 3).",
+  "Step 5: describe 'The Sea Ranch' in a few words, from the source.",
+  "Answer: mark why the statue disappeared as unknown, if the source does not say.",
+  "Note (not scored): 'Russell' is never described within the case; acceptable only if the page intro introduces him."
+ ]
+}

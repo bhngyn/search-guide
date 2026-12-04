@@ -1,0 +1,848 @@
+[
+ {
+  "id": "7552782987270910046",
+  "url": "https://searchresearch1.blogspot.com/2017/12/answer-what-are-those-light-patches-on.html",
+  "date": "2017-12-22",
+  "title": "Answer: What are those light patches on the ground?",
+  "kind": "answer",
+  "question": "Identify bright patches seen from a plane over Santa Cruz and why they line up.",
+  "lessons": [
+   {
+    "strategy": "Identify unknown ground features by matching the aerial view to a satellite map, then zooming in on each one and using business labels, then confirming with a name search.",
+    "how": "Match the photo to Google Maps satellite view using lat/long, zoom into each patch, search the candidate name (e.g. quarry + road), then find an official list that covers all sites.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Same workflow for identifying facilities (mines, plants, compounds) from imagery."
+   },
+   {
+    "strategy": "Use the county's public GIS or parcel viewer to learn who owns or uses a site and how parcels connect.",
+    "how": "Search for the county property or GIS map service, pan to the site, use the identify tool on parcels.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Ownership and land-use records are a core step in site research."
+   },
+   {
+    "strategy": "Look for a government or planning-agency inventory that lists every item in a class (all quarries in a county); one hit often explains the rest.",
+    "how": "Query the specific name, find the county planning document listing all quarries with operators and commodities.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Regulatory inventories give operators, status and dates for facilities."
+   },
+   {
+    "strategy": "Explain spatial patterns by overlaying a thematic map (geology) on your image; semi-transparent overlay in slide software is enough.",
+    "how": "Search 'geology map [county]', then set the top image's transparency in PowerPoint or Google Slides and align.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Overlaying external layers is a cheap way to test why things cluster."
+   },
+   {
+    "strategy": "Keep an organized working map of all findings (pins plus notes) so scattered evidence stays connected.",
+    "how": "Create a custom map in Google My Maps with a pin per item.",
+    "category": "research-process-and-mindset",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Simple case-file mapping for multi-site investigations."
+   },
+   {
+    "strategy": "Use terrain cues in 3D view (hillside terracing vs flat ground) to distinguish quarries from lookalike sites such as lumber yards.",
+    "how": "Tilt to 3D in Google Maps and compare side by side.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Morphology helps classify sites when labels are missing."
+   },
+   {
+    "strategy": "Read around: documents found for one question often answer related questions you had not yet formed.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6985362197393594533",
+  "url": "https://searchresearch1.blogspot.com/2018/01/answer-case-of-missing-island.html",
+  "date": "2018-01-12",
+  "title": "Answer: The case of the Missing Island",
+  "kind": "answer",
+  "question": "Name an island visible in person but absent from Google and Bing maps.",
+  "lessons": [
+   {
+    "strategy": "When major map products omit a feature you know exists, check other sources: local and national sites, real-estate and tourism maps, alternate satellite viewers, gazetteers.",
+    "how": "Query site:FJ map [place] and scan images; then 'Korolevu island Fiji' to disambiguate from another place with the same name; confirm in a gazetteer (geographic.org) and a listing site.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Imagery gaps and mosaic errors in commercial maps are common; absence is not evidence."
+   },
+   {
+    "strategy": "Use a country-code domain restriction to pull local-language and local-context sources for a place.",
+    "how": "site:[ccTLD] [place] map",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Local sites often hold names and data absent from global platforms."
+   },
+   {
+    "strategy": "Add a disambiguating word when a name is shared by several places, and verify the match with coordinates.",
+    "how": "Add 'island' and country to the query; compare gazetteer coordinates against the map.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Name collisions cause wrong-place errors in geolocation."
+   },
+   {
+    "strategy": "Reconstruct what a camera should have seen from a viewpoint using a terrain-based panorama generator to test a candidate identification.",
+    "how": "Panorama web tool using SRTM elevation data; set camera point and field of view, compare with the photo.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Terrain-based viewshed matching verifies photo locations independently of imagery."
+   },
+   {
+    "strategy": "Try multiple geodata viewers: another satellite provider may tile imagery correctly where Google does not.",
+    "how": "HERE WeGo satellite view; GeoView.info place pages.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Different providers have different imagery vintages and seams."
+   },
+   {
+    "strategy": "Triangulate with several different kinds of sources and keep digging when you have independent proof the thing exists.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Persistence against missing data."
+   },
+   {
+    "strategy": "When you do not know the vocabulary of a field, find a map or overview of the field first.",
+    "how": "e.g. a diagram of botany subfields reveals terms like phycology.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Gets you the terms needed for precise queries."
+   }
+  ]
+ },
+ {
+  "id": "3484695813023074403",
+  "url": "https://searchresearch1.blogspot.com/2018/01/search-by-image-with-site-restriction.html",
+  "date": "2018-01-15",
+  "title": "Search-by-Image with site restriction",
+  "kind": "other",
+  "question": "Steering reverse image search with extra text and operators.",
+  "lessons": [
+   {
+    "strategy": "After uploading an image to reverse search, edit the query box to add hint words or a site: restriction to narrow results to the right context.",
+    "how": "Upload image, then add a descriptive term (e.g. species type) or site:institution.edu to the query; use 'visually similar images'.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Identifying a person or object in a photo by limiting to an affiliated domain."
+   },
+   {
+    "strategy": "If you suspect an affiliation (university, agency), restrict image search to that organization's domain.",
+    "how": "site:rit.edu with the image",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Quick way to confirm identity of a pictured person against an institution's pages."
+   }
+  ]
+ },
+ {
+  "id": "2484789449546234618",
+  "url": "https://searchresearch1.blogspot.com/2018/01/answer-how-do-i-find-this-song-thats.html",
+  "date": "2018-01-24",
+  "title": "Answer: How do I find this song that's become an earworm?",
+  "kind": "answer",
+  "question": "Identify a song from a whistled melody.",
+  "lessons": [
+   {
+    "strategy": "When you cannot figure out how to search for something, search for a specialty (vertical) search engine or tool built for that input type.",
+    "how": "Query 'whistling search engine'; use a hum/whistle melody-matching service; record the sample and play it back.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Tool-finding is a general skill for unusual evidence types such as audio."
+   },
+   {
+    "strategy": "Specialist matchers work best for well-known material; failure on obscure items does not mean the item does not exist.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8967001164815273580",
+  "url": "https://searchresearch1.blogspot.com/2018/02/image-searches-with-chip-control.html",
+  "date": "2018-02-06",
+  "title": "Image searches with chip control!",
+  "kind": "other",
+  "question": "Using suggestion chips to refine image search.",
+  "lessons": [
+   {
+    "strategy": "Suggestion chips under the image search box rewrite the query; toggling them quickly explores the neighboring space of a topic and surfaces vocabulary you did not know.",
+    "how": "Click chips in Google or Bing image search; Bing also shows extra related queries below the fourth row.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7121265554558284274",
+  "url": "https://searchresearch1.blogspot.com/2018/02/answer-whats-going-on-in-these-photos.html",
+  "date": "2018-02-08",
+  "title": "Answer: What's going on in these photos?",
+  "kind": "answer",
+  "question": "Explain odd decontextualized photos (triple rails in Georgetown; dinosaur with flamingos and yarn).",
+  "lessons": [
+   {
+    "strategy": "Take coordinates from image metadata, jump to Street View to confirm the scene, then search the local infrastructure term plus place and Control-F the resulting history article.",
+    "how": "EXIF GPS -> Street View -> 'streetcar Georgetown' -> Wikipedia article, Ctrl-F street name.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Standard photo-provenance start: location from metadata, corroborated with street-level imagery."
+   },
+   {
+    "strategy": "For things you recognize but cannot name, browse image results of the surrounding topic until a visual analogy clicks, then search the new term.",
+    "how": "Image search related topics (company name of the old railway) and scan for a familiar look.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Visual browsing finds the term you lack."
+   },
+   {
+    "strategy": "Search for the concept in its simplest descriptive form to learn its name (yarn covering statues -> yarn bombing).",
+    "how": "Query describing the phenomenon, not the instance.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Naming the phenomenon unlocks the literature."
+   },
+   {
+    "strategy": "Confirm a fact with multiple independent outlets when a name or detail comes from a single mention.",
+    "how": "Business Insider and others for the statue name.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4895501867625387350",
+  "url": "https://searchresearch1.blogspot.com/2018/02/answer-how-much-did-this-menu-item-cost.html",
+  "date": "2018-02-21",
+  "title": "Answer: How much did this menu item cost?",
+  "kind": "answer",
+  "question": "Find 1950s New York prices for obscure dishes.",
+  "lessons": [
+   {
+    "strategy": "To find historical prices, locate primary artifacts (menus) and use a numeric year range plus a quoted phrase.",
+    "how": "menu 1950..1960 \"broiled liver pudding\"; then site:menus.nypl.org without quotes for broader matches.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finding period documents via a digitized archive and date-range query."
+   },
+   {
+    "strategy": "Use a newspaper archive's hit-count timeline to see when a phrase was in use, restricting the date span, and check other eras when your target era is empty.",
+    "how": "Newspapers.com search across 1842-1970 with the bar chart of counts.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Shows when a term or practice was current and gives dated clippings."
+   },
+   {
+    "strategy": "Google Books date-restricted search and overview articles on decades help with period context.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Historical context research."
+   }
+  ]
+ },
+ {
+  "id": "3206744020641017488",
+  "url": "https://searchresearch1.blogspot.com/2018/03/answer-how-did-this-group-of-houses-get.html",
+  "date": "2018-03-08",
+  "title": "Answer: How did this group of houses get to be here?",
+  "kind": "answer",
+  "question": "Explain a notch of six houses cut into the Presidio boundary in San Francisco.",
+  "lessons": [
+   {
+    "strategy": "Start property history from the county assessor: street address gives parcel, build year, block map and Sanborn map, which can surface a tract name to search.",
+    "how": "Search the county assessor site, enter address, open block map and Sanborn link.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Assessor and block maps establish ownership history and key names."
+   },
+   {
+    "strategy": "Small labels found on official maps (a tract name) can become the key search term; note every proper name you see.",
+    "how": "Search tract name + city; find books like a land-grant compendium and the original land-case map.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Primary land-grant records and court maps trace property origins."
+   },
+   {
+    "strategy": "Follow a name through historical land-grant records and court case maps, allowing for variant spellings of people and places across documents.",
+    "how": "Search the grant name in quotes with city; compare surname spellings across the map and book.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Name variants are a common obstacle in historical records."
+   },
+   {
+    "strategy": "Compare a series of dated historical maps side by side to see when features were drawn, omitted or erroneously placed.",
+    "how": "Rumsey Historical Map Collection; search 'old maps [city]'.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Dated maps date events and expose cartographic errors."
+   },
+   {
+    "strategy": "A discrepancy between old and current maps (missing cemetery) is itself a lead worth a quick history search.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Anomalies point to hidden history."
+   }
+  ]
+ },
+ {
+  "id": "2187490829514144005",
+  "url": "https://searchresearch1.blogspot.com/2018/03/excellent-research-tool-wayback-machine.html",
+  "date": "2018-03-09",
+  "title": "Excellent research tool -- the Wayback Machine browser extension",
+  "kind": "other",
+  "question": "Recovering 404 pages.",
+  "lessons": [
+   {
+    "strategy": "When a page returns 404 and the search engine cache fails, check the Internet Archive; a browser extension offers the archived version automatically.",
+    "how": "Wayback Machine extension for Chrome, Firefox, Safari; also cache: operator when it still existed.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Recovering deleted web pages is routine for investigators."
+   }
+  ]
+ },
+ {
+  "id": "3375023502584215341",
+  "url": "https://searchresearch1.blogspot.com/2018/03/answer-how-to-find-dimly-remembered.html",
+  "date": "2018-03-22",
+  "title": "Answer: How to find dimly remembered things?",
+  "kind": "answer",
+  "question": "Re-find things from vague memory; check a nursery rhyme claim; search personal files.",
+  "lessons": [
+   {
+    "strategy": "Describe the remembered facts and add a numeric range to bias toward documents mentioning years in that period.",
+    "how": "orchestra piece university light-show keyboard 1900..1920 (numbers, not date filter).",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Number ranges help when the date is only roughly known."
+   },
+   {
+    "strategy": "Beware spoof or satirical pages on reputable fact-check sites; check the site's 'more information about this page' links.",
+    "how": "Snopes 'False Authority Syndrome' notice on made-up legends.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Authoritative-looking pages can be deliberately fake; read disclaimers and about pages."
+   },
+   {
+    "strategy": "Search your own files with desktop search, which covers filenames and contents, before the web.",
+    "how": "Spotlight or X1 queries combining keywords or file names.",
+    "category": "research-process-and-mindset",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2453429014297306013",
+  "url": "https://searchresearch1.blogspot.com/2018/04/answer-can-science-fiction-stories-be.html",
+  "date": "2018-04-04",
+  "title": "Answer: Can science fiction stories be used to demonstrate prior art in patent cases?",
+  "kind": "answer",
+  "question": "Verify a prior-art claim and find general cases.",
+  "lessons": [
+   {
+    "strategy": "To research a specific claim, query the key entities together, then look for specialist trade or legal sources and court records.",
+    "how": "prior art 2001 iPad; follow patent-watcher blogs; Google Scholar for the ruling.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Locating court and specialist coverage."
+   },
+   {
+    "strategy": "For a vague two-concept topic, put both concepts in quotes to force each as a phrase; this quickly reaches documents bridging the two fields.",
+    "how": "\"science fiction\" as \"prior art\"",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Joining concepts from separate fields."
+   },
+   {
+    "strategy": "Learn the legal standard (the prior art must be enabling) to judge which examples count.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5779499560324892518",
+  "url": "https://searchresearch1.blogspot.com/2018/04/the-naming-of-parts.html",
+  "date": "2018-04-20",
+  "title": "Answer: A few typographic questions?",
+  "kind": "answer",
+  "question": "Find names for parts of letters and special characters.",
+  "lessons": [
+   {
+    "strategy": "To learn the name of a part of an object, image-search with a context term like 'diagram' plus the domain; context terms vary by language.",
+    "how": "typography parts of a numeral diagram (German: schema).",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finding vocabulary for unfamiliar objects."
+   },
+   {
+    "strategy": "Use a reverse dictionary and the define: operator to find the right term from a description.",
+    "how": "Search a descriptive phrase, then define: the candidate.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Term discovery."
+   },
+   {
+    "strategy": "Identify unknown characters by drawing them in a character-recognition tool.",
+    "how": "Google Docs Insert special character draw box; Shapecatcher.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Identifying unfamiliar scripts and symbols in documents."
+   }
+  ]
+ },
+ {
+  "id": "8347968082083700386",
+  "url": "https://searchresearch1.blogspot.com/2018/05/answer-what-do-these-symbols-mean.html",
+  "date": "2018-05-04",
+  "title": "Answer: What do these symbols mean?",
+  "kind": "answer",
+  "question": "Identify unknown symbols found in the real world.",
+  "lessons": [
+   {
+    "strategy": "If reverse image search fails, add a category word to the query after upload, or search a text description of the elements.",
+    "how": "SBI plus 'medical'; text search 'emergency star blue snake symbol'.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Identifying emblems and logos on equipment."
+   },
+   {
+    "strategy": "Clean up small, low-resolution symbol images before reverse searching: redraw it, zoom, or convert to a clean outline with an edge or stencil tool.",
+    "how": "Redraw in a drawing tool or stencil generator, clean outline in Paint, then search with a context word like 'parking'.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Cropping and cleaning an image can make it matchable."
+   },
+   {
+    "strategy": "Use the surrounding context (a device on a parking space) to pick the context word and then confirm the organization behind the logo via company search.",
+    "how": "Search the name found, check status in image results.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Linking markings to companies."
+   }
+  ]
+ },
+ {
+  "id": "3544549863321701347",
+  "url": "https://searchresearch1.blogspot.com/2018/05/answer-swiss-mysteries.html",
+  "date": "2018-05-17",
+  "title": "Answer: Swiss Mysteries",
+  "kind": "answer",
+  "question": "Explain culturally specific objects and language in Switzerland.",
+  "lessons": [
+   {
+    "strategy": "When you lack the word for an object, use a reverse dictionary with a phrase from a plausible definition, then image-search the term with negative terms to remove noise.",
+    "how": "OneLook reverse dictionary 'cup used to'; image search 'milk dipper -constellation'.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Naming things in other languages or domains."
+   },
+   {
+    "strategy": "Search with the region plus the thing to learn local names, and use Q&A communities for perspective on language questions.",
+    "how": "Switzerland croissant; StackExchange on definite article with names.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Consider that you may not have the right query terms; try alternative phrasings and read after a simple query.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Query reformulation."
+   }
+  ]
+ },
+ {
+  "id": "1271082658918895336",
+  "url": "https://searchresearch1.blogspot.com/2018/06/survey-results-analysis-of-advice-about.html",
+  "date": "2018-06-07",
+  "title": "Survey Results--an analysis of advice about searching",
+  "kind": "other",
+  "question": "Reader-sourced advice on key search skills.",
+  "lessons": [
+   {
+    "strategy": "Experts rank query formulation and reformulation as the top skill, followed by learning from previous searches and knowing what is possible.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Frames what to train."
+   },
+   {
+    "strategy": "Use lateral reading: open new tabs to check who is behind a source rather than reading only the page itself.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Core source-evaluation habit for investigators."
+   },
+   {
+    "strategy": "Restrict by domain or file type, exclude sites with minus, and combine multiple site: clauses with OR to search whole TLDs.",
+    "how": "site:CDC.gov flu; -site:; site:.IN OR site:.BE",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Country-level and agency-level scoping."
+   },
+   {
+    "strategy": "Find experts, use more than one, and ask how an expert would phrase the answer online.",
+    "how": "",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finding subject-matter experts."
+   },
+   {
+    "strategy": "Question the author's motivation and your own confirmation bias; do not limit yourself to English or US sites; Google does not have everything.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Standard source-criticism points."
+   },
+   {
+    "strategy": "Good questions: be specific, predict what the answer would look like, ask why, start broad, work from examples when stuck.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Question framing."
+   },
+   {
+    "strategy": "Persistence, curiosity and adaptability matter more than any tool.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8837631425825489259",
+  "url": "https://searchresearch1.blogspot.com/2018/06/answer-seed-dispersal-mechanisms-for.html",
+  "date": "2018-06-15",
+  "title": "Answer: Seed dispersal mechanisms for giant seeds? (And search strategies)",
+  "kind": "answer",
+  "question": "Dispersal of avocado seeds and finding the earliest illustration of something.",
+  "lessons": [
+   {
+    "strategy": "Use the technical term of the field (dispersal) and read around to harvest new terms (anachronistic fruits) that open the literature.",
+    "how": "avocado dispersal; large seeds; then seed name + dispersal.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Using expert vocabulary."
+   },
+   {
+    "strategy": "Triangulate by comparing independent articles by different authors for agreement or disagreement.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Basic corroboration."
+   },
+   {
+    "strategy": "To find the earliest depiction of something, combine several routes: object history in Wikipedia and its references, age-implying words (antique, engraving), Google Books date-limited, 'earliest publication', and chase citations to find the underlying art.",
+    "how": "Google Books restricted to the 19th century; 'earliest publication X'; follow citations in scholarly papers.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Dating first appearances of an image or object."
+   },
+   {
+    "strategy": "When the source is not scanned, search for papers that cite it; they may reproduce the illustration.",
+    "how": "Search the old work's title plus the object.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Secondary literature as route to primary material."
+   }
+  ]
+ },
+ {
+  "id": "3186512662431328644",
+  "url": "https://searchresearch1.blogspot.com/2018/07/answer-how-big-was-range-of-these.html",
+  "date": "2018-07-04",
+  "title": "Answer: How big was the range of these animals?",
+  "kind": "answer",
+  "question": "Find historical ranges of lions, ground sloths and camels.",
+  "lessons": [
+   {
+    "strategy": "Define your terms before searching: conflicting answers often reflect different definitions (species, subspecies, time period); then search with the precise scientific names.",
+    "how": "map range Panthera leo spelaea",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Ambiguous definitions produce conflicting evidence."
+   },
+   {
+    "strategy": "Check image results for maps and graphics because information is often only presented graphically.",
+    "how": "",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Maps of extents."
+   },
+   {
+    "strategy": "Search Wikimedia Commons for images with licensing info.",
+    "how": "site:wikimedia.org term",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8531472280833277256",
+  "url": "https://searchresearch1.blogspot.com/2018/07/answer-how-do-you-plot-out-data-by.html",
+  "date": "2018-07-22",
+  "title": "Answer: How do you plot out data by region? The case of regional boundaries.",
+  "kind": "answer",
+  "question": "Map median income by metropolitan statistical area.",
+  "lessons": [
+   {
+    "strategy": "Break a mapping task into data, boundaries and visualization tool; find each separately and join them on a shared geographic code.",
+    "how": "Search government statistical tables with intext:; search cartographic boundary KML files; merge on GEOID.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Joining datasets with boundary files."
+   },
+   {
+    "strategy": "Use intext: to require a key term on the page.",
+    "how": "intext:msa",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Government datasets contain coding errors; a missing region on a map can be a mismatched ID; spot-check several locations.",
+    "how": "Compare IDs in both files for the missing area.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Data validation."
+   }
+  ]
+ },
+ {
+  "id": "485815757367924900",
+  "url": "https://searchresearch1.blogspot.com/2018/08/answer-mystery-of-salzburg-stream-does.html",
+  "date": "2018-08-02",
+  "title": "Answer: The Mystery of the Salzburg Stream--does it flow uphill?",
+  "kind": "answer",
+  "question": "Why a stream appears to flow into a hill.",
+  "lessons": [
+   {
+    "strategy": "Check the map at several zoom levels to read labels, then search the label name plus place.",
+    "how": "almkanal Salzburg",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Map labels give search terms."
+   },
+   {
+    "strategy": "If name search fails, describe the phenomenon in plain words plus place; and watch for your initial theory misleading you.",
+    "how": "Salzburg stream that goes underground",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Avoid anchoring."
+   },
+   {
+    "strategy": "Use official city and local-news sites plus historic maps with cross-sections to explain engineering features.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5616607191434756581",
+  "url": "https://searchresearch1.blogspot.com/2018/08/answer-how-to-find-difficult-to-find.html",
+  "date": "2018-08-16",
+  "title": "Answer: How to find difficult to find web pages? (Part 1)",
+  "kind": "answer",
+  "question": "Re-find a remembered article; find a state-run educational page.",
+  "lessons": [
+   {
+    "strategy": "Exclude a dominant site from results with a minus site: operator when it floods the results.",
+    "how": "blah -site:Wikipedia.org",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Removes noise from dominant domains."
+   },
+   {
+    "strategy": "site: accepts subdomains, TLD and directories; US states have no own TLD, so verify the real domain (nj.gov) before restricting. Zero results means debug the query.",
+    "how": "site:nj.gov black racer",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Scope searches to official government sites."
+   },
+   {
+    "strategy": "Truncate a result URL to browse the site's section.",
+    "how": "",
+    "category": "operators-and-filters",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5058202153607395923",
+  "url": "https://searchresearch1.blogspot.com/2018/08/answer-how-to-find-difficult-web-pages.html",
+  "date": "2018-08-29",
+  "title": "Answer: How to find difficult web pages? (Part 2)",
+  "kind": "answer",
+  "question": "Recover a missing image; find an item inside a page's hidden menu.",
+  "lessons": [
+   {
+    "strategy": "For a broken image, open its URL and look it up in the Wayback Machine, stepping through earlier snapshots until one works.",
+    "how": "Open image in new tab, paste the URL in Wayback, try earlier dates.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Recover removed images and pages."
+   },
+   {
+    "strategy": "Search distinctive filename or product-code fragments with inurl: to find other pages reusing the same asset or product.",
+    "how": "inurl:gpma0960",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Tracing reuse of images and files across sites."
+   },
+   {
+    "strategy": "Use View Source to find text that does not display or is buried in menus.",
+    "how": "Browser developer View Source, Ctrl-F.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Hidden page content."
+   },
+   {
+    "strategy": "Quote a term to disable synonym substitution.",
+    "how": "\"kaymak\" near city",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7513224645623124986",
+  "url": "https://searchresearch1.blogspot.com/2018/09/new-data-set-search-mode.html",
+  "date": "2018-09-06",
+  "title": "New: Data Set Search Mode",
+  "kind": "other",
+  "question": "Google Dataset Search.",
+  "lessons": [
+   {
+    "strategy": "Use a dedicated dataset search engine and read dataset metadata; quality depends on publisher metadata; Ctrl-F does not search whole lazy-loaded lists.",
+    "how": "Google Dataset Search with site: restrictions.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Locating public datasets."
+   }
+  ]
+ },
+ {
+  "id": "8796871348710211298",
+  "url": "https://searchresearch1.blogspot.com/2018/09/answer-can-you-be-fermi-estimator.html",
+  "date": "2018-09-13",
+  "title": "Answer: Can you be a Fermi estimator?",
+  "kind": "answer",
+  "question": "Fermi estimation.",
+  "lessons": [
+   {
+    "strategy": "Sanity-check claims with back-of-envelope estimates from basic known facts before or instead of looking up; if numbers do not add up, dig further.",
+    "how": "Use population, proportions and unit conversions.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Quick plausibility check of numbers in reports."
+   },
+   {
+    "strategy": "Know some baseline facts (populations, areas) and outliers so estimates are calibrated.",
+    "how": "",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ }
+]

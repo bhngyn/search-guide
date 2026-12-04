@@ -1,0 +1,12 @@
+{
+ "nn": "09",
+ "verdict": "pass",
+ "remaining": [
+  "Step 5 calls Shadowmap 'a second shadow-drawing web app', but step 2 already used 'a second shadow calculator' (ShadowCalculator), so Shadowmap is the third tool; the post says only 'another shadow-casting / modeling online app'."
+ ],
+ "fixes": [
+  "Step 5: 'In 2021 he also tried a second shadow-drawing web app, Shadowmap.' -> 'In 2021 he also tried another shadow-drawing web app, Shadowmap.'"
+ ],
+ "notes": "All first-round items are fixed and backed by posts 2016279459974741701 and 7347510131919579637: step 4 now says the Flickr match gave him the idea of searching by sliding date and time; step 7 shows 10:44 AM as SunCalc's 10:14 AM plus 30 minutes, matching Answer 3's bottom line. The 9:03 vs 8:42 gap is hedged as 'Russell counts this as the same 30-minute gap'. Shadowmap appears only in past tense and is not recommended in the Key move or Lesson. Keeping SunCalc in the First instinct is justified: Answer 1 used it to check the calculated answer. No new facts beyond the one wording issue; plain prose.",
+ "lead": "remaining fixes applied verbatim by lead"
+}

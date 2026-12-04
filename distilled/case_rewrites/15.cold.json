@@ -1,0 +1,25 @@
+{
+ "nn": "15",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "fail: the Challenge says 'You are given a link to an article' but gives no link and no web address, so the reader cannot do what the Hint asks ('Check the web address, the other headlines and the bottom of the page')",
+  "2": "fail: step 5 'He checked the link himself' \u2014 'the link' is ambiguous (reads as the article link from the Challenge, but means the site-to-firm connection)",
+  "3": "pass (note: First instinct's 'articles about the group behind it, and the website of a Washington firm' pre-reveals that a hidden group and firm exist)",
+  "4": "pass",
+  "5": "fail: step 3 'The site also ranked highly for the plain query [facts about the EPA]' does not say why that mattered",
+  "6": "pass",
+  "7": "pass",
+  "8": "pass",
+  "9": "fail: the Answer uses 'PR' and 'lobbying' firm; only 'public relations firm' was given in step 4 and 'PR' is not expanded",
+  "10": "pass",
+  "13": "pass"
+ },
+ "fixes": [
+  "Challenge: add a link to the challenge post (as other cases do: 'See the article link in the challenge post'), or state that the article's address is shown so the reader can check it.",
+  "Step 3: add why the ranking mattered, e.g. 'so people looking for neutral facts about the agency would land on it.'",
+  "Step 5: change 'He checked the link himself.' to 'He checked the connection to the firm himself.'",
+  "Answer: change 'the lobbying and PR firm Berman and Company' to 'the public relations firm Berman and Company'.",
+  "First instinct (optional): replace 'news and watchdog articles about the group behind it, and the website of a Washington firm' with 'outside news and watchdog articles' to avoid pre-revealing the answer."
+ ]
+}

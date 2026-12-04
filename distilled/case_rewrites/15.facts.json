@@ -1,0 +1,16 @@
+{
+ "nn": "15",
+ "role": "facts",
+ "verdict": "fail",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order matches 2410845368034287991 (polish -> headlines -> URL -> top-level page -> ranking/acronym/logos -> [Environmental Policy Alliance] -> astroturf -> addresses -> conclusion); acronym and ranking swapped within step 3, harmless",
+  "7": "pass: answer states who backs the site and how to treat it; farmer lawsuit marked unchecked",
+  "11": "fail: Key move says 'A shared address is evidence the site does not control.' The Environmental Policy Alliance address is taken from the EPA Facts site's own footer, which the site does control; the post only says the matching address is 'pretty convincing evidence' of the link. The claim is added and inaccurate. Everything else matches: epafacts.com, .com not .gov, furniture and pot headlines, 'project of the Environmental Policy Alliance', [facts about the EPA], same acronym and similar logos, HuffPost/Food & Water Watch/architecture magazine/SourceWatch, front group for Berman & Company, Rick Berman, astroturf definition, 1090 Vermont Avenue NW Suite 800 Washington DC 20005 on both",
+  "12": "pass: no quotes beyond the page label 'About us'",
+  "13": "pass: no tools beyond plain search and reading pages"
+ },
+ "fixes": [
+  "Key move: replace 'A shared address is evidence the site does not control.' with 'A shared office address is strong evidence that the two are linked.'"
+ ]
+}

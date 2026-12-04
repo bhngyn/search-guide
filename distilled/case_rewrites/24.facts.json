@@ -1,0 +1,14 @@
+{"nn": "24", "role": "facts", "verdict": "fail",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order matches 6591895360367910435 (runway idea, time slider 2003/2008 and blank 1993, [X mark on runway] and FAA guide, ~30 minutes of airstrip searches, cars and ruler, [photographs California coast] and California Coastline Project label, 'RC airport' search, [rc airport san mateo coast california], club history page, GeoHack to Wikimapia labels), then the followup's September 30, 2008 date",
+  "7": "pass: rectangle (what, built, removed) and thin line (what; dates marked as not given) are answered in step 7",
+  "11": "fail: (a) step 7 'It was built in 1999' is not stated in the posts. The club history says the group moved to the field in 1999; Russell's own short answer is cut off at 'Built in 200', and the earliest image showing the strip is 2003. (b) step 7 'which ran south from San Francisco' and 'track bed' are not in the posts; the answer post says only that the line on the ground stretches up to Daly City and links Wikipedia. (c) minor: step 3 'No real aircraft could use it' drops Russell's hedge ('unless it's some strange kind of VTOL or STOL aircraft'). Verified: 37.36872, -122.40683, 1993 blank, 2003 and 2008 images, FAA X = closed, ~30 minutes, nothing south of Half Moon Bay, 2 or 3 car lengths, 383 ft by 41 ft, California Coastline Project, 'San Mateo RC Airport', Peninsula Channel Commanders of Half Moon Bay, 1999 move west of Highway 1, fall 2008 ownership change, GeoHack/Wikimapia 'Model Airplane Field' and 'Ocean Shore Railway', torn up September 30, 2008 (Pete Johnson's blog, cited in the followup), railway lasted only a few years",
+  "12": "pass: only short labels quoted ('San Mateo RC Airport', 'Model Airplane Field', 'Ocean Shore Railway'), each attributed to its source",
+  "13": "pass: Google Earth historical imagery slider and ruler are [still works] (lessons.md line 623, in Earth Pro); GeoHack [still works] (line 238); the California Coastline Project ([unverified], line 625) and the club site are named only as past-tense sources, not as instructions. Optional: say 'Google Earth Pro' in step 1, since the tool note limits the slider to Earth Pro"
+ },
+ "fixes": [
+  "Step 7: change 'It was built in 1999 and torn up on September 30, 2008.' to 'The club moved onto the site in 1999 and the field was torn up on September 30, 2008.'",
+  "Step 7: change 'The thin line is the track bed of the Ocean Shore Railway, which ran south from San Francisco.' to 'The thin line is the Ocean Shore Railway, whose line on the ground runs up the coast toward Daly City.'",
+  "Step 3: change 'No real aircraft could use it.' to 'That is far too small for a normal runway.'"
+ ]}

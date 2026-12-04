@@ -1,0 +1,9 @@
+{
+ "id": "ai2",
+ "verdict": "fix",
+ "problems": [
+  "In the 2023 test the chatbots were given the city in advance and could not geolocate on their own, so 'often named the right region or city' does not fit 2023.",
+  "Name the newer-worse example: GPT-5 did worse than the older o4-mini-high (August 2025)."
+ ],
+ "replacement": "In Bellingcat's 2023 test, chatbots could not geolocate photos without heavy prompting and invented details. By 2025 and 2026 the best models often found the right area but rarely the exact spot, and every model sometimes gave a confident wrong answer. GPT-5 did worse than the older o4-mini-high. Treat the answer as a search area to check yourself."
+}

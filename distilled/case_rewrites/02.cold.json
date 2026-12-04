@@ -1,0 +1,26 @@
+{
+ "nn": "02",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "pass",
+  "3": "fail: the hint 'check its claims, people and owner in places the site does not control' is close to the key move (check the registration record), and First instinct already names 'the domain's registration record'",
+  "4": "fail: the key move states a finding the reader should discover ('It looked like a fundraising page, but the text attacked the candidate'), which is the 'what looks odd' answer for site 2",
+  "5": "fail: step 3 says the Google Books results were 'puzzling' but not what they showed or why they matter; step 5 'stating its real goal' does not say what the goal was",
+  "6": "pass",
+  "7": "pass",
+  "8": "pass",
+  "9": "pass",
+  "10": "fail: 'which was puzzling' in step 3 has to be read twice",
+  "13": "fail: the key move tells the reader to 'find out who registered the domain'; the tool note says owner names are mostly redacted since 2018, and the case gives no caveat"
+ },
+ "fixes": [
+  "Hint: point without naming the method, e.g. 'Read each site's own text closely, not just its design.'",
+  "Key move: replace 'Its design and its words did not match. It looked like a fundraising page, but the text attacked the candidate.' with an idea to try, e.g. 'Compare the voice of the text with the owner the design implies, then check the owner in a record the site does not control.'",
+  "Key move or step 4: add the caveat from the tool note: registrant names are now usually redacted; registrar, creation date, historical WHOIS and the site's own inner pages remain.",
+  "Step 3: replace 'which was puzzling' with what the two book appearances show, as stated in the source.",
+  "Step 5: say what the opposition page stated as its goal, or cut 'stating its real goal'.",
+  "Note (not scored): 'Russell' is never described within the case; acceptable only if the page intro introduces him."
+ ]
+}

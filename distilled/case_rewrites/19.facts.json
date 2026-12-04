@@ -1,0 +1,12 @@
+{"nn": "19", "role": "facts", "verdict": "fail",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: Russell's own search before the AI answer, as in the post; part 2 last",
+  "7": "pass: part 1 (yes) and part 2 (mummies as fertiliser, locomotive fuel, mummy brown) both answered",
+  "11": "fail: order of events in step 4. 'A reader corrected his first citation' is placed before the author check and the Fritsch-agrees-with-Deprez finding, but the correction came in a 12 June 2023 update, four days after the post was published and after everything else in the Path. Everything else checks out: Atlantic 2023 essay, burned for lime to make mortar, marble to quicklime, part 2 wording, [burn statues ancient Rome to make lime], Medium article by art historian Deprez quoting Lanciani's 1899 book, statues thrown into kilns, Lanciani a highly regarded Italian archaeologist, 'only one source', Calcarium, [burn marble calcarium], St. Peter's Basilica PDF, Scholar citation with only author and date, first-page footnote naming the German collection, [Berlin Studies of the Ancient World \"the ancient monuments of Rome\"], Topoi funded by German federal and state governments, 2017 Fritsch article and 2018 book, Fritsch's publication record, easier than quarrying distant limestone, quicklime worth more than statuary, friend's GPT-4-based chat answer (Bing), three footnotes (Reddit author of unknown background, Deprez article, syndicated copy of the challenge post), [uses for mummies], Britannica list, cat-mummy fertiliser checked, Punch 1890, locomotive fuel, mummy brown",
+  "12": "pass: no quotes",
+  "13": "pass: Google Scholar appears only as what Russell saw in 2023; the Bing chat tool is described, not named, and not recommended as a current tool; Google Books not named"
+ },
+ "fixes": [
+  "Step 4: change 'A reader corrected his first citation. The work is a 2017 article by Bernhard Fritsch, plus his 2018 book on the same topic.' to 'The author is Bernhard Fritsch. (In an update four days after the post, a reader corrected Russell's citation: the work is a 2017 article, plus Fritsch's 2018 book on the same topic.)' or move the correction to the end of the Path"
+ ]}

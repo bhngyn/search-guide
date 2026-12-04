@@ -1,0 +1,24 @@
+{
+ "nn": "10",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "pass",
+  "3": "fail: 'Ask who else had to be on the same voyage, and look for records of where that person went' states the key move (search the commander), since the First instinct already names Rodgers as Perry's commander",
+  "4": "pass",
+  "5": "fail: step 2 says Perry 'was promoted on 21 March 1826' without saying from what to what rank; step 4's reasoning that 'a later carving would likely show the new rank' cannot be followed when the carving reads 'Cap.'",
+  "6": "pass",
+  "7": "pass",
+  "8": "pass",
+  "9": "fail: 'USN' in the challenge is not expanded; 'the Aegean' (step 2) and 'Vourla' (step 5) are not explained",
+  "10": "pass",
+  "13": "pass"
+ },
+ "fixes": [
+  "Hint: make it point without telling, e.g. 'Perry did not sail alone. Look again at what Wikipedia says about his post in 1826.'",
+  "Step 2: name the ranks, e.g. 'He was promoted from X to Y on 21 March 1826', and in step 4 say how 'Cap.' fits that.",
+  "Challenge: add '(United States Navy)' after the first 'USN'. Step 2: 'the Aegean Sea, where Delos lies'. Step 5: 'Vourla, a port on the Turkish coast' (if the source supports it).",
+  "Step 6: 'Perry's squadron' -> 'Rodgers's squadron', for consistency."
+ ]
+}

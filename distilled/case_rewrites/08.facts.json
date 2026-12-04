@@ -1,0 +1,12 @@
+{"nn": "08", "role": "facts", "verdict": "pass",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: heading, then Dish, mountain, trees and video, matching the answer post's order; the dropped Earth-tilt method is an omission, not a misstatement",
+  "7": "pass: all three labelled items and the video request answered in step 7",
+  "11": "pass: coordinates 37.365861, -122.180174, private park, photosphere a few steps away, due north, Pearson-Arastradero Preserve / Felt Lake / Stanford Dish, 1966 SRI radio telescope, I-280, property-boundary guideline on unrotated zoomed-out map to Mount Diablo, [Arastradero preserve trees] with oaks/willows/eucalyptus, [site:searchresearch1.blogspot.com eucalyptus] to the Nov 2011 post on 60-foot eucalyptus, Street View from the parking-lot entrance, [Stanford Dish drone video] on YouTube all match. Advisory only: 'A foreground field' is a slight stretch; the post calls it a nearby marker but also says the guideline is the edge of the field where the Dish is located",
+  "12": "pass: no quotes",
+  "13": "pass: photospheres ([still works] note on photosphere blue dots), Street View, site: and image search are current; the 2014 Images-tab row is described only in past tense and not as an instruction; the [unverified] Earth-tilt method was left out"
+ },
+ "fixes": [
+  "Optional, step 4: change 'A foreground field has a straight edge' to 'A grassy field in the photo has a straight edge' to avoid implying where in the frame it sits"
+ ]}

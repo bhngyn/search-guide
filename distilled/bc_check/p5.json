@@ -1,0 +1,9 @@
+{
+ "id": "p5",
+ "verdict": "fix",
+ "problems": [
+  "'An aircraft keeps its registration' is wrong per the 2019 guide: a registration can change, for example when the plane is sold to an owner in another country. Only the manufacturer serial number never changes.",
+  "'each covers different aircraft' is loose: the guide says each tracker is fed by different receivers, so a flight missing on one may appear on another."
+ ],
+ "replacement": "A call sign can change from flight to flight. A registration usually stays with the aircraft but can change when it is sold, while the manufacturer's serial number never changes. Look the plane up by registration on more than one tracker and plane-spotter photo site, since a flight missing on one may show on another. Before you read meaning into a flight, rule out the ordinary explanation."
+}

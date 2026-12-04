@@ -1,0 +1,8 @@
+{
+ "id": "p6",
+ "verdict": "fix",
+ "problems": [
+  "'Domestic platforms ... are often the best source' overstates the 2026 article, which calls Chinese platforms the largest resource left and says political content is largely absent from Xiaohongshu; its strength is everyday life."
+ ],
+ "replacement": "In China, many foreign platforms are blocked and some official records have been removed. Domestic platforms are the largest source left. Xiaohongshu, also called Rednote, is rich on everyday life, though political posts are scarce. Archive what you find straight away. Many mainland platforms need a Chinese phone number tied to a real identity."
+}

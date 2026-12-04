@@ -1,0 +1,13 @@
+{"nn": "17", "role": "facts", "verdict": "fail",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order matches the answer post (lat/long pin in Maps with 'Steel beam' label, zoom out for Coal Oil Point / Devereux Lagoon / Ellwood Mesa / two oil tanks, [steel beam beach Goleta] to the City of Goleta cleanup PDF and goletahistory.com, [history Coal Oil Point] and [history Haskell's beach], [history Ellwood beach], parallel tabs to Goleta History attack page and Wikipedia, archival newspapers, Battle of Los Angeles)",
+  "7": "pass: what (oil-complex steel piles), how they got there (abandoned oil operations on the Ellwood coastline) and the backstory (1942 shelling, Battle of Los Angeles) all stated",
+  "11": "fail: challenge says both posts are 'about 2 metres tall', but the challenge post gives photo 1 as about 2.4 m and photo 2 as about 2 m. 'The photos show no readable text' is not stated in either post. Everything else checks out: 100 m apart, ecological preserve near Goleta, map label 'Steel beam', Coal Oil Point / Devereux Lagoon / Ellwood Mesa / two oil tanks, query [steel beam beach Goleta], 'Ellwood coastline', operations not properly abandoned, H piles and H beams, familiar photo on page 55, Haskell's Beach and Coal Oil Point Beach names, the three history queries in order, 'Attack on Ellwood' headline, 23 February 1942, I-17, sunset, roughly 17 shells, one derrick and a pump house destroyed, St. Petersburg paper, captain had loaded oil at Ellwood on a merchant ship, Battle of Los Angeles the next night, 1,440 rounds, 1983 Office of Air Force History weather balloon, five civilian deaths. Minor paraphrase, acceptable: 'shows the same beam on page 55' (post: 'a really familiar photo'); 'the report's name' for Ellwood (the post also had Ellwood Mesa from the map)",
+  "12": "pass: only short labels quoted ('Steel beam', 'Ellwood coastline', 'Attack on Ellwood'), each attributed to the map, report or search results",
+  "13": "pass: Google Maps coordinate entry is past tense and covered by 'Copying coordinates in Google Maps' [still works]; the Google Books Newspapers filter ([unverified]) is not named, only 'searched scanned archival newspapers'"
+ },
+ "fixes": [
+  "Challenge: change 'about 2 metres tall and 100 metres apart' to 'about 2 to 2.4 metres tall and 100 metres apart'",
+  "Challenge: delete 'The photos show no readable text.' (not in the post) or confirm it by viewing the two photos"
+ ]}

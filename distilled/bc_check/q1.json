@@ -1,0 +1,9 @@
+{
+ "id": "q1",
+ "verdict": "fix",
+ "problems": [
+  "The article covers procurement websites only; 'registry databases' is not in it.",
+  "'try every look-alike spelling' is not the method taught. The article scrapes the tender listings and flags words that mix Cyrillic and Latin letters, and warns that Latin letters alone are not a sign because titles include brand names."
+ ],
+ "replacement": "In Kyrgyzstan, officials hid at least 72 tenders from ordinary searches by typing Latin letters that look like Cyrillic ones. To catch this, scrape the procurement listings and flag words that mix the two alphabets. Latin words on their own mean little, since tender titles often include brand names."
+}

@@ -1,0 +1,4317 @@
+[
+ {
+  "id": "7603839343543740840",
+  "url": "https://searchresearch1.blogspot.com/2010/02/time-control-changing-time-view-of-your.html",
+  "date": "2010-02-02",
+  "title": "Time control - changing the time view of your search results",
+  "question": "Time-slicing search results",
+  "lessons": [
+   {
+    "strategy": "View a topic through different time windows: latest/past 24h for what is happening now, date ranges for a specific event, a timeline view for historical shape.",
+    "how": "Search-tools time filters, custom date range, and the (then) Timeline view over scanned newspapers and books.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Date-bounded searches isolate coverage around a specific incident or reveal what existed before it."
+   }
+  ]
+ },
+ {
+  "id": "8420484120795106354",
+  "url": "https://searchresearch1.blogspot.com/2010/02/searching-for-data-and-datasets.html",
+  "date": "2010-02-05",
+  "title": "Searching for data and datasets",
+  "question": "Finding data and datasets",
+  "lessons": [
+   {
+    "strategy": "Choose \"data\" versus \"dataset\" deliberately: datasets are curated and cleaned, whereas \"data\" can surface raw feeds straight from the instrument or provider.",
+    "how": "Search e.g. [rainfall data <city>]; use CSV downloads from the primary provider; chart in a spreadsheet with a moving average.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Primary-source raw data lets you test claims yourself instead of trusting an intermediary."
+   }
+  ]
+ },
+ {
+  "id": "7149308278958098762",
+  "url": "https://searchresearch1.blogspot.com/2010/02/answer-how-long-was-haiti-earthquake.html",
+  "date": "2010-02-11",
+  "title": "Answer: How long was the Haiti earthquake from Jan 12, 2010?",
+  "question": "How long was the Haiti earthquake",
+  "lessons": [
+   {
+    "strategy": "Search engines cannot see inside a site's database, so use the site's own search and drill-down tools to reach the raw data.",
+    "how": "Navigated a university seismology portal to station seismograms.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Primary data portals are often only reachable through their own interfaces."
+   }
+  ]
+ },
+ {
+  "id": "5129628376339764607",
+  "url": "https://searchresearch1.blogspot.com/2010/03/quick-note-about-google-books.html",
+  "date": "2010-03-08",
+  "title": "A quick note about Google Books",
+  "question": "Google Books features",
+  "lessons": [
+   {
+    "strategy": "Full-text search of scanned books and magazines can find old sources on local or historical topics; use date ranges and the magazine collection.",
+    "how": "Books search with date range; filter to magazines.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Historical books and periodicals are a source for background on places and people."
+   },
+   {
+    "strategy": "Use library-holding links to find a physical copy of a rare book near you.",
+    "how": "\"Find in a library\" link hands off to WorldCat with your zip code.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Locating scarce print sources and archived editions."
+   }
+  ]
+ },
+ {
+  "id": "5239077885921946060",
+  "url": "https://searchresearch1.blogspot.com/2010/03/making-sense-of-conflicting-information.html",
+  "date": "2010-03-15",
+  "title": "Making sense of conflicting information: the case of the wild radish",
+  "question": "Conflicting information about wild radish",
+  "lessons": [
+   {
+    "strategy": "Use the formal (Latin) name to reach authoritative scholarly sources and avoid common-name ambiguity; start with a reference article to learn the vocabulary then move to Scholar.",
+    "how": "Wikipedia for names/vocab, then scholarly search on the binomial plus the attribute.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Precise identifiers cut through ambiguous names."
+   }
+  ]
+ },
+ {
+  "id": "7354338309112462317",
+  "url": "https://searchresearch1.blogspot.com/2010/03/answer-what-do-you-call-rotating-flower.html",
+  "date": "2010-03-26",
+  "title": "Answer: What do you call a rotating flower?",
+  "question": "What do you call a rotating flower",
+  "lessons": [
+   {
+    "strategy": "Paywalled papers: note what is blocked and look for other routes.",
+    "how": "",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "509531045712737163",
+  "url": "https://searchresearch1.blogspot.com/2010/04/all-magazines-in-google-books.html",
+  "date": "2010-04-06",
+  "title": "All the magazines in Google books",
+  "question": "Magazines in Google Books",
+  "lessons": [
+   {
+    "strategy": "Scanned magazine archives, e.g. Life, give period context and advertisements for a given era.",
+    "how": "Browse the list of indexed magazines.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Contemporary period publications help establish how things looked and what was said at the time."
+   }
+  ]
+ },
+ {
+  "id": "6536793551131666750",
+  "url": "https://searchresearch1.blogspot.com/2010/05/answer-searching-for-something-someone.html",
+  "date": "2010-05-13",
+  "title": "Answer: Searching for something someone once said",
+  "question": "Find something someone once said in a paper",
+  "lessons": [
+   {
+    "strategy": "For a common personal name, use the canonical/professional name form and the publication's naming conventions, plus site: and a distinctive context term.",
+    "how": "[Daniel M Russell site:nytimes.com] with name variants.",
+    "category": "people-and-organizations",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Name variants and house style determine whether a person is findable in an outlet."
+   },
+   {
+    "strategy": "Test name variants because reporters err.",
+    "how": "",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3369552372179680642",
+  "url": "https://searchresearch1.blogspot.com/2010/05/tips-3-and-4-towards-better-searching.html",
+  "date": "2010-05-21",
+  "title": "Tips 3 and 4 towards better searching",
+  "question": "Tips 3 and 4",
+  "lessons": [
+   {
+    "strategy": "Know the separate search properties (news archive, books, scholar, finance, translate); each reaches different material.",
+    "how": "",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Different corpora hold different evidence."
+   }
+  ]
+ },
+ {
+  "id": "5309811263806968186",
+  "url": "https://searchresearch1.blogspot.com/2010/05/search-for-ideas-from-long-ago.html",
+  "date": "2010-05-25",
+  "title": "Search for ideas from long ago",
+  "question": "Search for ideas from long ago",
+  "lessons": [
+   {
+    "strategy": "Historical searches fail if you use today's terminology; learn period names and subject headings (e.g. Abyssinia for Ethiopia) and search with them.",
+    "how": "Check a reference article for former names; consult indexing-service retro-term lists.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Archive and old newspaper searches require period terms and former place names."
+   }
+  ]
+ },
+ {
+  "id": "5975272232394683066",
+  "url": "https://searchresearch1.blogspot.com/2010/06/answer-looking-up-land.html",
+  "date": "2010-06-03",
+  "title": "Answer - Looking up land",
+  "question": "Looking up land parcel information",
+  "lessons": [
+   {
+    "strategy": "Official records like parcel data live in the deep web: find the county assessor's site and use its parcel lookup and plat maps.",
+    "how": "[tax assessor <county> parcel maps], follow site navigation to property lookup and assessor map for acreage.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Property ownership and parcel geometry are core to people/organization and land investigations."
+   }
+  ]
+ },
+ {
+  "id": "7751055653789085778",
+  "url": "https://searchresearch1.blogspot.com/2010/06/subtleties-of-choose-your-control-f.html",
+  "date": "2010-06-14",
+  "title": "The subtleties of choose your Control-F string",
+  "question": "Choosing a Control-F string",
+  "lessons": [
+   {
+    "strategy": "For in-page text search, use a short, rare, probably-correct substring so spelling variants (Dan vs Daniel) do not hide the hit.",
+    "how": "Search \"Russ\" instead of a full name; \"maq\" for \"maquette\".",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Name variants in rosters and filings are a frequent reason matches are missed."
+   }
+  ]
+ },
+ {
+  "id": "3694349972528844803",
+  "url": "https://searchresearch1.blogspot.com/2010/07/answer-whats-happening-with-employment.html",
+  "date": "2010-07-03",
+  "title": "Answer - What's happening with employment in California?",
+  "question": "Employment trends in California",
+  "lessons": [
+   {
+    "strategy": "Know the public-data portals: statistics from agencies (e.g. labor statistics) can be compared and charted directly; always check the underlying source.",
+    "how": "Query for an indicator surfaced a public-data viewer sourced from BLS.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Official statistics are evidence for context claims."
+   }
+  ]
+ },
+ {
+  "id": "6266790979661749095",
+  "url": "https://searchresearch1.blogspot.com/2010/07/knowing-what-you-can-search-for.html",
+  "date": "2010-07-10",
+  "title": "Knowing what you can search for...",
+  "question": "Knowing what you can search for",
+  "lessons": [
+   {
+    "strategy": "Do not let assumptions stop you from searching: material not online can still be found through catalogs; if you do not think to look, you will not find it.",
+    "how": "Library catalog entries via Google Books to WorldCat.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Offline and catalogued records are findable if you think to ask."
+   }
+  ]
+ },
+ {
+  "id": "4021698501178647806",
+  "url": "https://searchresearch1.blogspot.com/2010/07/answer-how-to-find-list-of-all-authors.html",
+  "date": "2010-07-16",
+  "title": "Answer: How to find a list of all an author's books",
+  "question": "List all of an author's books",
+  "lessons": [
+   {
+    "strategy": "For \"find all of X\" questions, check several overlapping sources (author site, Wikipedia, WorldCat, Library of Congress, bookseller, bibliographic databases, Google Books) and reconcile, since none is complete.",
+    "how": "WorldCat author search with filters; Google Books advanced search with author and 100 results.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Building a complete list needs union and de-duplication across catalogs."
+   }
+  ]
+ },
+ {
+  "id": "2195895113991500450",
+  "url": "https://searchresearch1.blogspot.com/2010/07/answer-finding-reviews.html",
+  "date": "2010-07-24",
+  "title": "Answer:  Finding reviews",
+  "question": "Finding book reviews",
+  "lessons": [
+   {
+    "strategy": "Specialist scholarly databases are behind paywalls and invisible to web search; access them through a university or any public library card.",
+    "how": "Book Review Index, JSTOR, Project Muse; get library cards from other cities.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Library cards open paywalled databases and news archives."
+   }
+  ]
+ },
+ {
+  "id": "926135157491954304",
+  "url": "https://searchresearch1.blogspot.com/2010/08/answer-finding-american-tongues-dvd.html",
+  "date": "2010-08-20",
+  "title": "Answer: Finding \"American Tongues\" DVD",
+  "question": "Finding \"American Tongues\" DVD",
+  "lessons": [
+   {
+    "strategy": "To locate a physical item, use union catalogs rather than retailers: WorldCat shows which libraries hold it, and the video search may yield a streamable copy.",
+    "how": "WorldCat then \"Find a copy in the library\"; also checked video search.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Locating rare media and publications."
+   }
+  ]
+ },
+ {
+  "id": "3462798256481277648",
+  "url": "https://searchresearch1.blogspot.com/2010/08/genealogical-detective-story.html",
+  "date": "2010-08-31",
+  "title": "A genealogical detective story",
+  "question": "A genealogical detective story",
+  "lessons": [
+   {
+    "strategy": "Combine crowd (social) help for broad questions with domain-site knowledge for specialist records (e.g. a genealogy site) since search results need background knowledge to navigate.",
+    "how": "JewishGen-type genealogy resources.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Name origin and genealogy research relies on known specialist databases."
+   }
+  ]
+ },
+ {
+  "id": "4609063789727305639",
+  "url": "https://searchresearch1.blogspot.com/2010/10/answer-difficult-cipher-problem.html",
+  "date": "2010-10-18",
+  "title": "Answer:  Difficult cipher problem answered!  (from October 13, 2010)",
+  "question": "Identify a cipher story using newspaper clich\u00e9s as code words",
+  "lessons": [
+   {
+    "strategy": "Search within a scoped corpus: a common word becomes discriminating when limited to one on-topic book via full-text book search.",
+    "how": "Searched 'cliche' inside The Codebreakers in Google Books, then searched the snippet phrase and used + to protect a name from spelling correction.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Scoping to a relevant document set beats searching the whole web."
+   }
+  ]
+ },
+ {
+  "id": "3315749050775100745",
+  "url": "https://searchresearch1.blogspot.com/2010/10/answer-who-makes-that-dog-oct-20-2010.html",
+  "date": "2010-10-22",
+  "title": "Answer: Who makes that dog?  (Oct 20, 2010)",
+  "question": "Identify the maker of a promotional stuffed dog from a label",
+  "lessons": [
+   {
+    "strategy": "Treat codes and abbreviations on labels as search keys: identify the trade body behind an acronym, then search the code inside its member directory.",
+    "how": "Found ASI directory, searched supplier number 62960, then site search with 60 results per page.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Product/supplier codes can trace manufacturers and supply chains."
+   }
+  ]
+ },
+ {
+  "id": "862942824657589072",
+  "url": "https://searchresearch1.blogspot.com/2010/11/answer-textbooks-archive.html",
+  "date": "2010-11-05",
+  "title": "Answer: Textbooks archive?",
+  "question": "Find archive of old science textbooks online",
+  "lessons": [
+   {
+    "strategy": "Copyright limits what is online (roughly pre-1923 in books corpora); for recent material ask a reference librarian and use library catalog subject headings.",
+    "how": "Library of Congress Ask a Librarian gave subject headings, special collections, ERIC.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Know when material is simply not digitised and who holds it."
+   }
+  ]
+ },
+ {
+  "id": "9098639608969326346",
+  "url": "https://searchresearch1.blogspot.com/2010/11/operator-changes-phonebook-and.html",
+  "date": "2010-11-16",
+  "title": "Operator changes: phonebook: and  rphonebook:  gone",
+  "question": "Phonebook operators removed; people search",
+  "lessons": [
+   {
+    "strategy": "Search features and operators get withdrawn (here, phone listings by operator), so do not rely on one engine feature; use dedicated people-search sources.",
+    "how": "Full name plus zip triggered a phonebook box; other sites hold numbers.",
+    "category": "people-and-organizations",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Tool durability and privacy-driven removals affect people research."
+   }
+  ]
+ },
+ {
+  "id": "2632316116602989823",
+  "url": "https://searchresearch1.blogspot.com/2010/11/answer-original-cranberry-sauce-recipe.html",
+  "date": "2010-11-25",
+  "title": "Answer: Original cranberry sauce recipe?",
+  "question": "Original cranberry sauce recipe at first Thanksgiving",
+  "lessons": [
+   {
+    "strategy": "Do not assume the answer's shape; check premises against historical conditions (sugar, citrus availability) and go to primary-source letters.",
+    "how": "Searched Winslow and Bradford accounts via transcriptions.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Historical claims need period sources and plausibility checks."
+   }
+  ]
+ },
+ {
+  "id": "585737663144811905",
+  "url": "https://searchresearch1.blogspot.com/2010/12/answer-finding-school-district-spending.html",
+  "date": "2010-12-02",
+  "title": "Answer: Finding school district spending data... in your public library!",
+  "question": "Find school district spending data",
+  "lessons": [
+   {
+    "strategy": "Paid or login-gated datasets are often free through a public library card; check the library's database list.",
+    "how": "Rand California education stats accessed via library login, exported TSV.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Access expensive databases at no cost."
+   }
+  ]
+ },
+ {
+  "id": "7002343182491057287",
+  "url": "https://searchresearch1.blogspot.com/2011/01/making-sense-of-first-oil-well-problem.html",
+  "date": "2011-01-04",
+  "title": "Making sense of the first oil well problem",
+  "question": "Reflections on the first oil well research",
+  "lessons": [
+   {
+    "strategy": "Try spelling variants of names and keep chronological notes with copied claims and sources.",
+    "how": "Mattole vs Mattolle; text editor with year headings.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Names vary across records."
+   }
+  ]
+ },
+ {
+  "id": "4488967471372823018",
+  "url": "https://searchresearch1.blogspot.com/2011/01/answer-finding-story-fail.html",
+  "date": "2011-01-08",
+  "title": "Answer: Finding a story... FAIL!",
+  "question": "Identify a short story from vague memory (unsolved)",
+  "lessons": [
+   {
+    "strategy": "Ask librarian communities and listservs that specialise in identifying works from fragments; doubt the remembered details.",
+    "how": "Fiction_L, Yahoo Answers; memory recodes over time.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Witness recollection is unreliable."
+   }
+  ]
+ },
+ {
+  "id": "1259780600527494002",
+  "url": "https://searchresearch1.blogspot.com/2011/02/answer-what-was-conference-that-took.html",
+  "date": "2011-02-12",
+  "title": "Answer: What was the conference that took Chopin away from Warsaw?",
+  "question": "Conference that took Chopin to Berlin",
+  "lessons": [
+   {
+    "strategy": "Trim a query to its essential names and search full-text books for letters and contemporary commentary.",
+    "how": "[Chopin Jarocki Berlin] in Books found letters.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Primary correspondence."
+   }
+  ]
+ },
+ {
+  "id": "1331603151191456910",
+  "url": "https://searchresearch1.blogspot.com/2011/03/answer-what-islands-are-those.html",
+  "date": "2011-03-06",
+  "title": "Answer: What islands are those?",
+  "question": "Which islands, and the source of a quote",
+  "lessons": [
+   {
+    "strategy": "Search a distinctive, unlikely phrase in book full text; and extend across corpora (Books, Images) when web search fails.",
+    "how": "[\"amber and rusts take\"] in Google Books; Amazon search inside.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finding sources of quotes in books."
+   }
+  ]
+ },
+ {
+  "id": "8659133366847185245",
+  "url": "https://searchresearch1.blogspot.com/2011/03/answer-finding-connection-between-award.html",
+  "date": "2011-03-31",
+  "title": "Answer: Finding the connection between an award and the tallest monument",
+  "question": "Link between Eck Industries award and the Washington Monument",
+  "lessons": [
+   {
+    "strategy": "Chain backward from clues: follow the award, learn its namesake, and find the shared fact; use Ctrl-F to find key terms.",
+    "how": "Highbeam report, Frishmuth award, aluminum cap.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Entity linking between company and award."
+   }
+  ]
+ },
+ {
+  "id": "3505337983682036574",
+  "url": "https://searchresearch1.blogspot.com/2011/04/how-to-advice-about-finding-short.html",
+  "date": "2011-04-05",
+  "title": "How-to / advice about finding short stories / novels from their plot descriptions",
+  "question": "Finding short stories from plot descriptions",
+  "lessons": [
+   {
+    "strategy": "Combine strategies: quote search, indexes through library databases, site: searches of text archives, and community forums.",
+    "how": "LOC guide, Short Story Index, Gutenberg, Book Sleuth.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Tip-of-tongue discovery."
+   }
+  ]
+ },
+ {
+  "id": "1741298812437520396",
+  "url": "https://searchresearch1.blogspot.com/2011/05/answer-how-common-are-animal-adjectives.html",
+  "date": "2011-05-05",
+  "title": "Answer: How common are animal-adjectives?",
+  "question": "How common are animal adjectives",
+  "lessons": [
+   {
+    "strategy": "Search for the tool first, e.g. a corpus viewer, before manual work.",
+    "how": "Google Ngram viewer.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6365083435426955215",
+  "url": "https://searchresearch1.blogspot.com/2011/05/synthesizing-knowledge-with-google.html",
+  "date": "2011-05-16",
+  "title": "Synthesizing knowledge with Google Spreadsheets",
+  "question": "Synthesizing with spreadsheets",
+  "lessons": [
+   {
+    "strategy": "For many similar lookups, automate with a spreadsheet function rather than manual one-by-one searching.",
+    "how": "googlelookup in a sheet.",
+    "category": "other",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "41487763926351330",
+  "url": "https://searchresearch1.blogspot.com/2011/05/jonquil-glade-mystery-how-do-you-know.html",
+  "date": "2011-05-30",
+  "title": "The jonquil glade mystery / how do you know what you know?",
+  "question": "Jonquil glade mystery: how do you know",
+  "lessons": [
+   {
+    "strategy": "Combine physical observation, historical aerial imagery and documents to reconstruct what was at a place.",
+    "how": "Earth old aerials from 1948; foundation remains.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Historical imagery."
+   }
+  ]
+ },
+ {
+  "id": "6973547248903234934",
+  "url": "https://searchresearch1.blogspot.com/2011/07/answer-how-many-planes-from-sfo-day.html",
+  "date": "2011-07-12",
+  "title": "Answer: How many planes from SFO / day?",
+  "question": "How many scheduled flights depart SFO per day?",
+  "lessons": [
+   {
+    "strategy": "Prefer raw data you can analyze yourself over others' summaries, whose assumptions you cannot see.",
+    "how": "Found a flight-listing site with departures by hour, removed codeshares with its filter, pasted into a spreadsheet, spot-checked for duplicates and gaps.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Own the dataset to defend the numbers."
+   }
+  ]
+ },
+ {
+  "id": "3419773291160560767",
+  "url": "https://searchresearch1.blogspot.com/2011/07/using-image-search-to-determine-gender.html",
+  "date": "2011-07-19",
+  "title": "Using Image search to determine gender",
+  "question": "Using image search to guess whether a name is male or female",
+  "lessons": [
+   {
+    "strategy": "Image-search an unfamiliar personal name to get a quick sense of the gender and cultural context typically associated with it.",
+    "how": "Search the name in image search and look at the results.",
+    "category": "people-and-organizations",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Helps pick pronouns and context for unfamiliar names; treat as a hint, not proof."
+   }
+  ]
+ },
+ {
+  "id": "6958688711712092980",
+  "url": "https://searchresearch1.blogspot.com/2011/11/answer-how-much-did-you-understand-when.html",
+  "date": "2011-11-04",
+  "title": "Answer: How much did you understand when you first read Moby Dick?",
+  "question": "What odd feature does the ship Pequod have?",
+  "lessons": [
+   {
+    "strategy": "Go for a free full-text source when search engines show only snippets.",
+    "how": "",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7105886820149769837",
+  "url": "https://searchresearch1.blogspot.com/2011/11/alexis-madrigals-research-process.html",
+  "date": "2011-11-08",
+  "title": "Alexis Madrigal's research process",
+  "question": "Alexis Madrigal's research process",
+  "lessons": [
+   {
+    "strategy": "Pick a distinctive phrase and run it across many source types: books, filetype and domain filters, special archives, video, photo sites, social media.",
+    "how": "Quoted phrase with filetype:pdf and site:.gov or .edu; newspapers archive; video; Flickr; Twitter.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Broad sweep across source types is OSINT standard."
+   },
+   {
+    "strategy": "Chain from a found photographer to their other accounts to corroborate credibility and find unseen images.",
+    "how": "",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6836660623221793052",
+  "url": "https://searchresearch1.blogspot.com/2011/11/answer-how-do-people-spend-their-time.html",
+  "date": "2011-11-11",
+  "title": "Answer: How do people spend their time?",
+  "question": "How do people spend their time?",
+  "lessons": [
+   {
+    "strategy": "Search for the statistical agency that already collects the data before trying to build the analysis yourself.",
+    "how": "Found the national time-use survey and summary tables.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Official statistics often exist already."
+   }
+  ]
+ },
+ {
+  "id": "8094208934382275268",
+  "url": "https://searchresearch1.blogspot.com/2011/12/answer-earthquake-weather.html",
+  "date": "2011-12-22",
+  "title": "Answer: Earthquake weather?",
+  "question": "Weather in San Francisco after the 1906 earthquake",
+  "lessons": [
+   {
+    "strategy": "When primary records are gone, use secondary books with in-book search and cross-compare accounts.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Reconstructing days from fragmentary records."
+   }
+  ]
+ },
+ {
+  "id": "5903092020996493011",
+  "url": "https://searchresearch1.blogspot.com/2012/01/answer-who-found-lost-roman-eagles.html",
+  "date": "2012-01-05",
+  "title": "Answer: Who found the lost Roman eagles?",
+  "question": "Who found the lost Roman eagles, and what posthumous September honor followed?",
+  "lessons": [
+   {
+    "strategy": "With historical figures who share or change names, pin down the right individual using the original-language name form and a second source, since transliterations and nicknames multiply.",
+    "how": "Use native/original names (e.g. Agrippina Major) rather than anglicised variants; cross-check family relations.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Name disambiguation is core to people research."
+   },
+   {
+    "strategy": "Once a secondary article names the classical authors, search the primary source by author plus keyword, then Control-F the full text.",
+    "how": "[Cassius Dio eagles] to reach the translated text, then in-page find.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Moves from summaries to primary text."
+   }
+  ]
+ },
+ {
+  "id": "8105450083531528944",
+  "url": "https://searchresearch1.blogspot.com/2012/01/answer-to-who-is-she-and-what-about.html",
+  "date": "2012-01-13",
+  "title": "Answer to \"Who is she, and what about that hotel and that chef?\"",
+  "question": "Identify Mata Hari, her arrest hotel, and that hotel's current executive chef",
+  "lessons": [
+   {
+    "strategy": "To check who currently holds a job, cross-check the organisation's own pages with a professional-network profile, and watch for titles with different scopes (executive chef vs group chef).",
+    "how": "Employer site plus LinkedIn; read org structure.",
+    "category": "people-and-organizations",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Verifying current roles of people in organisations."
+   }
+  ]
+ },
+ {
+  "id": "7257710106760478568",
+  "url": "https://searchresearch1.blogspot.com/2012/02/answer-did-jefferson-think-she-was-or.html",
+  "date": "2012-02-23",
+  "title": "Answer: Did Jefferson think she was, or wasn't?",
+  "question": "Did Jefferson consider the ship Jane a privateer?",
+  "lessons": [
+   {
+    "strategy": "Find a complete primary corpus and verify it is complete, not a subset or one with scholarly commentary mixed in.",
+    "how": "Check scope of 'collected works' and editorial notes.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Primary-source completeness."
+   },
+   {
+    "strategy": "Run two strategies in parallel and expect period spelling variants (shew, defence).",
+    "how": "Search alternative historical spellings.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5839445172664495644",
+  "url": "https://searchresearch1.blogspot.com/2012/03/answer-fishing-over-your-head.html",
+  "date": "2012-03-08",
+  "title": "Answer: Fishing over your head?",
+  "question": "Find a story about fishing where the fish are above the fishermen (submarine fishing)",
+  "lessons": [
+   {
+    "strategy": "Use the vessel name to find history and an authoritative government source, and beware identically named vessels in other navies.",
+    "how": "Navy history site; image search.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Ship identification and history."
+   }
+  ]
+ },
+ {
+  "id": "8915227442012389678",
+  "url": "https://searchresearch1.blogspot.com/2012/03/answer-are-there-more-languages-above.html",
+  "date": "2012-03-23",
+  "title": "Answer: Are there more languages ABOVE or BELOW the Equator?",
+  "question": "Are there more official languages above or below the Equator?",
+  "lessons": [
+   {
+    "strategy": "Define terms to make a question tractable (official languages only), then find data tables and merge them rather than hunting for one ready-made answer.",
+    "how": "Copy web tables into a spreadsheet, join on country in a table-merge tool.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Combining datasets to answer new questions."
+   }
+  ]
+ },
+ {
+  "id": "6285995392118609675",
+  "url": "https://searchresearch1.blogspot.com/2012/03/do-over-on-languages-above-and-below.html",
+  "date": "2012-03-27",
+  "title": "A do-over on Languages above and below the equator",
+  "question": "Redoing the languages analysis",
+  "lessons": [
+   {
+    "strategy": "Clean data carefully before analysing: strip embedded percentages, canonicalise variant spellings and dedupe with a unique function, and share your spreadsheets so others can check.",
+    "how": "Hour of cleaning; UNIQUE function.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Reproducibility and error-checking of datasets."
+   }
+  ]
+ },
+ {
+  "id": "131357684233264914",
+  "url": "https://searchresearch1.blogspot.com/2012/04/answer-how-many-people-cross-waters.html",
+  "date": "2012-04-19",
+  "title": "Answer: How many people cross the waters?",
+  "question": "How many people ride Boston water taxis/ferries between Logan Airport and Long Wharf",
+  "lessons": [
+   {
+    "strategy": "When you find the type of official periodic report that exists, look up the latest edition by its title.",
+    "how": "[\"ridership and service statistics\" MBTA 2011]",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Official recurring statistical publications."
+   }
+  ]
+ },
+ {
+  "id": "1068061517155261154",
+  "url": "https://searchresearch1.blogspot.com/2012/04/answer.html",
+  "date": "2012-04-26",
+  "title": "Answer: World's biggest fish tale?",
+  "question": "Verify a claim about a huge fish and find its range map",
+  "lessons": [
+   {
+    "strategy": "Use the scientific name in Google Scholar for authoritative studies, and check map sources for credibility, since tourism sites exaggerate presence.",
+    "how": "[Rhincodon typus] in Scholar; image search for maps.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2113892222071148160",
+  "url": "https://searchresearch1.blogspot.com/2012/05/answer-where-do-bats-go.html",
+  "date": "2012-05-10",
+  "title": "Answer: Where do the bats go?",
+  "question": "Bats of Austin: species, commonness, migration",
+  "lessons": [
+   {
+    "strategy": "Restrict to academic sites with the scientific name for population statistics, and use Scholar for expert questions about migration.",
+    "how": "[site:.EDU Tadarida brasiliensis Texas population]; Scholar search.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7991013862310469671",
+  "url": "https://searchresearch1.blogspot.com/2012/07/problem-with-being-overly-precise-it.html",
+  "date": "2012-07-13",
+  "title": "The problem with being overly precise -- it may limit your results!",
+  "question": "Overly precise queries limit results",
+  "lessons": [
+   {
+    "strategy": "Handing a hyper-specific catalog record to a union catalog returns only that edition; back up to the title to see all records and holdings.",
+    "how": "Search WorldCat itself by title.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7186721212568277045",
+  "url": "https://searchresearch1.blogspot.com/2012/07/answer-how-much-did-thomas-jefferson.html",
+  "date": "2012-07-19",
+  "title": "Answer: How much did Thomas Jefferson think about wine?",
+  "question": "How often Jefferson wrote about wine and who he wrote to",
+  "lessons": [
+   {
+    "strategy": "Search a distinctive quoted phrase, then locate the full original letter in a book collection for the recipient.",
+    "how": "Quoted phrase search; Google Books volume.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Download a full plain-text corpus, concatenate and text-search it yourself because built-in search can be incomplete; account for false matches.",
+    "how": "wget, cat, grep or browser find; exclude 'twine' etc.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Own text analysis of document sets."
+   }
+  ]
+ },
+ {
+  "id": "2042149992692328268",
+  "url": "https://searchresearch1.blogspot.com/2012/08/two-new-scholar-features-advanced.html",
+  "date": "2012-08-27",
+  "title": "Two new Scholar features: Advanced Search, My Updates",
+  "question": "Google Scholar interface changes (Advanced Search moved; My Updates).",
+  "lessons": [
+   {
+    "strategy": "Scholar alerts or recommendations built from your own publications act like automatic alerts on a topic area.",
+    "how": "Scholar profile feeding recommendations.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7509159407598967356",
+  "url": "https://searchresearch1.blogspot.com/2012/09/answer-northern-vs-southern-california.html",
+  "date": "2012-09-13",
+  "title": "Answer:  Northern vs. Southern California",
+  "question": "Which half of California has more EPA Superfund and brownfield sites?",
+  "lessons": [
+   {
+    "strategy": "Search for existing datasets or tables rather than counting by hand; a table search engine can return structured tables extracted from web pages.",
+    "how": "Google Fusion Tables table search, import, geocode, map visualisation.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Turning scraped lists into mapped, countable data."
+   }
+  ]
+ },
+ {
+  "id": "4081521904561456125",
+  "url": "https://searchresearch1.blogspot.com/2012/10/answer-vanished-department-in-university.html",
+  "date": "2012-10-11",
+  "title": "Answer: A vanished department in the university?",
+  "question": "Identify a physician-honoree tied to a vanished university department.",
+  "lessons": [
+   {
+    "strategy": "Eliminate as many candidates as fast as possible: intersect two attributes (award list and profession) and review the short list manually.",
+    "how": "Open the Wikipedia recipient list and filter by profession.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Candidate elimination for identifying persons."
+   },
+   {
+    "strategy": "Institutional units get renamed and absorbed; check the unit's history page to resolve what a vanished department became.",
+    "how": "Search department history pages.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Org names change; track predecessor entities."
+   }
+  ]
+ },
+ {
+  "id": "7464346276990036521",
+  "url": "https://searchresearch1.blogspot.com/2012/10/answer-intellectuals-and-land-change-in.html",
+  "date": "2012-10-18",
+  "title": "Answer: Intellectuals and land-change in Colorado?",
+  "question": "Identify the Chautauqua movement and compare historic and current site photos.",
+  "lessons": [
+   {
+    "strategy": "Local libraries and historical societies hold well-catalogued archival photos; their catalogues are searchable even if Google misses them, and not everything is online.",
+    "how": "Search [city library history], then use the library's own photo catalogue.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Reputable archival photos for before/after comparison."
+   }
+  ]
+ },
+ {
+  "id": "4399915935520946821",
+  "url": "https://searchresearch1.blogspot.com/2012/11/answer-how-much-does-it-rain-in.html",
+  "date": "2012-11-08",
+  "title": "Answer: How much does it rain in Northern California?",
+  "question": "Compare rainfall across the last decade of Octobers.",
+  "lessons": [
+   {
+    "strategy": "Learn the structure of data URLs to iterate across years.",
+    "how": "Change the year in the URL.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "URL patterns allow bulk collection."
+   }
+  ]
+ },
+ {
+  "id": "6746792412689009662",
+  "url": "https://searchresearch1.blogspot.com/2012/11/answer-thousand-years-of-thanksgiving.html",
+  "date": "2012-11-22",
+  "title": "Answer: A thousand years of Thanksgiving? ",
+  "question": "Find countries with a long-running November harvest festival.",
+  "lessons": [
+   {
+    "strategy": "Use Google Books to find reliable discussion and avoid low-quality commercial pages; search both romanised spellings and native-script names.",
+    "how": "Books search with alternate spellings and Japanese script.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Multilingual name variants and book sources."
+   }
+  ]
+ },
+ {
+  "id": "4156559532913509225",
+  "url": "https://searchresearch1.blogspot.com/2012/12/answer-looking-for-just-right-person.html",
+  "date": "2012-12-20",
+  "title": "Answer: Looking for just the right person?",
+  "question": "Find a person by the social profiles listed on a profile page.",
+  "lessons": [
+   {
+    "strategy": "Understanding a site's URL structure lets you build filters for hard-to-limit content: site restricted to the profile host, a URL part for the profile page type, plus other site names in the text.",
+    "how": "[site:plus.google.com inurl:about au.linkedin.com twitter.com pinterest].",
+    "category": "people-and-organizations",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "People search through cross-profile links."
+   },
+   {
+    "strategy": "When criteria are specific, build a tight query up front; otherwise start broad and narrow.",
+    "how": "Country-specific LinkedIn subdomain.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Country subdomains narrow person search."
+   }
+  ]
+ },
+ {
+  "id": "5606230010875275408",
+  "url": "https://searchresearch1.blogspot.com/2013/01/answer-whats-connection-between-these.html",
+  "date": "2013-01-03",
+  "title": "Answer: What's the connection between these two places? ",
+  "question": "Find the link between two buildings.",
+  "lessons": [
+   {
+    "strategy": "Use specialised data sources for coordinates, such as an agency's gauge page, and Google Books for deeper relationships.",
+    "how": "Search the place name; Books search.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Obscure sites sometimes have coordinates published by agencies."
+   },
+   {
+    "strategy": "Approach connections like investigative reporting: look at where two subjects touch.",
+    "how": "",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5654986083067681035",
+  "url": "https://searchresearch1.blogspot.com/2013/01/0-0-1-725-4139-google-34-9-4855-14.html",
+  "date": "2013-01-31",
+  "title": "Answer:  Who lives here? ",
+  "question": "Describe residents and history of a trailer park.",
+  "lessons": [
+   {
+    "strategy": "Find the formal name of a place; the common label may differ from the official one.",
+    "how": "Searched with address and street and read the knowledge panel.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Official names unlock records."
+   },
+   {
+    "strategy": "Use neighbourhood-level demographics sites and address-based people directories for resident information; note that the demographics were estimated.",
+    "how": "City-Data, an online directory.",
+    "category": "people-and-organizations",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Address-based people lookup, with privacy and accuracy caveats."
+   },
+   {
+    "strategy": "Use directories from the period for history.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5194936397801788823",
+  "url": "https://searchresearch1.blogspot.com/2013/02/answer-how-many-empty-buildings.html",
+  "date": "2013-02-07",
+  "title": "Answer: How many empty buildings?",
+  "question": "Commercial vacancy rate in Mountain View.",
+  "lessons": [
+   {
+    "strategy": "Proprietary data often leaks through trade press and city reports; gather several brokerage reports and compare.",
+    "how": "Quoted queries with 'vacancy rate'.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Triangulating data sources."
+   }
+  ]
+ },
+ {
+  "id": "8488686720657245780",
+  "url": "https://searchresearch1.blogspot.com/2013/03/answer-who-started-library.html",
+  "date": "2013-03-07",
+  "title": "Answer: Who started the library? ",
+  "question": "History of a monument and library.",
+  "lessons": [
+   {
+    "strategy": "Legal records (court judgments) contain background; Google Books has them.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Court records."
+   },
+   {
+    "strategy": "Go beyond Google to HathiTrust.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Digitised books."
+   }
+  ]
+ },
+ {
+  "id": "6938091192093547966",
+  "url": "https://searchresearch1.blogspot.com/2013/03/answer-where-can-i-find-blueblossom-in.html",
+  "date": "2013-03-28",
+  "title": "Answer: Where can I find a blueblossom in Monta\u00f1a De Oro?",
+  "question": "Locating a specific plant species within a state park.",
+  "lessons": [
+   {
+    "strategy": "Observation databases give point-level coordinates you can verify on a map.",
+    "how": "CalFlora individual observations -> lat/long -> map.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Citizen-science records can place objects/species at specific coordinates."
+   }
+  ]
+ },
+ {
+  "id": "7830674456624137304",
+  "url": "https://searchresearch1.blogspot.com/2013/06/answer-what-are-names-and-styles-of.html",
+  "date": "2013-06-27",
+  "title": "Answer: What are the names and styles of those buildings?  ",
+  "question": "Identify two adjacent buildings in downtown San Francisco and their architecture.",
+  "lessons": [
+   {
+    "strategy": "Recognise authoritative domain databases (architecture directories, building web pages, Wikipedia pointers) and note them for later.",
+    "how": "Emporis for building data; address query [\"130 Bush\" San Francisco].",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Knowing the standard reference for an object class speeds verification."
+   }
+  ]
+ },
+ {
+  "id": "1992554577742130468",
+  "url": "https://searchresearch1.blogspot.com/2013/07/answer-how-can-you-map-world-literacy.html",
+  "date": "2013-07-11",
+  "title": "Answer: How can you map world literacy rates?",
+  "question": "Quickly map world literacy rates by country.",
+  "lessons": [
+   {
+    "strategy": "There are several routes to data: find the table in a reference page and its upstream source, look for analyses others already made, use data-table search, public data explorers, or infographics, always checking provenance.",
+    "how": "[literacy rate by country]; World Bank CSV; Fusion Tables; Public Data Explorer; image search with 'infographic'.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Public datasets underpin quantitative investigations."
+   }
+  ]
+ },
+ {
+  "id": "976528293972235403",
+  "url": "https://searchresearch1.blogspot.com/2013/07/notes-on-data-wrangling-from-tony-hirst.html",
+  "date": "2013-07-16",
+  "title": "Notes on data wrangling from Tony Hirst",
+  "question": "Pointer to data-wrangling tutorials.",
+  "lessons": [
+   {
+    "strategy": "Cleaning scraped tables is often the slow step; use spreadsheet import functions and regex, or OpenRefine.",
+    "how": "=ImportHTML(url,\"table\",n) in Google Sheets; regex replace; OpenRefine.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Structured scraping and cleaning are common OSINT tasks."
+   }
+  ]
+ },
+ {
+  "id": "8499251963912783968",
+  "url": "https://searchresearch1.blogspot.com/2013/07/answer-have-tour-riders-really-gotten.html",
+  "date": "2013-07-25",
+  "title": "Answer: Have the Tour riders really gotten faster over the years?",
+  "question": "Have Tour de France riders gotten faster?",
+  "lessons": [
+   {
+    "strategy": "Import tables directly into a spreadsheet, record the source in a cell comment, paste values into a new tab to freeze them, and clean in small steps in separate columns.",
+    "how": "=importHTML(url,\"table\",1); LEFT/FIND to split units.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Preserving source and raw data is good evidentiary practice."
+   }
+  ]
+ },
+ {
+  "id": "6412548314664800705",
+  "url": "https://searchresearch1.blogspot.com/2013/08/answer-famous-19th-century-house-parties.html",
+  "date": "2013-08-08",
+  "title": "Answer: Famous 19th century house parties?",
+  "question": "Identify a historical type of house party, its attendees and an instrument.",
+  "lessons": [
+   {
+    "strategy": "Choose the corpus first: searching Books for a historical question avoids modern web noise.",
+    "how": "[1820 Vienna house music party] in Google Books; [Schubertiade guests 1820..1830] using a numeric date range.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Corpus selection filters out irrelevant modern pages."
+   }
+  ]
+ },
+ {
+  "id": "6452596839502211429",
+  "url": "https://searchresearch1.blogspot.com/2013/08/answer-can-you-find-victorian-domestica.html",
+  "date": "2013-08-16",
+  "title": "Answer:  Can you find a Victorian domestic scene of music AND (science OR magic)? ",
+  "question": "Find a description of a Victorian domestic gathering combining music with science or magic.",
+  "lessons": [
+   {
+    "strategy": "Anchor on a known person from the era (and their memoirs and letters), search inside books for the key word, and use full-view filters.",
+    "how": "Search inside Google Books for 'music'; expert-search limit to full-view books.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Person-centred searching grounds time and place."
+   },
+   {
+    "strategy": "Ask where such evidence would have been published then (illustrated periodicals, genre painting) and what period terms were used ('At Home', 'conversazione').",
+    "how": "Illustrated London News, Punch; quoted period phrases.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Think like the original writer and find period venues and vocabulary."
+   },
+   {
+    "strategy": "Check for digital copies before travelling to a physical archive.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3513537419030259807",
+  "url": "https://searchresearch1.blogspot.com/2013/09/yesterdays-challenge-who-is-my-meaning.html",
+  "date": "2013-09-19",
+  "title": "Answer: Who is my great-advisor (7 PhD generations back)?",
+  "question": "Trace an academic advisor lineage back seven generations.",
+  "lessons": [
+   {
+    "strategy": "Include the formal full name and a distinctive title in the query because genealogies and official records use formal naming conventions; try name variants.",
+    "how": "[Daniel Martin Russell \"Schema based problem solving\"] found Mathematics Genealogy Project.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Formal-name queries find records; variants matter."
+   },
+   {
+    "strategy": "If the relationship is a repeated chain, look for a tool/database that computes it.",
+    "how": "Mathematics Genealogy Project advisor tree.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Specialist graph databases map relationships."
+   }
+  ]
+ },
+ {
+  "id": "614234961473570756",
+  "url": "https://searchresearch1.blogspot.com/2013/09/answer-what-is-that-thing-another.html",
+  "date": "2013-09-26",
+  "title": "Answer: What IS that thing? Another undersea mystery.",
+  "question": "Identify an unknown spherical reef organism and how to control it",
+  "lessons": [
+   {
+    "strategy": "Once you have a scientific name, check the authoritative taxonomic database; renamed or reclassified entities have synonyms, so search every name.",
+    "how": "Wikipedia -> AlgaeBase species page showing synonymy (Valonia vs Ventricaria); search both names.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Name changes and aliases (of species, places, firms, people) hide records from naive searches."
+   }
+  ]
+ },
+ {
+  "id": "7768493838637039275",
+  "url": "https://searchresearch1.blogspot.com/2013/10/answer-why-is-this-tree-here.html",
+  "date": "2013-10-24",
+  "title": "Answer: Why is this tree here?",
+  "question": "Identify a tree in a photo with GPS coordinates and explain why it is there",
+  "lessons": [
+   {
+    "strategy": "Reconstruct a place's ownership history from the local park or friends-of-park history page to explain features.",
+    "how": "Park history page: land grant, owners, donation.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Land and property history explains physical features."
+   }
+  ]
+ },
+ {
+  "id": "2055913739989552936",
+  "url": "https://searchresearch1.blogspot.com/2013/11/a-note-about-searching-google-scanned.html",
+  "date": "2013-11-26",
+  "title": "A note about searching Google Scanned Newspaper archives",
+  "question": "How to search Google's scanned newspaper archive",
+  "lessons": [
+   {
+    "strategy": "Historic scanned newspapers are searchable by keyword plus date range plus newspaper name via advanced news search; swap the source field to move between papers.",
+    "how": "Advanced news search: set dates, then Source field with a paper in the scanned list; found 1893 and 1887 items.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Contemporary newspapers are primary evidence for historical events (this specific Google interface has since been retired)."
+   }
+  ]
+ },
+ {
+  "id": "7318072206251458692",
+  "url": "https://searchresearch1.blogspot.com/2013/12/answer-when-did-outflow-reach-pyramid.html",
+  "date": "2013-12-06",
+  "title": "Answer: When did the outflow reach the pyramid? ",
+  "question": "Which pyramid and which year a volcanic flow reached it",
+  "lessons": [
+   {
+    "strategy": "Search in the local language and name the local official agency for primary data (eruption histories, hazard maps).",
+    "how": "Spanish queries; national disaster-prevention center timeline.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Local-language and national agency data often beat English summaries."
+   }
+  ]
+ },
+ {
+  "id": "5653354191101996200",
+  "url": "https://searchresearch1.blogspot.com/2013/12/answer-part-2-what-are-popo-lava-domes.html",
+  "date": "2013-12-06",
+  "title": "Answer: Part 2 -- what are the Popo lava domes made of? ",
+  "question": "Composition of volcanic domes",
+  "lessons": [
+   {
+    "strategy": "Use Google Scholar for technical topics, skim the top papers, and look up unfamiliar terms with a define query.",
+    "how": "[ Popocatepetl lava dome ]; [ define dacite ].",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Scholar plus definition lookup is the way into jargon-heavy literature."
+   }
+  ]
+ },
+ {
+  "id": "5841491946212457361",
+  "url": "https://searchresearch1.blogspot.com/2013/12/popocatepetl-resurgent-how-do-you-know.html",
+  "date": "2013-12-19",
+  "title": "Popocat\u00e9petl Resurgent:  How do you know when you\u2019re done with your search?",
+  "question": "Conflicting claims over whether lahars reached the pyramid",
+  "lessons": [
+   {
+    "strategy": "Find the dissenting expert by following a related page's citation; then search the exact citation for the PDF.",
+    "how": "[ Plunket & Urunuela 1998 ]; reverse number range search; browser quick-scroll extension to find a passage in a long page.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Following citations finds contradicting primary studies."
+   }
+  ]
+ },
+ {
+  "id": "8332465638366012321",
+  "url": "https://searchresearch1.blogspot.com/2013/12/yesterdays-questions-were-reasonably.html",
+  "date": "2013-12-26",
+  "title": "Answer:  A  Christmas coronation... and big data? ",
+  "question": "King crowned at Christmas, early big-data record, appearance of church then",
+  "lessons": [
+   {
+    "strategy": "Use 'this day in history' type calendars for date-bound questions; check contemporary depictions (Bayeux Tapestry) for how a building looked at a given time.",
+    "how": "history.com this-day lists; tapestry.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Date-anchored lookups and contemporary depictions help dating buildings."
+   }
+  ]
+ },
+ {
+  "id": "8173242292659354628",
+  "url": "https://searchresearch1.blogspot.com/2014/02/more-on-that-wreck-in-carquinez-straits.html",
+  "date": "2014-02-06",
+  "title": "More on that wreck in the Carquinez Straits",
+  "question": "Local historical sources for a shipwreck",
+  "lessons": [
+   {
+    "strategy": "Look for local libraries, historical societies, and museums (including county-level ones near the place); they hold maps, photos and oral histories and rarely rank in general search.",
+    "how": "Expand search to nearby towns when the site's own town is gone.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Local archives hold records not indexed by general search."
+   }
+  ]
+ },
+ {
+  "id": "58385986500408164",
+  "url": "https://searchresearch1.blogspot.com/2014/02/a-bit-about-eckley.html",
+  "date": "2014-02-11",
+  "title": "A bit about Eckley...",
+  "question": "Researching the history of a vanished village using aerial imagery, old newspapers, directories, and trade journals.",
+  "lessons": [
+   {
+    "strategy": "Historic regional newspaper collections and city directories give residents, occupations, and addresses; trade journals on Google Books fill in business history.",
+    "how": "California Digital Newspaper Collection, San Francisco directories, Google Books journals.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Directories and society-page items are classic sources for tracing individuals and businesses."
+   }
+  ]
+ },
+ {
+  "id": "553383037209938815",
+  "url": "https://searchresearch1.blogspot.com/2014/02/comment-how-many-students-how-many.html",
+  "date": "2014-02-13",
+  "title": "Comment: How many students, how many years of school?",
+  "question": "Hints on finding US educational attainment data and charting it.",
+  "lessons": [
+   {
+    "strategy": "Find the official term of art for your topic (here 'educational attainment') and then go to the statistical agency's own downloadable data files rather than relying on secondary summaries.",
+    "how": "Identify the jargon from definitions, then locate CSV tables at the government statistics site and chart them in a spreadsheet.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Official statistics are reliable baselines when checking claims, once you know the right vocabulary."
+   }
+  ]
+ },
+ {
+  "id": "6786966579880143638",
+  "url": "https://searchresearch1.blogspot.com/2014/02/answer-how-much-did-it-cost-to-travel.html",
+  "date": "2014-02-21",
+  "title": "Answer: How much did it cost to travel to Hawai'i in 1908?",
+  "question": "Find the 1908 fare, duration of travel, and affordability from San Francisco to Honolulu.",
+  "lessons": [
+   {
+    "strategy": "If one newspaper archive lacks the relevant city's papers, search for another archive that covers that region rather than giving up. Advertisements are good sources for prices.",
+    "how": "Query 'news archive San Francisco' to find the California Digital Newspaper Collection; search with year plus destination terms.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Knowing which archive covers which place and period is basic historical research."
+   },
+   {
+    "strategy": "Calibrate a historical price by comparing to wages of the time, and cross-check with a contemporary guidebook.",
+    "how": "Compare fare to typical annual wage; find period travel handbook.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1730309920419696977",
+  "url": "https://searchresearch1.blogspot.com/2014/03/answer-gravity-man.html",
+  "date": "2014-03-14",
+  "title": "Answer: Gravity Man",
+  "question": "What a gravity man did in California, where gravity cars operate, and other uses of gravity railroads.",
+  "lessons": [
+   {
+    "strategy": "HathiTrust often has full-view versions of older books that Google Books only shows as snippets; check it when a book is not previewable.",
+    "how": "Search the title on HathiTrust and read page images.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Full-text access to old books matters for historical research."
+   }
+  ]
+ },
+ {
+  "id": "7974613107137378330",
+  "url": "https://searchresearch1.blogspot.com/2014/04/credit-walker.html",
+  "date": "2014-04-11",
+  "title": "Answer: What kind of bird is that? ",
+  "question": "Identify a bird without image search, find the old common name used by Audubon, and locate a physical copy of his book.",
+  "lessons": [
+   {
+    "strategy": "Names change over time; note the old names and scientific binomials in older sources and search with both to reach period material.",
+    "how": "Compare searches for old and modern Latin names side by side.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Name variants hide older records of people, places, and things."
+   },
+   {
+    "strategy": "To find a physical copy of a rare book, use a union library catalog and enter your location.",
+    "how": "WorldCat with zip code; check the entry is an original, not a facsimile.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Locating a physical copy of a document or book is useful for archival work."
+   }
+  ]
+ },
+ {
+  "id": "18874824857506382",
+  "url": "https://searchresearch1.blogspot.com/2014/04/answer-what-was-major-news-story.html",
+  "date": "2014-04-18",
+  "title": "Answer: What was the major news story?",
+  "question": "Find the biggest news story from a region over 100 years, then the top audio technology and Germany stories of that year.",
+  "lessons": [
+   {
+    "strategy": "To gauge historical prominence of a topic, use an archive that displays a hit histogram by year, and run it for each historical name of the region to find the peak year.",
+    "how": "Newspapers.com hit histogram; repeat for each region name; zoom into the peak year.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Frequency-over-time charts reveal the key moment to dig into."
+   },
+   {
+    "strategy": "Places and countries have changed names and borders, so search for predecessor entities (earlier regions) when a place did not exist in the period; use year-in-review aggregations and look for agreement across several.",
+    "how": "Search 'major news stories YEAR'; compare multiple sites.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Changed place names and borders are a common trap in historical and records research."
+   }
+  ]
+ },
+ {
+  "id": "6657350651768854957",
+  "url": "https://searchresearch1.blogspot.com/2014/04/answer-whats-date-of-this-globe.html",
+  "date": "2014-04-26",
+  "title": "Answer:  What's the date of this globe? ",
+  "question": "Determine the year a globe with no printed date was made.",
+  "lessons": [
+   {
+    "strategy": "There are communities for nearly every niche; search for specialist collectors, catalogs, and company archives (e.g. sales catalogs held by a library).",
+    "how": "Add distinguishing term to avoid company-name noise ('world globes'); search company archives with a range of years.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Niche communities hold expertise that general search cannot."
+   }
+  ]
+ },
+ {
+  "id": "6657962958676320607",
+  "url": "https://searchresearch1.blogspot.com/2014/05/answer-find-360-view-from-top.html",
+  "date": "2014-05-09",
+  "title": "Answer:  Find a 360 view from the top! ",
+  "question": "Find where a jaguar throne was found, a 360 view from its top, and the nearby ball court.",
+  "lessons": [
+   {
+    "strategy": "For historic and popular topics, use Books to find period accounts and illustrations, but read them through their era's names and interpretations.",
+    "how": "Google Books query with the site name; compare with recent findings.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7750700777639172013",
+  "url": "https://searchresearch1.blogspot.com/2014/05/answer-how-hard-is-that-comet.html",
+  "date": "2014-05-16",
+  "title": "Answer:  How hard is that comet? ",
+  "question": "Identify the Rosetta/Philae mission parts, who built the anchoring device, find contacts, and find the sensor's measurement limit.",
+  "lessons": [
+   {
+    "strategy": "Use names of researchers or engineers (especially rare surnames) as search terms to find the specific team and fact sheets that say who built what; work out the supply chain from lander to component.",
+    "how": "Query combining project, device, and a rare name; find the fact sheet on responsibilities by institution.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Rare names are strong anchors for tracing organizational roles and contractors."
+   },
+   {
+    "strategy": "To get exact specifications for a component, find its model number in project documentation and search for the manufacturer datasheet.",
+    "how": "'model number datasheet' query; datasheet archives.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Datasheets give hard specs for identifying equipment."
+   }
+  ]
+ },
+ {
+  "id": "5543719934231162843",
+  "url": "https://searchresearch1.blogspot.com/2014/05/answer-four-six-small-challenges.html",
+  "date": "2014-05-30",
+  "title": "Answer: Four (six!) small challenges  ",
+  "question": "Results of a survey on how people estimate and perform small search tasks.",
+  "lessons": [
+   {
+    "strategy": "Multi-step identification tasks (finding the real name behind a stage name, then the relative) are harder than they look; experience improves estimates of difficulty.",
+    "how": "Resolve alias first, then search family.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Aliases and stage names require a resolving step before searching relatives."
+   }
+  ]
+ },
+ {
+  "id": "7186719100896758634",
+  "url": "https://searchresearch1.blogspot.com/2014/06/interesting-app-to-search-for-special.html",
+  "date": "2014-06-19",
+  "title": "Interesting app to search for a special symbol (symbol recognition) ",
+  "question": "How to find an unusual character by drawing it.",
+  "lessons": [
+   {
+    "strategy": "To identify an unfamiliar character or symbol, draw it in a shape-recognition tool that returns matching Unicode characters with details, then copy the character.",
+    "how": "ShapeCatcher: draw, click Recognize, open More Info.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Useful for identifying unfamiliar scripts or symbols in documents and imagery."
+   }
+  ]
+ },
+ {
+  "id": "5952692734162841072",
+  "url": "https://searchresearch1.blogspot.com/2014/06/answer-can-you-see-to-other-side-of.html",
+  "date": "2014-06-20",
+  "title": "Answer: Can you see to the other side of this mystery building?  ",
+  "question": "Identify a building from a logo, find a view of its other side, date its trees, and find what was on the site in 1875.",
+  "lessons": [
+   {
+    "strategy": "Date vegetation or construction changes using dated aerial survey collections, and corroborate with the site's own history.",
+    "how": "California coastal survey image archive across years; compare with site history page.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Time series of aerial or oblique photos support dating claims about images and sites."
+   },
+   {
+    "strategy": "For place history, use the name used at the time and add county or region; modern brand names did not exist then. Local county histories on Google Books are good primary sources.",
+    "how": "history of [old place name] [county]; search within the book text.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Historic place names are needed to find older records."
+   }
+  ]
+ },
+ {
+  "id": "9037882075413069819",
+  "url": "https://searchresearch1.blogspot.com/2014/08/what-are-those-plants-and-search-for.html",
+  "date": "2014-08-28",
+  "title": "What are those plants?   (AND search-for-character now in Google Docs) ",
+  "question": "Tool tip: finding special characters by drawing or name in a document editor.",
+  "lessons": [
+   {
+    "strategy": "Find an unknown character or symbol by drawing it or searching its name or code point in a character-picker tool.",
+    "how": "Drawing-based character lookup in a document editor's special characters dialog or a dedicated shape-search site.",
+    "category": "other",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2208961254113909546",
+  "url": "https://searchresearch1.blogspot.com/2014/09/answer-part-1-to-can-you-find-places.html",
+  "date": "2014-09-17",
+  "title": "Answer (Part 1) to: Can you find the places Twain mentions in \"Around the Equator\"?",
+  "question": "Extract all places mentioned in a book-length text.",
+  "lessons": [
+   {
+    "strategy": "Knowing that a technique exists (named-entity recognition) lets you search for a service that does it; split large texts into chunks to fit service limits and aggregate results in a spreadsheet.",
+    "how": "Searched [geo name text entity extraction]; split the text with a command-line tool; called an extraction API from spreadsheet import functions; filtered by entity type; deduplicated.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Entity extraction over large documents is directly applicable to document dumps and leaks."
+   }
+  ]
+ },
+ {
+  "id": "870806808679637748",
+  "url": "https://searchresearch1.blogspot.com/2014/10/answer-you-make-up-challenge.html",
+  "date": "2014-10-03",
+  "title": "Answer: YOU make up the Challenge!",
+  "question": "Design a challenge requiring the book-search subject: operator.",
+  "lessons": [
+   {
+    "strategy": "Browse book collections through 'Related books' and the Subjects list in the book's details page to find material you would not query directly.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7606293417532761848",
+  "url": "https://searchresearch1.blogspot.com/2014/10/answer-three-little-language-questions.html",
+  "date": "2014-10-10",
+  "title": "Answer: Three little language questions... ",
+  "question": "Find a word for slow recovery, decode a partially illegible Latin name, and find sentences in a given grammatical tense.",
+  "lessons": [
+   {
+    "strategy": "Use specialized language tools (reverse dictionary, pattern-matching dictionary, part-of-speech-tagged sentence search) for tasks general search engines cannot do; they work because they index smaller, structured corpora.",
+    "how": "Reverse dictionary lookup; wildcard queries such as [Neocl* *]; a sentence search with tense filters.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Partial-name or wildcard resolution helps with garbled or transliterated names."
+   },
+   {
+    "strategy": "Library access can unlock paywalled specialist resources (a library card may grant access to scholarly dictionaries).",
+    "how": "",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6207580404282352263",
+  "url": "https://searchresearch1.blogspot.com/2014/11/working-on-snowfall-challenge-over.html",
+  "date": "2014-11-21",
+  "title": "Working on the snowfall challenge over the weekend... ",
+  "question": "Where to find weather and snowfall data.",
+  "lessons": [
+   {
+    "strategy": "Look for data in both commercial providers and government agencies, using searches for the data type plus agency.",
+    "how": "[snowfall data US weather service] etc.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7254708357651044349",
+  "url": "https://searchresearch1.blogspot.com/2014/11/answer-how-snowy-is-it-this-week.html",
+  "date": "2014-11-24",
+  "title": "Answer: How snowy is it this week? ",
+  "question": "Collect and visualize daily snowfall for several cities.",
+  "lessons": [
+   {
+    "strategy": "Go to the government climate data portals and download daily data; handle missing-value codes and unit conversion; track data origins as it moves between tools.",
+    "how": "Plain text files from national weather agencies; -9999 indicates missing.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Official climate data can verify weather claims for a location and date."
+   }
+  ]
+ },
+ {
+  "id": "7151084076501968412",
+  "url": "https://searchresearch1.blogspot.com/2014/12/answer-part-1-whats-going-on-in-this.html",
+  "date": "2014-12-05",
+  "title": "Answer--part 1:  What's going on in this file?",
+  "question": "Interpret an unlabelled file as a KML track and infer places visited.",
+  "lessons": [
+   {
+    "strategy": "Identify an unknown file type from its extension or content with a search, then open it in a viewer for that format; map tools can import KML tracks.",
+    "how": "[KML apps]; imported into a custom map.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Location-history exports are common evidence; you need to parse them."
+   }
+  ]
+ },
+ {
+  "id": "8786240737702140369",
+  "url": "https://searchresearch1.blogspot.com/2014/12/answer-part-3-whats-going-on-in-this.html",
+  "date": "2014-12-11",
+  "title": "Answer--part 3: What's going on in this file? ",
+  "question": "Interpret a location-history file in Google Earth and infer the trip.",
+  "lessons": [
+   {
+    "strategy": "A location track reveals home, work, routines and travel, so understand privacy settings and what your own device collects.",
+    "how": "",
+    "category": "other",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Privacy awareness for both subjects and researchers."
+   }
+  ]
+ },
+ {
+  "id": "5806417455710734320",
+  "url": "https://searchresearch1.blogspot.com/2014/12/a-quick-note-discussion-group-for-where.html",
+  "date": "2014-12-26",
+  "title": "A quick note:  Discussion group for \"Where is the lake...\" and one weird trick (on a Mac) ",
+  "question": "Hint for the lake challenge, plus desktop-search tip",
+  "lessons": [
+   {
+    "strategy": "Use the operating system's built-in launcher/file search to find local files, then narrow with the file-manager filters.",
+    "how": "Spotlight (Cmd+Space), then Show All in Finder to filter.",
+    "category": "other",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2966558248189812955",
+  "url": "https://searchresearch1.blogspot.com/2015/01/answer-mapping-discovery-of-sea-cow-and.html",
+  "date": "2015-01-30",
+  "title": "Answer: Mapping the discovery of the sea cow and the blue jay ",
+  "question": "Are the Steller sea cow and jay named for the same person; map the expedition",
+  "lessons": [
+   {
+    "strategy": "Use a quick check of a shared name to link seemingly different items to one person, then read their biography for the context (here, the expedition).",
+    "how": "Searched the eponym, read a biography.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Linking an entity across names and roles."
+   }
+  ]
+ },
+ {
+  "id": "4321229138453574563",
+  "url": "https://searchresearch1.blogspot.com/2015/02/answer-who-else-is-in-that-family-tree.html",
+  "date": "2015-02-06",
+  "title": "Answer: Who else is in that family tree...?",
+  "question": "Who else is in the Curie family tree; find another famous scientific family",
+  "lessons": [
+   {
+    "strategy": "Plain queries on a scandal or relationship can surface contemporaneous press coverage that fills in biography.",
+    "how": "[ Curie affair ]",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4444206607331831588",
+  "url": "https://searchresearch1.blogspot.com/2015/02/answer-how-did-traffic-signs-come-to-be.html",
+  "date": "2015-02-13",
+  "title": "Answer: How did traffic signs come to be?",
+  "question": "Who invented turn signals and traffic lights, and when",
+  "lessons": [
+   {
+    "strategy": "Patents show when a technology was invented and who the players were, not when it was adopted.",
+    "how": "Used patent search on the inventor's name for the 1909 turn-signal patent.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Patents identify people, companies and addresses."
+   },
+   {
+    "strategy": "In historical research, find the period's terminology (semaphore, trafficator, directional indicator) and search with it.",
+    "how": "Noted old terms while reading and reused them.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Archives use outdated names for things."
+   }
+  ]
+ },
+ {
+  "id": "8194551097671394563",
+  "url": "https://searchresearch1.blogspot.com/2015/04/answer-part-2-can-you-find-reference-for.html",
+  "date": "2015-04-14",
+  "title": "Answer (part 2): Can you find the reference for... ",
+  "question": "Find the paper on reader distance to catalog (part 2)",
+  "lessons": [
+   {
+    "strategy": "Search indexes may show a paper that only a library database can open; use a library card to reach paid aggregators, and switch from the default sub-database.",
+    "how": "Library portal, EBSCO, changed default database.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Paywalled databases hold primary sources."
+   }
+  ]
+ },
+ {
+  "id": "4499200759815221875",
+  "url": "https://searchresearch1.blogspot.com/2015/05/answer-bike-to-work-how-many.html",
+  "date": "2015-05-15",
+  "title": "Answer: Bike to work?  How many?",
+  "question": "What fraction commute by bike, and the commute modes in your state",
+  "lessons": [
+   {
+    "strategy": "Ask which organization would collect the data (agency, lobby group) and search for their data; then find the primary dataset.",
+    "how": "[ ride bike OR bicycle \"to work\" transportation data ]; census report.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Go to the primary data owner."
+   },
+   {
+    "strategy": "Use the agency's own query tool to spot-check with newer data.",
+    "how": "Survey advanced search.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3505555733121749022",
+  "url": "https://searchresearch1.blogspot.com/2015/05/answer-conversation-about-learning.html",
+  "date": "2015-05-22",
+  "title": "Answer: A conversation about learning rapidly... ",
+  "question": "How to learn a new topic rapidly (community compiled)",
+  "lessons": [
+   {
+    "strategy": "Find the trade associations and Q&A sites of the field, and look at Wikipedia in other languages for different treatments.",
+    "how": "[ topic trade association site:.org ]; StackExchange.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Trade bodies list members and experts."
+   },
+   {
+    "strategy": "Use scholarly search to identify leading people and institutions, then search for their broader writing.",
+    "how": "Google Scholar.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "863567477232228015",
+  "url": "https://searchresearch1.blogspot.com/2015/06/answer-why-so-young.html",
+  "date": "2015-06-02",
+  "title": "Answer:  Why so ... young? ",
+  "question": "Why are the trees around Hanover, NH all about the same age?",
+  "lessons": [
+   {
+    "strategy": "When no single authoritative source exists, assemble the answer from several kinds of evidence: old books, archival photos, journal papers.",
+    "how": "Google Books text search inside local histories; publisher-restricted searches for archival photo books (e.g. Arcadia Publishing); Scholar for papers.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Reconstructing past conditions of a place from period documents and photos."
+   }
+  ]
+ },
+ {
+  "id": "1044645454113836490",
+  "url": "https://searchresearch1.blogspot.com/2015/06/answer-find-community-of-people.html",
+  "date": "2015-06-08",
+  "title": "Answer: Find a community of people interested in ... this? ",
+  "question": "How to find online communities of experts on niche topics.",
+  "lessons": [
+   {
+    "strategy": "Add context words such as group, forum, blog, support or discussion to a topic to surface communities, then check whether they are active and competent before relying on them.",
+    "how": "[topic discussion OR forum OR group]; scan thread headings and dates.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Finding subject-matter experts and affected communities, with activity checks."
+   },
+   {
+    "strategy": "A blog is effectively a community with one contact point; asking its author can mobilize the readership.",
+    "how": "",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7053700523311468529",
+  "url": "https://searchresearch1.blogspot.com/2015/06/answer-few-questions-about-art-history.html",
+  "date": "2015-06-15",
+  "title": "Answer: A few questions about art history...",
+  "question": "Period meaning of 'pony ballet' and how many paintings Renoir made.",
+  "lessons": [
+   {
+    "strategy": "Terms change meaning over time and modern usage can swamp period usage; find period-specific images and documents and pivot on distinctive names or titles found there.",
+    "how": "Image search to see usage, then query with a show title plus the term; reuse a unique name from one result to find books and newspapers.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Interpreting historical terminology correctly in documents."
+   }
+  ]
+ },
+ {
+  "id": "6371993732479794585",
+  "url": "https://searchresearch1.blogspot.com/2015/07/answer-whats-story-with-star.html",
+  "date": "2015-07-06",
+  "title": "Answer: What's the story with the star? ",
+  "question": "Origin of a star window at Mission Carmel and other examples.",
+  "lessons": [
+   {
+    "strategy": "Check whether a 'historic' feature is original or a replica before treating it as evidence.",
+    "how": "Search site history.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5760445288698268889",
+  "url": "https://searchresearch1.blogspot.com/2015/07/answer-data-for-greek-referendum.html",
+  "date": "2015-07-13",
+  "title": "Answer: Data for the Greek referendum?",
+  "question": "Find the official source for referendum vote data and chart it.",
+  "lessons": [
+   {
+    "strategy": "Use a country-code site: restriction plus a date filter to find official government data; then confirm that independent sources report the same figures.",
+    "how": "[topic data site:gr] with a recent-date filter; cross-check numbers across the ministry, pollster and news site.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Locating official election or statistical data in other countries."
+   }
+  ]
+ },
+ {
+  "id": "4982114668698179970",
+  "url": "https://searchresearch1.blogspot.com/2015/07/answer-time-zone-eccentricities.html",
+  "date": "2015-07-27",
+  "title": "Answer: Time zone eccentricities",
+  "question": "Odd time zones, and finding time zone boundary data.",
+  "lessons": [
+   {
+    "strategy": "Search for GIS data by file type to find datasets, and load shapefiles or KML into Google Earth to inspect them; check provenance and date of each dataset.",
+    "how": "[topic filetype:KML OR filetype:KMZ OR filetype:SHP]; Natural Earth data; Google Earth Pro.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Obtaining boundary and geospatial datasets for mapping."
+   }
+  ]
+ },
+ {
+  "id": "3628534252501752903",
+  "url": "https://searchresearch1.blogspot.com/2015/08/answer-why-all-crazy-capital-letters.html",
+  "date": "2015-08-25",
+  "title": "Answer: Why all the crazy capital letters?",
+  "question": "Why older English texts capitalize seemingly at random.",
+  "lessons": [
+   {
+    "strategy": "Check primary sources yourself by date-restricting Google Books to sample texts from different eras, and compare multiple copies or editions of the same document.",
+    "how": "Search Tools date range in Books; compare facsimiles.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Comparing editions reveals variation and possible alterations."
+   }
+  ]
+ },
+ {
+  "id": "1255152047519861393",
+  "url": "https://searchresearch1.blogspot.com/2015/09/answer-how-to-search-in-scanned-document.html",
+  "date": "2015-09-07",
+  "title": "Answer: How to search in a scanned document?",
+  "question": "Make a scanned PDF searchable and count a phrase.",
+  "lessons": [
+   {
+    "strategy": "OCR tools have limits (a page cap, skipped regions); sanity check by comparing counts or reading the printed version, and investigate any discrepancy.",
+    "how": "Google Docs OCR processed only 10 pages; Acrobat Recognize Text handles full documents.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Scanned records are common; silent truncation can cause missed evidence."
+   }
+  ]
+ },
+ {
+  "id": "2757112326596280879",
+  "url": "https://searchresearch1.blogspot.com/2015/09/how-to-browse-virtual-bookshelf.html",
+  "date": "2015-09-08",
+  "title": "How to browse a virtual bookshelf",
+  "question": "Browse related books online.",
+  "lessons": [
+   {
+    "strategy": "Use catalog metadata on a book page to see other books on the same subject, replicating shelf browsing.",
+    "how": "Google Books 'About this book' subjects and related books.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2108980598209599563",
+  "url": "https://searchresearch1.blogspot.com/2015/11/answer-story-behind-beautiful-white.html",
+  "date": "2015-11-09",
+  "title": "Answer: The story behind a beautiful white flower?",
+  "question": "Identify a flower from photos, then trace its link to zombies and to possible pre-Columbian transfer to Europe.",
+  "lessons": [
+   {
+    "strategy": "Use Google Books for primary-era texts and background, and street-level imagery to locate or corroborate where a photo was taken.",
+    "how": "Books search for quotations; Street View located the same plant photographed months earlier.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Street View hits can place a photograph or confirm its date range."
+   }
+  ]
+ },
+ {
+  "id": "4913555671122154701",
+  "url": "https://searchresearch1.blogspot.com/2015/12/answer-polymaths-adventure.html",
+  "date": "2015-12-07",
+  "title": "Answer: A polymath's adventure",
+  "question": "Identify the inventor of the water-ride amusement park (Paul Boyton), his best-known invention, and details of a river trip.",
+  "lessons": [
+   {
+    "strategy": "Search patent databases for an inventor's name to confirm inventions and claims with primary documents.",
+    "how": "Patents.Google.com search by name.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Patent records give dated primary evidence."
+   },
+   {
+    "strategy": "When a book is not full-text searchable in one place, try another holder or retailer, or a HathiTrust copy, and use search-inside.",
+    "how": "Check Google Books, HathiTrust, Amazon search-inside.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Gets passage-level access to old books."
+   }
+  ]
+ },
+ {
+  "id": "1305323102701228",
+  "url": "https://searchresearch1.blogspot.com/2015/12/answer-how-often-do-we-write-this.html",
+  "date": "2015-12-15",
+  "title": "Answer: How often do we write... this?",
+  "question": "Compare word and phrase frequency over time using corpora (Ngram Viewer).",
+  "lessons": [
+   {
+    "strategy": "Search for the tool or dataset before building your own: a query like [word frequency database] reveals specialist corpora.",
+    "how": "[word frequency database]; BYU corpora; Google Ngram.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Saves time; finds datasets built for the question."
+   },
+   {
+    "strategy": "To find advanced features, search [tool advanced search] or [tool advanced use] for the documentation (such as part-of-speech tags).",
+    "how": "Ngram syntax like word_VERB vs word_NOUN.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4179488718287281581",
+  "url": "https://searchresearch1.blogspot.com/2015/12/updates-todays-doodle-boyton-book.html",
+  "date": "2015-12-17",
+  "title": "Updates:  Today's Doodle, Boyton book, Danish instrument, 2 million page views; short break",
+  "question": "Follow-ups, including old newspapers found via a news archive.",
+  "lessons": [
+   {
+    "strategy": "Digitised newspaper archives give contemporaneous accounts of a person, but a columnist's own description can warn that tall tales need salt.",
+    "how": "Google News Archive search; read context.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Historic newspapers are primary sources for biographical research."
+   }
+  ]
+ },
+ {
+  "id": "7989960330088057615",
+  "url": "https://searchresearch1.blogspot.com/2015/12/best-of-year-and-end-of-paul-boyton-for.html",
+  "date": "2015-12-24",
+  "title": "Best of the year?  And the end of Paul Boyton...  (for the moment)... ",
+  "question": "Year-end post; archive tips about Boyton.",
+  "lessons": [
+   {
+    "strategy": "Use a newspaper archive with OR variants to find an obituary and reveal a different life chapter; transcribed personal letters in an archive collection offer primary sources.",
+    "how": "[\"Paul Boyton\" death OR died] in Google News Archive.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Obituaries and letters for biography."
+   }
+  ]
+ },
+ {
+  "id": "7781401512202413635",
+  "url": "https://searchresearch1.blogspot.com/2016/01/sometimes-you-can-just-download-that.html",
+  "date": "2016-01-15",
+  "title": "Sometimes you can just download that book - Free cultural resources",
+  "question": "Museums and libraries offer free books and image collections.",
+  "lessons": [
+   {
+    "strategy": "Large institutions often publish full catalogs and books free online; follow aggregator lists to discover them.",
+    "how": "Met Publications, Getty, Guggenheim, via OpenCulture.org.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Free primary publications for provenance and art research."
+   }
+  ]
+ },
+ {
+  "id": "8140364978597221046",
+  "url": "https://searchresearch1.blogspot.com/2016/01/answer-when-whither-these-buildings.html",
+  "date": "2016-01-19",
+  "title": "Answer: When & whither these buildings?",
+  "question": "Identify, date and find controversy around buildings from coordinates and sign text; locate a nearby mural and statue.",
+  "lessons": [
+   {
+    "strategy": "Local student or community newspapers can document local controversies, lawsuits and dates; identify the publication type before trusting it.",
+    "how": "Find campus paper, then follow company/contractor and add lawsuit keywords.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Local outlets often cover disputes absent elsewhere."
+   }
+  ]
+ },
+ {
+  "id": "2957247241089276809",
+  "url": "https://searchresearch1.blogspot.com/2016/02/answer-mysteries-at-universities.html",
+  "date": "2016-02-09",
+  "title": "Answer: Mysteries at Universities",
+  "question": "Identify campus oddities from photos: a cat statue, a brick pattern, a Pooh house.",
+  "lessons": [
+   {
+    "strategy": "Cross-source information outside the image (travel records, talk lists) can drastically simplify identification.",
+    "how": "Control-F a home page for the date.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Public schedules reveal where a person was."
+   }
+  ]
+ },
+ {
+  "id": "2119124920715817",
+  "url": "https://searchresearch1.blogspot.com/2016/02/answer-how-to-find-compound-concepts.html",
+  "date": "2016-02-29",
+  "title": "Answer: How to find compound concepts",
+  "question": "Find a half-remembered disease name, a book title and an Alpine region name.",
+  "lessons": [
+   {
+    "strategy": "Use pattern-matching dictionaries for names with known initial letters.",
+    "how": "OneLook: [M* Alps]",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "9058299377046273796",
+  "url": "https://searchresearch1.blogspot.com/2016/03/answer-finding-out-about-technical.html",
+  "date": "2016-03-21",
+  "title": "Answer:  Finding out about a technical conference... ",
+  "question": "Find best paper, past keynotes and other facts about an academic conference.",
+  "lessons": [
+   {
+    "strategy": "Organizations merge, split and rename; follow predecessor events to find older records.",
+    "how": "Read the 'about' page for lineage; check Google Scholar for the name transition.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Entities you research may exist under earlier names."
+   },
+   {
+    "strategy": "To identify a plant or animal, search for the kind of thing plus 'identification' and use a specialist ID tool, filtering by location and colour.",
+    "how": "Wildflower ID site with coordinates and colour filter.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Flora can help date and place photos."
+   },
+   {
+    "strategy": "Check word origins with historical corpora and dictionaries; wrong dates on book records can come from multivolume sets.",
+    "how": "Etymology dictionary, Google Books, Ngram viewer.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Dating hazards in book metadata."
+   }
+  ]
+ },
+ {
+  "id": "7206252411604149830",
+  "url": "https://searchresearch1.blogspot.com/2016/05/answer-in-middle-of-nowhere.html",
+  "date": "2016-05-17",
+  "title": "Answer: In the middle of nowhere? ",
+  "question": "Identify and research an unlabeled site from its coordinates in Greenland.",
+  "lessons": [
+   {
+    "strategy": "Pull weather for a past date from the station's data, and convert units before computing wind chill.",
+    "how": "Station weather data page; conversion and wind-chill calculators.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Weather at time of an event."
+   }
+  ]
+ },
+ {
+  "id": "6675605122190551263",
+  "url": "https://searchresearch1.blogspot.com/2016/06/answer-intriguing-way-lake-can-be.html",
+  "date": "2016-06-27",
+  "title": "Answer: The intriguing way a lake can be dangerous",
+  "question": "Identify a lake disaster killing about 2000 people and its details.",
+  "lessons": [
+   {
+    "strategy": "Go to recognised expert sites (e.g., a geological survey) for in-depth sources, and adopt specialist terms you learn.",
+    "how": "",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2472674461376821786",
+  "url": "https://searchresearch1.blogspot.com/2016/07/answer-finding-connections-between_25.html",
+  "date": "2016-07-25",
+  "title": "Answer: Finding connections between people",
+  "question": "Find relationships between pairs of people, companies and places.",
+  "lessons": [
+   {
+    "strategy": "Search both entities together in one query and open several results in tabs to compare accounts.",
+    "how": "[ Thomas Blake Glover Mitsubishi ]",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Linking people to organizations."
+   }
+  ]
+ },
+ {
+  "id": "122640052981421685",
+  "url": "https://searchresearch1.blogspot.com/2016/11/answer-finding-interesting-uses-for.html",
+  "date": "2016-11-07",
+  "title": "Answer: Finding interesting uses for emoji/Unicode search?",
+  "question": "Find useful cases for searching with emoji or Unicode characters.",
+  "lessons": [
+   {
+    "strategy": "Emoji and non-Latin characters are valid in domain names, creating lookalike or hard-to-search domains.",
+    "how": "Noted registrars selling emoji domains.",
+    "category": "other",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Lookalike domains matter for attribution and phishing analysis."
+   }
+  ]
+ },
+ {
+  "id": "4015141207498276694",
+  "url": "https://searchresearch1.blogspot.com/2016/12/answer-mercury-where.html",
+  "date": "2016-12-06",
+  "title": "Answer: Mercury where?",
+  "question": "Questions on mercury in an emperor's tomb, Lewis and Clark's medicine, the origin of a newspaper name, and a mercury mine park.",
+  "lessons": [
+   {
+    "strategy": "Check environmental and cleanup history for a site through news and agency records.",
+    "how": "Read news article on Superfund listing and cleanup for the park.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Contamination and cleanup history of a location."
+   }
+  ]
+ },
+ {
+  "id": "776466786228755825",
+  "url": "https://searchresearch1.blogspot.com/2016/12/delays-and-knowledge-panels.html",
+  "date": "2016-12-14",
+  "title": "Delays... and Knowledge Panels",
+  "question": "How to use Google Knowledge Panels.",
+  "lessons": [
+   {
+    "strategy": "Knowledge Panels give structured facts for entities; their field labels and linked values are clickable follow-up queries.",
+    "how": "Searched a person's name and clicked on the born/died fields and linked places.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": "Quick entity facts, to be verified against sources."
+   }
+  ]
+ },
+ {
+  "id": "3772865589692144120",
+  "url": "https://searchresearch1.blogspot.com/2016/12/answer-finding-story-could-it-happen.html",
+  "date": "2016-12-21",
+  "title": "Answer: Finding a story? Could it happen like that?",
+  "question": "Find a half-remembered short story, and check whether the physical scenario is plausible.",
+  "lessons": [
+   {
+    "strategy": "Use a descriptive plain-language query of the plot; if that fails, use quoted phrases, library story indexes, site:-restricted searches in text archives, and community forums for lost-item sleuthing.",
+    "how": "Found the story from [short story frozen lake space beneath ice]; listed fallback resources.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Fallback routes for lost works and obscure items."
+   }
+  ]
+ },
+ {
+  "id": "7986911772875687040",
+  "url": "https://searchresearch1.blogspot.com/2017/02/answer-large-numbers-of-ladybugs-and.html",
+  "date": "2017-02-15",
+  "title": "Answer: Large numbers of ladybugs and dogfish?",
+  "question": "Find largest ladybug aggregations, mass die-offs, and largest dogfish school reports.",
+  "lessons": [
+   {
+    "strategy": "Search within a specific site for a topic term, and follow author names and cited papers from a good hit through Scholar to archives and agency repositories.",
+    "how": "site:lostladybug.org swarm; Google Scholar title search; archive.org text.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Citation chasing gets to primary literature and older accounts."
+   },
+   {
+    "strategy": "Historical newspaper quotes cited in agency reviews are a way to find old eyewitness reports.",
+    "how": "Read government review PDFs for quoted newspapers.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7034657817517034291",
+  "url": "https://searchresearch1.blogspot.com/2017/03/answer-scandinavia.html",
+  "date": "2017-03-21",
+  "title": "Answer: Scandinavia? ",
+  "question": "Scandinavia vs Nordic; why drainpipes have wires; why Helsinki has animal plaques.",
+  "lessons": [
+   {
+    "strategy": "Find the municipal or official document explaining a local practice via a blog or secondary page that links to it.",
+    "how": "Followed a blog link to a city planning PDF.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Official local documents settle local-custom claims."
+   }
+  ]
+ },
+ {
+  "id": "42605457692627422",
+  "url": "https://searchresearch1.blogspot.com/2017/03/answer-theres-fly-in-my.html",
+  "date": "2017-03-27",
+  "title": "Answer: There's a fly in my...  ",
+  "question": "Why urinals have insects etched in; how waterless urinals work; evaluate scary phone pop-up; translate Norwegian tram sign.",
+  "lessons": [
+   {
+    "strategy": "Use Google Patents to date an idea and trace its history; patents include prior-art background.",
+    "how": "Search [waterless urinal] in Google Patents.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Patents document who invented what and when."
+   }
+  ]
+ },
+ {
+  "id": "3779820619393480097",
+  "url": "https://searchresearch1.blogspot.com/2017/04/answer-is-that-true.html",
+  "date": "2017-04-17",
+  "title": "Answer: Is that true?",
+  "question": "Check three claims: single-ovary sharks, tinnunculite mineral, Science and Nature merging journal.",
+  "lessons": [
+   {
+    "strategy": "Consult authoritative registries (mineral database) when Wikipedia seems suspicious, and read comment threads for experts' summaries.",
+    "how": "Mindat page checked.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Check the domain registry that decides naming or status."
+   }
+  ]
+ },
+ {
+  "id": "3775841610285508789",
+  "url": "https://searchresearch1.blogspot.com/2017/06/answer-nautical-mysteries.html",
+  "date": "2017-06-05",
+  "title": "Answer: Nautical mysteries?",
+  "question": "Check odd claims: whales in Lake Superior, ships in the air, a Swiss navy.",
+  "lessons": [
+   {
+    "strategy": "Check against a military or country-profile reference when asked about unusual institutions.",
+    "how": "Wikipedia and GlobalSecurity.org.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "269019790412637150",
+  "url": "https://searchresearch1.blogspot.com/2017/06/search-results-sorted-by-date.html",
+  "date": "2017-06-15",
+  "title": "Search results sorted by date? ",
+  "question": "Order or date-restrict results within one site.",
+  "lessons": [
+   {
+    "strategy": "A site's archive index is the simplest route to chronological order.",
+    "how": "Use blog archive sidebar.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8017225576186207504",
+  "url": "https://searchresearch1.blogspot.com/2017/02/benjamin-franklin-problem-of-18th.html",
+  "date": "2017-02-28",
+  "title": "Benjamin Franklin / the problem of 18th century fake news / ladybugs",
+  "question": "A historical forged news supplement and where its analysis can be found.",
+  "lessons": [
+   {
+    "strategy": "Historical disinformation can be traced through national archive editions and annotated scholarly papers (Founders Online) and period reprints in Google Books that show how a fabricated item spread.",
+    "how": "Founders Online essay; Google Books reprints.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Shows forged press has long precedent and where editorial notes expose it."
+   }
+  ]
+ },
+ {
+  "id": "281751901012494279",
+  "url": "https://searchresearch1.blogspot.com/2017/06/answer-whats-difficult-for-you-to-find.html",
+  "date": "2017-06-19",
+  "title": "Answer: What's difficult for YOU to find? ",
+  "question": "What kinds of research tasks do readers find hard, and why?",
+  "lessons": [
+   {
+    "strategy": "For business, genealogical and chemical questions, accept that the best data is often held by a specific provider and may be paywalled; free sources involve tradeoffs.",
+    "how": "Identify the data owner/aggregator for the domain instead of repeating general web queries.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Corporate and records research depends on knowing which database holds the data."
+   }
+  ]
+ },
+ {
+  "id": "6741992179883839330",
+  "url": "https://searchresearch1.blogspot.com/2017/07/answer-important-plant-thats-now-extinct.html",
+  "date": "2017-07-10",
+  "title": "Answer: An important plant that's now extinct? ",
+  "question": "What was the extinct, valuable Roman plant, and what could substitute for its flavor?",
+  "lessons": [
+   {
+    "strategy": "Archaic meanings of modern words can hide old sources: restrict book searches to a pre-modern date range to find period usage.",
+    "how": "Google Books with a date filter for 'laser' before 1900 found historical lexicons.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Date-bounded book search helps with historical documents using older vocabulary."
+   }
+  ]
+ },
+ {
+  "id": "8906133739215999492",
+  "url": "https://searchresearch1.blogspot.com/2017/08/answer-questions-about-yucatan-1000.html",
+  "date": "2017-08-17",
+  "title": "Answer:  Questions about the Yucat\u00e1n?  (#1000)  ",
+  "question": "Patterns of Yucat\u00e1n cenotes, Quintana Roo naming, statehood date, and the chewing-gum tree.",
+  "lessons": [
+   {
+    "strategy": "Trace a surname through a genealogy site and the parents' lines to explain an unusual name's origin.",
+    "how": "Search the mother's name directly to land on a genealogy page.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Genealogy sites supply family lineage for people research."
+   }
+  ]
+ },
+ {
+  "id": "6551759028691347136",
+  "url": "https://searchresearch1.blogspot.com/2017/11/answer-what-causes-such-crazy-cone-and.html",
+  "date": "2017-11-23",
+  "title": "Answer: What causes such crazy cone and flower production? ",
+  "question": "Why do stressed pines produce abnormal cone crops, and does this happen in other plants?",
+  "lessons": [
+   {
+    "strategy": "Use Google Scholar for technical questions needing authoritative references.",
+    "how": "Repeated the plant query in Scholar and found journal articles.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Peer-reviewed sources corroborate web claims."
+   }
+  ]
+ },
+ {
+  "id": "4895501867625387350",
+  "url": "https://searchresearch1.blogspot.com/2018/02/answer-how-much-did-this-menu-item-cost.html",
+  "date": "2018-02-21",
+  "title": "Answer: How much did this menu item cost? ",
+  "question": "Find 1950s New York prices for obscure dishes.",
+  "lessons": [
+   {
+    "strategy": "To find historical prices, locate primary artifacts (menus) and use a numeric year range plus a quoted phrase.",
+    "how": "menu 1950..1960 \"broiled liver pudding\"; then site:menus.nypl.org without quotes for broader matches.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finding period documents via a digitized archive and date-range query."
+   },
+   {
+    "strategy": "Use a newspaper archive's hit-count timeline to see when a phrase was in use, restricting the date span, and check other eras when your target era is empty.",
+    "how": "Newspapers.com search across 1842-1970 with the bar chart of counts.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Shows when a term or practice was current and gives dated clippings."
+   },
+   {
+    "strategy": "Google Books date-restricted search and overview articles on decades help with period context.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Historical context research."
+   }
+  ]
+ },
+ {
+  "id": "2187490829514144005",
+  "url": "https://searchresearch1.blogspot.com/2018/03/excellent-research-tool-wayback-machine.html",
+  "date": "2018-03-09",
+  "title": "Excellent research tool -- the Wayback Machine browser extension  ",
+  "question": "Recovering 404 pages.",
+  "lessons": [
+   {
+    "strategy": "When a page returns 404 and the search engine cache fails, check the Internet Archive; a browser extension offers the archived version automatically.",
+    "how": "Wayback Machine extension for Chrome, Firefox, Safari; also cache: operator when it still existed.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Recovering deleted web pages is routine for investigators."
+   }
+  ]
+ },
+ {
+  "id": "8837631425825489259",
+  "url": "https://searchresearch1.blogspot.com/2018/06/answer-seed-dispersal-mechanisms-for.html",
+  "date": "2018-06-15",
+  "title": "Answer: Seed dispersal mechanisms for giant seeds? (And search strategies)",
+  "question": "Dispersal of avocado seeds and finding the earliest illustration of something.",
+  "lessons": [
+   {
+    "strategy": "To find the earliest depiction of something, combine several routes: object history in Wikipedia and its references, age-implying words (antique, engraving), Google Books date-limited, 'earliest publication', and chase citations to find the underlying art.",
+    "how": "Google Books restricted to the 19th century; 'earliest publication X'; follow citations in scholarly papers.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Dating first appearances of an image or object."
+   },
+   {
+    "strategy": "When the source is not scanned, search for papers that cite it; they may reproduce the illustration.",
+    "how": "Search the old work's title plus the object.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Secondary literature as route to primary material."
+   }
+  ]
+ },
+ {
+  "id": "8531472280833277256",
+  "url": "https://searchresearch1.blogspot.com/2018/07/answer-how-do-you-plot-out-data-by.html",
+  "date": "2018-07-22",
+  "title": "Answer:  How do you plot out data by region? The case of regional boundaries.",
+  "question": "Map median income by metropolitan statistical area.",
+  "lessons": [
+   {
+    "strategy": "Break a mapping task into data, boundaries and visualization tool; find each separately and join them on a shared geographic code.",
+    "how": "Search government statistical tables with intext:; search cartographic boundary KML files; merge on GEOID.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Joining datasets with boundary files."
+   }
+  ]
+ },
+ {
+  "id": "485815757367924900",
+  "url": "https://searchresearch1.blogspot.com/2018/08/answer-mystery-of-salzburg-stream-does.html",
+  "date": "2018-08-02",
+  "title": "Answer: The Mystery of the Salzburg Stream--does it flow uphill?",
+  "question": "Why a stream appears to flow into a hill.",
+  "lessons": [
+   {
+    "strategy": "Use official city and local-news sites plus historic maps with cross-sections to explain engineering features.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7513224645623124986",
+  "url": "https://searchresearch1.blogspot.com/2018/09/new-data-set-search-mode.html",
+  "date": "2018-09-06",
+  "title": "New: Data Set Search Mode ",
+  "question": "Google Dataset Search.",
+  "lessons": [
+   {
+    "strategy": "Use a dedicated dataset search engine and read dataset metadata; quality depends on publisher metadata; Ctrl-F does not search whole lazy-loaded lists.",
+    "how": "Google Dataset Search with site: restrictions.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Locating public datasets."
+   }
+  ]
+ },
+ {
+  "id": "3012476781823911626",
+  "url": "https://searchresearch1.blogspot.com/2018/10/answer-how-can-i-find-lists-of-things.html",
+  "date": "2018-10-24",
+  "title": "Answer:  How can I find lists of things?  ",
+  "question": "A general way to get a complete set of items in a category (artists, novels, clans, trees, prime ministers).",
+  "lessons": [
+   {
+    "strategy": "Wikipedia Category pages are less contested than articles and so slightly less prone to vandalism; they are a handy sweep for members of a class.",
+    "how": "Search for the category name, or use the category link in an article footer.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "A fast starting set, to be verified against primary sources."
+   }
+  ]
+ },
+ {
+  "id": "3676206023926080631",
+  "url": "https://searchresearch1.blogspot.com/2018/11/answer-what-and-why-are-thanksgiving.html",
+  "date": "2018-11-28",
+  "title": "Answer:  What and why are Thanksgiving traditions?  ",
+  "question": "Which countries have Thanksgiving-like holidays, their traditions, and associated songs.",
+  "lessons": [
+   {
+    "strategy": "For historical angles, go to archive-minded sources: scanned books and a national library site often hold material ordinary web search misses.",
+    "how": "Google Books with a quoted phrase; [topic site:loc.gov]; also check Wikipedia for breadth and open several results in parallel tabs.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "site: restriction to an archive reveals primary and historical material."
+   }
+  ]
+ },
+ {
+  "id": "8395151947237323268",
+  "url": "https://searchresearch1.blogspot.com/2019/02/answer-whats-story-of-these-ruined.html",
+  "date": "2019-02-20",
+  "title": "Answer: What's the story... of these ruined buildings?",
+  "question": "Identify and research a ruined resort seen in a drone video.",
+  "lessons": [
+   {
+    "strategy": "Search historical newspaper and book collections for both the older name and the later name, since mentions cluster by period.",
+    "how": "Library of Congress Chronicling America and the newspaper mode of Google Books; quoted names for each era.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Name changes over time can hide records unless each variant is searched."
+   },
+   {
+    "strategy": "Look beyond web search for a product or business: marketplaces (eBay listings) and collectibles surface labels, dates and photos of defunct manufacturers.",
+    "how": "Search the brand name on an auction site; read seller descriptions and family notes.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Marketplace listings are an unusual source of dated physical evidence."
+   }
+  ]
+ },
+ {
+  "id": "7870499255248177115",
+  "url": "https://searchresearch1.blogspot.com/2019/04/answer-what-are-paintings-of-things.html",
+  "date": "2019-04-09",
+  "title": "Answer: What are paintings of things that are NOT the things they depict?",
+  "question": "Find the name for a style of composite-object portraits.",
+  "lessons": [
+   {
+    "strategy": "A word you want may not exist; informal coinages can still be searchable. Wildcard-capable word tools help find patterns where the main engine does not.",
+    "how": "OneLook reverse dictionary and wildcard patterns (e.g. words ending in -esque).",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8776294290334648905",
+  "url": "https://searchresearch1.blogspot.com/2019/05/answer-more-questions-while-traveling.html",
+  "date": "2019-05-01",
+  "title": "Answer: More questions while traveling...?  ",
+  "question": "Geolocate a mountain-view photo, identify a flower, name a window shape and a term for a former church.",
+  "lessons": [
+   {
+    "strategy": "Use specialized identification apps in the field (plant ID) when general tools are fussy.",
+    "how": "A plant-identification phone app (PlantSnap in this case).",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5632809015079973270",
+  "url": "https://searchresearch1.blogspot.com/2019/05/answer-whats-story-with-these-things.html",
+  "date": "2019-05-15",
+  "title": "Answer:  What's the story with these things?",
+  "question": "Identify a harbor crane and a landmark building with a rooftop angel in Glasgow, and research their stories.",
+  "lessons": [
+   {
+    "strategy": "Regional newspaper archives, including paid or login ones, can document a building's original use; ask other researchers for lateral ideas.",
+    "how": "British Newspaper Archive (free to search, login to view).",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Period newspapers date and describe ownership and use."
+   }
+  ]
+ },
+ {
+  "id": "5405067050788856403",
+  "url": "https://searchresearch1.blogspot.com/2019/07/answer-part-2-what-do-we-know-about.html",
+  "date": "2019-07-06",
+  "title": "Answer (Part 2):  What DO we know about history, math, and geography? ",
+  "question": "Credible studies of public knowledge of math and geography (Part 2).",
+  "lessons": [
+   {
+    "strategy": "International comparison studies and independent surveys give an external yardstick for a country-level claim; reputable aggregators (such as a research center) pool multiple datasets.",
+    "how": "Follow citations to the OECD or national assessment and a polling-based survey.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5998026711540076447",
+  "url": "https://searchresearch1.blogspot.com/2019/11/answer-wheres-this-lobster-from-whats.html",
+  "date": "2019-11-04",
+  "title": "Answer: Where's this lobster from?  What's the story?  ",
+  "question": "Find the source of a lobster engraving and the backstory of that source.",
+  "lessons": [
+   {
+    "strategy": "Finding an original, complete scan of historical illustrations can be hard even when many copies exist.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Provenance tracing for old images may stop at reproductions."
+   }
+  ]
+ },
+ {
+  "id": "162835657794295503",
+  "url": "https://searchresearch1.blogspot.com/2019/11/answer-whered-river-go-whats-logo.html",
+  "date": "2019-11-27",
+  "title": "Answer:  Where'd the river go? What's the logo?",
+  "question": "Why was a river in Seville cut off, and what does the NO8DO logo mean?",
+  "lessons": [
+   {
+    "strategy": "For a change to the landscape, look for old and archival maps, then use a Wikipedia article's historical map and its named features as search terms.",
+    "how": "Searched [ Expo 92 Tap\u00f3n de San Jeronimo ]; found newspaper archive and local history site.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Dating physical changes uses archival maps and period news coverage."
+   }
+  ]
+ },
+ {
+  "id": "1544970956939732997",
+  "url": "https://searchresearch1.blogspot.com/2019/12/why-connected-people-are-also-better.html",
+  "date": "2019-12-03",
+  "title": "Why connected people are also better searchers!  ",
+  "question": "How personal networks and writing improve research.",
+  "lessons": [
+   {
+    "strategy": "Cultivate a network of people you can ask; they surface sources you would not think to look for.",
+    "how": "",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Trusted contacts and experts are a research asset."
+   },
+   {
+    "strategy": "Local historical societies and libraries hold archival photos and records not online; contact them directly.",
+    "how": "Search for a county historical society, then phone or visit.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Local archives hold records not indexed by search engines."
+   }
+  ]
+ },
+ {
+  "id": "9059099781698299946",
+  "url": "https://searchresearch1.blogspot.com/2020/01/dataset-search-is-out-of-beta.html",
+  "date": "2020-01-24",
+  "title": "Dataset Search is out of Beta!",
+  "question": "Announcement of Google Dataset Search.",
+  "lessons": [
+   {
+    "strategy": "Use a dataset-specific search engine with filters for update date, format, usage rights and free access to find open data.",
+    "how": "Google Dataset Search; autocompletion shows what others search for.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Finding public datasets for analysis and verification."
+   }
+  ]
+ },
+ {
+  "id": "5313751468061870385",
+  "url": "https://searchresearch1.blogspot.com/2020/02/answer-where-is-this-place-where-do.html",
+  "date": "2020-02-07",
+  "title": "Answer: Where is this place? Where do the people live?",
+  "question": "Identify an island group from a satellite image, a local cooking method, and where emigrants live.",
+  "lessons": [
+   {
+    "strategy": "Clarify what a question means (emigrants vs. descendants) before searching; follow Wikipedia links to validate.",
+    "how": "[ emigration Azores ].",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Diaspora research needs clear definitions."
+   }
+  ]
+ },
+ {
+  "id": "2384133361290819404",
+  "url": "https://searchresearch1.blogspot.com/2020/04/answer-what-are-names.html",
+  "date": "2020-04-15",
+  "title": "Answer:  What are the names?  ",
+  "question": "Identify things whose names are not what you assume (people-like names, pen names, symbols).",
+  "lessons": [
+   {
+    "strategy": "A name may refer to something other than what you expect (a seamount, a pen name used by many authors); dig one step further before assuming identity.",
+    "how": "Query the name, then read Wikipedia and Google Scholar for the referent",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Pseudonyms and shared bylines are classic identity traps in person research."
+   }
+  ]
+ },
+ {
+  "id": "3217876732811391066",
+  "url": "https://searchresearch1.blogspot.com/2020/06/answer-why-do-beans-and-peas-grow-this.html",
+  "date": "2020-06-17",
+  "title": "Answer: Why do beans and peas grow this way?  ",
+  "question": "How twining plants find supports; a vocabulary-discovery exercise.",
+  "lessons": [
+   {
+    "strategy": "To find who coined a term, search the term plus 'coined'.",
+    "how": "[<term> coined]",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6035223921791383260",
+  "url": "https://searchresearch1.blogspot.com/2020/10/answer-how-are-kelp-forests-doing.html",
+  "date": "2020-10-21",
+  "title": "Answer: How are the kelp forests doing? ",
+  "question": "Assess the health of California kelp forests and find multiyear data.",
+  "lessons": [
+   {
+    "strategy": "To find long-term data, follow scientific papers' data links and agency survey pages, then search regionally; notice what is missing (a paper covered only the north).",
+    "how": "[kelp health California] then [kelp health southern California]",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Check geographic or temporal gaps in coverage."
+   }
+  ]
+ },
+ {
+  "id": "8455701810433551352",
+  "url": "https://searchresearch1.blogspot.com/2020/11/searchresearch-11420-looking-for-data.html",
+  "date": "2020-11-04",
+  "title": "SearchResearch (11/4/20):  Looking for data?  Here are 3 Google data set sources",
+  "question": "Three Google tools for finding datasets.",
+  "lessons": [
+   {
+    "strategy": "Use dataset search for breadth, a curated explorer for visualization, and a structured entity graph for depth and programmatic access; go to dataset providers' pages for metadata.",
+    "how": "Google Dataset Search, Public Data Explorer, Data Commons (Sheets add-on, APIs)",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finding official and statistical datasets for claims and context."
+   }
+  ]
+ },
+ {
+  "id": "287907665294194817",
+  "url": "https://searchresearch1.blogspot.com/2021/01/answer-what-else-falls-from-sky.html",
+  "date": "2021-01-14",
+  "title": "Answer: What else falls from the sky?",
+  "question": "When did people accept that rocks fall from the sky; credible cases of fish rain; where diamonds rain.",
+  "lessons": [
+   {
+    "strategy": "To find when a belief changed, look for histories of the idea and for documents marking the first expression, the triggering event and the consolidation of acceptance.",
+    "how": "[ people believe in meteors ] then [ history of meteorites ]; Wikipedia, Smithsonian.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Dating shifts in knowledge or official acknowledgement uses the same milestone-hunting."
+   }
+  ]
+ },
+ {
+  "id": "8997091498900730285",
+  "url": "https://searchresearch1.blogspot.com/2021/01/new-series-how-to-find-anything-1-how.html",
+  "date": "2021-01-18",
+  "title": "New Series:  How to Find... anything.  #1: How to find Do-it-yourself information ",
+  "question": "Searching for how-to / DIY information.",
+  "lessons": [
+   {
+    "strategy": "Look across media types (PDF manuals, schematics in image search, video, books) and include exact model numbers or versions so results match your device.",
+    "how": "[ repair manual PDF Cuisinart blender ], Google Books, image search for schematics.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8840427829295038635",
+  "url": "https://searchresearch1.blogspot.com/2021/02/answer-two-difficult-to-find-objects.html",
+  "date": "2021-02-17",
+  "title": "Answer: Two difficult to find objects?  ",
+  "question": "Find a full-view copy of a 1939 anthology; identify a 'latchet' fastener.",
+  "lessons": [
+   {
+    "strategy": "The Internet Archive holds full-view scans of books beyond what Google Books or HathiTrust show; search with quoted exact title plus author.",
+    "how": "Quoted title and subtitle plus Maugham.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Archive.org is a primary repository for out-of-print texts and scans."
+   }
+  ]
+ },
+ {
+  "id": "2603801200398549779",
+  "url": "https://searchresearch1.blogspot.com/2021/03/answer-epidemic-historical-context.html",
+  "date": "2021-03-22",
+  "title": "Answer: Epidemic historical context? ",
+  "question": "Epidemic history questions: jet injectors, first smallpox campaign, why yellow fever left New York.",
+  "lessons": [
+   {
+    "strategy": "Curated timelines from institutions give a quick map of an area's milestones.",
+    "how": "History of Vaccines timeline.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4016849311801480550",
+  "url": "https://searchresearch1.blogspot.com/2021/03/four-tricks-you-need-to-know-to-read-on.html",
+  "date": "2021-03-26",
+  "title": "Four tricks you need to know to read on Google Books",
+  "question": "Interface tips for Google Books.",
+  "lessons": [
+   {
+    "strategy": "Filter Google Books to Full view or free eBooks through the Advanced search to restrict to fully readable texts.",
+    "how": "Books advanced search view options.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Know which scans are fully readable before building evidence on them."
+   }
+  ]
+ },
+ {
+  "id": "7157382059664426252",
+  "url": "https://searchresearch1.blogspot.com/2021/06/answer-whats-your-story-of.html",
+  "date": "2021-06-02",
+  "title": "Answer: What's your story of SearchResearch? ",
+  "question": "Reader stories of searches and resources.",
+  "lessons": [
+   {
+    "strategy": "Library of Congress offers free webinars and a researcher toolbox on finding primary sources and verifying photographs.",
+    "how": "LOC.gov webinars; mystery photo of Grant pages.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Institutional guides to photo and primary-source verification."
+   },
+   {
+    "strategy": "HathiTrust often has full-view documents that Google Books lacks, and if a book is restricted, other books with the same information may be readable.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Check alternative repositories for restricted texts."
+   },
+   {
+    "strategy": "Newspapers and periodical archives complement book searches for history.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3645602407171436902",
+  "url": "https://searchresearch1.blogspot.com/2021/07/answer-all-about-bonaire.html",
+  "date": "2021-07-17",
+  "title": "Answer: All about Bonaire? ",
+  "question": "Place name meaning, dominant trees, earliest images, flamingo origins on Bonaire.",
+  "lessons": [
+   {
+    "strategy": "Prefer local official or community sources for place-name etymology and note when multiple explanations coexist.",
+    "how": "[ what does Slagbaai mean ]; national park page.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Read widely: material found while researching one question (an early map) can answer another; check Google Books for historical texts.",
+    "how": "1513 map found while reading about trees.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Early maps and histories serve as historical evidence."
+   }
+  ]
+ },
+ {
+  "id": "7486497668199617618",
+  "url": "https://searchresearch1.blogspot.com/2021/08/how-to-find-anything-3-part-1-news-and.html",
+  "date": "2021-08-03",
+  "title": "How to find anything #3 (part 1/3):  News and Late Breaking Information",
+  "question": "How Google surfaces news and breaking information.",
+  "lessons": [
+   {
+    "strategy": "News sources are crawled faster than ordinary pages, so use the News tab or Top stories for breaking events; news source access depends on subscriptions.",
+    "how": "News tab, news.google.com.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Breaking-event search relies on news indexes."
+   }
+  ]
+ },
+ {
+  "id": "922457518601397301",
+  "url": "https://searchresearch1.blogspot.com/2021/08/answer-what-do-you-do-to-find-high.html",
+  "date": "2021-08-16",
+  "title": "Answer: What do you do to find high quality news content? (part 1)",
+  "question": "Readers' practices for finding quality news.",
+  "lessons": [
+   {
+    "strategy": "Use feed aggregators and RSS to track curated sources; use Wikipedia's current events portal for dated event lists.",
+    "how": "Feedly, Netvibes; Wikipedia Current events portal with archive.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Portal archives help date events."
+   }
+  ]
+ },
+ {
+  "id": "2193094811580820158",
+  "url": "https://searchresearch1.blogspot.com/2021/10/answer-are-these-documentaries.html",
+  "date": "2021-10-27",
+  "title": "Answer: Are these documentaries difficult to find?",
+  "question": "Find online copies of older documentaries and films.",
+  "lessons": [
+   {
+    "strategy": "Use aggregators that track availability across many outlets, and library services such as Kanopy via a library card.",
+    "how": "JustWatch (set country), Kanopy through library or university login.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Licensed film archives and library access can supply otherwise unavailable media."
+   },
+   {
+    "strategy": "Mine clues from anywhere, including video comments and archived personal pages, and verify them. A misremembered title was corrected by search spell-correction.",
+    "how": "Followed the creator through LinkedIn to a defunct site recovered in the Internet Archive.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Wayback captures recover dead pages and leads on the people behind content."
+   }
+  ]
+ },
+ {
+  "id": "7808809732820014218",
+  "url": "https://searchresearch1.blogspot.com/2021/11/lessons-why-is-carquinez-strait-so.html",
+  "date": "2021-11-19",
+  "title": "Lessons:  Why is the Carquinez Strait so undeveloped? ",
+  "question": "Lessons from the Carquinez Strait counterfactual research.",
+  "lessons": [
+   {
+    "strategy": "Keep your university or library login, since libraries and universities often give free access to paid archives such as Newspapers.com.",
+    "how": "Library portal access.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Subscription archives matter for historical research."
+   }
+  ]
+ },
+ {
+  "id": "1962935826721377618",
+  "url": "https://searchresearch1.blogspot.com/2021/12/answer-whats-that-group-of-animals.html",
+  "date": "2021-12-01",
+  "title": "Answer: What's that group of animals called?",
+  "question": "Identify the term for animal group names and verify origins of examples.",
+  "lessons": [
+   {
+    "strategy": "Ngram viewer and archival newspapers show when a phrase actually entered use, helping test whether a popular term is old or recently coined.",
+    "how": "Compared phrase frequencies and found earliest Google Books and newspaper uses.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Dates the first appearance of a phrase or claim."
+   }
+  ]
+ },
+ {
+  "id": "8669203764099122691",
+  "url": "https://searchresearch1.blogspot.com/2021/12/update-whats-that-group-of-animals.html",
+  "date": "2021-12-03",
+  "title": "Update: What's that group of animals called? ",
+  "question": "Follow-up to locate original text of a 1486 book and a transcription.",
+  "lessons": [
+   {
+    "strategy": "If a scan seems to lack the content, check other scans (HathiTrust, Internet Archive); scans differ in legibility and page numbering.",
+    "how": "Compared Google Books, HathiTrust and Internet Archive copies.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Different scans of the same item can fill gaps."
+   }
+  ]
+ },
+ {
+  "id": "6020261069937763289",
+  "url": "https://searchresearch1.blogspot.com/2022/01/image-identification-is-great-when-it.html",
+  "date": "2022-01-07",
+  "title": "Image identification is great, when it works.  ",
+  "question": "Limits of reverse image search for identifying living things.",
+  "lessons": [
+   {
+    "strategy": "Never rely on image matching alone for safety-critical identifications such as mushrooms; know the tool limits.",
+    "how": "Warned about mushroom ID requiring spores and gills.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Automated matches are leads, not findings."
+   },
+   {
+    "strategy": "Rankings reflect visual similarity rather than accuracy, so treat the list as candidates to verify.",
+    "how": "Observed ranked lists without certainty.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Same caution applies to face or object matching."
+   }
+  ]
+ },
+ {
+  "id": "5458433009530533628",
+  "url": "https://searchresearch1.blogspot.com/2022/01/answer-new-year-new-challenge-about.html",
+  "date": "2022-01-12",
+  "title": "Answer: A new year, a new Challenge about parakeets!",
+  "question": "Find a depiction of an extinct bird drawn from life.",
+  "lessons": [
+   {
+    "strategy": "Use exact-match quotes on variant names and date-limit Google Books to pre-1918 to find period sources; modern scientific names miss historic texts.",
+    "how": "Searched [\"Carolina Parrot\"] in Google Books.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Taxonomic and place names have changed over time."
+   }
+  ]
+ },
+ {
+  "id": "1531684737246528709",
+  "url": "https://searchresearch1.blogspot.com/2022/01/how-to-find-downloadable-books-in.html",
+  "date": "2022-01-18",
+  "title": "How to find downloadable books in Google Books",
+  "question": "Find downloadable scans of all volumes of a historic book.",
+  "lessons": [
+   {
+    "strategy": "In Google Books, filter to Full view, open a volume, clear the query, choose Other editions, then More, and filter by Download available to surface downloadable PDF scans not otherwise visible.",
+    "how": "Sequence of Full view filter, Other editions, Download available.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Gets primary-source books for offline study."
+   }
+  ]
+ },
+ {
+  "id": "3546956903975085883",
+  "url": "https://searchresearch1.blogspot.com/2022/01/how-to-find-anything-4-part-23-news-and.html",
+  "date": "2022-01-28",
+  "title": "How to find anything #4 (part 2/3): News and Late Breaking Information - how to keep track",
+  "question": "Organize and preserve news sources during research.",
+  "lessons": [
+   {
+    "strategy": "Links go stale, so save important pages as PDF or MHT with the URL and date.",
+    "how": "Print to PDF or save web page complete.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Preserving evidence before it disappears or goes behind a paywall."
+   },
+   {
+    "strategy": "Use Wikipedia lists of newspapers, news sites and TV news by country to find local sources, and reader mode to cut clutter.",
+    "how": "Wikipedia lists; browser Reader Mode.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finds local outlets in any country."
+   }
+  ]
+ },
+ {
+  "id": "6605659115583098902",
+  "url": "https://searchresearch1.blogspot.com/2022/02/how-to-find-anything-5-assessing.html",
+  "date": "2022-02-14",
+  "title": "How to find anything #5:  (part 3/3) Assessing Credibility of News Sources ",
+  "question": "Assess credibility of news sources.",
+  "lessons": [
+   {
+    "strategy": "Wikipedia's current events portal gives a low-commentary overview with archives back to 1994.",
+    "how": "Portal archive.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5796557025425718421",
+  "url": "https://searchresearch1.blogspot.com/2022/02/answer-how-can-i-search-over-audio.html",
+  "date": "2022-02-23",
+  "title": "Answer: How can I search over audio?",
+  "question": "Search across podcasts and audio, transcribe recordings and find specific sounds.",
+  "lessons": [
+   {
+    "strategy": "Consider coverage: compare several engines and use specialized ones (podcast search tools such as ListenNotes) because general engines miss content; use quotes to tighten large result sets.",
+    "how": "Compared Google, Bing, DuckDuckGo with CastBox, Audioburst, Listen Notes.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Specialist indexes cover material general search misses."
+   },
+   {
+    "strategy": "To search your own recordings, transcribe them with speech recognition (Video Indexer, uploading to YouTube for captions, or services such as Otter or HappyScribe), checking language support.",
+    "how": "Convert to mp3, upload to a transcription service.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Transcribing interviews and recordings makes them keyword searchable."
+   },
+   {
+    "strategy": "For sounds, search curated collections and the Internet Archive audio section.",
+    "how": "[cartoon sound effects], Internet Archive Audio.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1962263740282850611",
+  "url": "https://searchresearch1.blogspot.com/2022/05/answer-why-in-new-orleans.html",
+  "date": "2022-05-20",
+  "title": "Answer: Why... in New Orleans?",
+  "question": "Why do steamboat smokestacks have ornate tops, why purple/gold/green, and why so many fleur-de-lis in New Orleans?",
+  "lessons": [
+   {
+    "strategy": "Historical patent search can test claims about technology of a period, for instance showing a device was well known before a date.",
+    "how": "Google Patents query with a 'before' priority-date limit, e.g. spark arrestor steamboat before 1890.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Patents give dated, documented evidence of when an invention or design existed."
+   }
+  ]
+ },
+ {
+  "id": "8003157396818847973",
+  "url": "https://searchresearch1.blogspot.com/2022/09/hint-can-you-find-characters-from-moby.html",
+  "date": "2022-09-21",
+  "title": "Hint 1: Can you find the characters from Moby Dick in other places?",
+  "question": "Clarifying and hinting at how to find other works of fiction that use the names Starbuck or Queequeg.",
+  "lessons": [
+   {
+    "strategy": "Look at the structured data that feeds Wikipedia boxes and sections: sections like cultural references and navigation boxes point to related works, and the underlying Wikidata item offers more.",
+    "how": "Find the Wikidata link on a Wikipedia page and open the item.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Wikidata links entities across languages and datasets."
+   }
+  ]
+ },
+ {
+  "id": "1242830572579375889",
+  "url": "https://searchresearch1.blogspot.com/2022/11/answer-missing-building-in-park.html",
+  "date": "2022-11-04",
+  "title": "Answer: A missing building in the park?",
+  "question": "Given only coordinates in a Berkeley park, work out what building once stood there and who designed it, then find nearby works by the same architect.",
+  "lessons": [
+   {
+    "strategy": "Search a newspaper archive with the quoted name of the structure to build a dated timeline of construction, use and demolition, and note what the coverage does not include.",
+    "how": "Newspapers.com query for the clubhouse name; recorded clippings by year and page.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Dated press clippings reconstruct the history of a site."
+   }
+  ]
+ },
+ {
+  "id": "6125505759878670526",
+  "url": "https://searchresearch1.blogspot.com/2023/02/answer-musicians-travels-how-did-they.html",
+  "date": "2023-02-01",
+  "title": "Answer: Musicians travels--how did they get from A to B?",
+  "question": "How did Chopin and Bach make their historic long journeys?",
+  "lessons": [
+   {
+    "strategy": "For historical details of a person's movements, go to biographies and period books rather than only the open web; searching inside books surfaces travel specifics that web pages omit.",
+    "how": "Google Books search for a biography, then search-inside-the-book for a place name (e.g. a port city); read the subject's own memoir, available via HathiTrust or Project Gutenberg.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Reconstructing a person's past movements and logistics from primary and secondary print sources."
+   }
+  ]
+ },
+ {
+  "id": "1229773642571838395",
+  "url": "https://searchresearch1.blogspot.com/2023/03/answer-what-do-these-everyday-symbols.html",
+  "date": "2023-03-15",
+  "title": "Answer: What do these everyday symbols mean? ",
+  "question": "What do everyday symbols and icons mean?",
+  "lessons": [
+   {
+    "strategy": "For standardized symbols, trace the identification to the governing standard (IEC/ISO catalogs) and use the standards' public symbol browsers, which distinguish subtly different icons with different meanings.",
+    "how": "Search image result to a Wikipedia article on power symbols, then the cited IEC/ISO symbol numbers; browse the ISO online browsing platform.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Authoritative identification of safety/regulatory markings on equipment."
+   }
+  ]
+ },
+ {
+  "id": "4072804304227914382",
+  "url": "https://searchresearch1.blogspot.com/2023/03/rivers-ultimately-flow-to-sea.html",
+  "date": "2023-03-29",
+  "title": "Answer: What do you call the sediment that blocks a river flowing to the sea?",
+  "question": "What is the pile of sediment that blocks a river mouth called?",
+  "lessons": [
+   {
+    "strategy": "Once you have the technical term, scholarly search engines return specialist literature that answers consequence questions; add a context word to steer toward the right subfield.",
+    "how": "Google Scholar query [river mouth bar estuary changes]; read papers on a named example and follow their cited work.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Moving from the general web to scholarly literature on a topic."
+   }
+  ]
+ },
+ {
+  "id": "6049487382799839818",
+  "url": "https://searchresearch1.blogspot.com/2023/04/using-llms-to-find-amazing-words-that.html",
+  "date": "2023-04-01",
+  "title": "Using LLMs to find amazing words that fit a pattern ... or, ChatGPT, Bard, and cottagecore",
+  "question": "Using LLMs to find words that fit a pattern (-core aesthetics)",
+  "lessons": [
+   {
+    "strategy": "Build up an LLM conversation in small steps (define the term, ask for examples, ask for more, ask for N more) and then verify each returned item independently, since LLMs may fabricate and may misread the pattern you asked for.",
+    "how": "Sequence of four prompts; compare two different chatbots; confirm terms on the web.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Iterative prompting plus verification for any LLM-generated lead list."
+   },
+   {
+    "strategy": "LLMs can be wrong about people: a biography prompt about the author claimed he had died. Treat anything an LLM says about a person as unverified.",
+    "how": "Test by asking for a short bio of a known person and compare to reality.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Hallucinated biographical claims are a direct risk in people research."
+   }
+  ]
+ },
+ {
+  "id": "6794006317866771238",
+  "url": "https://searchresearch1.blogspot.com/2023/04/comment-llms-truth-and-consistency-they.html",
+  "date": "2023-04-23",
+  "title": "Comment: LLMs, truth, and consistency--they don't have any idea",
+  "question": "LLMs lack a notion of truth or consistency",
+  "lessons": [
+   {
+    "strategy": "LLMs predict likely text and can give contradictory answers about the same facts; probe by asking follow-up questions that rephrase or challenge a claim and watch whether the answers stay consistent.",
+    "how": "Ask a 'first X' question, then ask about earlier candidates and see whether it flips; compare with Wikipedia history pages.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Inconsistency under follow-up questioning is a practical test for unreliable AI claims."
+   }
+  ]
+ },
+ {
+  "id": "8378394342415127608",
+  "url": "https://searchresearch1.blogspot.com/2023/05/answer-how-well-do-llms-answer-srs.html",
+  "date": "2023-05-03",
+  "title": "Answer: How well do LLMs answer SRS questions?",
+  "question": "Readers' experiences with LLMs answering questions",
+  "lessons": [
+   {
+    "strategy": "Because LLMs change continuously, you cannot build a stable picture of their performance; treat each result as a snapshot of a moving system, as with changing search indexes.",
+    "how": "Re-test and record the model/version and date.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Record tool version and date for reproducibility."
+   },
+   {
+    "strategy": "'Confabulation' describes LLM error better than 'hallucination': the system does not know whether what it states is true. Look for tools that return real citations (e.g. a scholar-focused LLM) and verify them.",
+    "how": "Use citation-linked tools; open every cited source.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Prefer systems that show sources, then read the sources."
+   }
+  ]
+ },
+ {
+  "id": "3076111760251716537",
+  "url": "https://searchresearch1.blogspot.com/2023/06/another-cautionary-note-why-you-need-to.html",
+  "date": "2023-06-16",
+  "title": "Another cautionary note: Why you need to fact-check everything an LLM-based system tells you",
+  "question": "Chatbot gave fabricated instructions for a software problem",
+  "lessons": [
+   {
+    "strategy": "An LLM's step-by-step instructions can reference menu options that do not exist; verify the documented path before following it, and check whether the advice is for a different software version.",
+    "how": "Open the settings it describes and see whether the option exists; find real documentation through conventional search.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Fabricated procedural detail looks authoritative."
+   }
+  ]
+ },
+ {
+  "id": "5459698721122009737",
+  "url": "https://searchresearch1.blogspot.com/2023/06/answer-how-to-find-best-ai-powered.html",
+  "date": "2023-06-21",
+  "title": "Answer: How to find the best AI-powered search engine of the moment?",
+  "question": "How to find the best AI-powered search engine of the moment",
+  "lessons": [
+   {
+    "strategy": "Compare AI search tools yourself by running the same query on several, each with its own strengths, and consult comparative reviews, keeping in mind the evaluation problem is hard.",
+    "how": "Run the same prompt on ChatGPT, Bard, and other chat search products; skim top five dated comparison articles.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Use several tools and compare outputs rather than trusting one."
+   },
+   {
+    "strategy": "Keep a list of search engines (including specialist ones and privacy front ends that rely on a major index) and check an encyclopedia list of search engines periodically.",
+    "how": "Wikipedia list of search engines; specialty engines such as an image search service or computational engine.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Knowing which engines draw on which indexes helps broaden coverage."
+   }
+  ]
+ },
+ {
+  "id": "6133976974624377210",
+  "url": "https://searchresearch1.blogspot.com/2023/07/answer-how-can-you-find-free-audio-book.html",
+  "date": "2023-07-05",
+  "title": "Answer: How can you find a free audio book?",
+  "question": "Finding free audiobooks, including foreign-title books",
+  "lessons": [
+   {
+    "strategy": "For public-domain works, multiple repositories exist (volunteer audio libraries, Internet Archive, video sites, library apps); check each.",
+    "how": "Search title + author + audio; check LibriVox, Internet Archive, library apps.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "836343101474897410",
+  "url": "https://searchresearch1.blogspot.com/2023/07/answer-how-can-we-use-llms-to-search.html",
+  "date": "2023-07-19",
+  "title": "Answer: How can we use LLMs to search better? ",
+  "question": "Using an LLM to build a list of challenge and answer posts",
+  "lessons": [
+   {
+    "strategy": "Break a data-wrangling task into steps (collect, filter, reorder) and ask an LLM for each step, then test and tweak the code since it is often close but not exact.",
+    "how": "Copy page text to a text file; filter lines with grep using single quotes and escaped OR; reverse lines with tail -r on macOS (tac unavailable); check output.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Cleaning and restructuring exported lists for analysis."
+   },
+   {
+    "strategy": "Ask an LLM for search terms and for data-transformation help rather than factual answers; verify with ordinary search when the command or advice fails.",
+    "how": "If an LLM-suggested command fails, search the web for the failure (e.g. command name plus operating system).",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Safer LLM uses: brainstorming and data cleanup."
+   }
+  ]
+ },
+ {
+  "id": "1762142638472774582",
+  "url": "https://searchresearch1.blogspot.com/2023/09/answer-mysterious-octopus-and-woman-who.html",
+  "date": "2023-09-15",
+  "title": "Answer: A mysterious octopus? And the woman who understood.",
+  "question": "Is there an octopus with a shell, and who first studied it?",
+  "lessons": [
+   {
+    "strategy": "To identify the first researcher of a topic, search for [first researcher + topic] and add a clarifying word to focus results; then follow biography leads.",
+    "how": "Query [first researcher argonaut octopus] led to a historical figure whose lost work only survived partially.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finding early or pioneering figures in a field."
+   }
+  ]
+ },
+ {
+  "id": "5342320427663561371",
+  "url": "https://searchresearch1.blogspot.com/2023/12/answer-what-type-of-paintings-are-these.html",
+  "date": "2023-12-09",
+  "title": "Answer: What type of paintings are these?  (Swiss Mystery #4)",
+  "question": "What is the name of the style of painted building facades common in Switzerland?",
+  "lessons": [
+   {
+    "strategy": "A multimodal LLM given the photo and the exact question can surface a candidate name that conventional search missed, but its answer is a lead to be confirmed, not an answer.",
+    "how": "Upload the image to a vision-capable chatbot with the original question wording, then check the term independently (here, the term turned out to be Austrian/Bavarian, so the match was imperfect).",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Vision LLMs can suggest leads for imagery, with the need to validate what they say."
+   }
+  ]
+ },
+ {
+  "id": "4412414189420891064",
+  "url": "https://searchresearch1.blogspot.com/2023/12/answer-what-makes-national-dish.html",
+  "date": "2023-12-22",
+  "title": "Answer: What makes a national dish? ",
+  "question": "Which national foods became popular mainly through intense marketing, as fondue did for the Swiss Cheese Union?",
+  "lessons": [
+   {
+    "strategy": "LLMs may fail on a task even after many prompt variants and hours of effort, returning only generic examples; do not sink unlimited time into prompt tweaking.",
+    "how": "Tried ChatGPT, Bard and Claude with several prompts; got generic marketing successes rather than the specific national-food cases.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Know when to stop prompting and switch to conventional sources."
+   },
+   {
+    "strategy": "Search for a Wikipedia list-of page when you need a category; there is usually a list for the thing you want, and you can then spot-check entries.",
+    "how": "Look for List of ... or the category page (e.g. National dish), then check a sample of entries individually.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Lists give quick enumerations of entities to feed further research."
+   }
+  ]
+ },
+ {
+  "id": "5169141187779363239",
+  "url": "https://searchresearch1.blogspot.com/2024/02/answer-how-can-i-get-ai-to-summarize.html",
+  "date": "2024-02-08",
+  "title": "Answer: How can I get an AI to summarize a document?",
+  "question": "How well do LLMs summarize long texts, tested on Frankenstein and a chapter of the author's book?",
+  "lessons": [
+   {
+    "strategy": "A good summary depends on audience and purpose, so state who it is for and what it should emphasize; automatic overlap scores do not capture usefulness.",
+    "how": "Specify reading level, length and focus in the prompt (for example, a summary for a sixth grader, or one focused on the claims rather than the methods).",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Analysts should specify the focus when summarizing long reports or documents."
+   },
+   {
+    "strategy": "Tools differ in how much text they accept; at the time one chatbot stopped taking pasted input early while another handled a full uploaded book, so test the input limit before relying on a tool for long documents.",
+    "how": "Upload the file (not paste) and check the summary against sections you know.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Truncation can silently drop parts of large document sets."
+   }
+  ]
+ },
+ {
+  "id": "2606287300088465699",
+  "url": "https://searchresearch1.blogspot.com/2024/05/answer-how-much-is-cappuccino-at-cafe.html",
+  "date": "2024-05-22",
+  "title": "Answer: How much is a cappuccino at the cafe near here?",
+  "question": "Locate a photo's vantage point in Venice, find the nearby famous cafe's current prices, and estimate a 1955 price.",
+  "lessons": [
+   {
+    "strategy": "Historic prices may simply never have been written down; widen the target (coffee in general, in that country and decade) instead of insisting on the exact item.",
+    "how": "Search for the broader item, and try old menus, the Internet Archive and period books.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Proxy evidence is often all that exists for historic questions."
+   },
+   {
+    "strategy": "Use date cues in related popular culture (a novel and a film from the year) to explain why a date was chosen, by searching the venue with the year.",
+    "how": "Caffe Florian 1955.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7070108767601205506",
+  "url": "https://searchresearch1.blogspot.com/2024/06/more-on-how-much-is-cappuccino-at-cafe.html",
+  "date": "2024-06-11",
+  "title": "More on:  How much is a cappuccino at the cafe near here?  ",
+  "question": "How did readers estimate the 1955 price of a coffee at a Venice cafe, and where was the 1955 film actually shot?",
+  "lessons": [
+   {
+    "strategy": "Ask archives and reference librarians directly when the web has nothing, even when they cannot help, and record that the request was made.",
+    "how": "Email the business for archival menus and use library ask-a-librarian services.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Direct requests to custodians are an essential step for historical records."
+   }
+  ]
+ },
+ {
+  "id": "1618817725111567441",
+  "url": "https://searchresearch1.blogspot.com/2024/07/answer-how-to-find-best-learning.html",
+  "date": "2024-07-05",
+  "title": "Answer: How to find the best learning resources in a crowded field?",
+  "question": "How do you organize a plan to teach yourself a large established topic such as ancient Egypt?",
+  "lessons": [
+   {
+    "strategy": "Use book collections (Google Books, HathiTrust, Internet Archive) and online course aggregators for in-depth material, and keep triangulating among multiple voices.",
+    "how": "Run the topic as a quoted phrase in each book search; search for online courses on the topic.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Full-text book search reaches material that general web search does not index."
+   }
+  ]
+ },
+ {
+  "id": "4406396870899212055",
+  "url": "https://searchresearch1.blogspot.com/2024/07/answer-how-can-we-find-best-way-to.html",
+  "date": "2024-07-18",
+  "title": "Answer: How can we find the best way to track developments in AI?",
+  "question": "How do you keep up with a fast-moving field when books and courses lag behind?",
+  "lessons": [
+   {
+    "strategy": "Set up recurring alerts for ongoing monitoring, using separate alert systems for the general web, scholarly literature and video, because each returns different results.",
+    "how": "Google Alerts for a company or site, Google Scholar alerts for academic work, and YouTube channel notifications.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Automated alerts watch named people, organizations and topics over time."
+   }
+  ]
+ },
+ {
+  "id": "1488252779461602838",
+  "url": "https://searchresearch1.blogspot.com/2024/09/answer-how-can-you-find-search-phrases.html",
+  "date": "2024-09-05",
+  "title": "Answer: How can you find search phrases beyond your own brain's power to imagine?",
+  "question": "How to discover alternate terms and phrases for a big, hard-to-name topic, and how to find the best books on it.",
+  "lessons": [
+   {
+    "strategy": "Ask multiple LLMs for equivalent terms and compare their lists; use the model as a vocabulary generator rather than an authority, and probe with follow-ups for terms you expect to see missing.",
+    "how": "Prompted five LLMs for ten equivalent terms, tabulated in a spreadsheet; asked a follow-up about an omitted term.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "A safe, checkable use of AI: generating search terms, not facts."
+   },
+   {
+    "strategy": "Find the language experts use by searching the topic in subject-specialist databases and reading the controlled subject headings assigned to relevant records; reuse those headings as search terms.",
+    "how": "Searched a psychology database, read the subject terms on the top hit.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Expert and controlled vocabularies retrieve higher-quality professional sources."
+   }
+  ]
+ },
+ {
+  "id": "5350265172411310660",
+  "url": "https://searchresearch1.blogspot.com/2024/10/answer-finding-similar-content.html",
+  "date": "2024-10-16",
+  "title": "Answer: Finding similar content?",
+  "question": "Find sites similar or related to a given website.",
+  "lessons": [
+   {
+    "strategy": "Do not trust search engines or LLMs on how software features work: the volume of pages describing an old operator can outweigh the few noting it was removed. Verify features by testing them.",
+    "how": "Found Google's related: operator still described widely though retired; confirmed via the company's statement.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Outdated tool guidance wastes time and can silently produce wrong results."
+   }
+  ]
+ },
+ {
+  "id": "2987253989200588833",
+  "url": "https://searchresearch1.blogspot.com/2024/10/answer-how-is-it-made-flannel-and-snake.html",
+  "date": "2024-10-30",
+  "title": "Answer: How is it made?  (flannel and snake oil)  ",
+  "question": "How flannel's nap is made and whether snake oil really exists.",
+  "lessons": [
+   {
+    "strategy": "Use an LLM as a lead generator, not a final source, since it can surface pages missing from regular search.",
+    "how": "Another reader's Perplexity query found additional pages.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2516352566566865381",
+  "url": "https://searchresearch1.blogspot.com/2024/11/answer-how-to-look-at-more-trend-data.html",
+  "date": "2024-11-27",
+  "title": "Answer: How to look at more trend data?",
+  "question": "Compare more than five Google Trends queries and interpret relative values.",
+  "lessons": [
+   {
+    "strategy": "When a tool's built-in limits block your analysis, export the data (CSV) and combine it elsewhere; to merge separate Trends runs, include one common anchor term that peaks highest in every run.",
+    "how": "Downloaded CSVs, kept the same top-scoring term in each run, merged columns in a spreadsheet and charted.",
+    "category": "other",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Combining tool exports is a general workaround for UI caps."
+   },
+   {
+    "strategy": "Google Trends values are relative to the maximum, not absolute; calibrate by adding a flat reference query you understand to judge scale.",
+    "how": "Compared against a flat query like aspirin.",
+    "category": "other",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Prevents misreading relative search interest as volume."
+   }
+  ]
+ },
+ {
+  "id": "3035482255398874105",
+  "url": "https://searchresearch1.blogspot.com/2024/12/answer-whats-most-significant-thing_30.html",
+  "date": "2024-12-30",
+  "title": "Answer: What's the most significant thing going on here?  (2/3) ",
+  "question": "Compare how LLMs answer a broad effects question.",
+  "lessons": [
+   {
+    "strategy": "Compare several LLMs' answers side by side in a table; they emphasize different factors, so do not treat how often a point is mentioned as importance, and verify each distinctive claim.",
+    "how": "Tabulated factors across four systems and flagged claims made by only one.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Divergence between AI outputs reveals what needs ground-truth checking."
+   }
+  ]
+ },
+ {
+  "id": "3396916794618949319",
+  "url": "https://searchresearch1.blogspot.com/2025/01/answer-whats-most-significant-thing.html",
+  "date": "2025-01-03",
+  "title": "Answer: What's the most significant thing going on here?  (3/3) ",
+  "question": "Compare 'deep research' AI tools on ecological and disease effects of Lake Nasser.",
+  "lessons": [
+   {
+    "strategy": "Test AI deep-research tools on questions you can partly check; they differ in depth, in which papers they cite (little overlap), and in source quality, so inspect the cited sources' reputability.",
+    "how": "Ran two questions through three tools and compared reports and references.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Citation lists of AI reports must be vetted for quality and bias."
+   },
+   {
+    "strategy": "Treat such tools as complements and check for contradictions, tool refusals, and padding rather than replacing human research.",
+    "how": "Noted a tool failing on a medical question and contradictory statements.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8064862668210418682",
+  "url": "https://searchresearch1.blogspot.com/2025/02/searchresearch-262025-searchresearch.html",
+  "date": "2025-02-06",
+  "title": "SearchResearch (2/6/2025): SearchResearch, Search, and Deep Research",
+  "question": "What deep research AI systems are and their limits.",
+  "lessons": [
+   {
+    "strategy": "Deep research tools plan multi-step searches then synthesize; they often include off-topic but true material, and will produce polished nonsense from a nonsensical question, so make sure the question makes sense and evaluate the output critically.",
+    "how": "Tested a deliberately absurd question in ordinary and deep-research modes.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Fluent reports can be hollow; question framing determines output quality."
+   }
+  ]
+ },
+ {
+  "id": "5716987560416302183",
+  "url": "https://searchresearch1.blogspot.com/2025/03/answer-mimicry-in-plants.html",
+  "date": "2025-03-14",
+  "title": "Answer: Mimicry in plants?",
+  "question": "Find a plant that mimics another plant and the mechanism.",
+  "lessons": [
+   {
+    "strategy": "Interleave ordinary search with LLM brainstorming for concepts, then verify LLM claims in Google Scholar.",
+    "how": "Asked a model for plants with a related mechanism, then confirmed in Scholar.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6228861434072261063",
+  "url": "https://searchresearch1.blogspot.com/2025/04/answer-can-you-extract-and-summarize.html",
+  "date": "2025-04-10",
+  "title": "Answer: Can you extract and summarize a blog? ",
+  "question": "Test whether AI systems with live web access can list a blog's latest posts.",
+  "lessons": [
+   {
+    "strategy": "Test AI tools' claims on tasks you can verify: they returned fabricated URLs and summaries, and results differed between runs.",
+    "how": "Asked several systems for the ten most recent posts and checked each link and date by spreadsheet.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "AI outputs with links must be checked; fake URLs look plausible."
+   }
+  ]
+ },
+ {
+  "id": "1273422397948034167",
+  "url": "https://searchresearch1.blogspot.com/2025/04/answer-whats-lemon-in-lemon-called.html",
+  "date": "2025-04-24",
+  "title": "Answer: What's a lemon in a lemon called?  ",
+  "question": "What is a lemon fully enclosed in another lemon called, and who wrote about it in the 18th century?",
+  "lessons": [
+   {
+    "strategy": "Use LLMs for leads and vocabulary, but check every claim against grounded texts; ChatGPT and Claude gave wrong terms and misattributed sources, Gemini was closer.",
+    "how": "Run the same pasted question in several LLMs, then verify each cited book, term and Latin phrase through ordinary search and the actual text.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Shows how plausible LLM citations to real authors can be wrong; verify against the cited work."
+   },
+   {
+    "strategy": "For historical phrasing, use Google Books restricted to a date range and iterate through many guesses about how a period writer would phrase it.",
+    "how": "Google Books > Tools > custom date range (18th century); query variants until [lemon enclosed within lemon] hit Cook's voyage account.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Date-limited book search finds period primary sources that web search misses."
+   }
+  ]
+ },
+ {
+  "id": "6497224094235703286",
+  "url": "https://searchresearch1.blogspot.com/2025/06/answer-whats-story-of-rosamond-lake.html",
+  "date": "2025-06-07",
+  "title": "Answer: What's the story of Rosamond Lake?",
+  "question": "What is the story of Rosamond Lake, a California dry lake bed?",
+  "lessons": [
+   {
+    "strategy": "A repeatable checklist for uncovering stories about a place: news archives, quoted-phrase web search with a story keyword, Google Books, YouTube, and AI with a role-and-citations prompt.",
+    "how": "Newspapers.com or Google News Archive; [stories \"Place name\"]; Google Books; YouTube; AI prompt giving a role and asking for references.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Gives a systematic multi-source sweep for background on a location."
+   }
+  ]
+ },
+ {
+  "id": "1362753480465199343",
+  "url": "https://searchresearch1.blogspot.com/2025/08/answer-best-ways-to-do-just-in-time.html",
+  "date": "2025-08-15",
+  "title": "Answer: Best ways to do just-in-time learning. Part 1 - search for tutorial content",
+  "question": "Fast self-directed learning of a new topic using search and AI (part 1)",
+  "lessons": [
+   {
+    "strategy": "Self-test with an LLM-generated quiz from a document or video you have actually read.",
+    "how": "Give the AI a URL and ask for a study quiz.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "526109889588568731",
+  "url": "https://searchresearch1.blogspot.com/2025/08/answer-best-ways-to-do-just-in-time_21.html",
+  "date": "2025-08-21",
+  "title": "Answer: Best ways to do just-in-time learning. Part 2: conversation with a chatbot",
+  "question": "Fast learning via spoken chatbot conversation (part 2)",
+  "lessons": [
+   {
+    "strategy": "Ask a chatbot for a short essay of a set length on a narrowly worded topic, then ask follow-up questions; different bots will emphasize different content, so compare and validate.",
+    "how": "Prompt with explicit topic and word count; compare two essays for omissions.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6080522907145315154",
+  "url": "https://searchresearch1.blogspot.com/2025/09/answer-what-kind-of-art-is-this.html",
+  "date": "2025-09-11",
+  "title": "Answer: What kind of art is this? ",
+  "question": "What is a 360-degree painting installation called, and where do examples exist?",
+  "lessons": [
+   {
+    "strategy": "LLMs suit cross-source synthesis of historical significance; asking several models and checking sources where they agree is reasonable, with citations requested.",
+    "how": "Ask four AIs the same question including 'give citations'.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3309859115636460997",
+  "url": "https://searchresearch1.blogspot.com/2025/09/searchresearch-challenge-91725-new.html",
+  "date": "2025-09-17",
+  "title": "SearchResearch Challenge (9/17/25): New agentic ways to get regular updates on a topic",
+  "question": "Setting up scheduled AI agents and alerts to track a topic",
+  "lessons": [
+   {
+    "strategy": "Standing queries (alerts, scheduled AI tasks) let you monitor a topic; write the instruction with scope, time window, source types and output format.",
+    "how": "Google/Scholar/YouTube alerts, Semantic Scholar queries; ChatGPT Schedules and Gemini Scheduled Actions with a specific prompt.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Ongoing monitoring of subjects, people or events is a routine investigative need."
+   }
+  ]
+ },
+ {
+  "id": "9176460176984840163",
+  "url": "https://searchresearch1.blogspot.com/2025/10/answer-whats-story-with-greenhouses.html",
+  "date": "2025-10-03",
+  "title": "Answer: What's the story with the greenhouses? ",
+  "question": "History of greenhouses, what grows in Weifang's greenhouses, and how well greenhouse robots and vertical farms are doing",
+  "lessons": [
+   {
+    "strategy": "Start with a simple history query and cross-read several sources, preferring the scholarly paper over summaries; use before/after satellite comparisons to see scale of change.",
+    "how": "[history of greenhouses]; NASA Earth Observatory image slider; Horticultural Science paper.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Refine LLM prompts as you learn: add the angle (economics), ask for citations, and limit to recent years; first answers lacked citations and used stale sources.",
+    "how": "Re-prompt with 'give citations' and 'include 2024-2025'; compare several AIs.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Fast-moving topics need date-bounded, cited prompts."
+   }
+  ]
+ },
+ {
+  "id": "203092687827101440",
+  "url": "https://searchresearch1.blogspot.com/2025/10/answer-how-can-same-locust-look-so.html",
+  "date": "2025-10-17",
+  "title": "Answer: How can the same locust look so different?",
+  "question": "How can the same locust look so different, and other cases of species that were split or merged?",
+  "lessons": [
+   {
+    "strategy": "LLMs do well in uncontroversial domains with little incentive for manipulated content, but still check every claim and distinguish common usage from terms of art.",
+    "how": "Verify each example against a paper or reputable page.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Reliability depends on how contested or manipulated the topic is."
+   }
+  ]
+ },
+ {
+  "id": "4925511238956958441",
+  "url": "https://searchresearch1.blogspot.com/2026/01/searchresearch-12226-searching-for.html",
+  "date": "2026-01-22",
+  "title": "SearchResearch (1/22/26): Searching for insights with AI (NotebookLM for sensemaking)",
+  "question": "Using NotebookLM to make sense of a document collection",
+  "lessons": [
+   {
+    "strategy": "When a tool refuses to load a web page as a source, route the URL through a text-to-markdown converter.",
+    "how": "Prepend the pure.md prefix to the URL before adding it to NotebookLM.",
+    "category": "other",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3272128164957240753",
+  "url": "https://searchresearch1.blogspot.com/2026/05/answer-what-is-this-called-and-why-do.html",
+  "date": "2026-05-13",
+  "title": "Answer: What is this called and why do they do that? ",
+  "question": "Name and explain the behavior of two different fish species swimming in close formation",
+  "lessons": [
+   {
+    "strategy": "Once you have the term, search scholarly literature for primary studies to confirm.",
+    "how": "Google Scholar for the behavior term.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Move from overview to peer-reviewed source."
+   }
+  ]
+ },
+ {
+  "id": "8066332939418601693",
+  "url": "https://searchresearch1.blogspot.com/2026/06/searchresearch-celebrating-ai-search.html",
+  "date": "2026-06-20",
+  "title": "SearchResearch (6/20/26): Celebrating AI search / Specialty search tools  ",
+  "question": "Where AI search helps; specialty identification tools",
+  "lessons": [
+   {
+    "strategy": "Pasting a past hard question verbatim into current AI search often reproduces answers that once needed manual work; use AI output as leads and check specifics, such as addresses that may be outdated.",
+    "how": "Verify with a quick regular search.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Fast leads, but errors remain."
+   },
+   {
+    "strategy": "Specialty identification apps can outperform general search for narrow domains, but their output needs human verification (for example, audio ID confusing mimics).",
+    "how": "Merlin Bird ID for birds; check repeated calls rather than a single snippet.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1547158473210809385",
+  "url": "https://searchresearch1.blogspot.com/2026/06/searchresearch-062426-new-kind-of.html",
+  "date": "2026-06-27",
+  "title": " SearchResearch (06/24/26): A new kind of research tool--agent systems working for you",
+  "question": "Multi-agent research assistants",
+  "lessons": [
+   {
+    "strategy": "Agentic research systems split a goal into a plan, search, reflection and meta-review stages and rank competing hypotheses; the user's role shifts to directing and reviewing.",
+    "how": "Expect an interview step, supervisor, literature agents and critique agents.",
+    "category": "ai-assisted-search",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Helps assess outputs of deep-research products; still audit citations."
+   }
+  ]
+ },
+ {
+  "id": "7577347783575861055",
+  "url": "https://searchresearch1.blogspot.com/2026/07/searchresearch-073126-mental-models-of.html",
+  "date": "2026-07-31",
+  "title": "SearchResearch (07/31/26): Mental models of data needed as well",
+  "question": "What data web search can and cannot reach",
+  "lessons": [
+   {
+    "strategy": "Know what is indexed: crawlable pages, certain document types, structured data and media metadata; but not paywalled databases, form-generated records, unlinked pages, blocked pages, ephemeral messaging, or old page versions.",
+    "how": "Use specialized databases, archives and direct portal search where Google cannot reach.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Defines when to leave the web index for registries, archives and records."
+   },
+   {
+    "strategy": "Search indexing is not archiving; use the Wayback Machine for historical versions. Lens will not find an image inside a video frame.",
+    "how": "",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "524920011802841062",
+  "url": "https://searchresearch1.blogspot.com/2026/08/searchresearch-8106-what-can-your-ai.html",
+  "date": "2026-08-10",
+  "title": "SearchResearch 8/10/6: What can your AI system do? (1/2) ",
+  "question": "Uneven capabilities across AI systems",
+  "lessons": [
+   {
+    "strategy": "AI capability is jagged, varying by task and by system; test the same task on several tools and independently check results, because impressive technical presentation can mask inaccurate output.",
+    "how": "Counted tree rings by hand to compare three AIs' counts.",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Never assume one tool's competence transfers to another or to similar tasks."
+   }
+  ]
+ },
+ {
+  "id": "196893574064656127",
+  "url": "https://searchresearch1.blogspot.com/2026/08/searchresearch-81126-what-can-your-ai.html",
+  "date": "2026-08-12",
+  "title": "SearchResearch (8/11/26): What can your AI system do?  (2/2)",
+  "question": "Lesser-known LLM capabilities",
+  "lessons": [
+   {
+    "strategy": "Capabilities vary by vendor and version and can appear or disappear; track what works now.",
+    "how": "",
+    "category": "ai-assisted-search",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ }
+]

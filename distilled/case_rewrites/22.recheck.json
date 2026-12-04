@@ -1,0 +1,16 @@
+{
+ "nn": "22",
+ "verdict": "pass",
+ "remaining": [
+  "Fixed and backed by posts 7495563219005486918 / 3228913764162490471: OECD and CSV expanded; Census source for doctorates per year now named (Table 815, from the follow-up post); 'roughly matched' replaces 'matched'; answer attributes the all-fields conclusion to Russell and notes the missing NCES-vs-Census chart; NCES and OECD introduced in the Path, not the First instinct.",
+  "New contradiction from the part-2 fix (criteria 2 and 10): step 2 says he charted the data 'adding all post-graduate levels together' and then 'The post-graduate line asked for in part 2 was never added to this chart.' A reader cannot tell whether post-graduates are in the chart or not. The second sentence is also stronger than the post, which says only that he found degrees-granted tables 'but not number in the same format'.",
+  "Criterion 7 still not met in the last Path step: step 7 answers the discrepancy only. The part 1 chart and the fate of the part 2 post-graduate line are not stated there (they are only in steps 2 and 3).",
+  "Criterion 10: step 4's 'for NSF, doctorate holders counted as \"postdoctorates\" are people with science and engineering degrees' has to be read twice."
+ ],
+ "fixes": [
+  "Step 2: 'He imported the CSV file into a spreadsheet and charted it, adding all post-graduate levels together. This answered part 1. The post-graduate line asked for in part 2 was never added to this chart. These are totals' -> 'He imported the CSV file into a spreadsheet and charted it. This answered part 1. These are totals'",
+  "Step 7: after '**Answer:**' insert 'Part 1 is the chart in step 2. For part 2, Russell did not add a post-graduate line in the format of that chart; he compared doctorates awarded per year instead. On the discrepancy:' (keep the rest of the step as is).",
+  "Step 4: 'A page says that for NSF, doctorate holders counted as \"postdoctorates\" are people with science and engineering degrees. That suggested NSF counts only science and engineering.' -> 'A page says that NSF's definition of \"postdoctorates\" covers people with doctorates in science and engineering. That suggested NSF counts only science and engineering.'"
+ ],
+ "lead": "remaining fixes applied by lead"
+}

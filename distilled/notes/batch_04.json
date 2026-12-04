@@ -1,0 +1,1422 @@
+[
+ {
+  "id": "5903092020996493011",
+  "url": "https://searchresearch1.blogspot.com/2012/01/answer-who-found-lost-roman-eagles.html",
+  "date": "2012-01-05",
+  "title": "Answer: Who found the lost Roman eagles?",
+  "kind": "answer",
+  "question": "Who found the lost Roman eagles, and what posthumous September honor followed?",
+  "lessons": [
+   {
+    "strategy": "Do not let your question presuppose a single answer: 'the finder' may be several people, and partial matches (two of three eagles) are easy to mistake for the whole.",
+    "how": "Keep reading after the first satisfying hit; look for counts and 'remaining' items.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Prevents stopping at a partial or single-source answer."
+   },
+   {
+    "strategy": "With historical figures who share or change names, pin down the right individual using the original-language name form and a second source, since transliterations and nicknames multiply.",
+    "how": "Use native/original names (e.g. Agrippina Major) rather than anglicised variants; cross-check family relations.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Name disambiguation is core to people research."
+   },
+   {
+    "strategy": "Write small numbers as words when searching for quantities (authors write 'three eagles') and as numerals when searching for dates ('9 AD').",
+    "how": "Try both forms of numbers in separate queries.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Matches how prose actually phrases counts versus dates."
+   },
+   {
+    "strategy": "Once a secondary article names the classical authors, search the primary source by author plus keyword, then Control-F the full text.",
+    "how": "[Cassius Dio eagles] to reach the translated text, then in-page find.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Moves from summaries to primary text."
+   },
+   {
+    "strategy": "Expect multiple conflicting versions in ancient and heavily mythologised history; weigh them rather than picking one.",
+    "how": "Collect variants and note who had a motive to shape the story.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Source bias awareness."
+   }
+  ]
+ },
+ {
+  "id": "5466946526852842129",
+  "url": "https://searchresearch1.blogspot.com/2012/01/what-is-and-about-really.html",
+  "date": "2012-01-10",
+  "title": "What is AND about, really?",
+  "kind": "other",
+  "question": "How Google treats AND, OR and implicit AND",
+  "lessons": [
+   {
+    "strategy": "Search engines do not behave like strict Boolean databases: a plain space is a soft AND, and the literal word AND is just another term; OR is the way to declare chosen synonyms.",
+    "how": "Use OR between synonyms you pick yourself (e.g. [\"mountain lion\" OR cougar habitat]); compare queries with and without 'and'.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Explains why results lack some of your terms and how to force chosen synonyms."
+   },
+   {
+    "strategy": "When a query returns pages missing your terms, it is because the engine silently substitutes synonyms and spelling variants as a last resort; use verbatim mode when you need exact terms.",
+    "how": "Verbatim / exact-match mode.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Exactness matters when hunting a specific name or string."
+   }
+  ]
+ },
+ {
+  "id": "8105450083531528944",
+  "url": "https://searchresearch1.blogspot.com/2012/01/answer-to-who-is-she-and-what-about.html",
+  "date": "2012-01-13",
+  "title": "Answer to \"Who is she, and what about that hotel and that chef?\"",
+  "kind": "answer",
+  "question": "Identify Mata Hari, her arrest hotel, and that hotel's current executive chef",
+  "lessons": [
+   {
+    "strategy": "When popular accounts of a historical event disagree (even English vs French Wikipedia), do not average them; go to the earliest primary record such as the police report quoted in a scholarly book.",
+    "how": "Compare language editions of Wikipedia, then find a book quoting the original document.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Provenance chasing for contested accounts."
+   },
+   {
+    "strategy": "Identical text repeated across many sites suggests copying rather than independent confirmation, and sensational details are the most likely to be embellished.",
+    "how": "Notice repeated phrasing across sources; seek genuinely different sources.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Detects circular reporting."
+   },
+   {
+    "strategy": "To check who currently holds a job, cross-check the organisation's own pages with a professional-network profile, and watch for titles with different scopes (executive chef vs group chef).",
+    "how": "Employer site plus LinkedIn; read org structure.",
+    "category": "people-and-organizations",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Verifying current roles of people in organisations."
+   },
+   {
+    "strategy": "Triple-check even facts that seem easy once you have been burned by a contradictory source.",
+    "how": "Run a second plain query such as [executive chef Hotel X] and read the hotel's own site.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5319958729785365156",
+  "url": "https://searchresearch1.blogspot.com/2012/01/google-alerts-standing-queries-to.html",
+  "date": "2012-01-17",
+  "title": "Google Alerts--standing queries to monitor the world",
+  "kind": "other",
+  "question": "Using Google Alerts as standing queries",
+  "lessons": [
+   {
+    "strategy": "Turn important searches into standing alerts so new mentions come to you, and make them narrow with site: limits and the exact name form the target source uses.",
+    "how": "Alert on [site:domain \"Full Name\" topic]; vary source type (news, blogs, web) and frequency.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Monitoring a person, organisation or outlet over time."
+   },
+   {
+    "strategy": "Tailor the name format in an alert to the source's house style (long form vs short form) to avoid namesakes.",
+    "how": "Match the publication's convention for names.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Reduces false hits for common names."
+   }
+  ]
+ },
+ {
+  "id": "2323482328905319445",
+  "url": "https://searchresearch1.blogspot.com/2012/01/answer-which-steeple-is-oldest.html",
+  "date": "2012-01-19",
+  "title": "Answer: Which steeple is oldest?",
+  "kind": "answer",
+  "question": "Identify four steeples in photos and find the oldest",
+  "lessons": [
+   {
+    "strategy": "Reverse image search often works for one image in a set; use the recognised one to guess a shared location and then browse image results for that place to identify the rest.",
+    "how": "Search-by-image on each; then image search [city steeple] and visually match.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Geolocating image sets by assuming a common place."
+   },
+   {
+    "strategy": "When stuck, make an explicit assumption to shrink the search space, but watch for a rathole if it is wrong.",
+    "how": "Test the assumption quickly and abandon if no matches.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "'Oldest' building questions hide definitions (foundation, steeple, reconstruction after war damage); pin the definition before answering.",
+    "how": "Read each building's construction and rebuild history separately.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Dating structures in conflict-damaged cities."
+   }
+  ]
+ },
+ {
+  "id": "6069116084018140670",
+  "url": "https://searchresearch1.blogspot.com/2012/01/search-strategies-and-tactics.html",
+  "date": "2012-01-24",
+  "title": "Search strategies and tactics",
+  "kind": "other",
+  "question": "Difference between search strategy and tactics, with reader-contributed lists",
+  "lessons": [
+   {
+    "strategy": "Separate the strategy (overall plan, e.g. overview first, then primary sources, then leads to people and companies) from tactics (specific queries, filters, tools), and revise the strategy when tactics hit walls.",
+    "how": "Start with secondary overviews, drill to primary sources, mine them for names and entities, then run targeted archival searches.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Structure for investigative research plans."
+   },
+   {
+    "strategy": "Language changes over time, so use period-appropriate names and vocabulary when searching historic material, and expand your vocabulary when stuck.",
+    "how": "Examples: Abyssinia for pre-1920 Ethiopia; learning the trade term for an unfamiliar part.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Historic place and organisation names differ from current ones."
+   },
+   {
+    "strategy": "Pick the rarest on-topic terms, imagine what form the answer takes (chart, list, album) and use that as a context term, and use image search to learn what unfamiliar terms look like.",
+    "how": "Low-frequency terms; add 'infographic', 'list', etc.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Recognise when you are stuck (same results again) and then change approach: step away, explain aloud, try another engine, ask an expert, and always get second sources for key facts.",
+    "how": "Rubber-duck the question; switch tool; don't quit after three tries.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4662572663358643831",
+  "url": "https://searchresearch1.blogspot.com/2012/01/answer-what-was-arthur-thorpes-job.html",
+  "date": "2012-01-26",
+  "title": "Answer: What was Arthur Thorpe's job?",
+  "kind": "answer",
+  "question": "What was Arthur Thorpe's job in San Francisco in 1899?",
+  "lessons": [
+   {
+    "strategy": "Name the document type you need in the query ('directory', 'yearbook', 'album') to reach the right kind of collection.",
+    "how": "[San Francisco directory 1899] led to a city directory scan on Internet Archive.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "City directories are a classic way to place people and occupations."
+   },
+   {
+    "strategy": "Look for the scanned image of an OCR text source, and use filetype:pdf to find it, since OCR is error-prone and the page image is the stronger evidence.",
+    "how": "[Crocker-Langley directory 1899 filetype:pdf]; Control-F in OCR text for counts.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Verifying names against original page scans."
+   },
+   {
+    "strategy": "Estimate completeness of a directory or register by comparing counts in it against independent figures; some groups were systematically missing.",
+    "how": "Count entries by Control-F, compare with a government report and census.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Absence from a historical list is not absence from history."
+   },
+   {
+    "strategy": "A date-range operator helps focus a person-name search on the right period and excludes namesakes of other eras.",
+    "how": "Google Books search with [\"Arthur Thorpe\" San Francisco 1899..1905].",
+    "category": "people-and-organizations",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Disambiguating common names by period."
+   }
+  ]
+ },
+ {
+  "id": "8574702451151786635",
+  "url": "https://searchresearch1.blogspot.com/2012/01/fourth-r-research-and-skills-we-all.html",
+  "date": "2012-01-27",
+  "title": "The fourth R--Research, and the skills we all need",
+  "kind": "other",
+  "question": "Research as a fundamental skill beyond basic search",
+  "lessons": [
+   {
+    "strategy": "Effective searching depends on knowing how the web is organised and how engines crawl and index, not just on typing keywords; people lose long stretches to one missing small piece of knowledge.",
+    "how": "Learn the structure of sources (no back-of-book index) and how to read results.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "8802359530272845765",
+  "url": "https://searchresearch1.blogspot.com/2012/02/answer-where-are-you.html",
+  "date": "2012-02-02",
+  "title": "Answer: Where are you?",
+  "kind": "answer",
+  "question": "Where was a photo of a city skyline taken, and from which floor?",
+  "lessons": [
+   {
+    "strategy": "Start with whatever legible clues exist (logos, signs), but drop red herrings like a flag that does not fit the location instead of getting stuck.",
+    "how": "Search the logo plus a descriptive term ([tp office building]) rather than the logo alone.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Anchoring a geolocation on a landmark building via signage."
+   },
+   {
+    "strategy": "Reverse image search struggles with generic cityscapes; use 3D map software to match the building arrangement and fly to the viewpoint, then turn around to identify where the camera stood.",
+    "how": "Match skyline in Google Earth 3D buildings layer; use altitude readout to estimate floor.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Camera-position estimation from skyline imagery."
+   },
+   {
+    "strategy": "Check reflections and small artifacts in the full-resolution image: mirror a reflected logo to read it, which can pin the exact location.",
+    "how": "Zoom, crop, flip horizontally in an image editor.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Reflections in windows are a classic geolocation clue."
+   },
+   {
+    "strategy": "Confirm identification of a landmark with a skyscraper or building diagram site plus Wikipedia, then get the address.",
+    "how": "Skyscraper-labelled diagrams, Wikipedia article for the building.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3866788074567576316",
+  "url": "https://searchresearch1.blogspot.com/2012/02/search-strategy-1-synecdoche-finding.html",
+  "date": "2012-02-03",
+  "title": "Search strategy #1: Synecdoche (finding a part in place of the whole)",
+  "kind": "other",
+  "question": "Synecdoche: searching for a remembered part to reach the whole",
+  "lessons": [
+   {
+    "strategy": "If you cannot recall or name the thing, search for a distinctive remembered part and work upward through levels of abstraction (part to whole to category).",
+    "how": "[roller coaster Cyclone] to Coney Island, then Brooklyn; sepals to calyx to a company name.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Useful when only fragments of a name or story are known."
+   },
+   {
+    "strategy": "Reword the vague description into the technical term via a first lookup, then use that term in the real query.",
+    "how": "Search the description of the structure to learn its name, then combine with the context.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4521721986650420679",
+  "url": "https://searchresearch1.blogspot.com/2012/02/what-does-it-mean-to-be-literate.html",
+  "date": "2012-02-06",
+  "title": "What does it mean to be literate?",
+  "kind": "other",
+  "question": "What it means to be literate in new media and search",
+  "lessons": [
+   {
+    "strategy": "Literacy means knowing both how to search and what to search for; be aware that digital media can be modified or withdrawn after publication, so fixed documents cannot be assumed.",
+    "how": "Note that web and e-book content can change; keep copies.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Preserve evidence because online texts change."
+   },
+   {
+    "strategy": "Citing passages in resizable digital documents is unreliable; rely on text-find rather than page numbers.",
+    "how": "Use text search and quoting rather than page numbers.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2187398066405591366",
+  "url": "https://searchresearch1.blogspot.com/2012/02/answer-where-can-i-find-that-tool.html",
+  "date": "2012-02-09",
+  "title": "Answer: Where can I find that tool?",
+  "kind": "answer",
+  "question": "Where to find a tap-and-die set from a very remote Alaskan town",
+  "lessons": [
+   {
+    "strategy": "Learn the name of the needed object first by describing its function ('tool to make threads'), then search for where to get it.",
+    "how": "[tool to make threads] leads to tap and die.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "For local-availability questions, search inside the map view, and if the specific item returns nothing, generalise to the kind of shop that would stock it (hardware store).",
+    "how": "Zoom map to region and search [hardware store]; call to confirm.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finding facilities and businesses near a location."
+   },
+   {
+    "strategy": "When specialisation fails, try the opposite direction: search the super-category or the type of place that holds the thing.",
+    "how": "Move up the abstraction ladder.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Local human knowledge can beat search for hyperlocal needs.",
+    "how": "Ask a local mechanic.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3061613914507114240",
+  "url": "https://searchresearch1.blogspot.com/2012/02/tactic-scoping.html",
+  "date": "2012-02-13",
+  "title": "Tactic: Scoping",
+  "kind": "other",
+  "question": "Scoping: restricting what you search over",
+  "lessons": [
+   {
+    "strategy": "Every search has a scope (an index, a site, a file type, a map window, a book); you cannot find what lies outside it, so be ready to widen scope when results are empty.",
+    "how": "Stack site:, filetype:, minus terms stepwise, and back off if the target is not there.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Over-scoped searches silently miss evidence."
+   },
+   {
+    "strategy": "Choosing the right corpus (Images, Patents, Books, Scholar, a map view) makes otherwise meaningless queries answerable.",
+    "how": "Search inside a book's full text; use maps as an implicit geographic scope.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Pick source-specific databases."
+   },
+   {
+    "strategy": "Check how result counts change as each operator is added to understand what each restriction removes.",
+    "how": "Compare result counts per added operator.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "200738744187360760",
+  "url": "https://searchresearch1.blogspot.com/2012/02/answer-is-that-musical-instrument.html",
+  "date": "2012-02-16",
+  "title": "Answer: Is that a musical instrument?",
+  "kind": "answer",
+  "question": "Identify an unfamiliar musical instrument and its origin (mouth bow)",
+  "lessons": [
+   {
+    "strategy": "When you know nothing about the target, describe it as plainly as possible and start simple; the fastest solvers did this.",
+    "how": "[mouthbow musical]",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Try to disconfirm your finding: a single 'origin' may not exist because things are invented independently in many places.",
+    "how": "Look for counterexamples before asserting a unique source.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Guards against false attribution."
+   }
+  ]
+ },
+ {
+  "id": "7257710106760478568",
+  "url": "https://searchresearch1.blogspot.com/2012/02/answer-did-jefferson-think-she-was-or.html",
+  "date": "2012-02-23",
+  "title": "Answer: Did Jefferson think she was, or wasn't?",
+  "kind": "answer",
+  "question": "Did Jefferson consider the ship Jane a privateer?",
+  "lessons": [
+   {
+    "strategy": "Find a complete primary corpus and verify it is complete, not a subset or one with scholarly commentary mixed in.",
+    "how": "Check scope of 'collected works' and editorial notes.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Primary-source completeness."
+   },
+   {
+    "strategy": "A site: search only works if the collection shares a URL root; check that a hit count is plausible (2 hits for a common name is a warning sign).",
+    "how": "Sanity-check counts against what you know must exist.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use the proximity operator to require two words near each other to cut spurious hits.",
+    "how": "[Thomas Jefferson ship AROUND(3) Jane 1793]",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Proximity narrows noisy name searches."
+   },
+   {
+    "strategy": "Run two strategies in parallel and expect period spelling variants (shew, defence).",
+    "how": "Search alternative historical spellings.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "A simple factual question may have a nuanced answer; read enough of the context.",
+    "how": "Read surrounding correspondence.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6369386364920222262",
+  "url": "https://searchresearch1.blogspot.com/2012/03/answer-impossible-yet-simple.html",
+  "date": "2012-03-01",
+  "title": "Answer: Impossible, yet simple?",
+  "kind": "answer",
+  "question": "Find an English idiom for something thought impossible but trivial once shown (Egg of Columbus)",
+  "lessons": [
+   {
+    "strategy": "To find a phrase you cannot name, search for words that would surround it in writing about it, not a description of the concept.",
+    "how": "[discovery easy \"after the fact\"] after 100+ other queries.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Keep a running log of queries tried and outcomes on long searches to avoid duplicates and eliminate possibilities systematically.",
+    "how": "Plain text notes file.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Documentation of research trail."
+   },
+   {
+    "strategy": "Specialised reference works (idiom dictionaries) are a legitimate route when general search fails.",
+    "how": "Browse idiom collections.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "A vague question yields many plausible but non-matching answers; define the target tightly.",
+    "how": "State constraints precisely.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6411595156327214691",
+  "url": "https://searchresearch1.blogspot.com/2012/03/we-must-go-deeper-why-search-is-always.html",
+  "date": "2012-03-05",
+  "title": "We must go deeper: Why search is always going to be tricky",
+  "kind": "other",
+  "question": "Why search is tricky: think like a fact-checker",
+  "lessons": [
+   {
+    "strategy": "For any fact ask how it was measured and defined (equator vs poles, population definition, ranking criteria) before trusting a number.",
+    "how": "Ask what model, date and definition lie behind a figure.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Numbers differ by method; investigators must cite the method."
+   },
+   {
+    "strategy": "Check for retractions or corrections after the original, as professional fact-checkers do, and ask clarifying questions as in a reference interview to find the real question.",
+    "how": "Follow later issues for corrections; probe what the asker actually needs.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Do not settle for plausible-looking answers; go one or two layers deeper on the backstory.",
+    "how": "Second source and method check.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5839445172664495644",
+  "url": "https://searchresearch1.blogspot.com/2012/03/answer-fishing-over-your-head.html",
+  "date": "2012-03-08",
+  "title": "Answer: Fishing over your head?",
+  "kind": "answer",
+  "question": "Find a story about fishing where the fish are above the fishermen (submarine fishing)",
+  "lessons": [
+   {
+    "strategy": "When keyword combinations repeatedly fail, step back and reason about what real-world situation fits the odd clue, then search that situation.",
+    "how": "Hypothesised a submarine, then [submarine fishing].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Reframing improves lateral problems."
+   },
+   {
+    "strategy": "Suspect old-news-style pages of being faked; trace to the claimed original periodical in a scoped book/magazine archive.",
+    "how": "[Popular Mechanics submarine fishing 1920] inside Google Books.",
+    "category": "verification-and-provenance",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Verify provenance of viral historical stories."
+   },
+   {
+    "strategy": "Use the vessel name to find history and an authoritative government source, and beware identically named vessels in other navies.",
+    "how": "Navy history site; image search.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Ship identification and history."
+   }
+  ]
+ },
+ {
+  "id": "9041320547184819942",
+  "url": "https://searchresearch1.blogspot.com/2012/03/answer-wheres-that-cat-with-mai-tai.html",
+  "date": "2012-03-15",
+  "title": "Answer: Where's that cat with the Mai Tai?",
+  "kind": "answer",
+  "question": "Where is a statue of a sabre-toothed cat and who made it?",
+  "lessons": [
+   {
+    "strategy": "Zoom into the full-resolution image first to read plaques and text before any searching.",
+    "how": "Inspect plaque.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Embedded text is the cheapest clue."
+   },
+   {
+    "strategy": "Ask the plainest descriptive query and switch to Images to scan visually, then verify with an institutional page.",
+    "how": "[sabertooth cat statue bronze] images, then a university tour page.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Record coordinates by right-clicking on the map and avoid extracting them from URLs.",
+    "how": "Maps lat/long tool.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Precise coordinates for reporting."
+   }
+  ]
+ },
+ {
+  "id": "8915227442012389678",
+  "url": "https://searchresearch1.blogspot.com/2012/03/answer-are-there-more-languages-above.html",
+  "date": "2012-03-23",
+  "title": "Answer: Are there more languages ABOVE or BELOW the Equator?",
+  "kind": "answer",
+  "question": "Are there more official languages above or below the Equator?",
+  "lessons": [
+   {
+    "strategy": "Define terms to make a question tractable (official languages only), then find data tables and merge them rather than hunting for one ready-made answer.",
+    "how": "Copy web tables into a spreadsheet, join on country in a table-merge tool.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Combining datasets to answer new questions."
+   },
+   {
+    "strategy": "Check that the analysis actually answers the question asked (counting per country is not the same as unique languages).",
+    "how": "Re-read the question against the method.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2683998808368128379",
+  "url": "https://searchresearch1.blogspot.com/2012/03/quick-comment-more-to-come-on-languages.html",
+  "date": "2012-03-26",
+  "title": "Quick comment:  More to come on LANGUAGES below/above the equator",
+  "kind": "other",
+  "question": "Credibility heuristic: corrections",
+  "lessons": [
+   {
+    "strategy": "A source that publishes corrections and errata is more credible than one that never does.",
+    "how": "Look for erratum or correction notices as a credibility signal.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Cheap source-credibility test."
+   }
+  ]
+ },
+ {
+  "id": "6285995392118609675",
+  "url": "https://searchresearch1.blogspot.com/2012/03/do-over-on-languages-above-and-below.html",
+  "date": "2012-03-27",
+  "title": "A do-over on Languages above and below the equator",
+  "kind": "other",
+  "question": "Redoing the languages analysis",
+  "lessons": [
+   {
+    "strategy": "Clean data carefully before analysing: strip embedded percentages, canonicalise variant spellings and dedupe with a unique function, and share your spreadsheets so others can check.",
+    "how": "Hour of cleaning; UNIQUE function.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Reproducibility and error-checking of datasets."
+   },
+   {
+    "strategy": "Publicly admit and fix errors when readers catch a flawed method.",
+    "how": "Post the do-over with the data.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2654576170280393902",
+  "url": "https://searchresearch1.blogspot.com/2012/03/answer-how-long-is-it.html",
+  "date": "2012-03-29",
+  "title": "Answer: How long is it?",
+  "kind": "answer",
+  "question": "Name the ship that nearly caused a stick insect extinction and the hatchling length",
+  "lessons": [
+   {
+    "strategy": "Use the scientific binomial name when seeking detailed biological data, and look for husbandry or specialist manuals.",
+    "how": "[Dryococelus australis nymph size]",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Estimate sizes from images by using a known object of known size in the frame as a ruler.",
+    "how": "Measure in units of a known part (operculum width).",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Photo measurement for verification."
+   },
+   {
+    "strategy": "Even trusted media reports should be second-sourced; most wrong answers came from mixing up life stages or eyeballing.",
+    "how": "Check life-stage and source definitions.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3933403930929271137",
+  "url": "https://searchresearch1.blogspot.com/2012/04/answer-find-that-monument.html",
+  "date": "2012-04-05",
+  "title": "Answer: Find that monument!",
+  "kind": "answer",
+  "question": "Find a monument in a teardrop traffic island and a connected sculptor",
+  "lessons": [
+   {
+    "strategy": "Descriptive visual terms like 'teardrop-shaped' are better recognised on a map than searched; locate the landmark on a map and look at labels.",
+    "how": "Maps search near a known landmark, scan visually.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Identifying objects by footprint on maps."
+   },
+   {
+    "strategy": "To find a relationship between two things, put both in one query and let the engine surface the link, rather than guessing the link.",
+    "how": "[\"Navy Cross\" John Ericsson]",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7215343573647289331",
+  "url": "https://searchresearch1.blogspot.com/2012/04/strategy-2-assess-whole-serp-to-see-if.html",
+  "date": "2012-04-10",
+  "title": "Strategy #2: Assess the whole SERP to see if your question makes sense",
+  "kind": "other",
+  "question": "Read the whole results page to test the premise of a question",
+  "lessons": [
+   {
+    "strategy": "Do not frame a query that implies its answer; search more broadly first and scan the full results page, related searches included, to check the question's assumptions (there may be several bases, not one).",
+    "how": "Broader query then read SERP features.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Avoid confirmation traps."
+   }
+  ]
+ },
+ {
+  "id": "2328035304224100481",
+  "url": "https://searchresearch1.blogspot.com/2012/04/answer-whats-connection.html",
+  "date": "2012-04-12",
+  "title": "Answer: What's the connection?",
+  "kind": "answer",
+  "question": "Connection between a drinking-song lyric and the insanity defense",
+  "lessons": [
+   {
+    "strategy": "Break a multi-hop puzzle into links and solve each, searching phrases verbatim for quotes and then combining adjacent entities in queries.",
+    "how": "Quote search, then [song title + insanity].",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Chaining connections between entities."
+   },
+   {
+    "strategy": "Triple-check even an entertaining popular source with other sources.",
+    "how": "Cross-check Straight Dope with others.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "131357684233264914",
+  "url": "https://searchresearch1.blogspot.com/2012/04/answer-how-many-people-cross-waters.html",
+  "date": "2012-04-19",
+  "title": "Answer: How many people cross the waters?",
+  "kind": "answer",
+  "question": "How many people ride Boston water taxis/ferries between Logan Airport and Long Wharf",
+  "lessons": [
+   {
+    "strategy": "First learn the vocabulary of the domain (ferry vs water taxi), then add data terms like 'ridership' to get statistical documents; quote multi-word terms.",
+    "how": "[Boston \"water taxi\" ridership]",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "When you find the type of official periodic report that exists, look up the latest edition by its title.",
+    "how": "[\"ridership and service statistics\" MBTA 2011]",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Official recurring statistical publications."
+   },
+   {
+    "strategy": "Compare multiple data points by year and source, preferring the owner agency's data.",
+    "how": "Reconcile 2004 advocacy vs 2009 agency numbers.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1068061517155261154",
+  "url": "https://searchresearch1.blogspot.com/2012/04/answer.html",
+  "date": "2012-04-26",
+  "title": "Answer: World's biggest fish tale?",
+  "kind": "answer",
+  "question": "Verify a claim about a huge fish and find its range map",
+  "lessons": [
+   {
+    "strategy": "Use autocomplete suggestions as hints for what related entities exist.",
+    "how": "Pause on [largest fish].",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use the scientific name in Google Scholar for authoritative studies, and check map sources for credibility, since tourism sites exaggerate presence.",
+    "how": "[Rhincodon typus] in Scholar; image search for maps.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Distribution maps are coarse; a precise sightings map requires aggregating data.",
+    "how": "Note resolution limits.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6177474773146037507",
+  "url": "https://searchresearch1.blogspot.com/2012/05/answer-whats-connection-between-fish.html",
+  "date": "2012-05-03",
+  "title": "Answer: From fish to football--what's the connection?",
+  "kind": "answer",
+  "question": "Connect a 1686 fish book to football via its author",
+  "lessons": [
+   {
+    "strategy": "Reverse image search identifies the source book of an illustration, then research the author's other works with full-text search inside them.",
+    "how": "Search by image, [Francis Willughby football], find in text.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Tracing image provenance to publication."
+   },
+   {
+    "strategy": "Unexpected connections emerge from following related people and publication histories.",
+    "how": "Follow authors, patrons and publishers.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2113892222071148160",
+  "url": "https://searchresearch1.blogspot.com/2012/05/answer-where-do-bats-go.html",
+  "date": "2012-05-10",
+  "title": "Answer: Where do the bats go?",
+  "kind": "answer",
+  "question": "Bats of Austin: species, commonness, migration",
+  "lessons": [
+   {
+    "strategy": "Restrict to academic sites with the scientific name for population statistics, and use Scholar for expert questions about migration.",
+    "how": "[site:.EDU Tadarida brasiliensis Texas population]; Scholar search.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Beware misreading scope: most common in the US is not most common in Texas.",
+    "how": "Check geographic scope of claims.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Go one result deeper to confirm a finding with a figure from another paper.",
+    "how": "Second paper's map.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6336498557656911500",
+  "url": "https://searchresearch1.blogspot.com/2012/05/answer-where-on-earth.html",
+  "date": "2012-05-17",
+  "title": "Answer: Where on earth?",
+  "kind": "answer",
+  "question": "Where and when was a photo of a plane in the tropics taken",
+  "lessons": [
+   {
+    "strategy": "Search a visible registration number in quotes to identify the aircraft, owner and history.",
+    "how": "[\"DQ-TRI\"]",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Tail numbers identify aircraft and operators."
+   },
+   {
+    "strategy": "Compare your photo with other dated photos of the same location to bound the date by changes in vegetation and fences.",
+    "how": "Image search for the airport; compare backgrounds.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Chronolocation from environmental change."
+   },
+   {
+    "strategy": "EXIF data can be missing or altered; do not rely on it alone, and use accompanying clues like companions' trip photos and bounds from owner dates.",
+    "how": "Business operation dates give outer bounds.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Metadata can be stripped; use multiple date bounds."
+   },
+   {
+    "strategy": "Search for people travelling with the subject to find their albums.",
+    "how": "OR search of companions' names plus place.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4111540386541436193",
+  "url": "https://searchresearch1.blogspot.com/2012/05/answer-who.html",
+  "date": "2012-05-24",
+  "title": "Answer: Who's the artist?",
+  "kind": "answer",
+  "question": "Where is a mural, who painted it, and which languages are spoken at the nearby school",
+  "lessons": [
+   {
+    "strategy": "Reverse image search can match a small crop of a large work; always try it.",
+    "how": "Search by image on the fragment.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Check the question's framing: there were several artists and three languages, not one and two.",
+    "how": "Challenge numeric framing.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use Maps to search by category near a location (nearest high school) and check the school website for actual languages.",
+    "how": "Maps search centered on pin.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Confirm a location with Street View and a news article on the work.",
+    "how": "Street View.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7418752871258726108",
+  "url": "https://searchresearch1.blogspot.com/2012/05/answer-how-much-did-it-cost.html",
+  "date": "2012-05-31",
+  "title": "Answer: How much did it cost?",
+  "kind": "answer",
+  "question": "How much did printing the first American book cost",
+  "lessons": [
+   {
+    "strategy": "Break a chain into parts and test each hypothesis with a pair-search; find scans of the originals.",
+    "how": "[Barbara Gordon Wayne Manor]; scans of the comic.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Primary materials found in scans or facsimiles (Google Books) give details missing from summaries; be wary of unreferenced claims on social pages.",
+    "how": "Facsimile text.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Unsourced claims contradicting the primary text."
+   }
+  ]
+ },
+ {
+  "id": "4819571639981159744",
+  "url": "https://searchresearch1.blogspot.com/2012/06/answer-who-solves-impossible-problem-by.html",
+  "date": "2012-06-07",
+  "title": "Answer: Who solves an impossible problem... by accident?",
+  "kind": "answer",
+  "question": "Who solved an unsolved problem thinking it was homework",
+  "lessons": [
+   {
+    "strategy": "Even apparently impossible questions can be solved by a plain query describing the story; scan the SERP and prefer fact-checking sites that cite original interviews.",
+    "how": "[impossible problem solved accident]; Snopes with references.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Fact-check sites as pointers to primary interviews."
+   },
+   {
+    "strategy": "Read further down the SERP for similar or conflicting stories.",
+    "how": "Check recent analogue stories.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7916741976590973808",
+  "url": "https://searchresearch1.blogspot.com/2012/06/answer-what-was-name-of-that-ship.html",
+  "date": "2012-06-14",
+  "title": "Answer: What was the name of that ship?",
+  "kind": "answer",
+  "question": "Name of the ship that carried Edgar Terry between forts",
+  "lessons": [
+   {
+    "strategy": "The name in the question can be wrong; include distinctive context (both fort names) so the spelling suggestion surfaces the right name, and always read the 'did you mean' suggestion.",
+    "how": "[Edgar Terry Fort Independence Fort Moultrie] to Perry (Poe's alias).",
+    "category": "people-and-organizations",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Aliases and misspelled names in records."
+   },
+   {
+    "strategy": "Aliases are common; once the person is identified, searching the real name opens the biography.",
+    "how": "Follow alias to real person.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "413177038639637187",
+  "url": "https://searchresearch1.blogspot.com/2012/06/answer-what-kind-of-pilot-doubled-in.html",
+  "date": "2012-06-21",
+  "title": "Answer: What kind of pilot doubled in the past decade?",
+  "kind": "answer",
+  "question": "Which pilot category doubled between 2001 and 2011",
+  "lessons": [
+   {
+    "strategy": "Learn the agency's term of art ('airmen certificates') and scope to the agency's site to find official data tables.",
+    "how": "[site:faa.gov airmen certificates]",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Official statistics via the right terminology."
+   },
+   {
+    "strategy": "Verify what a dataset cannot show (drone pilots were not tracked).",
+    "how": "Check coverage.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3641989551458017499",
+  "url": "https://searchresearch1.blogspot.com/2012/06/correction-on-faa-pilot-data.html",
+  "date": "2012-06-22",
+  "title": "Correction on FAA pilot data",
+  "kind": "answer",
+  "question": "Correction to the FAA pilot data post",
+  "lessons": [
+   {
+    "strategy": "Read the footnotes: a sudden jump in a series may reflect a change in how things are counted, not a real change.",
+    "how": "Check metadata notes for reclassification.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Data basis changes mislead trend claims."
+   }
+  ]
+ },
+ {
+  "id": "502453839416962433",
+  "url": "https://searchresearch1.blogspot.com/2012/06/answer-do-you-have-x-ray-vision.html",
+  "date": "2012-06-27",
+  "title": "Answer: Do you have X-ray vision?",
+  "kind": "answer",
+  "question": "What trees grow in a palace courtyard (orange trees)",
+  "lessons": [
+   {
+    "strategy": "Identify a building from flags and signage, then use in-page text search on its article to find a feature and follow into other-language Wikipedia, using machine translation.",
+    "how": "Ctrl-F the Wikipedia page for 'trees'; translate the Catalan article.",
+    "category": "reading-and-sensemaking",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Aerial imagery can confirm camera position through shadows.",
+    "how": "Compare with aerial image.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "65942560253898113",
+  "url": "https://searchresearch1.blogspot.com/2012/07/using-context-terms-to-focus-your.html",
+  "date": "2012-07-03",
+  "title": "Using context terms to focus your search",
+  "kind": "other",
+  "question": "Context terms to focus a search",
+  "lessons": [
+   {
+    "strategy": "Add a discriminating context word naming the source, kind of document or region to bias results toward the target.",
+    "how": "[language translate Google]; [diving PNG album]; 'tutorial', 'sampler'.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Cheap way to steer to the right document type."
+   }
+  ]
+ },
+ {
+  "id": "6347659999809869121",
+  "url": "https://searchresearch1.blogspot.com/2012/07/answer-who-is-mystery-man.html",
+  "date": "2012-07-05",
+  "title": "Answer: Who is the mystery man?",
+  "kind": "answer",
+  "question": "Identify a hero across several nations and follow linked facts",
+  "lessons": [
+   {
+    "strategy": "A descriptive query listing countries linked by a person can name them; then use in-page find on their biography page for keywords.",
+    "how": "[hero USA Lithuania Poland Belarus]; Ctrl-F 'sell'.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Native-language queries retrieve primary lyrics or texts.",
+    "how": "Polish-name query.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4561083832170536773",
+  "url": "https://searchresearch1.blogspot.com/2012/07/answer-71112-where-can-i-get-that-book.html",
+  "date": "2012-07-12",
+  "title": "Answer (7/11/12): Where can I get that book?",
+  "kind": "answer",
+  "question": "Find the book by a stained glass designer and a local library copy",
+  "lessons": [
+   {
+    "strategy": "A title may exist in a different language than the source you read it in; try the title in the author's own language when catalogs return nothing.",
+    "how": "Catalan 'Els Vitrallers...' rather than Spanish.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Translated titles hide records in catalogs."
+   },
+   {
+    "strategy": "Library meta-catalogs locate copies; search the title alone rather than hyper-specific editions.",
+    "how": "WorldCat with title only.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Finding holdings of rare works."
+   },
+   {
+    "strategy": "If you fail repeatedly for 30 minutes, suspect your premise instead of persisting.",
+    "how": "Rathole check.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use native-language Wikipedia as a more detailed source about regional figures.",
+    "how": "Spanish Wikipedia entry.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7991013862310469671",
+  "url": "https://searchresearch1.blogspot.com/2012/07/problem-with-being-overly-precise-it.html",
+  "date": "2012-07-13",
+  "title": "The problem with being overly precise -- it may limit your results!",
+  "kind": "other",
+  "question": "Overly precise queries limit results",
+  "lessons": [
+   {
+    "strategy": "Handing a hyper-specific catalog record to a union catalog returns only that edition; back up to the title to see all records and holdings.",
+    "how": "Search WorldCat itself by title.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7186721212568277045",
+  "url": "https://searchresearch1.blogspot.com/2012/07/answer-how-much-did-thomas-jefferson.html",
+  "date": "2012-07-19",
+  "title": "Answer: How much did Thomas Jefferson think about wine?",
+  "kind": "answer",
+  "question": "How often Jefferson wrote about wine and who he wrote to",
+  "lessons": [
+   {
+    "strategy": "Search a distinctive quoted phrase, then locate the full original letter in a book collection for the recipient.",
+    "how": "Quoted phrase search; Google Books volume.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Download a full plain-text corpus, concatenate and text-search it yourself because built-in search can be incomplete; account for false matches.",
+    "how": "wget, cat, grep or browser find; exclude 'twine' etc.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Own text analysis of document sets."
+   },
+   {
+    "strategy": "Use a wiki-style map site for a house location then Street View.",
+    "how": "Coordinates then street imagery.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2763761082770106945",
+  "url": "https://searchresearch1.blogspot.com/2012/07/answer-whats-connection-between.html",
+  "date": "2012-07-26",
+  "title": "Answer: What's the connection between President McKinley's assassin and \"free love\"?",
+  "kind": "answer",
+  "question": "Link between McKinley assassin and free love",
+  "lessons": [
+   {
+    "strategy": "Search from both ends of a suspected connection toward a middle node, keeping a notebook of shared people and places.",
+    "how": "Coiner of 'free love' and the assassin, meeting at a community.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Link analysis."
+   },
+   {
+    "strategy": "Verify the connection; this post later carried an erratum because the claimed membership was wrong.",
+    "how": "Note the 2014 erratum.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Even the author's confident link failed verification."
+   }
+  ]
+ },
+ {
+  "id": "4146836389317899748",
+  "url": "https://searchresearch1.blogspot.com/2012/08/answer-where-was-sculptor-born.html",
+  "date": "2012-08-02",
+  "title": "Answer: Where was the sculptor born?",
+  "kind": "answer",
+  "question": "Where was the sculptor of a rodeo champion statue born",
+  "lessons": [
+   {
+    "strategy": "Search for unfamiliar terms first, then use the language-translated results filter for local-language sources.",
+    "how": "Search tools: translated foreign pages.",
+    "category": "query-formulation",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Foreign-language sources."
+   },
+   {
+    "strategy": "Second-source facts from another culture; English pages can lag behind local-language ones.",
+    "how": "Check Spanish Wikipedia.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   },
+   {
+    "strategy": "Use dated photos on the creator's site to date an unveiling.",
+    "how": "Photo date stamp.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5201712493740114924",
+  "url": "https://searchresearch1.blogspot.com/2012/08/answer-who-said-that.html",
+  "date": "2012-08-09",
+  "title": "Answer: Who said that?",
+  "kind": "answer",
+  "question": "Interpret a misheard phrase in Trinidadian music",
+  "lessons": [
+   {
+    "strategy": "To find a heard word, guess spelling variants and let the spellchecker help; add a place context term to disambiguate.",
+    "how": "[lime Trinidad]; [extempo Trinidad]",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ }
+]

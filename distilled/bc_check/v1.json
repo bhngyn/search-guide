@@ -1,0 +1,8 @@
+{
+ "id": "v1",
+ "verdict": "fix",
+ "problems": [
+  "'undid a finding' overstates: the scorched-earth idea was the team's working theory, not a published finding (art. 14: 'we have a working theory')."
+ ],
+ "replacement": "Before you treat an automated layer, such as burn detection, damage detection or a classifier, as evidence, run it on the same area on dates when nothing happened. In one case, a satellite burn-detection script also flagged fires, mostly over the open water of Lake Chad, on dates in May with no reported fighting. That undid the team's working theory of a scorched-earth campaign."
+}

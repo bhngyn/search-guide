@@ -1,0 +1,8 @@
+{
+ "id": "t2",
+ "verdict": "fix",
+ "problems": [
+  "Article 04 (2017) never mentions InVID or WeVerify (the plugin came later). The tool it covers for video thumbnails is Amnesty International's YouTube DataViewer."
+ ],
+ "replacement": "**Amnesty International's YouTube DataViewer for video thumbnails and upload times** (2017): [unverified]."
+}

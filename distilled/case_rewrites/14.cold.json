@@ -1,0 +1,23 @@
+{
+ "nn": "14",
+ "role": "cold",
+ "verdict": "fail",
+ "criteria": {
+  "1": "pass",
+  "2": "fail: the Hint refers to 'a number like that', but the Challenge only mentions 'a sign on its fence' and never says the sign shows numbers",
+  "3": "fail: the First instinct lists 'the Federal Communications Commission (FCC) registry of antenna structures', so together with a Hint about the sign's number it gives away the key move (search the number in the registry)",
+  "4": "pass",
+  "5": "fail: step 6 says 'The tower is linked to radio station KNBR, once KNBC, on 680 AM' without saying what search or source showed this",
+  "6": "pass",
+  "7": "pass",
+  "8": "pass",
+  "9": "pass",
+  "10": "pass",
+  "13": "pass"
+ },
+ "fixes": [
+  "Challenge: change 'a sign on its fence' to 'a sign on its fence with two numbers on it'.",
+  "First instinct: drop 'the Federal Communications Commission (FCC) registry of antenna structures' from the list of later sources (step 1 already defines FCC and the registry), or replace it with 'a federal database'.",
+  "Step 6: name the source that linked the tower to KNBR (e.g. 'The fybush.com write-up ties the tower to ...' if that is where it came from)."
+ ]
+}

@@ -1,0 +1,634 @@
+[
+ {
+  "id": "863567477232228015",
+  "url": "https://searchresearch1.blogspot.com/2015/06/answer-why-so-young.html",
+  "date": "2015-06-02",
+  "title": "Answer: Why so ... young?",
+  "kind": "answer",
+  "question": "Why are the trees around Hanover, NH all about the same age?",
+  "lessons": [
+   {
+    "strategy": "When no single authoritative source exists, assemble the answer from several kinds of evidence: old books, archival photos, journal papers.",
+    "how": "Google Books text search inside local histories; publisher-restricted searches for archival photo books (e.g. Arcadia Publishing); Scholar for papers.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Reconstructing past conditions of a place from period documents and photos."
+   },
+   {
+    "strategy": "Imagine the ideal document that would answer the question, then search for its likely vocabulary; adopt recurring terms of art (e.g. 'natural history') found while reading.",
+    "how": "Note phrases that recur in results and reuse them in later queries and Scholar searches.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Vocabulary borrowed from the field surfaces specialist sources."
+   },
+   {
+    "strategy": "Know when to stop: absence of a definitive source after hours of searching is a finding; record it and move on.",
+    "how": "Time-box open-ended searches.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Avoids sunk-cost loops and prompts honest reporting of gaps."
+   }
+  ]
+ },
+ {
+  "id": "1044645454113836490",
+  "url": "https://searchresearch1.blogspot.com/2015/06/answer-find-community-of-people.html",
+  "date": "2015-06-08",
+  "title": "Answer: Find a community of people interested in ... this?",
+  "kind": "answer",
+  "question": "How to find online communities of experts on niche topics.",
+  "lessons": [
+   {
+    "strategy": "Add context words such as group, forum, blog, support or discussion to a topic to surface communities, then check whether they are active and competent before relying on them.",
+    "how": "[topic discussion OR forum OR group]; scan thread headings and dates.",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Finding subject-matter experts and affected communities, with activity checks."
+   },
+   {
+    "strategy": "Reddit's own search is weak; use site: and inurl:/intitle: restrictions to find subreddits. If a topic is too narrow for a Q&A site, search its parent discipline.",
+    "how": "[site:reddit.com inurl:topic]; StackExchange search on the broader field.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Locating niche forums for sourcing and context."
+   },
+   {
+    "strategy": "A blog is effectively a community with one contact point; asking its author can mobilize the readership.",
+    "how": "",
+    "category": "people-and-organizations",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7053700523311468529",
+  "url": "https://searchresearch1.blogspot.com/2015/06/answer-few-questions-about-art-history.html",
+  "date": "2015-06-15",
+  "title": "Answer: A few questions about art history...",
+  "kind": "answer",
+  "question": "Period meaning of 'pony ballet' and how many paintings Renoir made.",
+  "lessons": [
+   {
+    "strategy": "Terms change meaning over time and modern usage can swamp period usage; find period-specific images and documents and pivot on distinctive names or titles found there.",
+    "how": "Image search to see usage, then query with a show title plus the term; reuse a unique name from one result to find books and newspapers.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Interpreting historical terminology correctly in documents."
+   },
+   {
+    "strategy": "For 'how many' questions, first check that the quantity is well defined; a catalogue raisonne may be the authoritative list and may be contested or paywalled.",
+    "how": "Search for 'complete list' and then look for the authoritative catalogue.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Counts depend on definitions; state which one you use."
+   }
+  ]
+ },
+ {
+  "id": "584919180396072514",
+  "url": "https://searchresearch1.blogspot.com/2015/06/answer-fountains-famous-cousin.html",
+  "date": "2015-06-22",
+  "title": "Answer: Fountain's Famous Cousin?",
+  "kind": "answer",
+  "question": "Identify a fountain from a photo, its sculptor's more famous work, and copies of it.",
+  "lessons": [
+   {
+    "strategy": "Crop reverse-image searches to just the salient object, since backgrounds vary between photos and dilute matching.",
+    "how": "Crop to the fountain, run Search by Image, then check the Knowledge Panel.",
+    "category": "image-and-video",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Reverse-image matching improves when you isolate the landmark or object."
+   },
+   {
+    "strategy": "To enumerate all instances of something, search for an existing list of it.",
+    "how": "[list of statues of liberty]; map sites like Wikimapia show instances and comments.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Quickly builds candidate sets for comparison or geolocation."
+   }
+  ]
+ },
+ {
+  "id": "6347392487098143550",
+  "url": "https://searchresearch1.blogspot.com/2015/06/new-streetview-of-el-capitan-and-how-to.html",
+  "date": "2015-06-26",
+  "title": "New Streetview of El Capitan, and how to find Photospheres",
+  "kind": "other",
+  "question": "How to reveal user-contributed photospheres and panoramas in Street View.",
+  "lessons": [
+   {
+    "strategy": "Blue dots for photospheres and panoramas appear only when zoomed in far enough; zoom, then re-trigger the Pegman overlay.",
+    "how": "Maps: click Pegman, zoom in until blue dots show.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "medium",
+    "why_relevant": "Off-road or interior imagery may exist beyond street coverage."
+   }
+  ]
+ },
+ {
+  "id": "5727373748175762482",
+  "url": "https://searchresearch1.blogspot.com/2015/06/answer.html",
+  "date": "2015-06-30",
+  "title": "Answer: A couple of fishy questions...",
+  "kind": "answer",
+  "question": "Identify a shark from a photo, find a 'living fossil' shark, and look up the bends.",
+  "lessons": [
+   {
+    "strategy": "Start with any visible text in an image (a logo on gear) to find the operator and place, then verify the lead against identification guides and look-alike species.",
+    "how": "Search operator name plus activity; then [species identification] and compare features.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Visible text in media gives context; confirm with independent references."
+   },
+   {
+    "strategy": "Check dates and details of claims; several candidates may share a label but differ in the property you need. Use Scholar to judge a publication's authority.",
+    "how": "Check citation counts or venue on Scholar.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Source credibility checks."
+   },
+   {
+    "strategy": "Find the right technical term first (e.g. a lay description to a medical term); the rest of the search is then easy.",
+    "how": "Describe the phenomenon in plain words, read results for the jargon, re-search.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "6371993732479794585",
+  "url": "https://searchresearch1.blogspot.com/2015/07/answer-whats-story-with-star.html",
+  "date": "2015-07-06",
+  "title": "Answer: What's the story with the star?",
+  "kind": "answer",
+  "question": "Origin of a star window at Mission Carmel and other examples.",
+  "lessons": [
+   {
+    "strategy": "Read snippets for leads but follow them up; do not over-read them.",
+    "how": "Open the underlying page to confirm.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Snippets can mislead."
+   },
+   {
+    "strategy": "When the 'thing everyone says is there' is not visible, walk Street View around the location and look back; search in the local language and heed autocomplete hints.",
+    "how": "Street View; queries in Spanish for Spanish subjects.",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Local-language queries and multi-angle imagery are core to location work."
+   },
+   {
+    "strategy": "Check whether a 'historic' feature is original or a replica before treating it as evidence.",
+    "how": "Search site history.",
+    "category": "archives-and-history",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5760445288698268889",
+  "url": "https://searchresearch1.blogspot.com/2015/07/answer-data-for-greek-referendum.html",
+  "date": "2015-07-13",
+  "title": "Answer: Data for the Greek referendum?",
+  "kind": "answer",
+  "question": "Find the official source for referendum vote data and chart it.",
+  "lessons": [
+   {
+    "strategy": "Use a country-code site: restriction plus a date filter to find official government data; then confirm that independent sources report the same figures.",
+    "how": "[topic data site:gr] with a recent-date filter; cross-check numbers across the ministry, pollster and news site.",
+    "category": "specialized-databases",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Locating official election or statistical data in other countries."
+   },
+   {
+    "strategy": "Investigate anomalies in the data: a region that looked different (Mount Athos) was explained by its autonomous status and non-voting, found via the map.",
+    "how": "Zoom the map, look at dashed boundaries, search the place.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Gaps and outliers usually have an institutional explanation."
+   },
+   {
+    "strategy": "Know each site's perspective, and click around official sites before scraping; they may already provide the charts.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Source bias assessment."
+   }
+  ]
+ },
+ {
+  "id": "1030403480065967729",
+  "url": "https://searchresearch1.blogspot.com/2015/07/answer-what-kinds-of-buildings-are-these.html",
+  "date": "2015-07-20",
+  "title": "Answer: What kinds of buildings are these?",
+  "kind": "answer",
+  "question": "Name three industrial building shapes from images.",
+  "lessons": [
+   {
+    "strategy": "If you cannot name a thing, find a specific contextual clue (sign, company, industry) in the surroundings, then search the industry plus the visible feature to find the technical term.",
+    "how": "Street View for signs; [glass factory roof] to Robertson ventilator; add the material to a shape description ([steel semi circular building]).",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Identifying facilities from visual features and site context."
+   },
+   {
+    "strategy": "Vague generic descriptions fail; add a specific term as soon as you have one, but verify it is correct.",
+    "how": "",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4982114668698179970",
+  "url": "https://searchresearch1.blogspot.com/2015/07/answer-time-zone-eccentricities.html",
+  "date": "2015-07-27",
+  "title": "Answer: Time zone eccentricities",
+  "kind": "answer",
+  "question": "Odd time zones, and finding time zone boundary data.",
+  "lessons": [
+   {
+    "strategy": "Search for GIS data by file type to find datasets, and load shapefiles or KML into Google Earth to inspect them; check provenance and date of each dataset.",
+    "how": "[topic filetype:KML OR filetype:KMZ OR filetype:SHP]; Natural Earth data; Google Earth Pro.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Obtaining boundary and geospatial datasets for mapping."
+   },
+   {
+    "strategy": "Raw data may not look like familiar published maps because maps merge or simplify categories; understand how the map was derived.",
+    "how": "",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5223703250442916962",
+  "url": "https://searchresearch1.blogspot.com/2015/08/answer-identify-these-three-insects.html",
+  "date": "2015-08-04",
+  "title": "Answer: Identify these three insects",
+  "kind": "answer",
+  "question": "Identify two butterflies and an insect from its sound.",
+  "lessons": [
+   {
+    "strategy": "Search for look-alike species together in one query to compare them, and use specialist sites that teach the vocabulary for identification (e.g. song types).",
+    "how": "Query both Latin names; specialist site identification pages; listen to many samples.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Look-alike discrimination needs reference comparison."
+   },
+   {
+    "strategy": "Some identification tasks have no tool; plan on time investment to learn the terminology.",
+    "how": "",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "4714788810447630460",
+  "url": "https://searchresearch1.blogspot.com/2015/08/answer-whither-foggy-weather.html",
+  "date": "2015-08-10",
+  "title": "Answer: Whither the foggy weather?",
+  "kind": "answer",
+  "question": "History of London fog and trends in Long Beach fog.",
+  "lessons": [
+   {
+    "strategy": "When a brand name swamps results, add a topic word (history) to steer; use several kinds of evidence (data tables, articles) that agree.",
+    "how": "[london fog history]; confirm with data tables.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Disambiguating results dominated by commercial hits."
+   }
+  ]
+ },
+ {
+  "id": "4368272580222785099",
+  "url": "https://searchresearch1.blogspot.com/2015/08/answer-finding-things-from-other.html",
+  "date": "2015-08-17",
+  "title": "Answer: Finding things from other cultures",
+  "kind": "answer",
+  "question": "Identify carved posts from a photo; find an unknown Danish optical device.",
+  "lessons": [
+   {
+    "strategy": "Extract EXIF GPS coordinates from a photo, then search the place or park name named on the map plus the object type.",
+    "how": "EXIF viewer; [place name sculpture]",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Standard first step for geolocating a photo, with the caveat that metadata may be absent or stripped."
+   },
+   {
+    "strategy": "For unknown foreign objects, try searching in the local language and country domain, and ask people with relevant contacts; honest 'unsolved' is acceptable.",
+    "how": "Translated query terms with .dk sites.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "3628534252501752903",
+  "url": "https://searchresearch1.blogspot.com/2015/08/answer-why-all-crazy-capital-letters.html",
+  "date": "2015-08-25",
+  "title": "Answer: Why all the crazy capital letters?",
+  "kind": "answer",
+  "question": "Why older English texts capitalize seemingly at random.",
+  "lessons": [
+   {
+    "strategy": "Check primary sources yourself by date-restricting Google Books to sample texts from different eras, and compare multiple copies or editions of the same document.",
+    "how": "Search Tools date range in Books; compare facsimiles.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Comparing editions reveals variation and possible alterations."
+   },
+   {
+    "strategy": "Be wary of folk explanations for historical practices; require a credible source you can second-source.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5838927286627013258",
+  "url": "https://searchresearch1.blogspot.com/2015/09/answer-know-how-to-create-timeline.html",
+  "date": "2015-09-01",
+  "title": "Answer: Know how to create a timeline?",
+  "kind": "answer",
+  "question": "Find a tool that builds a timeline from imported data.",
+  "lessons": [
+   {
+    "strategy": "Find tools by searching [topic tool], then test each end to end with a minimal data set before investing effort, checking import, export and embedding.",
+    "how": "Look for import support, pricing and documentation currency.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Selecting investigative tools without wasting time; avoid leaking sensitive data into untested services."
+   },
+   {
+    "strategy": "Browse image results to learn what categories of output exist before choosing terms.",
+    "how": "Image search clusters.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "1255152047519861393",
+  "url": "https://searchresearch1.blogspot.com/2015/09/answer-how-to-search-in-scanned-document.html",
+  "date": "2015-09-07",
+  "title": "Answer: How to search in a scanned document?",
+  "kind": "answer",
+  "question": "Make a scanned PDF searchable and count a phrase.",
+  "lessons": [
+   {
+    "strategy": "OCR tools have limits (a page cap, skipped regions); sanity check by comparing counts or reading the printed version, and investigate any discrepancy.",
+    "how": "Google Docs OCR processed only 10 pages; Acrobat Recognize Text handles full documents.",
+    "category": "specialized-databases",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Scanned records are common; silent truncation can cause missed evidence."
+   },
+   {
+    "strategy": "Find-in-page misses phrases split across line breaks; search short fragments. Also search distinctive fragments to find an already-searchable copy of the document.",
+    "how": "Control-F short strings; query exact phrases from the text.",
+    "category": "reading-and-sensemaking",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "2757112326596280879",
+  "url": "https://searchresearch1.blogspot.com/2015/09/how-to-browse-virtual-bookshelf.html",
+  "date": "2015-09-08",
+  "title": "How to browse a virtual bookshelf",
+  "kind": "other",
+  "question": "Browse related books online.",
+  "lessons": [
+   {
+    "strategy": "Use catalog metadata on a book page to see other books on the same subject, replicating shelf browsing.",
+    "how": "Google Books 'About this book' subjects and related books.",
+    "category": "archives-and-history",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7964497777690790576",
+  "url": "https://searchresearch1.blogspot.com/2015/09/answer-can-you-find-more-like-this.html",
+  "date": "2015-09-14",
+  "title": "Answer: Can you find more like this?",
+  "kind": "answer",
+  "question": "Find people skilled across many domains and a method to find more.",
+  "lessons": [
+   {
+    "strategy": "To find a name for a concept, describe it and use a reverse dictionary, then validate the term by searching it with a known example.",
+    "how": "OneLook reverse dictionary; [example person + term]",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Finding the right category label opens up searching."
+   },
+   {
+    "strategy": "Search for 'list of' plus the category and vary the modifiers to enumerate members.",
+    "how": "[list of female polymaths], etc.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Builds candidate lists of people or organizations."
+   }
+  ]
+ },
+ {
+  "id": "4466619369221673840",
+  "url": "https://searchresearch1.blogspot.com/2015/09/answer-how-to-describe-hills.html",
+  "date": "2015-09-22",
+  "title": "Answer: How to describe the hills?",
+  "kind": "answer",
+  "question": "Apply the idea of frequency to repeating hills and measure it.",
+  "lessons": [
+   {
+    "strategy": "Search for the concept behind your analogy to find the formal term, then look for a tool to measure it.",
+    "how": "[spatial frequency]; Google Earth elevation profile; spreadsheet averaging.",
+    "category": "geolocation-and-maps",
+    "durability": "tool-specific",
+    "investigator_relevance": "low",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "40177948090909368",
+  "url": "https://searchresearch1.blogspot.com/2015/09/that-was-fun-this-past-week-i-was-in.html",
+  "date": "2015-09-28",
+  "title": "Answer: Fish ID",
+  "kind": "answer",
+  "question": "Identify marine animals from photos.",
+  "lessons": [
+   {
+    "strategy": "File names and URLs of images can leak identifying text; hovering over an image shows its name.",
+    "how": "Inspect image URL or filename.",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Filenames and URLs can reveal or taint provenance."
+   },
+   {
+    "strategy": "Crop-based reverse-image search plus authoritative species databases (FishBase, WoRMS) narrows identifications.",
+    "how": "Search by image on crop, then family and species lists.",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "5189960811779457654",
+  "url": "https://searchresearch1.blogspot.com/2015/10/answer-thinking-outside-box.html",
+  "date": "2015-10-05",
+  "title": "Answer: Thinking outside the box",
+  "kind": "answer",
+  "question": "Beating the common reference effect when gathering comparison data.",
+  "lessons": [
+   {
+    "strategy": "Do not default to the one source you always use; know several tools with different strengths (e.g. computational engines for side-by-side comparisons).",
+    "how": "Wolfram Alpha comparisons versus Google's built-in comparison.",
+    "category": "research-process-and-mindset",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Cognitive bias awareness: confirmation, availability, common reference."
+   },
+   {
+    "strategy": "Read the fine print on charts and tables: source, update date, and units such as serving size can change the meaning.",
+    "how": "",
+    "category": "verification-and-provenance",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Numbers compared on different bases mislead."
+   }
+  ]
+ },
+ {
+  "id": "3471659125709431296",
+  "url": "https://searchresearch1.blogspot.com/2015/10/answer-what-does-this-sign-indicate.html",
+  "date": "2015-10-12",
+  "title": "Answer: What does this sign indicate?",
+  "kind": "answer",
+  "question": "Identify a marker sign and nearby trails from a photo.",
+  "lessons": [
+   {
+    "strategy": "Pull EXIF coordinates, view the spot in satellite view (shadows can match features in the photo), then search local names with news for current events nearby, checking publication dates against the photo date.",
+    "how": "EXIF viewer; Maps earth view; [trail name signs]",
+    "category": "geolocation-and-maps",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Combining coordinates, imagery and dated local news corroborates a scene."
+   },
+   {
+    "strategy": "When reverse-image search fails, a very descriptive text query of the object can succeed; then confirm with an authoritative map.",
+    "how": "[orange white stripe sign gas pipeline]; utility pipeline map",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Infrastructure markers can be identified and matched to utility maps."
+   }
+  ]
+ },
+ {
+  "id": "8008714212807582321",
+  "url": "https://searchresearch1.blogspot.com/2015/10/answer-fountains-with-something-other.html",
+  "date": "2015-10-19",
+  "title": "Answer: Fountains with something other than water?",
+  "kind": "answer",
+  "question": "Find fountains that flow with non-water substances.",
+  "lessons": [
+   {
+    "strategy": "Search with the characteristic phrasing that pages about exceptions use, and wildcard patterns around them; borrow the wording from a known example.",
+    "how": "[\"a * fountain\" \"instead of water\"]; in Books, minus out a noisy phrase.",
+    "category": "operators-and-filters",
+    "durability": "tool-specific",
+    "investigator_relevance": "high",
+    "why_relevant": "Phrase-pattern searching finds documents when you lack the entity name."
+   },
+   {
+    "strategy": "Try multiple operator approaches and discard the ones that give noisy results.",
+    "how": "Tried AROUND and wildcard patterns.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": ""
+   }
+  ]
+ },
+ {
+  "id": "7646879074214643272",
+  "url": "https://searchresearch1.blogspot.com/2015/10/answer-what-are-these-signs-and-symbols.html",
+  "date": "2015-10-26",
+  "title": "Answer: What are these signs and symbols?",
+  "kind": "answer",
+  "question": "Interpret painted poles and a local phrase in Cape Breton.",
+  "lessons": [
+   {
+    "strategy": "Describe visual features plainly without guessing the object type, to land on lists such as flags; search a distinctive lyric on YouTube to identify a song.",
+    "how": "[region color stars stripes]; Wikipedia list of flags",
+    "category": "image-and-video",
+    "durability": "durable",
+    "investigator_relevance": "medium",
+    "why_relevant": "Symbol identification from descriptions."
+   },
+   {
+    "strategy": "When quoted phrase searches fail, back off by removing quotes or terms; conversely add a term to exclude a dominant wrong sense. Persistence across about a dozen queries may be needed.",
+    "how": "Switch to Books, add region terms, remove quotes, add 'design'.",
+    "category": "query-formulation",
+    "durability": "durable",
+    "investigator_relevance": "high",
+    "why_relevant": "Iterative loosening and tightening of queries is general-purpose."
+   }
+  ]
+ }
+]

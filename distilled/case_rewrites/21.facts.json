@@ -1,0 +1,12 @@
+{"nn": "21", "role": "facts", "verdict": "pass",
+ "criteria": {
+  "5": "pass",
+  "6": "pass: order matches 5556238360778842656 (Gemini answer, check against undergroundminers.com and two Wikipedia articles, ChatGPT/Claude/Grok/DeepSeek, four named sites and 'none of the AIs mentioned', Google list query, Millersville map, 9,000 figure in the lessons)",
+  "7": "pass: step 7 gives name, place, tributary, reason and colour; the larger pattern is reported",
+  "11": "pass: Old Forge Borehole, Lackawanna County, Lackawanna River, 1961 US Army Corps of Engineers, pressure forcing mine water into basements (all attributed to Gemini, as in the post), orange, undergroundminers.com, Askam Borehole / Nanticoke Creek, hallucinated 'Audubon Mine', Shamokin Creek, Old Forge/Askam/Hughes/Butler Water Tunnel, query [list of boreholes in Pennsylvania that are acid mine discharge sources] exact, hundreds of sites / at least 100 into the Susquehanna, 'Abandoned Mines in Pennsylvania' map on mapmaker.millersville.edu, about 9,000 all match. 'ChatGPT and Claude agreed with Gemini' is implied by the post (lessons: found 'by using most any AI (except Grokker)'). Pittston spelling corrects the post's 'Pittson'. Minor: challenge 'drains nearly half of Pennsylvania' compresses the challenge post's 'drainage ... nearly half of the land area of Pennsylvania' (an area comparison); acceptable",
+  "12": "pass: only short names quoted ('Audubon Mine' attributed to DeepSeek; the map title)",
+  "13": "pass: no gone tool; ordinary Google web search and Wikipedia are current; the five chatbots and the Millersville map appear only as past-tense narration of Russell's 2026 steps; Hint and Lesson say 'chatbots' / 'AI tools' generically"
+ },
+ "fixes": [
+  "Optional, challenge: change 'drains nearly half of Pennsylvania' to 'has a drainage area of about 27,500 square miles, nearly half the land area of Pennsylvania,' to match the challenge post exactly"
+ ]}

@@ -1,0 +1,9 @@
+{
+ "id": "i7",
+ "verdict": "fix",
+ "problems": [
+  "Out of date: the article's January 2026 update says original Google Maps file names are no longer discoverable after a Google change, and the tool no longer works.",
+  "Article also warns Google sometimes renames files to the upload date, which the draft omits."
+ ],
+ "replacement": "Many Android phones name photos by the date and time taken, for example `PXL_YYYYMMDD_HHMMSS` on Pixel phones, so a file name can date a photo. Google Maps once exposed these names, but Bellingcat reported in January 2026 that they can no longer be seen, and Google sometimes renamed files to the upload date."
+}
