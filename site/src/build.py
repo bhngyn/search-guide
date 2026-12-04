@@ -4,7 +4,7 @@ Usage: python3 -I site/src/build.py
 All content is rendered to static HTML (the page works without JavaScript).
 The script asserts structure counts and that every citation link is carried over.
 """
-import html, pathlib, re, sys
+import html, json, pathlib, re, sys
 from collections import Counter
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -286,6 +286,44 @@ out["CHECKLIST"] = "\n".join(
     % (i, inline(a), inline(b))
     for i, (a, b) in enumerate(CHECK, 1)
 )
+
+# ---------- operator reference (distilled/operators.json; not markdown, so escape everything) ----------
+OPS = json.loads((ROOT / "distilled/operators.json").read_text())
+E = lambda s: html.escape(s, quote=True)
+
+
+def op_rows(rows):
+    return "\n".join(
+        '<tr><th scope="row"><code>%s</code></th><td>%s</td><td><code>%s</code></td></tr>' % (E(r["op"]), E(r["what"]), E(r["ex"]))
+        for r in rows
+    )
+
+
+def op_table(rows, caption):
+    return (
+        '<div class="ops-scroll"><table class="ops-t"><caption class="vh">%s</caption>'
+        '<thead><tr><th scope="col">Operator</th><th scope="col">What it finds</th><th scope="col">Example</th></tr></thead>'
+        "<tbody>\n%s\n</tbody></table></div>" % (E(caption), op_rows(rows))
+    )
+
+
+def op_block(key, body):
+    s = OPS[key]
+    return (
+        '<section class="ops-set" id="ops-%s" aria-labelledby="ops-%s-h">'
+        '<h3 id="ops-%s-h">%s <span class="chip chip-unverified">unverified &middot; %s</span></h3>'
+        '<p>%s</p>%s<p class="ops-gone">%s</p>'
+        '<p class="ops-src">Source: <a href="%s" rel="noopener">%s</a></p></section>'
+        % (key, key, key, E(s["title"]), E(s["as_of"]), E(s["intro"]), body, E(s["gone"]), E(s["source_url"]), E(s["source_label"]))
+    )
+
+
+g = OPS["google"]
+ops_g = op_table(g["rows"], g["title"]) + '<p class="ops-note">%s</p>' % E(g["advanced_page"])
+ops_x = "".join('<h4 class="ops-grp">%s</h4>%s' % (E(grp["name"]), op_table(grp["rows"], "%s: %s" % (OPS["x"]["title"], grp["name"]))) for grp in OPS["x"]["groups"])
+out["OPERATORS"] = op_block("google", ops_g) + "\n" + op_block("x", ops_x)
+N_OPS = len(g["rows"]) + sum(len(grp["rows"]) for grp in OPS["x"]["groups"])
+print("operator rows: google %d, x %d" % (len(g["rows"]), N_OPS - len(g["rows"])))
 
 import base64
 out["HRC_LOGO"] = "data:image/png;base64," + base64.b64encode((SRC / "assets/hrc-logo-web.png").read_bytes()).decode("ascii")

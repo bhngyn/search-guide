@@ -6,6 +6,7 @@
 - Berkeley Protocol links (ohchr.org PDF, approved 2026-12-04) must match data/protocol_sources.json; a #page= fragment is allowed.
 - Dutch OSINT Guy links (dutchosintguy.com/post/, approved 2026-12-04) must be listed in data/dutchosintguy_sources.json.
 - OSINTme links (osintme.com, approved 2026-12-04) must be listed in data/osintme_sources.json.
+- Operator reference lists (a Google Doc by Daniel M. Russell and the igorbrigadir/twitter-advanced-search GitHub README, approved 2026-12-04) must be listed in data/operator_sources.json.
 - Bellingcat links (bellingcat.com) must be listed in data/bellingcat_sources.json
   (a list of {"url", "title", "published"}), the reviewed allowlist of Bellingcat articles the guide cites.
 
@@ -22,6 +23,7 @@ WIT = r'https?://(?:www\.)?(?:techpolicy\.press|blog\.witness\.org)/[^\s)"\'<>\]
 BP = r'https?://(?:www\.)?ohchr\.org/[^\s)"\'<>\]#]+\.pdf'
 DOG = r'https?://(?:www\.)?dutchosintguy\.com/post/[^\s)"\'<>\]]+'
 OM = r'https?://(?:www\.)?osintme\.com/index\.php/\d{4}/[^\s)"\'<>\]]+'
+OPS = r'https?://(?:docs\.google\.com/document/d/[^\s)"\'<>\]]+|github\.com/[^\s)"\'<>\]#]+)'
 
 
 def norm(u):
@@ -44,11 +46,12 @@ bp = {norm(s["url"]) for s in json.loads(bp_file.read_text())} if bp_file.exists
 dog_file = ROOT / "data/dutchosintguy_sources.json"
 dog = {norm(s["url"]) for s in json.loads(dog_file.read_text())} if dog_file.exists() else set()
 om = {norm(s["url"]) for s in json.loads(om_file.read_text())} if om_file.exists() else set()
+ops = {norm(s["url"]) for s in json.loads((ROOT / "data/operator_sources.json").read_text())}
 
 bad = 0
 for f in sys.argv[1:]:
     text = pathlib.Path(f).read_text()
-    for label, pat, known in (("SearchReSearch", SRR, srr), ("Bellingcat", BC, bc), ("OSINTme", OM, om), ("Dutch OSINT Guy", DOG, dog), ("Berkeley Protocol", BP, bp), ("WITNESS", WIT, wit), ("Digital Witness", DWIT, dw), ("Al Jazeera", AJ, aj)):
+    for label, pat, known in (("SearchReSearch", SRR, srr), ("Bellingcat", BC, bc), ("OSINTme", OM, om), ("Dutch OSINT Guy", DOG, dog), ("Berkeley Protocol", BP, bp), ("WITNESS", WIT, wit), ("Digital Witness", DWIT, dw), ("Al Jazeera", AJ, aj), ("Operator lists", OPS, ops)):
         found = re.findall(pat, text)
         if label == "Bellingcat":
             # the home page and category pages are navigation, not citations

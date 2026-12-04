@@ -78,3 +78,8 @@ All five reported; their full replies are saved verbatim below each file's heade
 - Three fresh agents checked 378 added claims against the cited PDF pages (inputs and saved findings in `crosscheck/`). They found 25 problems: 9 missing or wrong pages, and 16 sentences that overstated or went beyond the book. All were fixed in `lessons.md` (backup before the fixes: `distilled/backups/lessons.md.bak-20261204-pre-crosscheck`). An inferred sentence in "Keep your own phone" was also replaced and its unsupported p. 534 link removed.
 - `lessons.md` is now the canonical text. The `techniques_*` draft files hold the pre-fix wording; do not merge them again.
 - Cases intro and footer in `template.html` now mention Digital Witness.
+
+## Follow-ups (2026-12-04, later)
+
+- **Cameroon case: merged.** "The torture video from Cameroon's Far North" (Verification & provenance) is built from Digital Witness ch. 1, PDF pp. 58–60. Its "obvious approach" uses the claim the book says was circulating on social media (that the video showed the crackdown in the English-speaking regions). The draft is in `cameroon/`; do not merge it again. The guide now has 45 cases.
+- **Al-Werfalli article date: settled.** Bellingcat, "How a Werfalli Execution Site Was Geolocated", Bellingcat Investigation Team, published 3 October 2017 (URL path /news/mena/2017/10/03/how-an-execution-site-was-geolocated/). The book's "10 March 2017" is the URL date read day-first. The case is still not drafted: the article sits in Bellingcat's Investigations section (/news/), not /resources/, so adding it to the allowlist is the user's call. It names TerraServer imagery and carries a correction that the uploader did not film the video.
