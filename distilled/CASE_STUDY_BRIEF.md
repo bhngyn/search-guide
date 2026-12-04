@@ -115,3 +115,8 @@ Case 02, a case with several parts. Each step names its site. The Key move was a
 1. `python3 -I scripts/splice_cases.py` (backs up `lessons.md` to `distilled/backups/`, validates, then replaces the cases).
 2. In `site/src/build.py`, set `ALLOW_OLD_SCHEMA = False`. The build then fails if any case is still in the old format.
 3. `python3 -I site/src/build.py && python3 -I scripts/check_citations.py distilled/lessons.md site/index.html`
+
+
+## Optional sixth field (added 2026-12-04)
+
+After *The lesson*, a case may end with `- *Techniques used:* [[Technique title]]; [[Technique title]]`, listing the two to four techniques its search steps actually use. Titles must match exactly; the build fails otherwise. Each technique then shows "Used in Case NN".

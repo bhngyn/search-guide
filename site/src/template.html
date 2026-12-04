@@ -198,6 +198,28 @@ html:not(.js) .bar-js,html:not(.js) .finder,html:not(.js) .habit-btn .cue,html:n
 .ch-head .kicker{margin-bottom:.25em}
 .ch-head h3{font-size:clamp(1.6rem,3.2vw,2.2rem);letter-spacing:-.01em}
 .ch-intro{font-size:1.08rem;max-width:42em;margin-bottom:26px}
+.tasks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.task{background:var(--card);border:1.5px solid var(--ink);border-radius:6px;padding:20px 24px 18px;box-shadow:5px 5px 0 rgba(27,35,44,.1)}
+.task h3{font-size:1.22rem;line-height:1.3;margin:0 0 12px}
+.task-steps{margin:0 0 10px;padding-left:1.4em}
+.task-steps li{margin:0 0 .35em;padding-left:.2em}
+.task-steps li::marker{font:700 .8rem var(--mono);color:var(--red-d)}
+.ch-tag{font:600 .66rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);white-space:nowrap}
+.task-cases,.see,.used-in{font-size:.95rem;margin:.6em 0 0}
+.task-cases .label,.see .label,.used-in .label{display:inline;margin-right:.5em}
+.see a,.task-cases a{margin-right:.7em}
+.xref{text-decoration-thickness:1px;text-underline-offset:2px}
+.xref-case{font-style:italic}
+.case-chip{display:inline-block;font:600 .74rem var(--mono);background:var(--manila);border:1px solid var(--ink);border-radius:5px 5px 2px 2px;padding:.05em .5em;margin-right:.4em;text-decoration:none}
+.case-chip:hover{color:var(--red-d)}
+.perma{margin:.8em 0 0;font-size:.85rem}
+.perma a{color:var(--ink-2)}
+.op-link{text-decoration:none}
+.op-link code{border-bottom:1.5px dotted var(--red-d)}
+.cs-used .used{margin:0;padding-left:1.2em}
+.checklist .see{margin:.2em 0 0 2.6em}
+.door-alt{margin:12px 0 0;font-size:.98rem}
+
 .case-d>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;align-items:start}
 .case-d>summary::-webkit-details-marker{display:none}
 .case-d>summary h3{margin:0;grid-column:1}
@@ -352,6 +374,7 @@ section[id],article[id],nav[id],.chapter,details[id]{scroll-margin-top:calc(var(
   .hero-grid{grid-template-columns:minmax(0,1fr);gap:14px}.hero-art{max-width:420px}
   .hero{padding-top:26px}
   .habits{grid-template-columns:repeat(2,1fr)}
+  .tasks{grid-template-columns:minmax(0,1fr)}
   .desk{grid-template-columns:minmax(0,1fr);gap:18px}
   .picker{position:static;max-height:none;overflow:visible;padding:14px 12px 6px;columns:2;column-gap:22px}
   .picker-h{column-span:all}
@@ -377,6 +400,7 @@ section[id],article[id],nav[id],.chapter,details[id]{scroll-margin-top:calc(var(
   .top nav{margin-left:0;flex:1;gap:0;justify-content:space-between}
   .top nav a{padding:8px 4px;font-size:.62rem;letter-spacing:.02em}
   .top nav .nx{display:none}
+  .top nav a[href="#sources"]{display:none}
   .brand{display:none}
   .case-cue{width:32px;height:32px}
   .doors{grid-template-columns:minmax(0,1fr)}
@@ -436,6 +460,7 @@ section[id],article[id],nav[id],.chapter,details[id]{scroll-margin-top:calc(var(
     </a>
     <nav aria-label="Sections">
       <a href="#habits">Habits</a>
+      <a href="#tasks">Tasks</a>
       <a href="#checklist">Checklist</a>
       <a href="#manual"><span class="nx">Field </span>manual</a>
       <a href="#operators">Operators</a>
@@ -535,6 +560,7 @@ section[id],article[id],nav[id],.chapter,details[id]{scroll-margin-top:calc(var(
           <button class="btn btn-primary" type="submit">Search the manual</button>
         </form>
         <a class="btn" href="#manual">Browse the field manual</a>
+        <p class="door-alt">Not sure where to start? Pick one of <a href="#tasks"><!--@N_TASK--> common tasks</a>.</p>
       </div>
     </div>
   </div>
@@ -554,10 +580,23 @@ section[id],article[id],nav[id],.chapter,details[id]{scroll-margin-top:calc(var(
   </div>
 </section>
 
+<section class="part" id="tasks" aria-labelledby="tasks-h">
+  <div class="wrap">
+    <div class="part-head">
+      <p class="kicker">Part two &middot; Start by task</p>
+      <h2 id="tasks-h">Start from what you need to do</h2>
+      <p><!--@TASK_INTRO--></p>
+    </div>
+    <ol class="tasks">
+<!--@TASKS-->
+    </ol>
+  </div>
+</section>
+
 <section class="part" id="checklist" aria-labelledby="checklist-h">
   <div class="wrap">
     <div class="part-head">
-      <p class="kicker">Part two &middot; Checklist</p>
+      <p class="kicker">Part three &middot; Checklist</p>
       <h2 id="checklist-h">The investigator&rsquo;s search protocol</h2>
       <p>A one-page checklist of fifteen steps. Tick each step as you do it during an investigation. Your ticks are saved in this browser only.</p>
     </div>
@@ -580,7 +619,7 @@ section[id],article[id],nav[id],.chapter,details[id]{scroll-margin-top:calc(var(
 <section class="part" id="manual" aria-labelledby="manual-h">
   <div class="wrap">
     <div class="part-head">
-      <p class="kicker">Part three &middot; Reference</p>
+      <p class="kicker">Part four &middot; Reference</p>
       <h2 id="manual-h">The field manual</h2>
       <p>The manual has nine chapters. Each technique lists the posts or guides it came from. Techniques are methods that keep working when tools change. A tool note is about one tool or feature, so it gives the year of its source and a status.</p>
     </div>
@@ -635,7 +674,7 @@ section[id],article[id],nav[id],.chapter,details[id]{scroll-margin-top:calc(var(
 <section class="part" id="operators" aria-labelledby="operators-h">
   <div class="wrap">
     <div class="part-head">
-      <p class="kicker">Part four &middot; Reference</p>
+      <p class="kicker">Part five &middot; Reference</p>
       <h2 id="operators-h">Search operators</h2>
       <p>Two reference lists of operators: the special words and symbols you type into a search box to narrow the results. They cover Google and X (formerly Twitter). Both come from lists other people maintain, and both date from 2024 or earlier. Test an operator on a search whose answer you already know before you rely on it. For how to use operators well, see the <a href="#ch-query">Query craft chapter</a> of the manual.</p>
     </div>
@@ -646,7 +685,7 @@ section[id],article[id],nav[id],.chapter,details[id]{scroll-margin-top:calc(var(
 <section class="part" id="cases" aria-labelledby="cases-h">
   <div class="wrap">
     <div class="part-head">
-      <p class="kicker">Part five &middot; Examples</p>
+      <p class="kicker">Part six &middot; Examples</p>
       <h2 id="cases-h">Worked cases</h2>
       <p>These are <!--@N_CASE--> real investigations, at least three for each chapter of the manual. Most come from the SearchReSearch blog. There, Daniel M. Russell, a search researcher, sets a search challenge and later posts how it was solved. The others come from Bellingcat, OSINTme, Dutch OSINT Guy and the book <cite>Digital Witness</cite>, and each case links to its source. In the SearchReSearch cases, &ldquo;Russell&rdquo; means him and &ldquo;a reader&rdquo; means one of the blog&rsquo;s readers.</p>
       <p>Every case has the same five parts: the question, the obvious approach and why it was not enough, the search step by step, the answer, and the lesson to reuse. The step that did the most to solve the case is marked &ldquo;Key step&rdquo;. The searches are described in the past tense because some of the tools have changed since. Open a case to read it.</p>
@@ -839,7 +878,7 @@ function spy(targets,linkFor,margin,onCurrent){
   },{rootMargin:margin});
   targets.forEach(function(t){io.observe(t)});
 }
-spy(['habits','checklist','manual','operators','cases','sources'].map(function(i){return d.getElementById(i)}),function(id){return $('.top nav a[href="#'+id+'"]')},'-35% 0px -60% 0px');
+spy(['habits','tasks','checklist','manual','operators','cases','sources'].map(function(i){return d.getElementById(i)}),function(id){return $('.top nav a[href="#'+id+'"]')},'-35% 0px -60% 0px');
 spy(chapters,function(id){return $('.rail a[href="#'+id+'"]')},'-25% 0px -65% 0px',function(a){
   /* on narrow screens the chapter strip scrolls sideways: keep the current chapter in view */
   var ol=a.parentNode.parentNode;if(ol.scrollWidth>ol.clientWidth+1)ol.scrollLeft=a.parentNode.offsetLeft-ol.offsetLeft-12});

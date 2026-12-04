@@ -32,15 +32,51 @@ LINK = r"\[([^\]]+)\]\((https?://[^)\s]+)\)"
 esc = html.escape
 
 
+# Internal links, filled in after parsing: normalised technique title -> (id, title, chapter short label),
+# normalised case title -> (id, title), operator token -> row id.
+TECH_REF, CASE_REF, OP_REF = {}, {}, {}
+
+
+def norm_t(s):
+    return re.sub(r"\s+", " ", s.strip().rstrip(".").strip()).lower()
+
+
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", norm_t(s).replace("'", "")).strip("-")[:70].rstrip("-")
+
+
+def xref(m):
+    """[[Technique title]] or [[case: Case title]] -> an internal link. Fails the build if the title is unknown."""
+    raw = m.group(1).strip()
+    if raw.lower().startswith("case:"):
+        key = norm_t(raw[5:])
+        assert key in CASE_REF, "unknown case in [[...]]: " + raw
+        cid, title = CASE_REF[key]
+        return '<a class="xref xref-case" href="#%s">%s</a>' % (cid, esc(title, quote=False))
+    key = norm_t(raw)
+    assert key in TECH_REF, "unknown technique in [[...]]: " + raw
+    tid, title, short = TECH_REF[key]
+    shown = re.sub(r"`([^`]+)`", r"<code>\1</code>", esc(title.rstrip("."), quote=False))
+    return '<a class="xref" href="#%s">%s</a>' % (tid, shown)
+
+
 def inline(md, queries=True):
-    """Markdown inline -> HTML. Handles code, links, status chips, [search queries], bold, italic."""
+    """Markdown inline -> HTML. Handles [[internal links]], code, links, status chips, [search queries], bold, italic."""
     stash = []
 
     def keep(s):
         stash.append(s)
         return "\x00%d\x00" % (len(stash) - 1)
 
-    md = re.sub(r"`([^`]+)`", lambda m: keep('<code>%s</code>' % esc(m.group(1), quote=False)), md)
+    md = re.sub(r"\[\[([^\[\]]+)\]\]", lambda m: keep(xref(m)), md)
+
+    def code(m):
+        c = esc(m.group(1), quote=False)
+        if m.group(1).strip() in OP_REF:  # an operator on its own links to its row in the reference
+            return keep('<a class="op-link" href="#%s" title="See the operator reference"><code>%s</code></a>' % (OP_REF[m.group(1).strip()], c))
+        return keep('<code>%s</code>' % c)
+
+    md = re.sub(r"`([^`]+)`", code, md)
     def link(m):
         cls = ' class="src-bc"' if "bellingcat.com/" in m.group(2) else ' class="src-om"' if "osintme.com/" in m.group(2) else ' class="src-dog"' if "dutchosintguy.com/" in m.group(2) else ' class="src-bp"' if "ohchr.org/" in m.group(2) else ' class="src-wit"' if ("techpolicy.press/" in m.group(2) or "witness.org/" in m.group(2)) else ' class="src-dw"' if "oup.com/" in m.group(2) else ' class="src-aj"' if "aljazeera.net/" in m.group(2) else ""
         return keep('<a href="%s"%s rel="noopener">%s</a>' % (esc(m.group(2)), cls, esc(m.group(1), quote=False)))
@@ -79,11 +115,20 @@ HAB_INTRO = hab.strip().split("\n", 1)[0]
 HABITS = re.findall(r"^\d+\. \*\*(.+?)\*\* (.+)$", hab, flags=re.M)
 assert len(HABITS) == 12
 
+# "Start by task": one line per task: - **Task.** [[technique]]; [[technique]]. Cases: [[case: title]]; ...
+TASK_INTRO, TASKS = "", []
+if "Start by task" in sections:
+    tb = sections["Start by task"].strip()
+    TASK_INTRO = tb.split("\n", 1)[0].strip()
+    TASKS = re.findall(r"^- \*\*(.+?)\*\* (.+)$", tb, flags=re.M)
+    assert TASKS and len(TASKS) == len(re.findall(r"^- ", tb, flags=re.M)), "malformed Start by task line"
+
 CHECK = re.findall(r"^\d+\. \*\*(.+?):\*\* (.+)$", sections["The investigator's search protocol (one-page checklist)"], flags=re.M)
 assert len(CHECK) == 15
 
 # A worked case is a linear case study with these five fields, in this order (see distilled/CASE_STUDY_BRIEF.md).
 FIELDS = ["The question", "The obvious approach", "How the search went", "The answer", "The lesson"]
+USED = "Techniques used"  # optional sixth field: [[Technique title]] links, separated by "; "
 KEY = "**Key step:**"  # exactly one step of "How the search went" starts with this marker
 # The six-field quiz format the cases used before the 2026-12-03 redesign.
 OLD_FIELDS = ["The challenge", "First instinct (and why it stalls)", "Hint", "Key move", "Path to the answer", "Lesson"]
@@ -136,6 +181,7 @@ def parse_cases(block):
                 steps.append(sm.group(1).strip())
             else:
                 assert not ln.strip(), (title, ln)
+        used = f.pop(USED, "")
         if list(f) == FIELDS:
             assert not f["How the search went"], (title, "steps go in the numbered list, not on the field line")
             assert all(f[k] for k in FIELDS if k != "How the search went"), (title, "empty field")
@@ -151,7 +197,7 @@ def parse_cases(block):
             assert ALLOW_OLD_SCHEMA, (title, "not in the five-field case-study format", list(f))
             case = from_old(f, steps, title)
             assert len(case["steps"]) >= 4, title
-        case.update(title=title, src=m.group(2))
+        case.update(title=title, src=m.group(2), used=used)
         cases.append(case)
     return cases
 
@@ -180,6 +226,34 @@ for name, cid, short in CHAPTERS:
     assert all(re.search("|".join(STATUS), t) for t in tools), cid
     BOOK.append(dict(name=name, id=cid, short=short, intro=intro, techs=techs, cases=cases, tools=tools))
 
+n = 0
+for c in BOOK:
+    for title, body, src in c["techs"]:
+        key, tid = norm_t(title), "t-" + slug(title)
+        assert key not in TECH_REF, "duplicate technique title: " + title
+        assert tid not in {v[0] for v in TECH_REF.values()}, "duplicate technique id: " + tid
+        TECH_REF[key] = (tid, title, c["short"])
+    for case in c["cases"]:
+        n += 1
+        CASE_REF[norm_t(case["title"])] = ("case-%02d" % n, case["title"])
+# case -> techniques it uses, and the reverse
+USED_IN = {}
+for c in BOOK:
+    for case in c["cases"]:
+        for raw in re.findall(r"\[\[([^\[\]]+)\]\]", case["used"]):
+            assert norm_t(raw) in TECH_REF, (case["title"], "unknown technique", raw)
+            USED_IN.setdefault(TECH_REF[norm_t(raw)][0], []).append(CASE_REF[norm_t(case["title"])][0])
+
+OPS = json.loads((ROOT / "distilled/operators.json").read_text())
+for key, rows in (("x", [r for g in OPS["x"]["groups"] for r in g["rows"]]), ("g", OPS["google"]["rows"])):  # Google wins a shared token
+    for i, r in enumerate(rows, 1):
+        for tok in r["op"].split(" / "):
+            tok = tok.strip()
+            if tok.endswith(":") or tok in ("OR", "AROUND n", "define"):
+                OP_REF[tok.replace("AROUND n", "AROUND")] = "op-%s-%d" % (key, i)
+OP_REF["AROUND(n)"] = OP_REF["AROUND"]  # the forms the guide's text uses
+OP_REF["-site:"] = OP_REF["site:"]
+
 N_TECH = sum(len(c["techs"]) for c in BOOK)
 N_TOOL = sum(len(c["tools"]) for c in BOOK)
 N_CASE = sum(len(c["cases"]) for c in BOOK)
@@ -188,6 +262,15 @@ N_OLD = sum(case["old"] for c in BOOK for case in c["cases"])
 
 # ---------- render ----------
 out = {}
+
+
+def with_see(md):
+    """Body text, then an optional trailing ' See: [[a]]; [[b]].' rendered as its own line of links."""
+    main, _, see = md.partition(" See: ")
+    refs = re.findall(r"\[\[[^\[\]]+\]\]", see)
+    assert not see or refs, md[:60]
+    html_see = ('<p class="see"><span class="label">See</span> %s</p>' % " ".join(inline(r) for r in refs)) if refs else ""
+    return inline(main), html_see
 
 out["INTRO"] = inline(INTRO)
 out["HAB_INTRO"] = inline(HAB_INTRO)
@@ -198,7 +281,7 @@ for i, (t, b) in enumerate(HABITS, 1):
     h.append(
         '<li class="habit" id="habit-%d"><h3><button type="button" class="habit-btn" aria-expanded="true" aria-controls="habit-%d-body">'
         '<span class="habit-n" aria-hidden="true">%d</span><span class="habit-t">%s</span><span class="cue" aria-hidden="true"></span></button></h3>'
-        '<div class="habit-body" id="habit-%d-body"><p>%s</p></div></li>' % (i, i, i, inline(t.rstrip(".")), i, inline(b))
+        '<div class="habit-body" id="habit-%d-body"><p>%s</p>%s</div></li>' % ((i, i, i, inline(t.rstrip(".")), i) + with_see(b))
     )
 out["HABITS"] = "\n".join(h)
 
@@ -212,10 +295,15 @@ for ci, ch in enumerate(BOOK, 1):
     t = []
     for ti, (title, body, src) in enumerate(ch["techs"], 1):
         srcs = "".join("<li>%s</li>" % inline(m.group(0)) for m in re.finditer(LINK, src))
+        tid = TECH_REF[norm_t(title)][0]
+        used = USED_IN.get(tid, [])
+        used_html = ('<p class="used-in"><span class="label">Used in</span> %s</p>' % " ".join(
+            '<a class="case-chip" href="#%s">Case %s</a>' % (k, k[5:]) for k in used)) if used else ""
         t.append(
-            '<details class="tech item" id="t-%s-%d" data-kind="tech" data-ch="%s"><summary><span class="tech-t">%s</span></summary>'
-            '<div class="tech-body"><p>%s</p><p class="src-label">Sources</p><ul class="srcs">%s</ul></div></details>'
-            % (cid, ti, cid, inline(title.rstrip(".")), inline(body), srcs)
+            '<details class="tech item" id="%s" data-kind="tech" data-ch="%s"><summary><span class="tech-t">%s</span></summary>'
+            '<div class="tech-body"><p>%s</p>%s<p class="src-label">Sources</p><ul class="srcs">%s</ul>'
+            '<p class="perma"><a href="#%s">Link to this technique</a></p></div></details>'
+            % (tid, cid, inline(title.rstrip(".")), inline(body), used_html, srcs, tid)
         )
     tl = []
     for note in ch["tools"]:
@@ -246,6 +334,8 @@ for ci, ch in enumerate(BOOK, 1):
             part("search", "How the search went", path),
             part("answer", "The answer", "<p>%s</p>" % inline(case["answer"])) if case["answer"] else "",
             part("lesson", "The lesson", "<p>%s</p>" % inline(case["lesson"])),
+            part("used", "Techniques used", '<ul class="used">%s</ul>' % "".join(
+                "<li>%s</li>" % inline(x) for x in re.findall(r"\[\[[^\[\]]+\]\]", case["used"]))) if case["used"] else "",
         ]
         nav = []
         if case_no > 1:
@@ -284,13 +374,12 @@ out["PICKER"] = "".join(picker)
 out["CASES"] = "\n".join(cases_html)
 
 out["CHECKLIST"] = "\n".join(
-    '<li id="step-%d"><label><input type="checkbox" data-check="%d"><span class="box" aria-hidden="true"></span><span class="ck-t"><strong>%s:</strong> %s</span></label></li>'
-    % (i, i, inline(a), inline(b))
+    '<li id="step-%d"><label><input type="checkbox" data-check="%d"><span class="box" aria-hidden="true"></span><span class="ck-t"><strong>%s:</strong> %s</span></label>%s</li>'
+    % ((i, i, inline(a)) + with_see(b))
     for i, (a, b) in enumerate(CHECK, 1)
 )
 
 # ---------- operator reference (distilled/operators.json; not markdown, so escape everything) ----------
-OPS = json.loads((ROOT / "distilled/operators.json").read_text())
 E = lambda s: html.escape(s, quote=True)
 
 
@@ -330,6 +419,24 @@ ops_x = "".join('<h4 class="ops-grp">%s</h4>%s' % (E(grp["name"]), op_table(grp[
 out["OPERATORS"] = op_block("google", ops_g) + "\n" + op_block("x", ops_x)
 N_OPS = len(g["rows"]) + sum(len(grp["rows"]) for grp in OPS["x"]["groups"])
 print("operator rows: google %d, x %d" % (len(g["rows"]), N_OPS - len(g["rows"])))
+
+tk = []
+for i, (task, rest) in enumerate(TASKS, 1):
+    steps_md, _, cases_md = rest.partition(" Cases: ")
+    steps = re.findall(r"\[\[([^\[\]]+)\]\]", steps_md)
+    assert 3 <= len(steps) <= 9, task
+    lis = []
+    for s in steps:
+        assert norm_t(s) in TECH_REF, ("Start by task: unknown technique", s)
+        tid, title, short = TECH_REF[norm_t(s)]
+        lis.append('<li>%s <span class="ch-tag">%s</span></li>' % (inline("[[%s]]" % s), esc(short)))
+    cs = re.findall(r"\[\[[^\[\]]+\]\]", cases_md)
+    tk.append('<li class="task" id="task-%d"><h3>%s</h3><ol class="task-steps">%s</ol>%s</li>' % (
+        i, inline(task.rstrip(".")), "".join(lis),
+        ('<p class="task-cases"><span class="label">See it done</span> %s</p>' % " ".join(inline(c) for c in cs)) if cs else ""))
+out["TASKS"] = "\n".join(tk)
+out["TASK_INTRO"] = inline(TASK_INTRO)
+out["N_TASK"] = str(len(TASKS))
 
 import base64
 out["HRC_LOGO"] = "data:image/png;base64," + base64.b64encode((SRC / "assets/hrc-logo-web.png").read_bytes()).decode("ascii")
