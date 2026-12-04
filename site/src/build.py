@@ -213,7 +213,7 @@ for ci, ch in enumerate(BOOK, 1):
     for ti, (title, body, src) in enumerate(ch["techs"], 1):
         srcs = "".join("<li>%s</li>" % inline(m.group(0)) for m in re.finditer(LINK, src))
         t.append(
-            '<details class="tech item" id="t-%s-%d" data-kind="durable" data-ch="%s"><summary><span class="tech-t">%s</span></summary>'
+            '<details class="tech item" id="t-%s-%d" data-kind="tech" data-ch="%s"><summary><span class="tech-t">%s</span></summary>'
             '<div class="tech-body"><p>%s</p><p class="src-label">Sources</p><ul class="srcs">%s</ul></div></details>'
             % (cid, ti, cid, inline(title.rstrip(".")), inline(body), srcs)
         )
@@ -255,25 +255,27 @@ for ci, ch in enumerate(BOOK, 1):
             nav.append('<a class="btn btn-primary case-next" href="#case-%02d">Next case: %02d</a>' % (case_no + 1, case_no + 1))
         cases_html.append(
             '<article class="case" id="%s" data-ch="%s" aria-labelledby="%s-h">'
-            '<header class="case-head"><p class="case-tab"><span>Case %02d</span> of %d</p>'
-            '<p class="case-ch"><span class="case-em" aria-hidden="true">%s</span><a href="#ch-%s">%s</a></p>'
-            '<h3 id="%s-h">%s</h3></header>'
+            '<p class="case-tab"><span>Case %02d</span> of %d</p>'
+            '<details class="case-d"><summary class="case-head">'
+            '<h3 id="%s-h">%s</h3><p class="case-teach"><span class="label">What it teaches</span> %s</p>'
+            '<span class="case-cue" aria-hidden="true"></span></summary>'
+            '<div class="case-body"><p class="case-ch"><span class="case-em" aria-hidden="true">%s</span><a href="#ch-%s">%s</a></p>'
             '%s'
             '<footer class="case-foot"><p class="case-src"><span class="label">Source post</span> %s</p>'
-            '<p class="case-nav">%s</p></footer></article>'
-            % (kid, cid, kid, case_no, N_CASE, EMBLEMS[cid], cid, esc(ch["name"]), kid, inline(case["title"]),
-               "".join(body), inline(case["src"]), "".join(nav))
+            '<p class="case-nav">%s</p></footer></div></details></article>'
+            % (kid, cid, kid, case_no, N_CASE, kid, inline(case["title"]), inline(re.split(r"(?<=[.!?])\s+(?=[A-Z])", case["lesson"].strip())[0]),
+               EMBLEMS[cid], cid, esc(ch["name"]), "".join(body), inline(case["src"]), "".join(nav))
         )
     picker.append('<div class="pgroup"><h4>%s</h4><ol>%s</ol></div>' % (esc(ch["short"]), "".join(pk)))
     chs.append(
         '<section class="chapter" id="ch-%s" data-ch="%s" aria-labelledby="ch-%s-h">'
         '<header class="ch-head"><span class="ch-em" aria-hidden="true">%s</span><div><p class="kicker">Chapter %d</p><h3 id="ch-%s-h">%s</h3></div></header>'
-        '<p class="ch-intro">%s</p>'
-        '<div class="group g-tech"><h4 class="group-h">Techniques <span class="tag tag-durable">durable</span> <span class="count">%d</span></h4>%s</div>'
+        '<p class="ch-intro">%s</p>%s'
+        '<div class="group g-tech"><h4 class="group-h">Techniques <span class="count">%d</span></h4>%s</div>'
         '<div class="group g-prac"><h4 class="group-h">Worked cases for this chapter</h4><ul class="prac">%s</ul></div>'
-        '<div class="group g-tool"><h4 class="group-h">Tool notes, dated <span class="tag tag-tool">tool-specific</span> <span class="count">%d</span></h4><ul class="tools">%s</ul></div>'
+        '<div class="group g-tool"><h4 class="group-h">Tool notes, dated <span class="count">%d</span></h4><ul class="tools">%s</ul></div>'
         '</section>'
-        % (cid, cid, cid, EMBLEMS[cid], ci, cid, esc(ch["name"]), inline(ch["intro"]), len(ch["techs"]), "\n".join(t), "".join(pr), len(ch["tools"]), "\n".join(tl))
+        % (cid, cid, cid, EMBLEMS[cid], ci, cid, esc(ch["name"]), inline(ch["intro"]), ('<p class="ch-see">For the exact syntax of Google and X operators, see the <a href="#operators">search operators reference</a>.</p>' if cid == "query" else ""), len(ch["techs"]), "\n".join(t), "".join(pr), len(ch["tools"]), "\n".join(tl))
     )
 out["RAIL"] = "".join(rail)
 out["CH_OPTIONS"] = "".join(opts)
@@ -282,8 +284,8 @@ out["PICKER"] = "".join(picker)
 out["CASES"] = "\n".join(cases_html)
 
 out["CHECKLIST"] = "\n".join(
-    '<li><label><input type="checkbox" data-check="%d"><span class="box" aria-hidden="true"></span><span class="ck-t"><strong>%s:</strong> %s</span></label></li>'
-    % (i, inline(a), inline(b))
+    '<li id="step-%d"><label><input type="checkbox" data-check="%d"><span class="box" aria-hidden="true"></span><span class="ck-t"><strong>%s:</strong> %s</span></label></li>'
+    % (i, i, inline(a), inline(b))
     for i, (a, b) in enumerate(CHECK, 1)
 )
 
@@ -292,18 +294,22 @@ OPS = json.loads((ROOT / "distilled/operators.json").read_text())
 E = lambda s: html.escape(s, quote=True)
 
 
-def op_rows(rows):
-    return "\n".join(
-        '<tr><th scope="row"><code>%s</code></th><td>%s</td><td><code>%s</code></td></tr>' % (E(r["op"]), E(r["what"]), E(r["ex"]))
-        for r in rows
-    )
+OP_N = {"g": 0, "x": 0}
 
 
-def op_table(rows, caption):
+def op_rows(rows, k):
+    out = []
+    for r in rows:
+        OP_N[k] += 1
+        out.append('<tr id="op-%s-%d"><th scope="row"><code>%s</code></th><td>%s</td><td><code>%s</code></td></tr>' % (k, OP_N[k], E(r["op"]), E(r["what"]), E(r["ex"])))
+    return "\n".join(out)
+
+
+def op_table(rows, caption, k):
     return (
         '<div class="ops-scroll"><table class="ops-t"><caption class="vh">%s</caption>'
         '<thead><tr><th scope="col">Operator</th><th scope="col">What it finds</th><th scope="col">Example</th></tr></thead>'
-        "<tbody>\n%s\n</tbody></table></div>" % (E(caption), op_rows(rows))
+        "<tbody>\n%s\n</tbody></table></div>" % (E(caption), op_rows(rows, k))
     )
 
 
@@ -319,8 +325,8 @@ def op_block(key, body):
 
 
 g = OPS["google"]
-ops_g = op_table(g["rows"], g["title"]) + '<p class="ops-note">%s</p>' % E(g["advanced_page"])
-ops_x = "".join('<h4 class="ops-grp">%s</h4>%s' % (E(grp["name"]), op_table(grp["rows"], "%s: %s" % (OPS["x"]["title"], grp["name"]))) for grp in OPS["x"]["groups"])
+ops_g = op_table(g["rows"], g["title"], "g") + '<p class="ops-note">%s</p>' % E(g["advanced_page"])
+ops_x = "".join('<h4 class="ops-grp">%s</h4>%s' % (E(grp["name"]), op_table(grp["rows"], "%s: %s" % (OPS["x"]["title"], grp["name"]), "x")) for grp in OPS["x"]["groups"])
 out["OPERATORS"] = op_block("google", ops_g) + "\n" + op_block("x", ops_x)
 N_OPS = len(g["rows"]) + sum(len(grp["rows"]) for grp in OPS["x"]["groups"])
 print("operator rows: google %d, x %d" % (len(g["rows"]), N_OPS - len(g["rows"])))
