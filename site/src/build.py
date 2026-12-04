@@ -174,7 +174,7 @@ for name, cid, short in CHAPTERS:
     n_src = len(re.findall(r"^\*\*", sub["Techniques"], flags=re.M))
     assert len(techs) == n_src, (cid, len(techs), n_src)
     cases = parse_cases(sub["Worked cases"])
-    assert len(cases) == 3, cid
+    assert len(cases) >= 3, cid
     tools = [ln[2:].strip() for ln in sub["Tool notes (dated)"].strip().split("\n") if ln.strip()]
     assert all(re.search("|".join(STATUS), t) for t in tools), cid
     BOOK.append(dict(name=name, id=cid, short=short, intro=intro, techs=techs, cases=cases, tools=tools))
@@ -182,7 +182,7 @@ for name, cid, short in CHAPTERS:
 N_TECH = sum(len(c["techs"]) for c in BOOK)
 N_TOOL = sum(len(c["tools"]) for c in BOOK)
 N_CASE = sum(len(c["cases"]) for c in BOOK)
-assert N_CASE == 24
+assert N_CASE >= 24
 N_OLD = sum(case["old"] for c in BOOK for case in c["cases"])
 
 # ---------- render ----------
@@ -190,7 +190,7 @@ out = {}
 
 out["INTRO"] = inline(INTRO)
 out["HAB_INTRO"] = inline(HAB_INTRO)
-out["N_TECH"], out["N_TOOL"] = str(N_TECH), str(N_TOOL)
+out["N_TECH"], out["N_TOOL"], out["N_CASE"] = str(N_TECH), str(N_TOOL), str(N_CASE)
 
 h = []
 for i, (t, b) in enumerate(HABITS, 1):
