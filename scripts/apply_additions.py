@@ -9,6 +9,7 @@ import difflib, glob, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LESSONS = ROOT / "distilled/lessons.md"
+ADD_DIR = "distilled/" + next((a.split("=",1)[1] for a in sys.argv if a.startswith("--dir=")), "additions")
 LINK = r"\[[^\]]+\]\([^)]+\)"
 TAIL = re.compile(r"((?:%s(?:;\s*)?)+)\s*$" % LINK)
 
@@ -38,8 +39,8 @@ def norm_title(t):
     return t.strip().strip("*").strip().rstrip(".").strip()
 
 
-techs, tools, exts, cases = [], [], {}, []
-for f in sorted(glob.glob(str(ROOT / "distilled/additions/techniques_*.txt"))):
+techs, tools, exts, cases, intros = [], [], {}, [], {}
+for f in sorted(glob.glob(str(ROOT / (ADD_DIR + "/techniques_*.txt")))):
     for head, body in blocks(pathlib.Path(f).read_text()):
         parts = [p.strip() for p in head[4:].split("|")]
         kind = parts[0]
@@ -51,13 +52,19 @@ for f in sorted(glob.glob(str(ROOT / "distilled/additions/techniques_*.txt"))):
         elif kind == "NEW TOOL NOTE":
             assert len(lines) == 1, (f, head)
             tools.append((parts[1], lines[0].strip()))
+        elif kind == "CHAPTER INTRO":
+            intros[parts[1]] = " ".join(l.strip() for l in lines)
         elif kind == "EXTENSION":
             old = next(l[5:] for l in lines if l.startswith("OLD: "))
             new = next(l[5:] for l in lines if l.startswith("NEW: "))
             exts.setdefault(old, []).append(new)
+        elif kind == "CASE":
+            txt = "\n".join(l for l in body if l.strip())
+            assert txt.startswith("- **Case:"), (f, txt[:60])
+            cases.append((parts[1], txt))
         else:
-            raise SystemExit("unknown block " + head)
-for f in sorted(glob.glob(str(ROOT / "distilled/additions/cases_*.md"))):
+            print("skipping block:", head[:60])
+for f in sorted(glob.glob(str(ROOT / (ADD_DIR + "/cases_*.md")))):
     for head, body in blocks(pathlib.Path(f).read_text()):
         if not head.startswith("=== CASE"):
             continue
@@ -69,11 +76,20 @@ for f in sorted(glob.glob(str(ROOT / "distilled/additions/cases_*.md"))):
         cases.append((ch, txt))
 
 md = LESSONS.read_text()
+for ch, intro in intros.items():
+    if "\n## " + ch + "\n" in md:
+        continue
+    k = md.index("\n## The investigator's search protocol")
+    md = md[:k] + "\n## %s\n\n%s\n\n### Techniques\n\n### Worked cases\n\n### Tool notes (dated)\n\n" % (ch, intro) + md[k:]
 
 # ---- extensions (merge several drafts of one line) ----
 merged_report = []
 for old, news in exts.items():
     assert md.count(old) == 1, ("OLD not unique/found", old[:80])
+    if not old.startswith("**"):  # e.g. a checklist step: plain replacement, one draft only
+        assert len(news) == 1, old[:60]
+        md = md.replace(old, news[0])
+        continue
     t0, b0, l0 = split_tech(old)
     s0 = sentences(b0)
     inserts = {}  # index in s0 after which to insert -> list of sentences
@@ -121,11 +137,11 @@ for ch, after, line in techs:
     lines = sec.split("\n")
     titles = [norm_title(re.match(r"(\*\*.+?\*\*)", l).group(1)) if l.startswith("**") else None for l in lines]
     if after == "END":
-        idx = max(i for i, t in enumerate(titles) if t)
+        idx = max([i for i, t in enumerate(titles) if t] or [next(i for i, l in enumerate(lines) if l.startswith("### "))])
     else:
         key = (ch, norm_title(after))
         target = anchor_tail.get(key, norm_title(after))
-        assert target in titles, ("anchor not found", ch, after)
+        assert target in titles, ("anchor not found", ch, after, [t for t in titles if t])
         idx = titles.index(target)
     lines[idx + 1:idx + 1] = ["", line]
     new_title = norm_title(re.match(r"(\*\*.+?\*\*)", line).group(1))
@@ -148,4 +164,4 @@ print("new techniques %d, tool notes %d, extended lines %d (merged from several 
 if "--dry-run" not in sys.argv:
     LESSONS.write_text(md)
 else:
-    (ROOT / "distilled/additions/lessons.preview.md").write_text(md)
+    (ROOT / (ADD_DIR + "/lessons.preview.md")).write_text(md)

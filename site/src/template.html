@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Search and Other Tips: a field guide for investigators</title>
-<meta name="description" content="A study guide for investigators and human-rights researchers: 12 habits, a searchable manual of techniques and dated tool notes, <!--@N_CASE--> worked cases that show how real searches were solved, and a 15-step checklist. Distilled from Daniel M. Russell's SearchReSearch blog, with methods from Bellingcat's guides. Not affiliated with him, Google or Bellingcat.">
+<meta name="description" content="A study guide for investigators and human-rights researchers: 12 habits, a searchable manual of techniques and dated tool notes, <!--@N_CASE--> worked cases that show how real investigations were done, and a 15-step checklist. Follows the Berkeley Protocol on Digital Open Source Investigations and draws on Daniel M. Russell's SearchReSearch blog, Bellingcat, WITNESS, OSINTme and Dutch OSINT Guy. Not affiliated with any of them.">
 <style>
 :root{
   --paper:#f4eee0; --paper-2:#e9e0ca; --card:#fdfaf2; --manila:#ecdcb2; --note:#f8edb0;
@@ -264,6 +264,10 @@ input:checked~.ck-t{color:var(--ink-2)}
 .credits p{max-width:42em}
 .credits a{text-decoration-color:#f0a8a1}.credits a:hover{color:#fff}
 .src-bc::after{content:"Bellingcat";font:600 .62rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-left:.4em;padding:.15em .35em;border:1px solid currentColor;border-radius:3px;vertical-align:.12em;opacity:.75}
+.src-om::after{content:"OSINTme";font:600 .62rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-left:.4em;padding:.15em .35em;border:1px solid currentColor;border-radius:3px;vertical-align:.12em;opacity:.75}
+.src-dog::after{content:"Dutch OSINT Guy";font:600 .62rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-left:.4em;padding:.15em .35em;border:1px solid currentColor;border-radius:3px;vertical-align:.12em;opacity:.75}
+.src-bp::after{content:"Berkeley Protocol";font:600 .62rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-left:.4em;padding:.15em .35em;border:1px solid currentColor;border-radius:3px;vertical-align:.12em;opacity:.75}
+.src-wit::after{content:"WITNESS";font:600 .62rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-left:.4em;padding:.15em .35em;border:1px solid currentColor;border-radius:3px;vertical-align:.12em;opacity:.75}
 .credits .cols{display:grid;grid-template-columns:1.3fr 1fr;gap:50px}
 .credits ul{padding-left:1.1em;margin:0}
 .credits li{margin-bottom:.5em}
@@ -394,8 +398,8 @@ section[id],article[id],nav[id],.chapter,details[id]{scroll-margin-top:calc(var(
     <div>
       <p class="kicker">A field guide for investigators and human-rights researchers</p>
       <h1 id="h1">Search <em>and Other Tips</em></h1>
-      <p class="deck">This guide teaches online search methods for investigations. It draws on sixteen years of search challenges from Daniel M. Russell&rsquo;s SearchReSearch blog and on Bellingcat&rsquo;s open-source research guides.</p>
-      <p class="fine">Every technique and case links to the post or guide it came from. The text is paraphrased from those sources. This is an independent study guide. It is not affiliated with Dan Russell, Google or Bellingcat.</p>
+      <p class="deck">This guide teaches open-source investigation: how to search, verify, preserve what you find and work safely. It follows the Berkeley Protocol on Digital Open Source Investigations. It draws on sixteen years of search challenges from Daniel M. Russell&rsquo;s SearchReSearch blog and on guides from Bellingcat and other practitioners.</p>
+      <p class="fine">Every technique and case links to the post or guide it came from. The text is paraphrased from those sources. This is an independent study guide. It is not affiliated with any of its sources.</p>
       <p class="byline">Prepared by <strong>Brian Nguyen</strong> &middot; Human Rights Center, UC Berkeley School of Law</p>
     </div>
     <svg class="hero-art" viewBox="0 0 600 540" role="img" aria-labelledby="heroT">
@@ -471,7 +475,7 @@ section[id],article[id],nav[id],.chapter,details[id]{scroll-margin-top:calc(var(
       <div class="door">
         <p class="kicker">If you are in the middle of an investigation</p>
         <h2>Look something up</h2>
-        <p>The field manual has <!--@N_TECH--> techniques and <!--@N_TOOL--> dated tool notes in eight chapters. You can search it here. There is also a <a href="#checklist">15-step checklist</a>.</p>
+        <p>The field manual has <!--@N_TECH--> techniques and <!--@N_TOOL--> dated tool notes in nine chapters. You can search it here. There is also a <a href="#checklist">15-step checklist</a>.</p>
         <form class="hero-search" id="heroSearch" role="search">
           <input type="search" id="heroQ" aria-label="Search the field manual" placeholder="shadow, EXIF, newspaper, site: …" autocomplete="off">
           <button class="btn btn-primary" type="submit">Search the manual</button>
@@ -501,7 +505,7 @@ section[id],article[id],nav[id],.chapter,details[id]{scroll-margin-top:calc(var(
     <div class="part-head">
       <p class="kicker">Part two &middot; Reference</p>
       <h2 id="manual-h">The field manual</h2>
-      <p>The manual has eight chapters. Each technique lists the posts or guides it came from. Techniques are methods that keep working when tools change. A tool note is about one tool or feature, so it gives the year of its source and a status.</p>
+      <p>The manual has nine chapters. Each technique lists the posts or guides it came from. Techniques are methods that keep working when tools change. A tool note is about one tool or feature, so it gives the year of its source and a status.</p>
     </div>
     <div class="finder" role="search" aria-label="Filter the field manual">
       <div class="f-search">
@@ -511,7 +515,7 @@ section[id],article[id],nav[id],.chapter,details[id]{scroll-margin-top:calc(var(
       </div>
       <div class="f-row">
         <label><span>Chapter</span>
-          <select id="fch"><option value="">All eight chapters</option><!--@CH_OPTIONS--></select>
+          <select id="fch"><option value="">All nine chapters</option><!--@CH_OPTIONS--></select>
         </label>
         <fieldset class="seg"><legend>Show</legend><div class="seg-in">
           <input type="radio" name="kind" id="k-all" value="all" checked><label for="k-all">Everything</label>
@@ -556,7 +560,7 @@ section[id],article[id],nav[id],.chapter,details[id]{scroll-margin-top:calc(var(
     <div class="part-head">
       <p class="kicker">Part three &middot; Examples</p>
       <h2 id="cases-h">Worked cases</h2>
-      <p>These are twenty-four real searches, three for each chapter of the manual. All come from the SearchReSearch blog. There, Daniel M. Russell, a search researcher, sets a search challenge and later posts how it was solved. In the cases, &ldquo;Russell&rdquo; means him and &ldquo;a reader&rdquo; means one of the blog&rsquo;s readers.</p>
+      <p>These are <!--@N_CASE--> real investigations, at least three for each chapter of the manual. Most come from the SearchReSearch blog. There, Daniel M. Russell, a search researcher, sets a search challenge and later posts how it was solved. The others come from Bellingcat, OSINTme and Dutch OSINT Guy, and each case links to its source. In the SearchReSearch cases, &ldquo;Russell&rdquo; means him and &ldquo;a reader&rdquo; means one of the blog&rsquo;s readers.</p>
       <p>Every case has the same five parts: the question, the obvious approach and why it was not enough, the search step by step, the answer, and the lesson to reuse. The step that did the most to solve the case is marked &ldquo;Key step&rdquo;. The searches are described in the past tense because some of the tools have changed since.</p>
     </div>
     <div class="desk">
@@ -604,11 +608,13 @@ section[id],article[id],nav[id],.chapter,details[id]{scroll-margin-top:calc(var(
       <div>
         <p><!--@INTRO--></p>
         <p>The main source is <a href="https://searchresearch1.blogspot.com" rel="noopener">SearchReSearch</a> (searchresearch1.blogspot.com). On that blog Dan Russell posts a search Challenge, and later an Answer that explains how it was solved. Every technique and case above, and many of the tool notes, link to the post they summarise. The original posts have more detail.</p>
-        <p>Some techniques and tool notes come from the resources section of <a href="https://www.bellingcat.com/category/resources/" rel="noopener">Bellingcat</a> (bellingcat.com), the open-source investigation group. Those links carry a small &ldquo;Bellingcat&rdquo; label. The <!--@N_CASE--> worked cases all come from SearchReSearch.</p>
+        <p>Some techniques and tool notes come from the resources section of <a href="https://www.bellingcat.com/category/resources/" rel="noopener">Bellingcat</a> (bellingcat.com), the open-source investigation group. Those links carry a small &ldquo;Bellingcat&rdquo; label.</p>
+        <p>The guide follows the <a href="https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf" rel="noopener">Berkeley Protocol on Digital Open Source Investigations</a> (2022), published by the UN Human Rights Office and the Human Rights Center at UC Berkeley School of Law. Where its advice differs from the other sources, the guide follows the Protocol. Links to it give the printed page number and carry a &ldquo;Berkeley Protocol&rdquo; label.</p>
+        <p>Other techniques and cases come from practitioners&rsquo; blogs: <a href="https://osintme.com" rel="noopener">OSINTme</a> by Maciej Makowski and <a href="https://www.dutchosintguy.com/blog" rel="noopener">Dutch OSINT Guy</a> by Nico Dekens. The material on synthetic audio and content credentials draws on <a href="https://www.witness.org" rel="noopener">WITNESS</a>, a human-rights video organisation. Each of these links carries a small label with the source&rsquo;s name.</p>
       </div>
       <div>
         <ul>
-          <li>This page is an independent study guide. It does not speak for Dan Russell, Google or Bellingcat, and it does not use their branding.</li>
+          <li>This page is an independent study guide. It does not speak for any of its sources, and it does not use their branding.</li>
           <li>The sources date from 2010 to 2026, and search tools change. Each tool note shows the year of its source and a status. Check that a tool still works before you rely on it.</li>
           <li>Nothing you type here leaves your browser. Your checklist ticks and your choice of titles or full text in the manual are saved in this browser only. Clearing your browser data removes them.</li>
           <li>Illustrations are original drawings made for this guide.</li>
@@ -620,7 +626,7 @@ section[id],article[id],nav[id],.chapter,details[id]{scroll-margin-top:calc(var(
       <div>
         <p class="kicker">Prepared by</p>
         <p class="who">Brian Nguyen &middot; Human Rights Center, UC Berkeley School of Law</p>
-        <p class="note">The search methods and cases come from the sources credited above: Daniel M. Russell&rsquo;s SearchReSearch blog and Bellingcat&rsquo;s guides.</p>
+        <p class="note">The methods and cases come from the sources credited above.</p>
       </div>
     </div>
   </div>

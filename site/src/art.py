@@ -11,4 +11,5 @@ EMBLEMS = {
     "query": _svg('<rect x="4" y="15" width="40" height="18" rx="9"/><path class="ac" d="M11.500 21v4.500M14.500 21v4.500M26.500 21v4.500M29.500 21v4.500"/><path d="M18.500 27.500h4.500"/><circle cx="36" cy="23.500" r="2.800"/><path d="M38.100 25.700l2.400 2.500"/>'),
     "ai": _svg('<path d="M7 9h34v22H22l-8 7v-7H7z"/><path d="M19 14l1.800 4.700 4.700 1.800-4.700 1.800L19 27l-1.800-4.700-4.700-1.800 4.700-1.800z"/><path class="ac" d="M28.500 20.500l3 3 5.500-6.500"/>'),
     "sensemaking": _svg('<path class="ac" d="M12.800 12.600l21.300 2M35 17.600L16 35M17 36.700l15-1.400"/><circle class="pf" cx="10" cy="12" r="3"/><circle class="pf" cx="37" cy="15" r="3"/><circle class="pf" cx="14" cy="37" r="3"/><circle class="pf" cx="35" cy="35" r="3"/>'),
+    "safety": _svg('<path d="M24 5l15 5.500v11c0 9.500-6.300 17-15 21-8.700-4-15-11.500-15-21v-11z"/><path class="ac" d="M16.500 24l5 5 10-11"/>'),
 }
