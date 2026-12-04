@@ -8,3 +8,5 @@ distilled/backups/
 __pycache__/
 .DS_Store
 .claude/settings.local.json
+# Reference PDFs supplied by the user (copyrighted): keep local
+guides/

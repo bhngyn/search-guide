@@ -42,7 +42,7 @@ def inline(md, queries=True):
 
     md = re.sub(r"`([^`]+)`", lambda m: keep('<code>%s</code>' % esc(m.group(1), quote=False)), md)
     def link(m):
-        cls = ' class="src-bc"' if "bellingcat.com/" in m.group(2) else ' class="src-om"' if "osintme.com/" in m.group(2) else ' class="src-dog"' if "dutchosintguy.com/" in m.group(2) else ' class="src-bp"' if "ohchr.org/" in m.group(2) else ' class="src-wit"' if ("techpolicy.press/" in m.group(2) or "witness.org/" in m.group(2)) else ""
+        cls = ' class="src-bc"' if "bellingcat.com/" in m.group(2) else ' class="src-om"' if "osintme.com/" in m.group(2) else ' class="src-dog"' if "dutchosintguy.com/" in m.group(2) else ' class="src-bp"' if "ohchr.org/" in m.group(2) else ' class="src-wit"' if ("techpolicy.press/" in m.group(2) or "witness.org/" in m.group(2)) else ' class="src-dw"' if "oup.com/" in m.group(2) else ' class="src-aj"' if "aljazeera.net/" in m.group(2) else ""
         return keep('<a href="%s"%s rel="noopener">%s</a>' % (esc(m.group(2)), cls, esc(m.group(1), quote=False)))
 
     md = re.sub(LINK, link, md)
@@ -299,7 +299,7 @@ assert not left, left
 (ROOT / "site/index.html").write_text(tpl)
 
 # ---------- verify ----------
-cite = r'https?://searchresearch1\.blogspot\.com/\d{4}/\d{2}/[^\s)"\'<>\]]+\.html|https?://(?:www\.)?bellingcat\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?osintme\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?dutchosintguy\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?ohchr\.org/[^\s)"\'<>\]]+|https?://(?:www\.)?(?:techpolicy\.press|blog\.witness\.org)/[^\s)"\'<>\]]+'
+cite = r'https?://searchresearch1\.blogspot\.com/\d{4}/\d{2}/[^\s)"\'<>\]]+\.html|https?://(?:www\.)?bellingcat\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?osintme\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?dutchosintguy\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?ohchr\.org/[^\s)"\'<>\]]+|https?://(?:www\.)?(?:techpolicy\.press|blog\.witness\.org)/[^\s)"\'<>\]]+|https?://global\.oup\.com/[^\s)"\'<>\]]+|https?://institute\.aljazeera\.net/[^\s)"\'<>\]]+'
 a, b = Counter(re.findall(cite, MD)), Counter(re.findall(cite, tpl))
 missing = a - b
 print("citations: source %d (%d unique), page %d (%d unique), missing %d" % (sum(a.values()), len(a), sum(b.values()), len(b), sum(missing.values())))
