@@ -10,3 +10,4 @@ __pycache__/
 .claude/settings.local.json
 # Reference PDFs supplied by the user (copyrighted): keep local
 guides/
+distilled/structure/backup/

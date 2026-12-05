@@ -387,7 +387,8 @@ section[id],article[id],nav[id],.chapter,details[id],.tg[id]{scroll-margin-top:c
   .manual{grid-template-columns:minmax(0,1fr);gap:0}
   .rail{position:sticky;top:var(--nav-h);z-index:20;background:var(--paper);margin-bottom:22px;padding:8px 0 4px;border-bottom:1px solid var(--rule)}
   .rail p{display:none}
-  .chapter,.tech,.tg[id]{scroll-margin-top:calc(var(--nav-h) + 64px)}
+  /* the chapter strip is sticky under the top bar here: clear both (selectors outrank the base section[id]/details[id] rule) */
+  .chapter[id],.tech[id],.tg[id]{scroll-margin-top:calc(var(--nav-h) + 80px)}
   .rail ol{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
   .rail a{white-space:nowrap;border:1px solid var(--rule);border-left-width:3px;background:var(--card)}
   .ck-wrap{grid-template-columns:minmax(0,1fr);gap:22px}
