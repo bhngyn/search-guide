@@ -461,7 +461,7 @@ assert not left, left
 (ROOT / "site/index.html").write_text(tpl)
 
 # ---------- verify ----------
-cite = r'https?://searchresearch1\.blogspot\.com/\d{4}/\d{2}/[^\s)"\'<>\]]+\.html|https?://(?:www\.)?bellingcat\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?osintme\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?dutchosintguy\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?ohchr\.org/[^\s)"\'<>\]]+|https?://(?:www\.)?(?:techpolicy\.press|blog\.witness\.org)/[^\s)"\'<>\]]+|https?://global\.oup\.com/[^\s)"\'<>\]]+|https?://institute\.aljazeera\.net/[^\s)"\'<>\]]+'
+cite = r'https?://searchresearch1\.blogspot\.com/\d{4}/\d{2}/[^\s)"\'<>\]]+\.html|https?://(?:www\.)?bellingcat\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?osintme\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?dutchosintguy\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?ohchr\.org/[^\s)"\'<>\]]+|https?://(?:www\.)?(?:techpolicy\.press|blog\.witness\.org|library\.witness\.org)/[^\s)"\'<>\]]+|https?://global\.oup\.com/[^\s)"\'<>\]]+|https?://institute\.aljazeera\.net/[^\s)"\'<>\]]+'
 a, b = Counter(re.findall(cite, MD)), Counter(re.findall(cite, tpl))
 missing = a - b
 print("citations: source %d (%d unique), page %d (%d unique), missing %d" % (sum(a.values()), len(a), sum(b.values()), len(b), sum(missing.values())))

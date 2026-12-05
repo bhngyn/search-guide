@@ -2,7 +2,7 @@
 
 - SearchReSearch links (searchresearch1.blogspot.com) must be posts in data/posts.json.
 - Digital Witness (OUP 2020) and Al Jazeera Media Institute handbook (2023) links, approved 2026-12-04, must match data/digitalwitness_sources.json and data/aljazeera_sources.json.
-- WITNESS links (blog.witness.org and WITNESS staff writing on techpolicy.press, approved 2026-12-04 for the deepfake gap) must be listed in data/witness_sources.json.
+- WITNESS links (blog.witness.org and WITNESS staff writing on techpolicy.press, approved 2026-12-04 for the deepfake gap; library.witness.org resource pages, approved 2026-12-05) must be listed in data/witness_sources.json.
 - Berkeley Protocol links (ohchr.org PDF, approved 2026-12-04) must match data/protocol_sources.json; a #page= fragment is allowed.
 - Dutch OSINT Guy links (dutchosintguy.com/post/, approved 2026-12-04) must be listed in data/dutchosintguy_sources.json.
 - OSINTme links (osintme.com, approved 2026-12-04) must be listed in data/osintme_sources.json.
@@ -19,7 +19,7 @@ SRR = r'https?://searchresearch1\.blogspot\.com/\d{4}/\d{2}/[^\s)"\'<>\]]+\.html
 BC = r'https?://(?:www\.)?bellingcat\.com/[^\s)"\'<>\]]+'
 DWIT = r'https?://global\.oup\.com/academic/product/digital-witness-[^\s)"\'<>\]#]+'
 AJ = r'https?://institute\.aljazeera\.net/[^\s)"\'<>\]#]+\.pdf'
-WIT = r'https?://(?:www\.)?(?:techpolicy\.press|blog\.witness\.org)/[^\s)"\'<>\]]+'
+WIT = r'https?://(?:www\.)?(?:techpolicy\.press|blog\.witness\.org|library\.witness\.org)/[^\s)"\'<>\]]+'
 BP = r'https?://(?:www\.)?ohchr\.org/[^\s)"\'<>\]#]+\.pdf'
 DOG = r'https?://(?:www\.)?dutchosintguy\.com/post/[^\s)"\'<>\]]+'
 OM = r'https?://(?:www\.)?osintme\.com/index\.php/\d{4}/[^\s)"\'<>\]]+'
@@ -30,7 +30,7 @@ def norm(u):
     u = u.replace("http://", "https://").replace("https://bellingcat.com", "https://www.bellingcat.com")
     u = u.split("#")[0] if ("ohchr.org" in u or "aljazeera.net" in u or "oup.com" in u) else u
     u = u.replace("https://www.osintme.com", "https://osintme.com").replace("https://dutchosintguy.com", "https://www.dutchosintguy.com")
-    return u.rstrip("/") + "/" if ("bellingcat.com" in u or "osintme.com" in u) else u
+    return u.rstrip("/") + "/" if ("bellingcat.com" in u or "osintme.com" in u or "library.witness.org" in u) else u
 
 
 srr = {norm(p["url"]) for p in json.loads((ROOT / "data/posts.json").read_text()) if p["url"]}
