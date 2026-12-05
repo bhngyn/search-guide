@@ -1,0 +1,28 @@
+=== ITEM T16
+UNCHANGED
+
+=== ITEM T18
+UNCHANGED
+
+=== ITEM T19
+UNCHANGED
+
+=== ITEM T28
+TEXT: Nico Dekens, a former Dutch law-enforcement intelligence analyst, sorts uses of AI into three kinds. The first kind is bounded tasks, such as pulling email addresses out of a document. These have a clear method and a result you can check. The second kind is tasks that involve interpretation, such as a working translation. For these, keep the original alongside the AI's version and have a person check it. The third kind is uses that are off limits. He keeps all non-public case material out of AI services hosted by other companies. Before you ask an AI anything, consider what the question itself reveals. A set of public names, places and dates can show what you are investigating. If material may be hostile, stop any automated handling and have a person examine it in an isolated setup.
+CITES: 1
+SPLIT TITLE: Keep AI output labelled and leave judgements to people.
+SPLIT TEXT: When you use AI in an investigation, handle its output so that a person can always check it. Find out what the tool can reach. If the tool never searched some sites, or some sites block AI crawlers (the programs that collect web pages for AI tools), those sites are gaps. So if the tool finds nothing, that does not mean nothing exists. Keep each original next to every AI-made version of it. Make sure an "unverified" label stays on the material every time you move it from one tool to another. Do not let the model decide what is true or assign a confidence level, because that is the analyst's job. If a second model agrees with the first, that is not corroboration. In the report, say that you found no link in the sources you examined, and name those sources. Do not claim that no link exists. When you find an AI error, trace it into every table, chart and conclusion built on it, and correct those too.
+SPLIT CITES: 1
+
+=== ITEM T31
+UNCHANGED
+
+=== ITEM T37
+UNCHANGED
+
+=== ITEM T41
+TEXT: Plan for wellbeing before an investigation starts, and set aside resources for psychological support. Several habits help a team. Know your own and your teammates' normal patterns of work, sleep and eating, so that changes are noticed. Working in pairs helps, because other people often notice a change first. Warn colleagues before you show them graphic material, avoid working alone or late at night, and hold regular debriefings, meetings where you talk through the work. Treat an emotional reaction as normal, not as weakness. Bellingcat gives its staff sessions with trauma psychologists, and its volunteers are free to skip graphic material. Never send a colleague an unlabelled link to a distressing video. Say what the video shows and ask when they want to see it, even if it did not upset you. Label distressing items in your archive, so that whoever opens them later is warned. Feeling helpless in the face of what you watch raises the risk of trauma. To reduce that feeling, define success partly by what you control, such as careful evidence and honest witnessing. Also share good news from the people who are working to change the situation.
+CITES: 1, 2, 3, 4, 5
+SPLIT TITLE: If you manage a team, make asking for help normal.
+SPLIT TEXT: If you manage people who work with distressing material, make asking for help normal. In a survey of people who verify human-rights footage, only 38 per cent felt that their workplace culture would let them comfortably ask for help. Managers should write a wellbeing policy, raise the risk of distressing material at job interviews and at induction, and train people before they start the work. They should include mental health in regular risk assessments, and check in with staff after a hard incident and at the end of a project. They should also set up peer support, which is linked to fewer symptoms.
+SPLIT CITES: 2, 3, 4, 5

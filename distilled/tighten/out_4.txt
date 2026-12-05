@@ -1,0 +1,25 @@
+=== ITEM T03
+TEXT: When a photo or an account describes the weather, compare it with the official record for the claimed date and place. Find the agency or research station that keeps daily readings for that place. A search for the station or area name plus weather data or daily usually finds it. National services such as NOAA in the US and Environment Canada publish daily files. Read the value for the exact date, because weather changes from day to day. At one Greenland station, a mild day in May 2016 was followed two days later by a much colder one. Convert the units with care. If the nearest station has gaps in its record, use the next nearest station and say so. Missing readings can be coded as a number such as -9999, so do not count them as values. For a quick first check, Wolfram Alpha answers a query such as weather in Prague on May 5, 2018 with hourly cloud cover and rain. In one case, a photo of Prague's Old Town Square was uploaded on that day. It showed umbrellas and ponchos under grey skies. The record for that day showed little cloud and no rain. So the place in the photo was right, but the date was not. Clothing that does not fit the recorded temperature is another clue.
+
+=== ITEM T06
+UNCHANGED
+
+=== ITEM T08
+UNCHANGED
+
+=== ITEM T11
+UNCHANGED
+
+=== ITEM T27
+UNCHANGED
+
+=== ITEM T30
+TEXT: Decide who will read the report: other researchers, lawyers, officials or the public. Give a newcomer enough background, but put the main finding near the top. In the body, take one claim at a time and put its evidence straight after it. Say why the evidence supports the conclusion, because stating a fact and drawing a conclusion from it are different steps. Keep events in date order and make every date clear. Spell each name the same way throughout, and remind readers who a person is when the person appears again. Put counts in tables or charts. Consider a short version for most readers, with a link to a long version that has every detail. Read the text aloud to catch errors.
+CITES: 1
+SPLIT TITLE: Show your methods and authors if a report may go to court.
+SPLIT TEXT: If the report may be used in court, describe your methods and name who did the work. ICC judges gave more weight to reports whose methods and authors were open, especially when an author testified. They used reports based on anonymous sources only to support other evidence. Readers who do not know the methods may place too much trust in a report that combines imagery, video and posts. Or they may set the report aside because they cannot judge it. Explain each step plainly enough that these readers can test it. Prosecutors have also suggested that, for court work, you name one person who knows every stage of the work and can answer questions about it.
+SPLIT CITES: 2, 3
+
+=== ITEM T40
+UNCHANGED
+

@@ -1,0 +1,24 @@
+=== ITEM T09
+TEXT: In 2022 TikTok showed only the upload date and a rounded view count. The page source has more exact figures, and the page-source fields below still worked in December 2026. Open the video in a desktop browser, view the page source, and use Find to search for createTime. The createTime next to the video's own ID number is the upload time in Unix time: the number of seconds since 1 January 1970, UTC. A later createTime, in the account details, is when the account was made. Convert the number with `date -r 1564234358` on macOS, `date -d @1564234358` on Linux, or any Unix time converter. Search for playCount to get the exact number of views. Compare the exact upload time with other copies of the clip. A copy posted after the same video appeared on another platform is probably a repost.
+CITES: 1, 2
+SPLIT TITLE: Find related TikTok videos and linked accounts.
+SPLIT TEXT: Bellingcat's 2022 guide to TikTok suggests three checks for finding videos and accounts related to a video. First, if the creator recorded their own sound, the original sound link lists other videos that reused it. Second, searching a username or place with #duet or #stitch, plus the app's date filter, finds reactions to a video. Third, in the mobile app, the profile shows linked accounts, and links in the bio, such as Linktree pages, can lead to other accounts.
+SPLIT CITES: 1, 2
+
+=== ITEM T15
+UNCHANGED
+
+=== ITEM T21
+UNCHANGED
+
+=== ITEM T25
+UNCHANGED
+
+=== ITEM T26
+UNCHANGED
+
+=== ITEM T33
+UNCHANGED
+
+=== ITEM T38
+UNCHANGED

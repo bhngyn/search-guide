@@ -1,0 +1,20 @@
+=== ITEM T01
+TEXT: Before you analyse footage that reached you second-hand, trace it to the account that first posted it. Aggregator accounts collect and repost other people's clips. They often do not name the source, and they add watermarks, music or cuts. Some YouTube channels that rebroadcast other people's live feeds have been caught replaying old footage, or adding explosion sounds to silent camera feeds. Several clues can lead you back to the source. Clips taken from TikTok often still show the TikTok logo and the creator's username, because reposters rarely remove them. Open that account and read its other posts. For example, a clip was shared on Telegram as footage of a child-trafficking container on the stranded ship Ever Given. The clip came from an account about mining machinery. The name MineARC on the door in the clip led to a maker of refuge chambers for mines. Once you know who took the pictures, search for their username on other platforms. In one case, a photographer had posted pictures on other platforms that appeared nowhere else, and his other accounts showed that he worked in the field he was photographing. Also search video sites for phrases that describe the clip. A 2021 post showed French police throwing down their handcuffs and presented it as a Covid protest. The clip matched videos uploaded in June 2020 about a different protest. The Berkeley Protocol calls the earliest copy you can find the "first copy found online", because the original may have been deleted or may first have travelled by private message.
+
+=== ITEM T02
+UNCHANGED
+
+=== ITEM T10
+UNCHANGED
+
+=== ITEM T22
+UNCHANGED
+
+=== ITEM T23
+UNCHANGED
+
+=== ITEM T24
+UNCHANGED
+
+=== ITEM T39
+UNCHANGED

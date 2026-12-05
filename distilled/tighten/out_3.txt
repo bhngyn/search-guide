@@ -1,0 +1,20 @@
+=== ITEM T05
+UNCHANGED
+
+=== ITEM T07
+UNCHANGED
+
+=== ITEM T13
+UNCHANGED
+
+=== ITEM T17
+TEXT: A 3D model of a building can hold photos, videos, satellite images and witness accounts in one place, so that you can test them against each other. For the March 2022 air strike on the drama theatre in Mariupol, Ukraine, Amnesty International's Crisis Evidence Lab first rebuilt the theatre from photos taken before the attack. The method works like this. In 3D software, you mark the lines in a photo that set its perspective. The software then estimates where the camera stood and its focal length, which sets how wide or narrow the view is. A photo's metadata may also give the focal length. You can then trace details from the photo in the right proportions. You correct the overall scale with satellite images or with objects of known size, such as cars. For the inside of the theatre, the team used a witness's measured drawings, then plans from a 2018 refurbishment. They estimated floor heights from stairs seen in photos. They placed the model on satellite imagery and added the surrounding streets from map data. Photos taken after the attack went into the model in the same way. The team did not build the damage into the model; instead, they laid real photos of the damage over the undamaged model, because the photos showed more. They also added the positions of witnesses. The model then showed that the areas of worst damage matched the areas with known casualties.
+
+=== ITEM T34
+UNCHANGED
+
+=== ITEM T35
+UNCHANGED
+
+=== ITEM T36
+UNCHANGED

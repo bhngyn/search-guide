@@ -1,0 +1,25 @@
+=== ITEM T04
+UNCHANGED
+
+=== ITEM T12
+UNCHANGED
+
+=== ITEM T14
+UNCHANGED
+
+=== ITEM T20
+TEXT: The Berkeley Protocol separates information from evidence. Evidence is information that may be used to prove a fact in an investigation or a trial, so do not call everything you find evidence. For working notes, a screenshot is enough. For anything that may become evidence, save at least three things: the URL, the page's HTML source (the code behind the page) and a full-page screenshot that shows the date and time. Where they exist, also save three more things. First, save the embedded photos and videos as separate files. Second, save the metadata the platform shows, such as the uploader's name and ID, the post ID, the upload time and hashtags. Third, save the context, such as comments and the uploader's profile. Record who made the capture, the computer's IP address, the account used, and the date and time. Before you start, set the computer clock from an internet time server, so that the time stamps are right. Keep each file in the format you got it in, and write down anything the capture process changed. Bellingcat's Auto Archiver records a similar set for each link: an archived copy, a screenshot, the title, the upload time, the time of archiving and a hash (a short code calculated from the file, used to show the file has not changed). For videos it also records a thumbnail and the duration. In the Bemba et al. case at the International Criminal Court (ICC), the defence argued that screenshots of a Facebook page were not the page itself. The defence also argued that the screenshots did not show who made the profile, or when and how the images were captured. A replayable web archive of the page, the platform's own metadata and a note from the person who made the capture could have answered more of those points.
+CITES: 1, 2, 3, 4, 5, 6
+SPLIT TITLE: Keep every version and log each processing step.
+SPLIT TEXT: When you capture the same item again later, keep both versions, because a changed title or description is itself information. Keep the platform's raw data as you received it, not only the fields you copied out. Log each processing step, such as which tool pulled a date from the metadata and who changed a record.
+SPLIT CITES: 7
+
+=== ITEM T29
+UNCHANGED
+
+=== ITEM T32
+TEXT: Being open about your method builds trust, but it can conflict with someone's safety or dignity. Bellingcat has handled this conflict in several ways. It obscured the bodies in an execution image but kept visible where they lay, because where they lay was the point of the analysis. It hid the worst language in an extremist post. Its researchers sometimes leave out relatives' details, even though that hides part of the method, and sometimes they do not publish at all. The Berkeley Protocol says personal details belong in analytical reports only when the people involved have consented and the details serve a direct investigative purpose. When a choice is hard, discuss it with colleagues. Write down the decision and the reasons, so that later cases can draw on them. Bellingcat does this through an internal ethics committee.
+CITES: 1, 2, 3
+SPLIT TITLE: Ask for consent before you republish footage of people.
+SPLIT TEXT: Take care with footage you republish, because it can be turned against the people in it. In 2009 Iran's government posted photos and video stills online and asked the public to identify the activists in them. Republishing footage of abuse can also humiliate the victim again. Before you share footage of people who can be identified, try to reach them and ask for consent. If you cannot reach them, ask four questions. Did they know they were filmed? Did they expect the footage to be shared widely? Could sharing it harm them? Would blurring faces or voices reduce the harm? If sharing would likely put someone at risk and you cannot get consent, do not share the footage. Set a stricter bar for children, minorities and disabled people.
+SPLIT CITES: 2, 4, 5
