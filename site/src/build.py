@@ -123,13 +123,7 @@ HAB_INTRO = hab.strip().split("\n", 1)[0]
 HABITS = re.findall(r"^\d+\. \*\*(.+?)\*\* (.+)$", hab, flags=re.M)
 assert len(HABITS) == 12
 
-# "Start by task": one line per task: - **Task.** [[technique]]; [[technique]]. Cases: [[case: title]]; ...
-TASK_INTRO, TASKS = "", []
-if "Start by task" in sections:
-    tb = sections["Start by task"].strip()
-    TASK_INTRO = tb.split("\n", 1)[0].strip()
-    TASKS = re.findall(r"^- \*\*(.+?)\*\* (.+)$", tb, flags=re.M)
-    assert TASKS and len(TASKS) == len(re.findall(r"^- ", tb, flags=re.M)), "malformed Start by task line"
+assert "Start by task" not in sections, "the Start by task section was removed on 2026-12-05"
 
 CHECK = re.findall(r"^\d+\. \*\*(.+?):\*\* (.+)$", sections["The investigator's search protocol (one-page checklist)"], flags=re.M)
 assert len(CHECK) == 15
@@ -454,23 +448,6 @@ out["OPERATORS"] = op_block("google", ops_g) + "\n" + op_block("x", ops_x)
 N_OPS = len(g["rows"]) + sum(len(grp["rows"]) for grp in OPS["x"]["groups"])
 print("operator rows: google %d, x %d" % (len(g["rows"]), N_OPS - len(g["rows"])))
 
-tk = []
-for i, (task, rest) in enumerate(TASKS, 1):
-    steps_md, _, cases_md = rest.partition(" Cases: ")
-    steps = re.findall(r"\[\[([^\[\]]+)\]\]", steps_md)
-    assert 3 <= len(steps) <= 9, task
-    lis = []
-    for s in steps:
-        assert norm_t(s) in TECH_REF, ("Start by task: unknown technique", s)
-        tid, title, short = TECH_REF[norm_t(s)]
-        lis.append('<li>%s <span class="ch-tag">%s</span></li>' % (inline("[[%s]]" % s), esc(short)))
-    cs = re.findall(r"\[\[[^\[\]]+\]\]", cases_md)
-    tk.append('<li class="task" id="task-%d"><h3>%s</h3><ol class="task-steps">%s</ol>%s</li>' % (
-        i, inline(task.rstrip(".")), "".join(lis),
-        ('<p class="task-cases"><span class="label">See it done</span> %s</p>' % " ".join(inline(c) for c in cs)) if cs else ""))
-out["TASKS"] = "\n".join(tk)
-out["TASK_INTRO"] = inline(TASK_INTRO)
-out["N_TASK"] = str(len(TASKS))
 
 import base64
 out["HRC_LOGO"] = "data:image/png;base64," + base64.b64encode((SRC / "assets/hrc-logo-web.png").read_bytes()).decode("ascii")
