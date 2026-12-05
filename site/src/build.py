@@ -21,6 +21,7 @@ CHAPTERS = [  # (heading in lessons.md, id, short label)
     ("Images & video", "images", "Images & video"),
     ("Geolocation & maps", "geolocation", "Geolocation"),
     ("Archives & the past", "archives", "Archives"),
+    ("Collecting & preserving", "collecting", "Collecting"),
     ("People, organizations & specialized collections", "people", "People & records"),
     ("Query craft & operators", "query", "Query craft"),
     ("Searching with AI — and checking it", "ai", "AI, checked"),
@@ -28,6 +29,13 @@ CHAPTERS = [  # (heading in lessons.md, id, short label)
     ("Working safely & ethically", "safety", "Working safely"),
 ]
 STATUS = ("still works", "changed", "gone", "unverified")
+CH_SEE = {
+    "query": 'For the exact syntax of Google and X operators, see the <a href="#operators">search operators reference</a>.',
+    "archives": 'For saving, hashing and preserving material as evidence, see <a href="#ch-collecting">Collecting &amp; preserving</a>.',
+    "collecting": 'For finding old records, newspapers and historic imagery, see <a href="#ch-archives">Archives &amp; the past</a>.',
+    "ai": 'For checking whether an image, video or recording was made or changed with AI, see <a href="#g-images-synthetic-and-manipulated-media">Synthetic and manipulated media</a> in Images &amp; video.',
+}
+NO_OWN_CASES = {"collecting"}  # chapters allowed to have no worked cases of their own
 LINK = r"\[([^\]]+)\]\((https?://[^)\s]+)\)"
 esc = html.escape
 
@@ -209,22 +217,30 @@ for name, cid, short in CHAPTERS:
     parts = re.split(r"^### (.+)$", rest, flags=re.M)
     sub = {parts[i].strip(): parts[i + 1] for i in range(1, len(parts), 2)}
     assert list(sub) == ["Techniques", "Worked cases", "Tool notes (dated)"], list(sub)
-    techs = []
+    techs, groups = [], []  # groups: [(name, [index into techs])]
     for ln in sub["Techniques"].strip().split("\n"):
         if not ln.strip():
+            continue
+        g = re.match(r"^#### (.+)$", ln)
+        if g:
+            groups.append((g.group(1).strip(), []))
             continue
         m = re.match(r"\*\*(.+?)\*\*\s+(.+)$", ln)
         assert m, ln[:60]
         tail = re.search(r"((?:%s(?:;\s*)?)+)\s*$" % LINK, m.group(2))
         assert tail, ln[:60]
+        if not groups:
+            groups.append(("", []))
+        groups[-1][1].append(len(techs))
         techs.append((m.group(1), m.group(2)[: tail.start()].strip(), tail.group(1)))
+    assert all(ix for _, ix in groups), (cid, "empty technique group")
     n_src = len(re.findall(r"^\*\*", sub["Techniques"], flags=re.M))
     assert len(techs) == n_src, (cid, len(techs), n_src)
     cases = parse_cases(sub["Worked cases"])
-    assert len(cases) >= 3, cid
+    assert len(cases) >= 3 or cid in NO_OWN_CASES, cid
     tools = [ln[2:].strip() for ln in sub["Tool notes (dated)"].strip().split("\n") if ln.strip()]
     assert all(re.search("|".join(STATUS), t) for t in tools), cid
-    BOOK.append(dict(name=name, id=cid, short=short, intro=intro, techs=techs, cases=cases, tools=tools))
+    BOOK.append(dict(name=name, id=cid, short=short, intro=intro, techs=techs, groups=groups, cases=cases, tools=tools))
 
 n = 0
 for c in BOOK:
@@ -275,6 +291,7 @@ def with_see(md):
 out["INTRO"] = inline(INTRO)
 out["HAB_INTRO"] = inline(HAB_INTRO)
 out["N_TECH"], out["N_TOOL"], out["N_CASE"] = str(N_TECH), str(N_TOOL), str(N_CASE)
+out["N_CH"] = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"][len(BOOK)]
 
 h = []
 for i, (t, b) in enumerate(HABITS, 1):
@@ -294,6 +311,11 @@ for ci, ch in enumerate(BOOK, 1):
     opts.append('<option value="%s">%d. %s</option>' % (cid, ci, esc(ch["name"])))
     t = []
     for ti, (title, body, src) in enumerate(ch["techs"], 1):
+        gname = next((gn for gn, ix in ch["groups"] if ix and ix[0] == ti - 1), None)
+        if gname is not None:
+            if ti > 1:
+                t.append("</div>")
+            t.append(('<div class="tg" id="g-%s-%s"><h5 class="tg-h">%s</h5>' % (cid, slug(gname), esc(gname))) if gname else '<div class="tg">')
         srcs = "".join("<li>%s</li>" % inline(m.group(0)) for m in re.finditer(LINK, src))
         tid = TECH_REF[norm_t(title)][0]
         used = USED_IN.get(tid, [])
@@ -305,6 +327,8 @@ for ci, ch in enumerate(BOOK, 1):
             '<p class="perma"><a href="#%s">Link to this technique</a></p></div></details>'
             % (tid, cid, inline(title.rstrip(".")), inline(body), used_html, srcs, tid)
         )
+    if t:
+        t.append("</div>")
     tl = []
     for note in ch["tools"]:
         sts = []
@@ -356,16 +380,26 @@ for ci, ch in enumerate(BOOK, 1):
             % (kid, cid, kid, case_no, N_CASE, kid, inline(case["title"]), inline(re.split(r"(?<=[.!?])\s+(?=[A-Z])", case["lesson"].strip())[0]),
                EMBLEMS[cid], cid, esc(ch["name"]), "".join(body), inline(case["src"]), "".join(nav))
         )
-    picker.append('<div class="pgroup"><h4>%s</h4><ol>%s</ol></div>' % (esc(ch["short"]), "".join(pk)))
+    own = {"case-%02d" % (case_no - len(ch["cases"]) + k + 1) for k in range(len(ch["cases"]))}
+    mine = {TECH_REF[norm_t(title)][0] for title, _, _ in ch["techs"]}
+    derived = sorted({c for tid in mine for c in USED_IN.get(tid, [])} - own)
+    chips = " ".join('<a class="case-chip" href="#%s">Case %s</a>' % (k, k[5:]) for k in derived)
+    prac_h = "Worked cases for this chapter" if pr else "Cases that use these techniques"
+    if derived:
+        pr.append(('<li class="prac-also"><span class="label">Cases elsewhere that use these techniques</span> %s</li>' if pr
+                   else '<li class="prac-also">%s</li>') % chips)
+    assert pr, (cid, "no cases of its own and none that use its techniques")
+    if pk:
+        picker.append('<div class="pgroup"><h4>%s</h4><ol>%s</ol></div>' % (esc(ch["short"]), "".join(pk)))
     chs.append(
         '<section class="chapter" id="ch-%s" data-ch="%s" aria-labelledby="ch-%s-h">'
         '<header class="ch-head"><span class="ch-em" aria-hidden="true">%s</span><div><p class="kicker">Chapter %d</p><h3 id="ch-%s-h">%s</h3></div></header>'
         '<p class="ch-intro">%s</p>%s'
         '<div class="group g-tech"><h4 class="group-h">Techniques <span class="count">%d</span></h4>%s</div>'
-        '<div class="group g-prac"><h4 class="group-h">Worked cases for this chapter</h4><ul class="prac">%s</ul></div>'
+        '<div class="group g-prac"><h4 class="group-h">%s</h4><ul class="prac">%s</ul></div>'
         '<div class="group g-tool"><h4 class="group-h">Tool notes, dated <span class="count">%d</span></h4><ul class="tools">%s</ul></div>'
         '</section>'
-        % (cid, cid, cid, EMBLEMS[cid], ci, cid, esc(ch["name"]), inline(ch["intro"]), ('<p class="ch-see">For the exact syntax of Google and X operators, see the <a href="#operators">search operators reference</a>.</p>' if cid == "query" else ""), len(ch["techs"]), "\n".join(t), "".join(pr), len(ch["tools"]), "\n".join(tl))
+        % (cid, cid, cid, EMBLEMS[cid], ci, cid, esc(ch["name"]), inline(ch["intro"]), ('<p class="ch-see">%s</p>' % CH_SEE[cid] if cid in CH_SEE else ""), len(ch["techs"]), "\n".join(t), prac_h, "".join(pr), len(ch["tools"]), "\n".join(tl))
     )
 out["RAIL"] = "".join(rail)
 out["CH_OPTIONS"] = "".join(opts)

@@ -1,0 +1,481 @@
+{
+ "chapters": [
+  {
+   "name": "Verification & provenance",
+   "groups": [
+    {
+     "name": "Trace the source",
+     "titles": [
+      "Trace every claim back to whoever first recorded it.",
+      "Find the first uploader, not the aggregator.",
+      "Count independent origins, not matching pages.",
+      "Map how your sources relate, and check the person making the claim.",
+      "Read laterally to learn who is behind a source.",
+      "Rate the source and the information separately.",
+      "Check whether the source is satire or a spoof.",
+      "Open the study behind the headline.",
+      "Leave the suspected author out of quote searches."
+     ]
+    },
+    {
+     "name": "Check the claim",
+     "titles": [
+      "Verify the premise before the answer.",
+      "Strip a statement down to its core claim before you check it.",
+      "Search for evidence against the claim.",
+      "Look for evidence from the time, and report it if there is none.",
+      "When numbers disagree, find out why.",
+      "Test claims against physical context.",
+      "Check the official weather record for the claimed date and place.",
+      "Check dramatic explosion claims against how explosives behave.",
+      "Check AI output line by line."
+     ]
+    },
+    {
+     "name": "Check images, video and files",
+     "titles": [
+      "Check an image fully, including its metadata.",
+      "Separate a borrowed image from the claim it illustrates.",
+      "Convert a platform's upload time to the time where the event happened.",
+      "A correct location does not prove the event.",
+      "Validate leaked files against themselves and each other.",
+      "Test an analysis tool on dates when nothing happened."
+     ]
+    },
+    {
+     "name": "Prepare and report",
+     "titles": [
+      "Prepare your sources before a crisis breaks.",
+      "Grade your confidence and keep records.",
+      "Expect real footage to be called fake, and show your working."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Images & video",
+   "groups": [
+    {
+     "name": "Search for the image",
+     "titles": [
+      "Check the file's details before searching the image.",
+      "Undo edits and clean up the input.",
+      "Crop to the part other people photograph.",
+      "Run the same image through several engines.",
+      "Add words to the image search.",
+      "Follow the wrong image matches for clues, then browse the candidate's own collection.",
+      "When image matching fails, describe it in words, then search the category.",
+      "Search for other people's photos taken from the angle you need.",
+      "Treat AI image identification as a lead, never a finding.",
+      "Test authenticity: earliest copy, then physical consistency."
+     ]
+    },
+    {
+     "name": "Read what is in the frame",
+     "titles": [
+      "Zoom to full resolution and read everything.",
+      "Before you geolocate an image, check that it has hard anchors.",
+      "Read unfamiliar scripts and symbols with recognition tools, then confirm with people.",
+      "Trace a technical symbol to the standard that defines it.",
+      "Decode licence-plate formats.",
+      "Date a photo from things that change.",
+      "Narrow the date with dated comparison photos.",
+      "Measure using a known object in the frame.",
+      "When software counts things in imagery, check its count against what you see."
+     ]
+    },
+    {
+     "name": "Video and audio",
+     "titles": [
+      "Gather every video of an event, starting with livestreams.",
+      "Get a TikTok video's exact upload time and view count from the page source.",
+      "Search video for moving things, processes and places you can't reach.",
+      "Search transcripts to find what was said in audio and video.",
+      "Listen to a video's sound for clues."
+     ]
+    },
+    {
+     "name": "Synthetic and manipulated media",
+     "titles": [
+      "Read content credentials as a file's history, not as proof.",
+      "Flip between near-duplicates to see what changed.",
+      "Treat manipulation detectors as weak evidence.",
+      "Treat an AI-image detector as weak on compressed images.",
+      "Look for the real footage a deepfake was built from.",
+      "Check suspect audio twice: is it AI, and is it this person?",
+      "Check suspected AI product images against each other and the listing."
+     ]
+    },
+    {
+     "name": "Weapons, uniforms and symbols",
+     "titles": [
+      "Identify explosive ordnance from images, and never go near it.",
+      "Read a weapon's markings, then trace it through arms-trade records.",
+      "Identify a drone from the screen its pilot sees.",
+      "Judge a fighter's affiliation from several features, never one.",
+      "Read a symbol in context before labelling it."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Geolocation & maps",
+   "groups": [
+    {
+     "name": "Read the clues",
+     "titles": [
+      "Collect every readable piece of text, then search the rarest one in quotes.",
+      "Treat EXIF GPS as a lead to check.",
+      "Place a photo through what the photographer has made public.",
+      "Use the plants and animals in a photo to place it.",
+      "Drop a pin and collect place names to search with."
+     ]
+    },
+    {
+     "name": "Narrow down the place",
+     "titles": [
+      "Narrow the search area by reasoning before you scan by eye.",
+      "List the candidate spots, then check each one against every clue.",
+      "Search the map for combinations of features.",
+      "Grid a large search area and mark what you have checked.",
+      "Search with big details, confirm with small ones.",
+      "Work out which way the camera faced, then extend a line.",
+      "Sketch the scene as it would look from above.",
+      "Identify unlabelled sites with crowd-sourced maps and entrance signs.",
+      "Match the ridgeline where there is no street imagery."
+     ]
+    },
+    {
+     "name": "Satellite and historical imagery",
+     "titles": [
+      "Never rely on one imagery provider.",
+      "Choose satellite imagery for what you need to see and when.",
+      "Look at more than true colour, then confirm.",
+      "Use historical and dated imagery to find when something changed.",
+      "Step through historical imagery to see the sides of things.",
+      "Check a satellite image's claimed date against dated imagery.",
+      "Explain patterns on the ground by overlaying thematic maps.",
+      "Read activity heat maps with their gaps in mind."
+     ]
+    },
+    {
+     "name": "Sun and shadow",
+     "titles": [
+      "Work out the date and time from shadows, and expect two answers.",
+      "Get the time from the ratio of shadow length to object height.",
+      "Use a known time and a shadow to narrow down the place.",
+      "Use the sun to rule out candidate spots."
+     ]
+    },
+    {
+     "name": "Measure, model and track",
+     "titles": [
+      "Measure, then ask whether the claim is plausible.",
+      "Check 3D models and map reconstructions against an independent source.",
+      "Place photos in a 3D model of the scene by working out where each camera stood.",
+      "Work out a moving observer's position from track data.",
+      "Use aircraft crossing a live feed to narrow its location, but don't probe on the ground."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Archives & the past",
+   "groups": [
+    {
+     "name": "",
+     "titles": [
+      "Search with the words used at the time.",
+      "Expect spelling variants for every name.",
+      "Follow footnotes back to the primary record.",
+      "Name the document type in the query.",
+      "Use several newspaper archives.",
+      "Read the scanned page, not the OCR text.",
+      "Limit book search by date to test when a phrase or idea existed.",
+      "Read sources in other languages, including the local one.",
+      "Find material that has not been digitised.",
+      "Use local and offline sources.",
+      "Test an attribution against where the person is known to have been.",
+      "Date a physical change with dated imagery and maps.",
+      "Check a domain's ownership history, not only its archived pages."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Collecting & preserving",
+   "groups": [
+    {
+     "name": "",
+     "titles": [
+      "Save a copy before the page disappears.",
+      "Archive a post when you first see it.",
+      "Archive whole sources, and decide what matters later.",
+      "Capture everything you would need to prove what you saw.",
+      "Match the archiving tool to the job.",
+      "Save Telegram media as files, and export whole channels.",
+      "To collect at scale, name the operation, find a tool, and test it on a small sample.",
+      "Keep one untouched original and work only on copies.",
+      "Hash each file when you collect it, and check the hash again later.",
+      "Compare copies of a file by their hashes.",
+      "Keep a chain-of-custody log for every item.",
+      "Describe each saved item so that someone else can find and understand it later.",
+      "Record provenance inside the data itself."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "People, organizations & specialized collections",
+   "groups": [
+    {
+     "name": "Records and registries",
+     "titles": [
+      "Use web search to find the portal, then search inside it.",
+      "Ask which office is required to keep the record, then search for that office.",
+      "Learn the industry's or agency's term of art, then pair it with a place.",
+      "Search printed identifiers to reach the registry, then read every field.",
+      "Expect a structured database and full-text search to disagree.",
+      "Test footage of force against the rules that applied."
+     ]
+    },
+    {
+     "name": "People, groups and accounts",
+     "titles": [
+      "Before searching a name, list its variants: formal forms, aliases, scripts and OCR errors.",
+      "Separate a person from other people with the same name.",
+      "Record an account's numeric ID, not only its username.",
+      "Find people through their groups and companions.",
+      "Map the actors before you draw conclusions.",
+      "Look for what links leaders to the events, not only footage of the events.",
+      "Search ad libraries to see who pays for ads and who they target.",
+      "Look at which hashtags appear together.",
+      "Where the internet is censored, search domestic platforms and archive at once."
+     ]
+    },
+    {
+     "name": "Companies, property and money",
+     "titles": [
+      "Read company filings, not just the summary.",
+      "Trace land and property through the assessor, then find who owns the owner.",
+      "Read the paperwork that projects are required to file.",
+      "Trace a component from the system down to the firm that made it.",
+      "Read patents for assignees and players, not just inventors.",
+      "Look for the lawsuit.",
+      "Follow cryptocurrency donations to the exchange that handled them."
+     ]
+    },
+    {
+     "name": "Websites and infrastructure",
+     "titles": [
+      "Find out who backs a site or group.",
+      "Link anonymous sites through shared tracking IDs.",
+      "Find copies of a fake site through shared technical fingerprints.",
+      "Find sites similar to a known one.",
+      "Find out who processes a site's payments.",
+      "See which networks connect an organisation to the internet.",
+      "Trace suspicious infrastructure through public records, and never use the lure."
+     ]
+    },
+    {
+     "name": "Aircraft and ships",
+     "titles": [
+      "Track aircraft by serial number and registration, then rule out the routine.",
+      "Identify a ship by its IMO number, then follow its AIS track.",
+      "When you cannot visit a port, rebuild its traffic from what the port and its workers post."
+     ]
+    },
+    {
+     "name": "Asking people",
+     "titles": [
+      "Get library cards and ask librarians for help.",
+      "Call or write to the person who knows.",
+      "Find an active community that knows the subject, and read before you post."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Query craft & operators",
+   "groups": [
+    {
+     "name": "Choose the words",
+     "titles": [
+      "Find the term of art, then search again with it.",
+      "Search every name a place, person or thing has had.",
+      "Keep your assumptions out of the first query.",
+      "Quote only the reliable fragment.",
+      "Search in the language and on the country domain of the place.",
+      "In a language you don't read, build a glossary first.",
+      "Look for words that mix two alphabets."
+     ]
+    },
+    {
+     "name": "Use operators",
+     "titles": [
+      "Limit the search to the authoritative or local domain.",
+      "Compare perspectives by running one query across named outlets.",
+      "Find documents and files by file type and URL.",
+      "Limit by time.",
+      "Fill in the blank with a quoted phrase plus `*`.",
+      "Use proximity to find connections between two entities.",
+      "Exclude unwanted results, but sparingly.",
+      "Force literal matching when the engine changes your query."
+     ]
+    },
+    {
+     "name": "Read and manage results",
+     "titles": [
+      "Don't take the top result as the answer.",
+      "See results without personalization in a private window.",
+      "When stuck, remove terms.",
+      "Search a platform's own search differently from a web engine.",
+      "Turn key queries into alerts.",
+      "Log where and how you searched, and rerun the decisive queries."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Searching with AI — and checking it",
+   "groups": [
+    {
+     "name": "",
+     "titles": [
+      "Treat AI output as leads, never as findings.",
+      "Use AI to find vocabulary, then search with it.",
+      "Write deep-research prompts as a detailed brief.",
+      "Give the model documents you have vetted.",
+      "Ask specific questions about images, and draw the conclusions yourself.",
+      "Use a language model to narrow a geolocation, never to finish it.",
+      "Open every citation and check that it exists, is the right item, and supports the claim.",
+      "Judge the quality of each cited source, and watch for circular sourcing.",
+      "Never trust AI on facts about named people.",
+      "Ask the AI to argue against its own answer.",
+      "Run the same prompt through several AI tools and put the answers in a table.",
+      "Check batch output: the first rows and a random sample.",
+      "Check a file for hidden text before an AI reads it.",
+      "Choose the right tool for the job.",
+      "Test a tool on your topic before relying on it.",
+      "Before a new tool joins your workflow, find out who built it and what it can see.",
+      "Test software instructions yourself, and keep case material out of chatbots.",
+      "Decide for each task whether AI may help, and stop when you can't check the result.",
+      "Log the model, tier and date, and re-test."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sensemaking & the research process",
+   "groups": [
+    {
+     "name": "Frame the question",
+     "titles": [
+      "Define the question before you search.",
+      "Work out why a search is hard before you choose what to do next.",
+      "Check your assumptions when results never fit.",
+      "Ask what never gets posted online.",
+      "Decide when to stop, and record why you stopped."
+     ]
+    },
+    {
+     "name": "Weigh the evidence",
+     "titles": [
+      "Confirm a fact through independent routes.",
+      "When reputable sources disagree, find out why.",
+      "Look for the competing explanation.",
+      "Test a correlation against a contrasting case before calling it a cause.",
+      "Treat \"not found\" as weak evidence and show your work.",
+      "When something surprises you or does not match, check it.",
+      "Treat online material as one piece of the puzzle.",
+      "Use AI output as leads, not findings.",
+      "Turn to people and paper records when web search fails."
+     ]
+    },
+    {
+     "name": "Work with data",
+     "titles": [
+      "Join datasets on a unique key, and trace one bad record from start to finish.",
+      "Check that a tool processed all of your material.",
+      "Tag every verified item from one shared list, so the team can compare them.",
+      "Estimate deaths from the records they leave when official figures are doubtful.",
+      "Don't let a map or chart claim more than your data."
+     ]
+    },
+    {
+     "name": "Keep records and report",
+     "titles": [
+      "Keep a running research log and save finds at once.",
+      "Keep a list of your sources, with the reason for each, and prune it.",
+      "For long inquiries, write a memo on where your conclusion stands.",
+      "Write a short summary before you conclude.",
+      "Compare search paths with a second researcher, and correct openly.",
+      "Write the report for its readers."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Working safely & ethically",
+   "groups": [
+    {
+     "name": "Ethics and privacy",
+     "titles": [
+      "Collect only what the question needs.",
+      "List everyone your work could put at risk.",
+      "Treat public data as private when it can be combined.",
+      "Handle leaked and breached data with extra care.",
+      "Treat a location track as sensitive personal data.",
+      "Test whether what you publish gives away a private place.",
+      "Show only what the finding needs, and record hard decisions.",
+      "Describe people and evidence in neutral, exact words.",
+      "Learn to recognise sexual violence in material, and handle it lawfully."
+     ]
+    },
+    {
+     "name": "Opsec",
+     "titles": [
+      "Plan your opsec from a threat model, and keep your work and personal identities apart.",
+      "Weigh a research identity against platform rules and honesty.",
+      "Hide your connection, and know what that does not hide.",
+      "Keep your own phone, accounts and habits out of the research.",
+      "Vary your sources and your search patterns.",
+      "Know what your tools reveal, and check that public material is lawful to use.",
+      "Don't let your research alert the subject.",
+      "Stay passive: probing a system is not open-source research.",
+      "Check what your own files reveal before you share them.",
+      "Check a suspicious pop-up, message or invitation before you act on it.",
+      "Prepare for attacks on you and your team once your work is public."
+     ]
+    },
+    {
+     "name": "Wellbeing",
+     "titles": [
+      "Reduce the impact of graphic material.",
+      "Know the warning signs of vicarious trauma, and act on them.",
+      "Make resilience a team practice."
+     ]
+    }
+   ]
+  }
+ ],
+ "tool_moves": {
+  "from": "Archives & the past",
+  "to": "Collecting & preserving",
+  "prefixes": [
+   "Wayback Machine browser extension and Save Page Now",
+   "**archive.today (archive.is) for saving social media posts**",
+   "**CyberChef for file hashes**",
+   "**Bellingcat's Auto Archiver**",
+   "**ArchiveWeb.page browser extension**",
+   "**Telegram's Export chat history**",
+   "**File hashing with built-in commands**",
+   "**Free tools for checking video files you receive**",
+   "**NDSA Levels of Digital Preservation**"
+  ]
+ },
+ "intros": {
+  "Collecting & preserving": "Online material can disappear at any time. Platforms remove posts, often through automated filters, and pages change or go offline without notice. So save what you find as soon as you see it, in a form that you can later show is complete and unchanged. The Berkeley Protocol treats collection and preservation as two separate stages of an investigation. This chapter covers both. It explains how to capture a page, a post or a whole source together with its context, and how to keep each file you collect unchanged, described and traceable, with hashes and a chain-of-custody log."
+ },
+ "notes": "Groups only for chapters with 20 or more techniques. A group with an empty name means no sub-headings."
+}
