@@ -41,7 +41,7 @@ for i, l in enumerate(LINES):
     m = re.match(r"^\*\*(.+?)\*\*\s+(.+)$", l)
     if m:
         t = TAIL.search(m.group(2))
-        add("tech", i, m.group(2)[: t.start()].strip(), m.group(1))
+        add("tech", i, m.group(2)[: t.start()].partition(" See: ")[0].strip(), m.group(1))
         continue
     m = re.match(r"^- (.+?\): \[[^\]]+\](?:[.,])?)(.*)$", l)
     if m and sec and l.count("[") and re.search(r"\[(still works|changed|gone|unverified)", m.group(1)):

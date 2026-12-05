@@ -323,9 +323,9 @@ for ci, ch in enumerate(BOOK, 1):
             '<a class="case-chip" href="#%s">Case %s</a>' % (k, k[5:]) for k in used)) if used else ""
         t.append(
             '<details class="tech item" id="%s" data-kind="tech" data-ch="%s"><summary><span class="tech-t">%s</span></summary>'
-            '<div class="tech-body"><p>%s</p>%s<p class="src-label">Sources</p><ul class="srcs">%s</ul>'
+            '<div class="tech-body"><p>%s</p>%s%s<p class="src-label">Sources</p><ul class="srcs">%s</ul>'
             '<p class="perma"><a href="#%s">Link to this technique</a></p></div></details>'
-            % (tid, cid, inline(title.rstrip(".")), inline(body), used_html, srcs, tid)
+            % ((tid, cid, inline(title.rstrip("."))) + with_see(body) + (used_html, srcs, tid))
         )
     if t:
         t.append("</div>")
