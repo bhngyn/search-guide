@@ -1,0 +1,95 @@
+# Rescreen: Verification Handbooks (key `vh`), second pass, 2026-12-06
+
+Item ids are those of `distilled/newsources/inventory_vh12.md` (prefixed VH12) and `inventory_vh3.md` (prefixed VH3). Every ADD was checked against the source text in `raw/vh12/txt/` or `raw/vh3/*.body`, and against the full text of the nearest techniques in `lessons.md`. Drafts are in `techniques_vh.txt`: 17 new techniques, 15 extensions, 1 tool note. No worked cases were drafted (the brief asks for techniques only).
+
+## ADD
+
+- VH3 A3: ADD, new technique "Look for accounts made in batches, with similar handles and creation dates." (ch. 3a, 3, 11)
+- VH3 A5: ADD, as the takedown sentences inside the A3 technique (ch. 3a)
+- VH3 C8: ADD in part, one dated sentence inside the A3 technique (first profile picture as a substitute for a creation date, 2020). The page-name history is already in the West Papua case.
+- VH3 A4: ADD, new technique "Check who boosts a post, not only who wrote it." (ch. 3a)
+- VH3 A8: ADD, new technique "Read an account's first follows and first posts." (ch. 1). The source names no working tool for listing early follows (TweetBeaver is gone), so the text gives the idea and the example only.
+- VH3 B2: ADD, new technique "Describe an operation's signature, then look for other assets that match it." (ch. 11)
+- VH3 A7: ADD, as the Rappler same-caption example inside the B2 technique (ch. 1a)
+- VH3 B7: ADD, new technique "Keep one record for each account or site in a network, with how you found it." (ch. 11)
+- VH3 B8: ADD, as two sentences inside the B7 technique (archived copies can expose real users; protected storage)
+- VH3 B5 and VH3 D1: ADD, one new technique "Search for misspellings as well as the correct spelling." (ch. 11 and ch. 4)
+- VH3 C2: ADD, new technique "Search a site's stock text to find its sister sites." (ch. 8)
+- VH3 C3: ADD, new technique "Search for a site's address on social platforms to see what it published before." (ch. 8)
+- VH3 C4: ADD, new technique "Read the whole page source for leftover names." (ch. 8)
+- VH3 C6: ADD, new technique "When a domain's owner is hidden, look up the few sites that share its server." (ch. 8)
+- VH3 D3: ADD, new technique "Treat posts on anonymous message boards as false until you have checked them." (ch. 10). The "do not post" part overlaps with "Don't let your research alert the subject."; the rest is new.
+- VH3 D9: ADD, new technique "When you report a falsehood, avoid spreading it further." (ch. I2, 4, 5). First Draft is not named.
+- VH3 E1 and VH12 C5: ADD, one new technique "Look for the other frames and the longer video before you accept what one shows." (VH3 ch. 5; VH1 ch. 5.3)
+- VH3 A9 and VH12 C12: ADD, one new technique "List everything an archive holds under one address." plus a tool note marked [unverified] (VH2 ch. 2, 2015; VH3 ch. 1, 2020). web.archive.org could not be reached from this session, so neither method was re-checked; the text is dated and says to test first.
+- VH12 A7: ADD, new technique "Compare a suspect message or notice with a genuine one of the same kind." (Checkdesk chapter)
+- VH12 D7: ADD, new technique "Compare the agents, auditors and contacts that companies name in their brochures." (VH2 ch. 4). The shared-phone point overlaps with the `eti` agent's second-pass draft "Search every address and phone number in a company's filings."; this draft keeps to the brochures and the ANCIR example.
+- VH12 F1: ADD, new technique "Check every fact in the draft before you publish." (VH2 ch. 10)
+- VH3 A2: ADD, extension to "Judge a suspected bot by several signals, never by one score." (weekday and minute-of-the-hour rhythm; the first pass kept only the daily rate)
+- VH3 A6: ADD, extension to "Map how your sources relate and who makes the claim." (Rappler's 26 accounts)
+- VH3 B1: ADD, extension to "When something surprises you or does not match, check it." (Nimmo's examples)
+- VH3 B10: ADD, extension to "Attribute an operation only as far as the evidence goes." (Citizen Lab's three kinds of analysis)
+- VH3 C1: ADD, extension to "Find out who backs a site or group." (copyright line, privacy policy, unfilled social links)
+- VH3 C5: ADD, extension to "Link anonymous sites through shared tracking IDs." (lookup services return different lists)
+- VH3 C9: ADD, extension to "Search ad libraries for who pays and whom ads target." (library may be incomplete; keyword search finds other advertisers)
+- VH3 F2: ADD, extension to "Name the document type in the query." (the word is often not in the document)
+- VH12 A1: ADD, extension to "Confirm a fact through independent routes." (two questions; Sago mine)
+- VH12 A6: ADD, extension to "Rate the source and the information separately." (fake football reporter)
+- VH12 B4: ADD, extension to "Find the first uploader, not the aggregator." (search for the video's ID; dated 2013; private people not named)
+- VH12 C11: ADD, extension to "Limit by time." (Chemie-Pack). Note for the coordinator: the existing first sentence says "two uses"; this adds a third and cannot edit that sentence.
+- VH12 D2: ADD, extension to "Before searching a name, list all its variants." (exclude the known first name)
+- VH12 D10: ADD, extension to "Search printed identifiers, then read every registry field." (container owner prefix; World Bank lending codes)
+- VH12 F3: ADD, extension to "Treat online material as one piece of the puzzle." (footage alone will hardly show "widespread and systematic"; hold back when strands conflict)
+
+## Not added
+
+- VH3 C7: STILL OVERLAP: Check a domain's ownership history, not just its old pages (historical WHOIS), and the West Papua case (one real detail in a fake registration). The registrant's-other-domains search is drafted by the `eti` agent this pass ("Search for other domains registered with the same email or phone."), so it is not repeated here.
+- VH3 A11: STILL REJECT: the source's only worked example identifies a victim's unreported account through a family pet; against "Collect only what the question needs."
+- VH3 A12: STILL REJECT: too weak; the chapter describes the graph only in outline and it needs platform data most readers cannot get.
+- VH3 B6: STILL OVERLAP: Don't let your research alert the subject.
+- VH3 B11: STILL REJECT: too general; a five-stage model with no step a reader can act on beyond "trace it back and forward".
+- VH3 D2: STILL OVERLAP: Ask what never gets posted online.
+- VH3 D5: STILL REJECT: tool-specific (imageboard post numbers and poster IDs, 2019).
+- VH3 D6: STILL REJECT: describes automated collection from chat groups, which the author herself flags as ethically unsettled; the sampling point alone is slight.
+- VH3 D7: STILL REJECT: out of scope (running a public tipline).
+- VH3 D8: STILL REJECT: conflict with the Protocol (not re-proposed).
+- VH3 E2: STILL OVERLAP: Treat manipulation detectors as weak evidence.
+- VH3 E3: STILL OVERLAP: Check suspect audio twice: is it AI, and is it this person?
+- VH3 F1: STILL OVERLAP: Use a platform's own search differently from a web engine.
+- VH3 F3: STILL OVERLAP: Call or write to the person who knows.
+- VH12 A2: STILL OVERLAP: Treat online material as one piece of the puzzle.
+- VH12 A3: STILL OVERLAP: Trace every claim back to whoever first recorded it.
+- VH12 A4: STILL OVERLAP: Rate the source and the information separately.
+- VH12 A5: STILL REJECT: one celebrity-hoax example; in human-rights work sources often withhold details for safety, and the guide says a source you cannot identify is not for that reason unreliable.
+- VH12 A8: STILL OVERLAP: Trace every claim back to whoever first recorded it. (Usable only as a worked case.)
+- VH12 A9: STILL OVERLAP: Read laterally to learn who is behind a source.
+- VH12 A10: STILL OVERLAP: Expect real footage to be called fake; show your working.
+- VH12 A11: STILL OVERLAP: Grade your confidence and keep records.
+- VH12 B1: STILL REJECT: excluded by DECISIONS.md (witness-questioning advice).
+- VH12 B2: STILL REJECT: questioning advice of the same kind as B1; the non-questioning part overlaps with Find the first uploader, not the aggregator.
+- VH12 B3: STILL REJECT: dated tool clues (YouTube Capture, 2014).
+- VH12 C1: STILL OVERLAP: Gather every video of an event, starting with livestreams.
+- VH12 C2: STILL OVERLAP: Search with the words used at the time.
+- VH12 C3: STILL OVERLAP: In a language you don't read, build a glossary first.
+- VH12 C4: STILL OVERLAP: Use dated imagery to find when something changed.
+- VH12 C6: STILL OVERLAP: Sketch the scene as it would look from above.
+- VH12 C8: STILL OVERLAP: Work out date and time from shadows; expect two answers.
+- VH12 C9: STILL OVERLAP: Test claims against physical context.
+- VH12 C10: STILL OVERLAP: Test authenticity: earliest copy, then physical consistency.
+- VH12 C13: STILL OVERLAP: Treat EXIF GPS as a lead to check.
+- VH12 D3: STILL OVERLAP: Limit the search to the authoritative or local domain.
+- VH12 D4: STILL OVERLAP: Before searching a name, list all its variants.
+- VH12 D5: STILL REJECT: slight, and the chapter (VH2 ch. 3) is not in the allowlist.
+- VH12 D6: STILL OVERLAP: Read laterally to learn who is behind a source.
+- VH12 D8: STILL OVERLAP: Find material that has not been digitised.
+- VH12 F2: STILL OVERLAP: Compare search paths with a colleague, and correct openly.
+- VH12 F4: STILL OVERLAP: List what you must prove, what you hold and what is missing.
+- VH12 F5: STILL OVERLAP: Prepare your sources before a crisis breaks.
+- VH12 F6: STILL OVERLAP: Check suspect audio twice: is it AI, and is it this person?
+- VH12 G1: STILL OVERLAP: Ask for consent before you republish footage of people.
+- VH12 G2: STILL REJECT: newsroom licensing practice; too weak.
+- VH12 G3: STILL OVERLAP: Cover a face completely, and hide every other route to the person.
+- VH12 G4: STILL OVERLAP: Ask the sender for the original file, not a compressed copy.
+- VH12 G5: STILL OVERLAP: Reduce the impact of graphic material. (The Dart Center additions of the first pass now cover notes, masking and loop play; labelling is in Make resilience a team practice.)
+- VH12 X1, X2: STILL REJECT: conflict with the Protocol or the guide (not re-proposed).
+- VH12 X3: STILL REJECT: newsroom-internal rule, not relevant.

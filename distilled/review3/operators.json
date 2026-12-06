@@ -1,0 +1,89 @@
+{
+  "google": {
+    "title": "Google search operators",
+    "source_label": "Google Advanced Search Operators, Daniel M. Russell, 2024",
+    "source_url": "https://docs.google.com/document/d/1ydVaJJeL1EYbWtlfj9TPfBTE5IBADkQfZrQaBZxqXGs/edit",
+    "as_of": "February 2024",
+    "intro": "Daniel M. Russell keeps a list of every Google operator that was documented when he last updated it, in February 2024. The rows below summarise it in our words. Google changes operators without notice.",
+    "rows": [
+      {"op": "site:", "ex": "protest site:gov.uk", "what": "Only results from one site or domain. Works with a top-level domain such as .aq, and with a minus sign to exclude a site."},
+      {"op": "-word", "ex": "jaguar -car -football", "what": "Leaves out pages with the word. Put a space before the minus and none after it. Also works before an operator, as in -site:."},
+      {"op": "\"exact phrase\"", "ex": "\"Martin * King\"", "what": "Matches the words exactly and in order, without synonyms. Quotes round a single word stop Google from swapping in synonyms."},
+      {"op": "OR", "ex": "Kolofata OR Kolofta", "what": "Either term. Must be in capitals. Google ignores brackets, so (A B) OR (C D) does not group: run two searches instead."},
+      {"op": "*", "ex": "\"the * of Benghazi\"", "what": "Wildcard for one or more whole words (Russell says up to five). Works best inside a quoted phrase."},
+      {"op": "intitle: / allintitle:", "ex": "intitle:sanctions Myanmar", "what": "The word must be in the page title. The allin form applies to every word that follows."},
+      {"op": "inurl: / allinurl:", "ex": "inurl:annual-report", "what": "The word must be in the web address."},
+      {"op": "intext: / allintext:", "ex": "intext:\"serial number\"", "what": "The word must be in the body text of the page."},
+      {"op": "inanchor: / allinanchor:", "ex": "inanchor:\"press release\"", "what": "The word must be in the text of links that point to the page."},
+      {"op": "filetype:", "ex": "procurement contract filetype:pdf", "what": "Only files that end in that extension, such as pdf, xlsx or pptx. CSV and MP3 files are no longer indexed."},
+      {"op": "before: / after:", "ex": "flood report after:2023-06-01", "what": "Results dated before or after a date, written YYYY-MM-DD. A year alone counts as 1 January, and after: then starts from the following year."},
+      {"op": "AROUND n", "ex": "\"Al-Werfalli\" AROUND 5 \"warrant\"", "what": "Two terms within n words of each other, in either order. Russell lists it, written with a space as in the example. In 2010 he noted that when nothing matches within n words, Google ranks the results as usual, so check the snippets."},
+      {"op": "..", "ex": "Kolofata 2014..2017", "what": "Any number in a range. Add a unit or currency sign, as in $50..$100."},
+      {"op": "define", "ex": "define refoulement", "what": "A definition of the word or phrase. The colon it once needed is no longer used."},
+      {"op": "site:*.domain", "ex": "site:*.un.org", "what": "A star in a site: address stands for one part of the name. Use it to find subdomains."},
+      {"op": "site:x -site:www.x", "ex": "site:nyc.gov -site:www.nyc.gov", "what": "Pages on a domain that are not on its www subdomain. A quick way to discover other subdomains."}
+    ],
+    "advanced_page": "Google's Advanced Search page (google.com/advanced_search) also filters by language, last update, reading level and usage rights. Verbatim mode (Tools, then All results, then Verbatim) turns off synonyms and spelling correction.",
+    "gone": "No longer work: link: (removed 2016), info: (2017), related: (2023), the + operator and the ~ synonym operator, and filetype:csv and filetype:mp3."
+  },
+  "x": {
+    "title": "X (Twitter) search operators",
+    "source_label": "Advanced Search for Twitter, Igor Brigadir and contributors, GitHub",
+    "source_url": "https://github.com/igorbrigadir/twitter-advanced-search",
+    "as_of": "most rows last checked November 2022",
+    "intro": "Igor Brigadir and other contributors keep a community list of X (formerly Twitter) search operators for the web and mobile search box. Most do not work in X's search APIs. The list was last changed in January 2024, and most rows were last checked in November 2022, before many changes at X. Treat every row as unverified until you test it. Private, locked and suspended accounts are not in search results.",
+    "groups": [
+      {"name": "Words", "rows": [
+        {"op": "a b", "ex": "Kharkiv shelling", "what": "Both words. A space means AND."},
+        {"op": "OR", "ex": "Sumy OR Sumi", "what": "Either word. Must be in capitals. Use brackets to group terms."},
+        {"op": "\"phrase\"", "ex": "\"checkpoint closed\"", "what": "The exact phrase. Also stops spelling correction and stops X reading words such as photo as a filter."},
+        {"op": "\"... * ...\"", "ex": "\"the * convoy\"", "what": "Wildcard, inside a quoted phrase only."},
+        {"op": "-word", "ex": "flood -football", "what": "Leaves out the word, a phrase or another operator."},
+        {"op": "#tag / $TAG", "ex": "#MahsaAmini", "what": "A hashtag, or a cashtag for a stock symbol."},
+        {"op": "url:", "ex": "url:youtube.com", "what": "Posts that link to a domain. Works best for domains, short links and YouTube video IDs. Replace a hyphen in a domain with an underscore."},
+        {"op": "lang:", "ex": "lang:ar", "what": "Posts in a language, by two-letter code. X guesses the language, so it is not always right. lang:und finds posts with no detectable language."}
+      ]},
+      {"name": "Accounts", "rows": [
+        {"op": "from:", "ex": "from:username", "what": "Posts sent by one account."},
+        {"op": "to:", "ex": "to:username", "what": "Replies to one account."},
+        {"op": "@name", "ex": "@username -from:username", "what": "Posts that mention an account. Add -from: to see only what others say."},
+        {"op": "list:", "ex": "list:1234567890", "what": "Posts from members of a public list, by list ID. Cannot be negated."},
+        {"op": "filter:verified", "ex": "filter:verified earthquake", "what": "Posts from verified accounts. filter:blue_verified was added for paid verification."},
+        {"op": "filter:follows", "ex": "filter:follows protest", "what": "Only accounts you follow. Cannot be negated."}
+      ]},
+      {"name": "Place", "rows": [
+        {"op": "near: / within:", "ex": "fire near:Goma within:15km", "what": "Posts geotagged near a place, optionally within a radius in km or mi. Few posts carry a location."},
+        {"op": "geocode:", "ex": "geocode:15.5007,32.5599,10km", "what": "Posts tagged within a radius of a latitude and longitude."},
+        {"op": "place:", "ex": "place:<place ID>", "what": "Posts tagged with one of X's place IDs."}
+      ]},
+      {"name": "Time", "rows": [
+        {"op": "since: / until:", "ex": "Khartoum since:2023-04-15 until:2023-04-16", "what": "On or after a date, and before a date (not inclusive). Combine them for a window. Every time operator needs another word or operator with it. Add a time and zone as in 2023-04-15_06:00:00_UTC."},
+        {"op": "since_time: / until_time:", "ex": "Khartoum since_time:1681538400", "what": "The same, using a Unix timestamp in seconds."},
+        {"op": "since_id: / max_id:", "ex": "Khartoum max_id:<post ID>", "what": "After a post's ID, or at or before it. Post IDs encode the time they were created, so an ID can act as a precise time marker."},
+        {"op": "within_time:", "ex": "earthquake within_time:3h", "what": "Within the last days (d), hours (h), minutes (m) or seconds (s)."}
+      ]},
+      {"name": "Post type", "rows": [
+        {"op": "filter:replies", "ex": "to:username filter:replies", "what": "Only replies. Use it to read a conversation."},
+        {"op": "filter:self_threads", "ex": "from:username filter:self_threads", "what": "Only an account's replies to itself, which is how threads are built."},
+        {"op": "conversation_id:", "ex": "conversation_id:<post ID>", "what": "Every reply in the conversation that started with a post."},
+        {"op": "filter:quote / quoted_tweet_id:", "ex": "quoted_tweet_id:<post ID>", "what": "Quote posts, or quotes of one post. Searching for a post's URL without its ?s= ending also finds quotes."},
+        {"op": "filter:nativeretweets / include:nativeretweets", "ex": "from:username filter:nativeretweets", "what": "Only reposts, or reposts as well as other posts. Reportedly covers only the last 7 to 10 days."}
+      ]},
+      {"name": "Engagement", "rows": [
+        {"op": "min_retweets: / min_faves: / min_replies:", "ex": "min_retweets:100", "what": "At least that many reposts, likes or replies. Put a minus in front for at most."},
+        {"op": "filter:has_engagement", "ex": "-filter:has_engagement", "what": "Posts with any engagement. Negate it to find posts nobody reacted to."}
+      ]},
+      {"name": "Media and links", "rows": [
+        {"op": "filter:media / images / videos", "ex": "filter:videos Khartoum", "what": "Posts with any media, with images, or with video (including YouTube links)."},
+        {"op": "filter:native_video / consumer_video", "ex": "filter:native_video", "what": "Video hosted by X itself."},
+        {"op": "filter:links / mentions / hashtags", "ex": "filter:links -filter:media", "what": "Posts with a link, a mention or a hashtag."},
+        {"op": "filter:news", "ex": "filter:news flood", "what": "Posts that link to news sites on a list X keeps. The README's author does not know whether X publishes the list; the README gives a copy taken from the web app."},
+        {"op": "filter:safe", "ex": "-filter:safe", "what": "Leaves out posts marked as sensitive. Not reliable."},
+        {"op": "filter:spaces", "ex": "filter:spaces", "what": "Posts that share a Space, one of X's live audio rooms."},
+        {"op": "source:", "ex": "source:twitter_web_app lang:en", "what": "Posts sent from one app. Use underscores for spaces. Needs another operator to work. Anyone can name an app, so treat it as a clue, not proof."},
+        {"op": "card_name:", "ex": "card_name:poll4choice_text_only", "what": "Posts with a type of card, such as polls (poll2choice to poll4choice), animated_gif, player or summary_large_image. Reportedly covers only the last week."}
+      ]}
+    ],
+    "gone": "Left out: operators for Vine and Periscope, which have closed (filter:vine, filter:periscope, card_domain:pscp.tv), and the Moments card."
+  }
+}

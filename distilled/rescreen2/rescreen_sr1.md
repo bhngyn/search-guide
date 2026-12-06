@@ -1,0 +1,531 @@
+# Re-screen 2, key sr1: SearchReSearch lessons (verification-and-provenance, image-and-video)
+
+Screened 2026-12-06 against the current `distilled/lessons.md`. One line per lesson in `sr1.json` (index, post, year), ADD lines first. Each ADD was confirmed against `data/text/<post_id>.txt`. For lines marked COVERED, the technique named is the closest one that gives the same instruction; the commonest verdicts were assigned by keyword after I had read all 486 lessons and the techniques concerned, so a few may name a neighbouring technique rather than the closest.
+
+## ADD
+
+- sr1#46 (What was Arthur Thorpe's job?, 2012): ADD: extension to "Name the document type in the query." (a directory may leave groups out)
+- sr1#208 (Fake or real?  How do you know?, 2015): ADD: new technique "Judge a review by its writer's other reviews."
+- sr1#209 (Fake or real?  How do you know?, 2015): ADD: extension to "Leave the suspected author out of quote searches." (Monticello's rules for spotting fakes; the quote search itself is covered)
+- sr1#269 (Finding  tweets from a particular place, 2017): ADD: extension to the Twitter geocode tool note (only about 1-2% of tweets were geocoded)
+- sr1#275 (Digging into the past of long-vanished towns, 2017): ADD: new technique "Search a picture's caption in quotation marks."
+- sr1#307 (How many wildfires in California over the past 2, 2018): ADD: new technique "Before compiling data by hand, look for a compilation, then spot-check it."
+- sr1#331 (What is Bernard singing about?, 2020): ADD: new tool note, Wikimedia Commons "File usage" list
+- sr1#384 (How to find anything #5:  (part 3/3) Assessing C, 2022): ADD: extension to "Check who produced a piece, not just which site carries it." (opinion pieces within a credible paper)
+- sr1#468 (SearchResearch (3/3/26): 4 key ideas to keep in , 2026): ADD: new technique "When records conflict, ask the AI to map the contradictions."
+- sr1#481 (SearchResearch (10/12/26): How to Verify Asserti, 2026): ADD: new technique "Decide whether you are checking that a claim is true, correct or valid."
+
+## Covered or rejected (sr1.json)
+
+- sr1#0 (Chemical compound search, 2010): COVERED BY: Check the file's details before searching the image
+- sr1#1 (Strategies of thought: When do you search for so, 2010): COVERED BY: Don't take the top result as the answer
+- sr1#2 (Finding an insect, 2010): COVERED BY: When image matching fails, describe the image in words
+- sr1#3 (Alaskan sled dog questions, 2010): REJECT: trivia-style reading tip, no concrete instruction
+- sr1#4 (What do you call a rotating flower?, 2010): COVERED BY: Confirm a fact through independent routes
+- sr1#5 (Quotes / misquotes / mondegreens, 2010): COVERED BY: Leave the suspected author out of quote searches
+- sr1#6 (A little more on quotations--why attribution is , 2010): COVERED BY: Leave the suspected author out of quote searches
+- sr1#7 (Show "Images from the page"  -- when and why you, 2010): COVERED BY: When image matching fails, describe the image in words
+- sr1#8 (When did jockeys start riding differently?, 2010): COVERED BY: Open the study behind the headline
+- sr1#9 (Wednesday Search Challenge / Answer (on Friday, , 2010): COVERED BY: When image matching fails, describe the image in words
+- sr1#10 (Answer - Pennsylvania river names, 2010): COVERED BY: Confirm a fact through independent routes
+- sr1#11 (Where did seedless grapes come from?, 2010): COVERED BY: Confirm a fact through independent routes
+- sr1#12 (Finding school district spending data... in your, 2010): COVERED BY: Test a dataset for gaps, duplicates and errors before you analyse it
+- sr1#13 (Finding a quotation... even when it's not quite , 2010): COVERED BY: Quote only the reliable fragment
+- sr1#14 (First productive oil well in California, 2011): COVERED BY: Confirm a fact through independent routes
+- sr1#15 (First productive oil well in California, 2011): COVERED BY: Test claims against physical context
+- sr1#16 (Making sense of the first oil well problem, 2011): COVERED BY: Count independent origins, not matching pages
+- sr1#17 (Quick check on the validity of an image, 2011): COVERED BY: Measure, then ask whether the claim is plausible
+- sr1#18 (Who made the Mountain View horse?, 2011): COVERED BY: Confirm a fact through independent routes
+- sr1#19 (What kind of feather is that?, 2011): COVERED BY: Confirm a fact through independent routes
+- sr1#20 (What counts as a credible source for a newspaper, 2011): COVERED BY: Rate the source and the information separately
+- sr1#21 (Winged heart?  Search for the category!, 2011): COVERED BY: Trace a technical symbol to the standard that defines it
+- sr1#22 (Checking up on a claim, in this case, that doodl, 2011): COVERED BY: Open the study behind the headline
+- sr1#23 (Getting the answer right, 2011): COVERED BY: Confirm a fact through independent routes
+- sr1#24 (How can you find a book by its color?, 2011): COVERED BY: When image matching fails, describe the image in words
+- sr1#25 (Which sword is larger?, 2011): COVERED BY: Measure using a known object in the frame
+- sr1#26 (Two images of the Statue of Liberty?, 2011): COVERED BY: Separate a borrowed image from the claim it illustrates
+- sr1#27 (How many furlongs is..., 2011): COVERED BY: Define the question before you search
+- sr1#28 (How many round rooms?, 2011): COVERED BY: Confirm a fact through independent routes
+- sr1#29 (What do you find hard to search?  Some answers., 2011): COVERED BY: Look for the competing explanation
+- sr1#30 (What is this creature?, 2011): COVERED BY: When image matching fails, describe the image in words
+- sr1#31 (What is this thing in the middle of the street?, 2011): COVERED BY: Collect all readable text, then search the rarest in quotes
+- sr1#32 (AGoogleADay-inspired research, 2011): COVERED BY: Confirm a fact through independent routes
+- sr1#33 (AGoogleADay-inspired research, 2011): COVERED BY: Look for the competing explanation
+- sr1#34 (What are those things in the desert?, 2011): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#35 (Where did that crazy uniform come from?, 2011): COVERED BY: When image matching fails, describe the image in words
+- sr1#36 (How do people spend their time?, 2011): COVERED BY: Open the study behind the headline
+- sr1#37 (What's that flower?, 2011): COVERED BY: Limit the search to the authoritative or local domain
+- sr1#38 (Earthquake weather?, 2011): COVERED BY: When numbers disagree, find out why
+- sr1#39 (Who IS that woman?, 2011): COVERED BY: Undo edits and clean up the input
+- sr1#40 (How long does it take to find an answer?, 2011): COVERED BY: Confirm a fact through independent routes
+- sr1#41 (Who found the lost Roman eagles?, 2012): COVERED BY: Look for the competing explanation
+- sr1#42 (Answer to "Who is she, and what about that hotel, 2012): COVERED BY: Confirm a fact through independent routes
+- sr1#43 (Answer to "Who is she, and what about that hotel, 2012): COVERED BY: Confirm a fact through independent routes
+- sr1#44 (Which steeple is oldest?, 2012): COVERED BY: When image matching fails, describe the image in words
+- sr1#45 (Which steeple is oldest?, 2012): COVERED BY: Define the question before you search
+- sr1#47 (Where are you?, 2012): COVERED BY: Crop to the part other people photograph
+- sr1#48 (What does it mean to be literate?, 2012): COVERED BY: Save a copy before the page disappears
+- sr1#49 (Is that a musical instrument?, 2012): COVERED BY: Search for evidence against the claim
+- sr1#50 (We must go deeper: Why search is always going to, 2012): COVERED BY: Define the question before you search
+- sr1#51 (We must go deeper: Why search is always going to, 2012): COVERED BY: Grade your confidence and keep records
+- sr1#52 (Fishing over your head?, 2012): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#53 (Where's that cat with the Mai Tai?, 2012): COVERED BY: Zoom to full resolution and read everything
+- sr1#54 (Where's that cat with the Mai Tai?, 2012): COVERED BY: When image matching fails, describe the image in words
+- sr1#55 (Quick comment:  More to come on LANGUAGES below/, 2012): COVERED BY: Grade your confidence and keep records
+- sr1#56 (How long is it?, 2012): COVERED BY: Measure using a known object in the frame
+- sr1#57 (How long is it?, 2012): COVERED BY: Confirm a fact through independent routes
+- sr1#58 (How many people cross the waters?, 2012): COVERED BY: Confirm a fact through independent routes
+- sr1#59 (From fish to football--what's the connection?, 2012): COVERED BY: When image matching fails, describe the image in words
+- sr1#60 (Where do the bats go?, 2012): COVERED BY: Define the question before you search
+- sr1#61 (Where do the bats go?, 2012): COVERED BY: When numbers disagree, find out why
+- sr1#62 (Where on earth?, 2012): COVERED BY: Narrow the date with dated comparison photos
+- sr1#63 (Where on earth?, 2012): COVERED BY: Narrow the date with dated comparison photos
+- sr1#64 (Who's the artist?, 2012): COVERED BY: Crop to the part other people photograph
+- sr1#65 (Who's the artist?, 2012): COVERED BY: Verify the premise before the answer
+- sr1#66 (How much did it cost?, 2012): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#67 (Who solves an impossible problem... by accident?, 2012): COVERED BY: When image matching fails, describe the image in words
+- sr1#68 (What kind of pilot doubled in the past decade?, 2012): COVERED BY: Test a dataset for gaps, duplicates and errors before you analyse it
+- sr1#69 (Correction on FAA pilot data, 2012): COVERED BY: When numbers disagree, find out why
+- sr1#70 (What's the connection between President McKinley, 2012): COVERED BY: Grade your confidence and keep records
+- sr1#71 (Where was the sculptor born?, 2012): COVERED BY: Confirm a fact through independent routes
+- sr1#72 (Where was the sculptor born?, 2012): COVERED BY: Narrow the date with dated comparison photos
+- sr1#73 (Who caused the bluebirds demise?, 2012): COVERED BY: Look for the competing explanation
+- sr1#74 (Who caused the bluebirds demise?, 2012): COVERED BY: Look for the competing explanation
+- sr1#75 (Who caused the bluebirds demise?, 2012): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#76 (What is the mysterious sculpture?, 2012): COVERED BY: Search video for moving things and places you can't reach
+- sr1#77 (Who thought that river needed improvement?, 2012): COVERED BY: When image matching fails, describe the image in words
+- sr1#78 (Who thought that river needed improvement?, 2012): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#79 (How much does it rain in Northern California?, 2012): COVERED BY: Confirm a fact through independent routes
+- sr1#80 (What kind of animal can do that?, 2012): COVERED BY: Confirm a fact through independent routes
+- sr1#81 (Will the Plex be underwater?, 2012): COVERED BY: Confirm a fact through independent routes
+- sr1#82 (1MM #3: Search-by-Image Fu, 2012): COVERED BY: Add words to the image search
+- sr1#83 (Why is that blank spot so special?, 2012): COVERED BY: Look for the competing explanation
+- sr1#84 (Answer (Dec 26, 2012): Where is this?, 2012): COVERED BY: When image matching fails, describe the image in words
+- sr1#85 (Answer (Dec 26, 2012): Where is this?, 2012): COVERED BY: When image matching fails, describe the image in words
+- sr1#86 (What's the connection between these two places?, 2013): COVERED BY: When image matching fails, describe the image in words
+- sr1#87 (What, why, and where are these stone circles?, 2013): COVERED BY: Confirm a fact through independent routes
+- sr1#88 (What, why, and where are these stone circles?, 2013): COVERED BY: When numbers disagree, find out why
+- sr1#89 (How many empty buildings?, 2013): COVERED BY: When numbers disagree, find out why
+- sr1#90 (What kind of flower is it?, 2013): COVERED BY: Limit the search to the authoritative or local domain
+- sr1#91 (How did Dickens fare?, 2013): COVERED BY: Confirm a fact through independent routes
+- sr1#92 (How did Dickens fare?, 2013): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#93 (What kind of animal made these tracks?, 2013): COVERED BY: Check the file's details before searching the image
+- sr1#94 (How much death at the roadside?, 2013): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#95 (How much death at the roadside?, 2013): COVERED BY: Confirm a fact through independent routes
+- sr1#96 (How much death at the roadside?, 2013): COVERED BY: Confirm a fact through independent routes
+- sr1#97 (POWs in the US?, 2013): COVERED BY: Expect a structured database and text search to disagree (combine several lists)
+- sr1#98 (What kind of trees are those?, 2013): COVERED BY: Check the file's details before searching the image
+- sr1#99 (What was the name of that stream?, 2013): COVERED BY: Confirm a fact through independent routes
+- sr1#100 (What was the defining publication?, 2013): REJECT: one-off (electric-pen stencil), no transferable instruction
+- sr1#101 (Can you find a political cartoon from the day..., 2013): COVERED BY: Add words to the image search
+- sr1#102 (Can you find a political cartoon from the day..., 2013): COVERED BY: Trace a reused image, map or film to its original version
+- sr1#103 (Who came up with this big idea?, 2013): COVERED BY: Verify the premise before the answer
+- sr1#104 (Followup:  Ground Truth, 2013): COVERED BY: Use local and offline sources
+- sr1#105 (How hard can it be?  What color is the roof?, 2013): COVERED BY: Confirm a fact through independent routes
+- sr1#106 (When was it signed?  (Not when you think!), 2013): COVERED BY: When image matching fails, describe the image in words
+- sr1#107 (When was it signed?  (Not when you think!), 2013): COVERED BY: tool note "Wikipedia Talk page and View history to gauge how contested an article is" (Verification)
+- sr1#108 (What are the connections between the flag and th, 2013): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#109 (What are the connections between the flag and th, 2013): COVERED BY: Check whether the source is satire or a spoof
+- sr1#110 (What's going on here?, 2013): COVERED BY: Check the file's details before searching the image
+- sr1#111 (What's going on here?, 2013): COVERED BY: tool note "Video search with the past week filter" and Gather every video of an event, starting with livestreams
+- sr1#112 (Famous 19th century house parties?, 2013): COVERED BY: When image matching fails, describe the image in words
+- sr1#113 (Quickly!  Poisonous or not?, 2013): COVERED BY: When image matching fails, describe the image in words
+- sr1#114 (When you want to understand an obscure part.... , 2013): COVERED BY: Find the term of art, then search again with it
+- sr1#115 (What kind of fish?, 2013): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#116 (Parrotfish and sand production (part 2), 2013): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#117 (Parrotfish and sand production (part 2), 2013): COVERED BY: Confirm a fact through independent routes
+- sr1#118 (Etruscan or not?  Content changes -- we have to , 2013): COVERED BY: Look for the competing explanation
+- sr1#119 (Why is she wearing that kind of hat?, 2013): COVERED BY: When image matching fails, describe the image in words
+- sr1#120 (What does this character mean?, 2013): COVERED BY: Read unfamiliar scripts and symbols with recognition tools
+- sr1#121 (And the answer was... or should have been..., 2013): COVERED BY: Look for the competing explanation
+- sr1#122 (What recognition-based search apps are there?, 2013): COVERED BY: Read unfamiliar scripts and symbols with recognition tools
+- sr1#123 (What's the significance of where I'm standing?, 2013): COVERED BY: Crop to the part other people photograph
+- sr1#124 (Where is this church?, 2013): COVERED BY: Place a photo through what the photographer has made public
+- sr1#125 (Where is this church?, 2013): COVERED BY: Undo edits and clean up the input
+- sr1#126 (A variety of stories.... Which one is real?, 2013): COVERED BY: Look for the competing explanation
+- sr1#127 (When do you search for more information?, 2013): COVERED BY: Read laterally to learn who is behind a source
+- sr1#128 (When do you search for more information?, 2013): COVERED BY: Grade your confidence and keep records
+- sr1#129 (Not an answer... yet:  When did the outflow reac, 2013): COVERED BY: Read laterally to learn who is behind a source
+- sr1#130 (Popocatépetl Resurgent:  How do you know when yo, 2013): COVERED BY: Confirm a fact through independent routes
+- sr1#131 (Popocatépetl Resurgent:  How do you know when yo, 2013): COVERED BY: Rate the source and the information separately
+- sr1#132 (What's missing from the sphinx?, 2014): COVERED BY: Define the question before you search
+- sr1#133 (What's missing from the sphinx?, 2014): COVERED BY: Crop to the part other people photograph
+- sr1#134 ("About this site"  A new feature on the SERP, 2014): COVERED BY: Read laterally to learn who is behind a source (and tool note "About this result" menu)
+- sr1#135 (Can I recycle a milk carton in Palo Alto, CA?, 2014): COVERED BY: Don't take the top result as the answer
+- sr1#136 (Can I recycle a milk carton in Palo Alto, CA?, 2014): COVERED BY: Call or write to the person who knows
+- sr1#137 (How do I tell where I want to go?, 2014): COVERED BY: Confirm a fact through independent routes
+- sr1#138 (Questions about Crimea, 2014): COVERED BY: When image matching fails, describe the image in words
+- sr1#139 (Questions about Crimea, 2014): COVERED BY: Read laterally to learn who is behind a source
+- sr1#140 (Comment and warning about low-quality journals /, 2014): COVERED BY: Check a suspicious pop-up or message before acting on it
+- sr1#141 (Verification Handbook -- one you should read, 2014): REJECT: pointer to an external handbook, not an instruction; EXIF and weather checks are covered
+- sr1#142 (Comment: What's that thing on the horizon?, 2014): COVERED BY: Zoom to full resolution and read everything
+- sr1#143 (What's the story with George's cane?, 2014): COVERED BY: Add words to the image search
+- sr1#144 (What's the story with George's cane?, 2014): COVERED BY: Look for evidence from the time, and say if there is none
+- sr1#145 (What's the date of this globe?, 2014): COVERED BY: Date a photo from things that change
+- sr1#146 (What's the date of this globe?, 2014): COVERED BY: Date a photo from things that change
+- sr1#147 (How much does a country spend on schools?, 2014): COVERED BY: Check the file's details before searching the image
+- sr1#148 (Four (six!) small challenges, 2014): COVERED BY: Treat "not found" as weak evidence and show your work
+- sr1#149 (Who is the confectionary man?, 2014): COVERED BY: tool note "Wikipedia Talk page and View history to gauge how contested an article is" (Verification)
+- sr1#150 (Can you see to the other side of this mystery bu, 2014): COVERED BY: Crop to the part other people photograph
+- sr1#151 (Where's the statue now?, 2014): COVERED BY: Check 3D models against an independent source
+- sr1#152 (Where's the statue now?, 2014): COVERED BY: Confirm a fact through independent routes
+- sr1#153 (How are nuclear blast zones like choosing a good, 2014): COVERED BY: Verify the premise before the answer
+- sr1#154 (Earthquake data?, 2014): COVERED BY: Test a correlation against a contrasting case
+- sr1#155 (Where can you find this in the street?, 2014): COVERED BY: When image matching fails, describe the image in words
+- sr1#156 (Where can you find this in the street?, 2014): COVERED BY: Look for the competing explanation
+- sr1#157 (Erratum:  Leon Czolgosz did NOT live in the Onei, 2014): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#158 (Erratum:  Leon Czolgosz did NOT live in the Onei, 2014): COVERED BY: Check an attribution against the person's known movements
+- sr1#159 (What are these plants?, 2014): COVERED BY: Crop to the part other people photograph
+- sr1#160 (What are these plants?, 2014): COVERED BY: Confirm a fact through independent routes
+- sr1#161 (Answer (Part 1) to: Can you find the places Twai, 2014): COVERED BY: Test an analysis tool on dates when nothing happened
+- sr1#162 (Should I be worried about this fish?, 2014): COVERED BY: When image matching fails, describe the image in words
+- sr1#163 (A few musical questions, 2014): COVERED BY: Limit the search to the authoritative or local domain
+- sr1#164 (Notice anything odd about these sites?, 2014): REJECT: autocomplete hint is thin and suggestion behaviour has changed; the address check is in Read laterally to learn who is behind a source
+- sr1#165 (Notice anything odd about these sites?, 2014): COVERED BY: Read laterally to learn who is behind a source
+- sr1#166 (Notice anything odd about these sites?, 2014): COVERED BY: Read laterally to learn who is behind a source
+- sr1#167 (Plausible or not, and why...?, 2014): COVERED BY: Look for evidence from the time, and say if there is none
+- sr1#168 (Answer--part 2: What's going on in this file?, 2014): COVERED BY: Work out a moving observer's position from track data
+- sr1#169 (Answer--part 3: What's going on in this file?, 2014): COVERED BY: Work out a moving observer's position from track data
+- sr1#170 (Finding the measures of things, 2014): COVERED BY: Confirm a fact through independent routes
+- sr1#171 (Where's the lake with the..., 2015): COVERED BY: Expect a structured database and text search to disagree (combine several lists)
+- sr1#172 (A quick reflection on the "Where's the lake...?", 2015): COVERED BY: Test a dataset for gaps, duplicates and errors before you analyse it
+- sr1#173 (Who else is in that family tree...?, 2015): COVERED BY: When image matching fails, describe the image in words
+- sr1#174 (How did traffic signs come to be?, 2015): COVERED BY: Confirm a fact through independent routes
+- sr1#175 (A couple of odd questions..., 2015): COVERED BY: Read unfamiliar scripts and symbols with recognition tools
+- sr1#176 (A couple of odd questions..., 2015): COVERED BY: ADD above (Before compiling data by hand, look for a compilation, then spot-check it); same instruction, 2015 post not needed
+- sr1#177 (Finding and getting to know an obscure island, 2015): COVERED BY: When image matching fails, describe the image in words
+- sr1#178 (Finding and getting to know an obscure island, 2015): COVERED BY: Read laterally to learn who is behind a source
+- sr1#179 (Discovering unusual perspectives, 2015): COVERED BY: Find other people's photos taken from the angle you need
+- sr1#180 (Discovering unusual perspectives, 2015): COVERED BY: Find other people's photos taken from the angle you need
+- sr1#181 (Discovering unusual perspectives, 2015): COVERED BY: Test authenticity: earliest copy, then physical consistency
+- sr1#182 (What's this?, 2015): COVERED BY: Collect all readable text, then search the rarest in quotes
+- sr1#183 (Answer (part 2): Can you find the reference for., 2015): COVERED BY: Confirm a fact through independent routes
+- sr1#184 (Who are these mythic characters..., 2015): COVERED BY: When image matching fails, describe the image in words
+- sr1#185 (Who are these mythic characters..., 2015): COVERED BY: Undo edits and clean up the input
+- sr1#186 (Which button..., 2015): COVERED BY: Read unfamiliar scripts and symbols with recognition tools
+- sr1#187 (Bike to work?  How many?, 2015): COVERED BY: Confirm a fact through independent routes
+- sr1#188 (Fountain's Famous Cousin?, 2015): COVERED BY: Crop to the part other people photograph
+- sr1#189 (A couple of fishy questions..., 2015): COVERED BY: Collect all readable text, then search the rarest in quotes
+- sr1#190 (A couple of fishy questions..., 2015): COVERED BY: Define the question before you search
+- sr1#191 (Data for the Greek referendum?, 2015): COVERED BY: ADD above (Before compiling data by hand, look for a compilation, then spot-check it); same instruction
+- sr1#192 (Identify these three insects, 2015): COVERED BY: Limit the search to the authoritative or local domain
+- sr1#193 (Why all the crazy capital letters?, 2015): COVERED BY: Look for the competing explanation
+- sr1#194 (Fish ID, 2015): COVERED BY: Check what your own files reveal before you share them
+- sr1#195 (Fish ID, 2015): COVERED BY: Crop to the part other people photograph
+- sr1#196 (Thinking outside the box, 2015): COVERED BY: When numbers disagree, find out why
+- sr1#197 (What does this sign indicate?, 2015): COVERED BY: When image matching fails, describe the image in words
+- sr1#198 (What are these signs and symbols?, 2015): COVERED BY: When image matching fails, describe the image in words
+- sr1#199 (Fake or real?  How would you know?, 2015): COVERED BY: Check an image fully, including its metadata
+- sr1#200 (Fake or real?  How would you know?, 2015): COVERED BY: Separate a borrowed image from the claim it illustrates
+- sr1#201 (Fake or real?  How would you know?, 2015): COVERED BY: Test authenticity: earliest copy, then physical consistency
+- sr1#202 (Fake or real?  How would you know?, 2015): COVERED BY: Flip between near-duplicates to see what changed
+- sr1#203 (Fake or real?  How would you know?, 2015): COVERED BY: Treat manipulation detectors as weak evidence (and tool note "FotoForensics error level analysis")
+- sr1#204 (Fake or real?  How would you know?, 2015): COVERED BY: Check an image fully, including its metadata
+- sr1#205 (The story behind a beautiful white flower?, 2015): REJECT: advice on how to take your own photo; low value for investigators
+- sr1#206 (Fake or real?  How do you know?, 2015): COVERED BY: Test authenticity: earliest copy, then physical consistency
+- sr1#207 (Fake or real?  How do you know?, 2015): COVERED BY: Test authenticity: earliest copy, then physical consistency
+- sr1#210 (A polymath's adventure, 2015): REJECT: trivia-style reading tip, no concrete instruction
+- sr1#211 (How often do we write... this?, 2015): COVERED BY: Limit book search by date to see when a phrase existed
+- sr1#212 (When & whither these buildings?, 2016): COVERED BY: Date a physical change with dated imagery and maps
+- sr1#213 (When & whither these buildings?, 2016): COVERED BY: Search video for moving things and places you can't reach
+- sr1#214 (Mysteries at Universities, 2016): COVERED BY: Place a photo through what the photographer has made public
+- sr1#215 (Mysteries at Universities, 2016): COVERED BY: Crop to the part other people photograph
+- sr1#216 (Why an arc of lakes?, 2016): COVERED BY: Confirm a fact through independent routes
+- sr1#217 (Why research skills matter more than ever, 2016): COVERED BY: Search for evidence against the claim
+- sr1#218 (Why research skills matter more than ever, 2016): COVERED BY: Don't take the top result as the answer
+- sr1#219 (Where is everybody moving to?, 2016): COVERED BY: Don't let a map or chart claim more than your data
+- sr1#220 (Finding out about a technical conference..., 2016): REJECT: low value; conference-hashtag tip does not transfer
+- sr1#221 (Finding out about a technical conference..., 2016): COVERED BY: Check the file's details before searching the image
+- sr1#222 (Finding out about a technical conference..., 2016): COVERED BY: Define the question before you search
+- sr1#223 (What's the unexpected connection between these t, 2016): COVERED BY: Check an attribution against the person's known movements
+- sr1#224 (How well do medical results stand the test of ti, 2016): COVERED BY: Look for the competing explanation
+- sr1#225 (What are those smoke plumes?, 2016): COVERED BY: Confirm a fact through independent routes
+- sr1#226 (Which animals are associated with what professio, 2016): COVERED BY: When image matching fails, describe the image in words
+- sr1#227 (In the middle of nowhere?, 2016): COVERED BY: Look for the competing explanation
+- sr1#228 (Questions that come up during travel..., 2016): COVERED BY: Crop to the part other people photograph
+- sr1#229 (Questions that come up during travel..., 2016): COVERED BY: Add words to the image search
+- sr1#230 (Looking up TILTs?, 2016): COVERED BY: When image matching fails, describe the image in words
+- sr1#231 (The intriguing way a lake can be dangerous, 2016): COVERED BY: Confirm a fact through independent routes
+- sr1#232 (Finding out what hats, badges, and patterns mean, 2016): COVERED BY: Crop to the part other people photograph
+- sr1#233 (Where's the ship in the pic?, 2016): COVERED BY: Identify unlabelled sites with crowd-sourced maps and signs
+- sr1#234 (Where's the ship in the pic?, 2016): COVERED BY: Confirm a fact through independent routes
+- sr1#235 (Finding connections between people, 2016): COVERED BY: When image matching fails, describe the image in words
+- sr1#236 (Finding connections between people, 2016): COVERED BY: Confirm a fact through independent routes
+- sr1#237 (Mind the gap!, 2016): COVERED BY: Look for the competing explanation
+- sr1#238 (How many center-pivot irrigation systems do you , 2016): COVERED BY: Check a software count of objects against what you see
+- sr1#239 (More than you might want to know about "barren z, 2016): COVERED BY: Narrow the date with dated comparison photos
+- sr1#240 (Pineapples and radomes in Hawaiʻi?, 2016): COVERED BY: Confirm a fact through independent routes
+- sr1#241 (Pulling together information about the geography, 2016): COVERED BY: Don't take the top result as the answer
+- sr1#242 (The mystery of the Hawaiian posts on the North S, 2016): COVERED BY: Call or write to the person who knows
+- sr1#243 (How do you make sense of obscure technobabble?, 2016): COVERED BY: Open the study behind the headline
+- sr1#244 (How do you make sense of obscure technobabble?, 2016): COVERED BY: Open the study behind the headline
+- sr1#245 (What IS that below?, 2016): COVERED BY: Find other people's photos taken from the angle you need
+- sr1#246 (Who made the mosaics?, 2016): COVERED BY: Add words to the image search
+- sr1#247 (Who made the mosaics?, 2016): REJECT: art-attribution detail, low investigator value
+- sr1#248 (Who backs the site?, 2016): COVERED BY: Read laterally to learn who is behind a source
+- sr1#249 (How healthy is the Mediterranean?, 2016): COVERED BY: Search for evidence against the claim
+- sr1#250 (The Greek Islands:  Birth and Graffiti?, 2016): COVERED BY: Confirm a fact through independent routes
+- sr1#251 (Mercury where?, 2016): COVERED BY: Confirm a fact through independent routes
+- sr1#252 (Finding a story? Could it happen like that?, 2016): COVERED BY: Find the term of art, then search again with it
+- sr1#253 (The phases (and more!) of the moon, 2017): COVERED BY: Find a community that knows the topic; read before posting
+- sr1#254 (What's the common thread?, 2017): COVERED BY: Add words to the image search
+- sr1#255 (What's the common thread?, 2017): COVERED BY: Zoom to full resolution and read everything
+- sr1#256 (Large numbers of ladybugs and dogfish?, 2017): COVERED BY: Confirm a fact through independent routes
+- sr1#257 (Weather causes pain?, 2017): COVERED BY: Confirm a fact through independent routes
+- sr1#258 (Looking up quotes, 2017): COVERED BY: Leave the suspected author out of quote searches
+- sr1#259 (Looking up quotes, 2017): COVERED BY: Leave the suspected author out of quote searches
+- sr1#260 (Looking up quotes, 2017): COVERED BY: Leave the suspected author out of quote searches
+- sr1#261 (There's a fly in my..., 2017): COVERED BY: Check a suspicious pop-up or message before acting on it
+- sr1#262 (Where in the world am I?, 2017): COVERED BY: When image matching fails, describe the image in words
+- sr1#263 (Where in the world am I?, 2017): COVERED BY: Crop to the part other people photograph
+- sr1#264 (Where in the world am I?, 2017): COVERED BY: Check the file's details before searching the image
+- sr1#265 (You mean.. they explode?, 2017): COVERED BY: When image matching fails, describe the image in words
+- sr1#266 (Is that true?, 2017): REJECT: narrow biology example, not a transferable instruction
+- sr1#267 (Is that true?, 2017): COVERED BY: Check whether the source is satire or a spoof
+- sr1#268 (Things I had to look up this week, 2017): COVERED BY: Don't take the top result as the answer
+- sr1#270 (Nautical mysteries?, 2017): COVERED BY: Read laterally to learn who is behind a source
+- sr1#271 (Nautical mysteries?, 2017): COVERED BY: Read laterally to learn who is behind a source
+- sr1#272 (How can you see across time?, 2017): COVERED BY: Flip between near-duplicates to see what changed
+- sr1#273 (How can you see across time?, 2017): COVERED BY: Flip between near-duplicates to see what changed
+- sr1#274 (An important plant that's now extinct?, 2017): REJECT: classical-sources point, low investigator value
+- sr1#276 (Detecting photo manipulation--the classic way, 2017): REJECT: inferring order from moved stones is a one-off; the blink comparison is in Flip between near-duplicates to see what changed
+- sr1#277 (How can we find place names even after they've c, 2017): COVERED BY: Don't take the top result as the answer
+- sr1#278 (How can we find place names even after they've c, 2017): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#279 (How can we find place names even after they've c, 2017): COVERED BY: Confirm a fact through independent routes
+- sr1#280 (The story behind these bodies of water... (Part , 2017): COVERED BY: Identify unlabelled sites with crowd-sourced maps and signs
+- sr1#281 (The story behind these bodies of water?  (Part 2, 2017): COVERED BY: Add words to the image search
+- sr1#282 (The story behind these bodies of water?  (Part 2, 2017): COVERED BY: case "Whose ponds are these?"
+- sr1#283 (About those fish..., 2017): COVERED BY: Check what your own files reveal before you share them
+- sr1#284 (How many people die each year in the US?, 2017): COVERED BY: When numbers disagree, find out why
+- sr1#285 (How many people die each year in the US?, 2017): COVERED BY: Confirm a fact through independent routes
+- sr1#286 (What kind of horn is that?  Is that for real?, 2017): COVERED BY: Confirm a fact through independent routes
+- sr1#287 (What kind of horn is that?  Is that for real?, 2017): COVERED BY: Collect all readable text, then search the rarest in quotes
+- sr1#288 (What kind of horn is that?  Is that for real?, 2017): COVERED BY: Look for evidence from the time, and say if there is none
+- sr1#289 (The case of the Missing Island, 2018): COVERED BY: Confirm a fact through independent routes
+- sr1#290 (Search-by-Image with site restriction, 2018): COVERED BY: Add words to the image search
+- sr1#291 (What's going on in these photos?, 2018): COVERED BY: When image matching fails, describe the image in words
+- sr1#292 (How to find dimly remembered things?, 2018): COVERED BY: Check whether the source is satire or a spoof
+- sr1#293 (Can science fiction stories be used to demonstra, 2018): COVERED BY: Rate the source and the information separately
+- sr1#294 (A few typographic questions?, 2018): COVERED BY: Read unfamiliar scripts and symbols with recognition tools
+- sr1#295 (What do these symbols mean?, 2018): COVERED BY: Add words to the image search
+- sr1#296 (What do these symbols mean?, 2018): COVERED BY: Add words to the image search
+- sr1#297 (Survey Results--an analysis of advice about sear, 2018): COVERED BY: Read laterally to learn who is behind a source
+- sr1#298 (Survey Results--an analysis of advice about sear, 2018): COVERED BY: Confirm a fact through independent routes
+- sr1#299 (Seed dispersal mechanisms for giant seeds? (And , 2018): COVERED BY: Confirm a fact through independent routes
+- sr1#300 (How big was the range of these animals?, 2018): COVERED BY: Confirm a fact through independent routes
+- sr1#301 (How do you plot out data by region? The case of , 2018): COVERED BY: Join datasets on a unique key, and trace one bad record
+- sr1#302 (Can you be a Fermi estimator?, 2018): COVERED BY: Measure, then ask whether the claim is plausible
+- sr1#303 (New search-by-image method on Bing.com, 2018): COVERED BY: Crop to the part other people photograph
+- sr1#304 (Fermi Estimation again (Part 2), 2018): COVERED BY: Measure using a known object in the frame
+- sr1#305 (How can I find lists of things?, 2018): COVERED BY: Define the question before you search
+- sr1#306 (Is this a safe treatment for caries?, 2018): COVERED BY: When numbers disagree, find out why
+- sr1#308 (Gipsy Kings questions--What language and what's , 2019): COVERED BY: Listen to a video's sound for clues
+- sr1#309 (What are paintings of things that are NOT the th, 2019): COVERED BY: When image matching fails, describe the image in words
+- sr1#310 (What's that logo?, 2019): COVERED BY: Crop to the part other people photograph
+- sr1#311 (What's that logo?, 2019): COVERED BY: Run the same image through several engines
+- sr1#312 (More questions while traveling...?, 2019): COVERED BY: Crop to the part other people photograph
+- sr1#313 (What's the story with these things?, 2019): COVERED BY: Confirm a fact through independent routes
+- sr1#314 (Why do I hear a trumpet?, 2019): COVERED BY: Check the file's details before searching the image
+- sr1#315 (Why do I hear a trumpet?, 2019): COVERED BY: Follow wrong image matches for clues
+- sr1#316 (Why do I hear a trumpet?, 2019): COVERED BY: Look for the competing explanation
+- sr1#317 (How much DO we know about history / math / geogr, 2019): COVERED BY: Count independent origins, not matching pages
+- sr1#318 (How much DO we know about history / math / geogr, 2019): COVERED BY: Count independent origins, not matching pages
+- sr1#319 (Answer (Part 2):  What DO we know about history,, 2019): COVERED BY: Rate the source and the information separately
+- sr1#320 (A couple of questions about Polynesia! (Why so l, 2019): COVERED BY: When image matching fails, describe the image in words
+- sr1#321 (Are there seals in Tahiti?, 2019): COVERED BY: Use the plants and animals in a photo to place it
+- sr1#322 (Are there seals in Tahiti?, 2019): COVERED BY: Crop to the part other people photograph
+- sr1#323 (What are these three things?, 2019): COVERED BY: Run the same image through several engines
+- sr1#324 (What's the relationship between these two fish?, 2019): COVERED BY: Use the plants and animals in a photo to place it
+- sr1#325 (What's the relationship between these two fish?, 2019): COVERED BY: When image matching fails, describe the image in words
+- sr1#326 (Where's this lobster from?  What's the story?, 2019): COVERED BY: case "The dealer's lobster engraving" and Separate a borrowed image from the claim it illustrates
+- sr1#327 (How many species aren't 1:1 in gender ratios?, 2019): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#328 (Does anything live deep in the earth?, 2019): COVERED BY: Find out who backs a site or group
+- sr1#329 (Does anything live deep in the earth?, 2019): COVERED BY: Open the study behind the headline
+- sr1#330 (Mysterious rainbows and fossils in the floor?, 2020): REJECT: thin reading tip, no concrete instruction
+- sr1#332 (What is Bernard singing about?, 2020): COVERED BY: Search video for moving things and places you can't reach
+- sr1#333 (Does banning plastic bags actually help? How can, 2020): COVERED BY: Open the study behind the headline
+- sr1#334 (When do you need to provide context?, 2020): COVERED BY: Grade your confidence and keep records
+- sr1#335 (What research questions are YOU searching out th, 2020): COVERED BY: Search for evidence against the claim
+- sr1#336 (Why do beans and peas grow this way?, 2020): COVERED BY: Don't take the top result as the answer
+- sr1#337 (Gomphotheres.. in Panama?, 2020): COVERED BY: Don't take the top result as the answer
+- sr1#338 (Why are some state boundaries so ... odd?, 2020): COVERED BY: Confirm a fact through independent routes
+- sr1#339 (Find a time-lapse MAP of wildfire growth in Cali, 2020): COVERED BY: Trace a reused image, map or film to its original version
+- sr1#340 (Find a time-lapse MAP of wildfire growth in Cali, 2020): COVERED BY: Geolocation tool notes (NASA Worldview / FIRMS) and Look at more than true colour, then confirm
+- sr1#341 (Your everyday fact-checking? What do you do?, 2020): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#342 (Your everyday fact-checking? What do you do?, 2020): COVERED BY: Measure, then ask whether the claim is plausible
+- sr1#343 (Your everyday fact-checking? What do you do?, 2020): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#344 (Your everyday fact-checking? What do you do?, 2020): COVERED BY: Search for evidence against the claim
+- sr1#345 (Fact check labels in search results, 2020): REJECT: tool-specific (ClaimReview labels, 2020), current behaviour not verified
+- sr1#346 (Fact check labels in search results, 2020): REJECT: pointer to an external handbook; framing covered by Trace every claim back to whoever first recorded it
+- sr1#347 (How are the kelp forests doing?, 2020): COVERED BY: Confirm a fact through independent routes
+- sr1#348 (SRS Special: How to find that mysterious Utah mo, 2020): COVERED BY: Find a community that knows the topic; read before posting
+- sr1#349 (Who made it to the first Thanksgiving?, 2020): COVERED BY: Confirm a fact through independent routes
+- sr1#350 (Who made it to the first Thanksgiving?, 2020): COVERED BY: Don't take the top result as the answer
+- sr1#351 (What else falls from the sky?, 2021): COVERED BY: Rate the source and the information separately
+- sr1#352 (What else falls from the sky?, 2021): COVERED BY: When image matching fails, describe the image in words
+- sr1#353 (When did which colors signal gender?, 2021): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#354 (Epidemic historical context?, 2021): COVERED BY: Rate the source and the information separately
+- sr1#355 (What ARE those things?, 2021): COVERED BY: Collect all readable text, then search the rarest in quotes
+- sr1#356 (What ARE those things?, 2021): COVERED BY: Run the same image through several engines
+- sr1#357 (What ARE those things?, 2021): COVERED BY: Look up an object in enthusiasts' databases and forums
+- sr1#358 (Can you find the original source of this picture, 2021): COVERED BY: Run the same image through several engines
+- sr1#359 (Can you find the original source of this picture, 2021): COVERED BY: When image matching fails, describe the image in words
+- sr1#360 (What's THAT?, 2021): COVERED BY: Run the same image through several engines
+- sr1#361 (What's THAT?, 2021): COVERED BY: Look up an object in enthusiasts' databases and forums
+- sr1#362 (How to find anything #3 (part 1/3):  News and La, 2021): COVERED BY: See results without personalization in a private window
+- sr1#363 (What do you do to find high quality news content, 2021): COVERED BY: Prepare your sources before a crisis breaks
+- sr1#364 (What do you do to find high quality news content, 2021): COVERED BY: Treat a strong reaction to a claim as a signal to check it
+- sr1#365 (What do you do to find high quality news content, 2021): COVERED BY: Confirm a fact through independent routes
+- sr1#366 (What do you do to find high quality news content, 2021): COVERED BY: Prepare your sources before a crisis breaks
+- sr1#367 (SearchResearch Challenge (9/1/21): Floods, flood, 2021): COVERED BY: Confirm a fact through independent routes
+- sr1#368 (Comment: Dan is away, but thinking of you..., 2021): COVERED BY: Crop to the part other people photograph
+- sr1#369 (Comment: Dan is away, but thinking of you..., 2021): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#370 (Comment: You've gotta love a tough Challenge!, 2021): COVERED BY: Confirm a fact through independent routes
+- sr1#371 (Answer (1): Time and date from a shadow?, 2021): COVERED BY: tool note "SunCalc for shadow-based timing"
+- sr1#372 (Answer (2): Time and date from a shadow?, 2021): COVERED BY: Check an image fully, including its metadata
+- sr1#373 (Answer (3):  Can you get the time and date from , 2021): COVERED BY: tool note "SunCalc for shadow-based timing" and Test a tool on your topic before relying on it
+- sr1#374 (Answer (3):  Can you get the time and date from , 2021): COVERED BY: tool note "SunCalc for shadow-based timing" and When something surprises you or does not match, check it
+- sr1#375 (Are these documentaries difficult to find?, 2021): COVERED BY: Trace a reused image, map or film to its original version
+- sr1#376 (Lessons:  Why is the Carquinez Strait so undevel, 2021): COVERED BY: Confirm a fact through independent routes
+- sr1#377 (What's that group of animals called?, 2021): COVERED BY: Confirm a fact through independent routes
+- sr1#378 (What's that group of animals called?, 2021): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#379 (Update: What's that group of animals called?, 2021): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#380 (Lens on Desktop, 2021): COVERED BY: Run the same image through several engines
+- sr1#381 (Lens on Desktop, 2021): COVERED BY: Crop to the part other people photograph
+- sr1#382 (Image identification is great, when it works., 2022): COVERED BY: Crop to the part other people photograph
+- sr1#383 (How to find anything #4 (part 2/3): News and Lat, 2022): COVERED BY: Prepare your sources before a crisis breaks
+- sr1#385 (How to find anything #5:  (part 3/3) Assessing C, 2022): COVERED BY: Grade your confidence and keep records
+- sr1#386 (How to find anything #5:  (part 3/3) Assessing C, 2022): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#387 (Where is the oldest solar observatory in the Ame, 2022): COVERED BY: Open the study behind the headline
+- sr1#388 (Why water the astroturf?, 2022): COVERED BY: Find out who backs a site or group
+- sr1#389 (Why... in New Orleans?, 2022): COVERED BY: Read laterally to learn who is behind a source
+- sr1#390 (Finding original patents?, 2022): COVERED BY: When image matching fails, describe the image in words
+- sr1#391 (Why is there an elephant statue in this Wisconsi, 2022): COVERED BY: Look for evidence from the time, and say if there is none
+- sr1#392 (Why is there an elephant statue in this Wisconsi, 2022): COVERED BY: Look for evidence from the time, and say if there is none
+- sr1#393 (What's this rusty thing I found in the woods?, 2022): COVERED BY: Confirm a fact through independent routes
+- sr1#394 (Horses are native to... where?, 2022): COVERED BY: Confirm a fact through independent routes
+- sr1#395 (How to find anything #7: How to Find News and La, 2022): COVERED BY: Strip a statement down to its core claim
+- sr1#396 (How to find anything #7: How to Find News and La, 2022): COVERED BY: Confirm a fact through independent routes
+- sr1#397 (How to find anything #7: How to Find News and La, 2022): COVERED BY: Prepare your sources before a crisis breaks
+- sr1#398 (How to find anything #7: How to Find News and La, 2022): COVERED BY: Test claims against physical context
+- sr1#399 (How to find anything #7: How to Find News and La, 2022): COVERED BY: Read laterally to learn who is behind a source
+- sr1#400 (A missing building in the park?, 2022): COVERED BY: Search video for moving things and places you can't reach
+- sr1#401 (Questions about bats--How many? Why do they hang, 2022): COVERED BY: Trace every claim back to whoever first recorded it
+- sr1#402 (Questions about bats--How many? Why do they hang, 2022): COVERED BY: Rate the source and the information separately
+- sr1#403 (How to read other scripts and languages?, 2022): COVERED BY: Read unfamiliar scripts and symbols with recognition tools
+- sr1#404 (Does animal color and weight change by latitude?, 2022): COVERED BY: Open the study behind the headline
+- sr1#405 (Modifying a Reverse Image Search Query: Google L, 2023): COVERED BY: Add words to the image search
+- sr1#406 (Modifying a Reverse Image Search Query: Google L, 2023): COVERED BY: Add words to the image search
+- sr1#407 (Musicians travels--how did they get from A to B?, 2023): COVERED BY: Confirm a fact through independent routes
+- sr1#408 (What do you call this thing?, 2023): COVERED BY: When image matching fails, describe the image in words
+- sr1#409 (World's largest waterfall?, 2023): COVERED BY: When numbers disagree, find out why
+- sr1#410 (What do these everyday symbols mean?, 2023): COVERED BY: Read unfamiliar scripts and symbols with recognition tools
+- sr1#411 (Comment: LLMs, truth, and consistency--they don', 2023): COVERED BY: Define the question before you search
+- sr1#412 (Did they really burn Roman statues?, 2023): COVERED BY: Read laterally to learn who is behind a source
+- sr1#413 (Did they really burn Roman statues?, 2023): COVERED BY: case step on the Scholar citation (first-page footnote) and Open every citation and check it supports the claim
+- sr1#414 (What's that in the belly of the Redondasaurus?, 2023): COVERED BY: When image matching fails, describe the image in words
+- sr1#415 (A mysterious octopus? And the woman who understo, 2023): COVERED BY: Define the question before you search
+- sr1#416 (What is dietary fiber?, 2023): COVERED BY: When numbers disagree, find out why
+- sr1#417 (Three little Swiss mysteries?, 2023): COVERED BY: Find a community that knows the topic; read before posting
+- sr1#418 (Three little Swiss mysteries?, 2023): COVERED BY: When image matching fails, describe the image in words
+- sr1#419 (How do you use LLMs in your SearchResearch?, 2024): COVERED BY: When numbers disagree, find out why
+- sr1#420 (Are tree rings nested cones or cylinders?, 2024): COVERED BY: Confirm a fact through independent routes
+- sr1#421 (Gemini has serious hallucinations (at least when, 2024): COVERED BY: Check batch output: the first rows and a random sample
+- sr1#422 (Consider the alternative?, 2024): COVERED BY: Look for the competing explanation
+- sr1#423 (How much is a cappuccino at the cafe near here?, 2024): REJECT: thin; the general point is in Rate the source and the information separately
+- sr1#424 (More on:  How much is a cappuccino at the cafe n, 2024): COVERED BY: Measure, then ask whether the claim is plausible
+- sr1#425 (Timeline of megalithic monuments?, 2024): COVERED BY: Check AI output line by line
+- sr1#426 (More on: Do not believe citations created by Gem, 2024): COVERED BY: Open every citation and check it supports the claim (and the "citation markers that are broken" sentence elsewhere in the AI chapter)
+- sr1#427 (PSA: How to grab text from an image, 2024): REJECT: list of OS screenshot-OCR features (2024), tool-specific; OCR itself is in Read unfamiliar scripts and symbols with recognition tools
+- sr1#428 (Can you find the shellmounds?, 2024): COVERED BY: Date a physical change with dated imagery and maps
+- sr1#429 (Finding the earliest aerial photo in your area?, 2024): COVERED BY: Date a physical change with dated imagery and maps
+- sr1#430 (How can you find search phrases beyond your own , 2024): REJECT: book-quality tip, low investigator value
+- sr1#431 (What is the oldest city in the Americas?, 2024): COVERED BY: Check AI output line by line and Log the model, tier and date, and re-test
+- sr1#432 (How literate are people wrt road signs?, 2024): COVERED BY: Open the study behind the headline
+- sr1#433 (How is it made?  (flannel and snake oil), 2024): COVERED BY: Search video for moving things and places you can't reach
+- sr1#434 (Earliest photograph from Cozumel, Mexico?, 2025): COVERED BY: Check whether the source is satire or a spoof
+- sr1#435 (What building is this?, 2025): COVERED BY: Run the same image through several engines
+- sr1#436 (What building is this?, 2025): COVERED BY: Run the same image through several engines
+- sr1#437 (SearchResearch Commentary (2/13/25):  Using Note, 2025): COVERED BY: Judge each cited source, and watch for circular sourcing
+- sr1#438 (Asking questions of images with AI?, 2025): COVERED BY: Check the file's details before searching the image
+- sr1#439 (Asking questions of images with AI?, 2025): COVERED BY: Treat AI image identification as a lead, never a finding
+- sr1#440 (To search, or to AI? That is the question..., 2025): COVERED BY: Add words to the image search
+- sr1#441 (To search, or to AI? That is the question..., 2025): COVERED BY: Crop to the part other people photograph
+- sr1#442 (Can you extract and summarize a blog?, 2025): COVERED BY: Open every citation and check it supports the claim
+- sr1#443 (What's a lemon in a lemon called?, 2025): COVERED BY: Confirm a fact through independent routes
+- sr1#444 (SearchResearch (5/1/25): How good are those AI s, 2025): COVERED BY: Open every citation and check it supports the claim
+- sr1#445 (Mysteries in Zürich?, 2025): COVERED BY: When image matching fails, describe the image in words
+- sr1#446 (Mysteries in Zürich?, 2025): COVERED BY: Leave the suspected author out of quote searches
+- sr1#447 (Wake up and smell the 19th century coffee?, 2025): COVERED BY: Verify the premise before the answer
+- sr1#448 (Update: What are those bright patches of water w, 2025): COVERED BY: Treat AI image identification as a lead, never a finding
+- sr1#449 (What's the story with the greenhouses?, 2025): COVERED BY: Find out who backs a site or group
+- sr1#450 (SearchResearch (11/5/25): Pro tips on using AI f, 2025): COVERED BY: Open every citation and check it supports the claim
+- sr1#451 (SearchResearch (11/5/25): Pro tips on using AI f, 2025): COVERED BY: Open every citation and check it supports the claim
+- sr1#452 (SearchResearch (11/13/25): How good is AI at rec, 2025): COVERED BY: Run the same image through several engines
+- sr1#453 (How good is AI at recognizing images? What shoul, 2025): COVERED BY: Treat AI image identification as a lead, never a finding
+- sr1#454 (How good is AI at recognizing images? What shoul, 2025): COVERED BY: Zoom to full resolution and read everything
+- sr1#455 (How good is AI at recognizing images? What shoul, 2025): COVERED BY: case "The pastry case and the empty pedestal" step (changing the EXIF GPS and re-running) and Treat EXIF GPS as a lead to check
+- sr1#456 (How good is AI at recognizing images? What shoul, 2025): COVERED BY: Confirm a fact through independent routes
+- sr1#457 (SearchResearch Method: Control-F for reality (fi, 2025): REJECT: shelf-inventory use, low investigator value; the checking is in Treat AI image identification as a lead, never a finding
+- sr1#458 (SearchResearch (12/17/25): Control-F for reality, 2025): COVERED BY: Zoom to full resolution and read everything
+- sr1#459 (SearchResearch (12/24/25): Living in an AI world, 2025): COVERED BY: Treat AI image identification as a lead, never a finding
+- sr1#460 (SearchResearch (12/24/25): Living in an AI world, 2025): COVERED BY: Treat AI image identification as a lead, never a finding
+- sr1#461 (SearchResearch (2/4/26): Be careful about using , 2026): COVERED BY: Treat AI image identification as a lead, never a finding
+- sr1#462 (SearchResearch (2/4/26): Be careful about using , 2026): COVERED BY: Confirm a fact through independent routes
+- sr1#463 (SearchResearch (2/4/26): Be careful about using , 2026): COVERED BY: tool note "Lens refusing to identify faces" (Images & video)
+- sr1#464 (SearchResearch (3/6/26): Why you STILL need to k, 2026): COVERED BY: Open every citation and check it supports the claim
+- sr1#465 (Who designed this stained glass?, 2026): COVERED BY: Follow wrong image matches for clues
+- sr1#466 (Who designed this stained glass?, 2026): COVERED BY: Confirm a fact through independent routes
+- sr1#467 (Who designed this stained glass?, 2026): COVERED BY: Treat AI image identification as a lead, never a finding
+- sr1#469 (SearchResearch (4/23/26): AI image gen tools are, 2026): COVERED BY: Check AI output line by line
+- sr1#470 (SearchResearch (7/1/26): What you need to know a, 2026): REJECT: safety advice on mushrooms and plants, outside the guide
+- sr1#471 (SearchResearch (7/2/26): What you need to know a, 2026): COVERED BY: When image matching fails, describe the image in words
+- sr1#472 (SearchResearch (7/2/26): What you need to know a, 2026): COVERED BY: Confirm a fact through independent routes
+- sr1#473 (SearchResearch (7/3/26): What you need to know a, 2026): COVERED BY: Test claims against physical context
+- sr1#474 (SearchResearch (7/3/26): What you need to know a, 2026): COVERED BY: Read unfamiliar scripts and symbols with recognition tools
+- sr1#475 (SearchResearch (7/3/26): What you need to know a, 2026): COVERED BY: Treat AI image identification as a lead, never a finding
+- sr1#476 (SearchResearch (7/10/26): Capture that content.., 2026): COVERED BY: Grade your confidence and keep records (exported AI sessions) and Log the model, tier and date, and re-test
+- sr1#477 (SearchResearch 8/10/6: What can your AI system d, 2026): COVERED BY: Treat AI image identification as a lead, never a finding
+- sr1#478 (SearchResearch (8/11/26): What can your AI syste, 2026): REJECT: general AI capability list, not a verification or image instruction
+- sr1#479 (SearchResearch (8/26/26): What ELSE can your AI , 2026): COVERED BY: Test a tool on your topic before relying on it
+- sr1#480 (SearchResearch (9/11/26): New AI ways of finding, 2026): COVERED BY: Open every citation and check it supports the claim
+- sr1#482 (SearchResearch (10/12/26): How to Verify Asserti, 2026): COVERED BY: core habits 1-2, Read laterally to learn who is behind a source, and Search for evidence against the claim
+- sr1#483 (SearchResearch (10/12/26): How to Verify Asserti, 2026): COVERED BY: Grade your confidence and keep records
+- sr1#484 (SearchResearch (10/28/26): How do you know when , 2026): COVERED BY: Test claims against physical context
+- sr1#485 (SearchResearch (10/28/26): How do you know when , 2026): COVERED BY: Treat a strong reaction to a claim as a signal to check it
+
+## 2026-12-04 report REPORT_sr_A.md: candidates and extensions
+
+- A1 Locate or test a photo using the living things in it: COVERED BY: Use the plants and animals in a photo to place it
+- A2 Check what your own files reveal before you share them: COVERED BY: Check what your own files reveal before you share them
+- A3 Place a photo through what the photographer has made public: COVERED BY: Place a photo through what the photographer has made public
+- A4 Prepare for breaking events before they happen: COVERED BY: Prepare your sources before a crisis breaks
+- A5 Check whether the source is satire, a joke or a spoof: COVERED BY: Check whether the source is satire or a spoof
+- A6 Check a suspicious pop-up, message or invitation: COVERED BY: Check a suspicious pop-up or message before acting on it
+- A7 Search signed out to see unpersonalized results: COVERED BY: See results without personalization in a private window
+- A8 Inspect the wrong reverse-image hits for clues: COVERED BY: Follow wrong image matches for clues
+- A9 Photos from another vantage point; read captions for composites: COVERED BY: Find other people's photos taken from the angle you need
+- A10 Aircraft crossing a live feed: COVERED BY: Locate a webcam from passing aircraft; don't probe on site
+- A11 Check user-placed map data and 3D models: COVERED BY: Check 3D models against an independent source
+- A12 Tool note: traffic-camera layers in Bing Maps (2015): COVERED BY: the Bing Maps post is already cited in the guide; no further note needed
+- A13 Tool note: site:maps.google.com for user-built maps (2013): REJECT: probably broken operator trick (as the 2026-12-04 report said); the post is already cited
+- A14 Expect top results to be gamed: COVERED BY: Don't take the top result as the answer
+- A-ext globe: date by borders, confirm with catalogue record: COVERED BY: Date a photo from things that change (and case "Dating the globe")
+- A-ext ponds: reproduce the company photo's viewpoint in 3D: COVERED BY: case "Whose ponds are these?" and Identify unlabelled sites with crowd-sourced maps and signs
+- A-ext watermarks, credit lines, running times: COVERED BY: Trace a reused image, map or film to its original version
+- A-ext AI image ID changes with the crop, no confidence level: COVERED BY: Treat AI image identification as a lead, never a finding
+- A-ext Lens identifies, classic search finds similar; edit best-guess query: COVERED BY: Add words to the image search
+- A-ext corrections, retractions, errata: COVERED BY: Grade your confidence and keep records
+- A-ext apparent angular size (ISS vs sun): COVERED BY: Measure, then ask whether the claim is plausible
+- A-ext false-positive and false-negative rates; tune detectors: COVERED BY: Test an analysis tool on dates when nothing happened
+- A-ext texts can be changed or withdrawn (2012 literacy post): COVERED BY: Save a copy before the page disappears (post now cited)
+- A-cases A-F (stained glass, globe, brick pattern, Reuleaux valve cover, ponds, lobster engraving): COVERED BY: all six are now worked cases in the guide
+
+## Summary
+
+- sr1.json: 486 lessons from 352 posts. ADD 10, COVERED 456, REJECT 20.
+- The 10 ADD lines give 5 new techniques, 4 extensions (one of them a plain insertion into the Twitter geocode tool note) and 1 new tool note, all in `techniques_sr1.txt`. No cases, no new allowlist entries (every cited post is in `data/posts.json`; `check_citations.py` passes).
+- REPORT_sr_A.md: all 14 candidates, 9 extensions and 6 case candidates are now in the guide or were rightly dropped (A13). Nothing left to add from it.
+- Borderline, left as covered: Wikipedia Talk page and View history exists only as a one-line tool note in Verification & provenance. The 2014 post ("Who is the confectionary man?") has enough detail (few editors, a "needs additional citations" flag last set in 2010, contrast with a heavily fought article, then seeking other sources) to promote it to a technique if the coordinator wants one.
+- Checks made on the drafts: OLD lines occur exactly once in `lessons.md`; each bold-line extension only inserts whole sentences (simulated with the `apply_additions.py` sentence splitter); every `[[...]]` title and `after:` title resolves.
+- Hedges kept from the sources: Russell only "suspected" the 1899 directory left people out; the AI prompt is his imagined example, not a tested case; ReviewSkeptic "claims" to score deception and is unverified today; the 1-2% geocoding figures are from 2017 sources.

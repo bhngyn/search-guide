@@ -36,6 +36,18 @@ CH_SEE = {
     "ai": 'For checking whether an image, video or recording was made or changed with AI, see <a href="#g-images-synthetic-and-manipulated-media">Synthetic and manipulated media</a> in Images &amp; video.',
 }
 NO_OWN_CASES = {"collecting"}  # chapters allowed to have no worked cases of their own
+# Source label classes: (URL substrings, CSS class). Each class has a ::after label in template.html.
+SRC_CLASS = [
+    (("bellingcat.com/",), "src-bc"), (("osintme.com/",), "src-om"), (("dutchosintguy.com/",), "src-dog"),
+    (("ohchr.org/",), "src-bp"), (("techpolicy.press/", "witness.org/"), "src-wit"), (("oup.com/",), "src-dw"),
+    (("aljazeera.net/",), "src-aj"),
+    # approved 2026-12-06
+    (("hapgood.us/",), "src-cf"), (("exposingtheinvisible.org/",), "src-eti"), (("datajournalism.com/",), "src-vh"),
+    (("eurojust.europa.eu/",), "src-ej"), (("leiden-guidelines.com/",), "src-lg"),
+    (("mnemonic.org/", "syrianarchive.org/", "yemeniarchive.org/", "sudanesearchive.org/", "ukrainianarchive.org/"), "src-mn"),
+    (("medium.com/quiztime/", "nixintel.info/"), "src-qt"), (("digitaldigging.org/",), "src-dd"), (("gcjt.org/",), "src-dart"),
+    (("firstdraftnews.org/",), "src-emh"), (("muradcode.com/",), "src-murad"),
+]
 LINK = r"\[([^\]]+)\]\((https?://[^)\s]+)\)"
 esc = html.escape
 
@@ -86,7 +98,7 @@ def inline(md, queries=True):
 
     md = re.sub(r"`([^`]+)`", code, md)
     def link(m):
-        cls = ' class="src-bc"' if "bellingcat.com/" in m.group(2) else ' class="src-om"' if "osintme.com/" in m.group(2) else ' class="src-dog"' if "dutchosintguy.com/" in m.group(2) else ' class="src-bp"' if "ohchr.org/" in m.group(2) else ' class="src-wit"' if ("techpolicy.press/" in m.group(2) or "witness.org/" in m.group(2)) else ' class="src-dw"' if "oup.com/" in m.group(2) else ' class="src-aj"' if "aljazeera.net/" in m.group(2) else ""
+        cls = next((' class="%s"' % c for doms, c in SRC_CLASS if any(d in m.group(2) for d in doms)), "")
         return keep('<a href="%s"%s rel="noopener">%s</a>' % (esc(m.group(2)), cls, esc(m.group(1), quote=False)))
 
     md = re.sub(LINK, link, md)
@@ -462,6 +474,7 @@ assert not left, left
 
 # ---------- verify ----------
 cite = r'https?://searchresearch1\.blogspot\.com/\d{4}/\d{2}/[^\s)"\'<>\]]+\.html|https?://(?:www\.)?bellingcat\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?osintme\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?dutchosintguy\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?ohchr\.org/[^\s)"\'<>\]]+|https?://(?:www\.)?(?:techpolicy\.press|blog\.witness\.org|library\.witness\.org)/[^\s)"\'<>\]]+|https?://global\.oup\.com/[^\s)"\'<>\]]+|https?://institute\.aljazeera\.net/[^\s)"\'<>\]]+'
+cite += r'|https?://(?:www\.|cms\.)?(?:medium\.com/quiztime|hapgood\.us|kit\.exposingtheinvisible\.org|datajournalism\.com|eurojust\.europa\.eu|leiden-guidelines\.com|mnemonic\.org|syrianarchive\.org|yemeniarchive\.org|sudanesearchive\.org|ukrainianarchive\.org|nixintel\.info|digitaldigging\.org|gcjt\.org|firstdraftnews\.org|muradcode\.com)/[^\s)"\'<>\]]+'
 a, b = Counter(re.findall(cite, MD)), Counter(re.findall(cite, tpl))
 missing = a - b
 print("citations: source %d (%d unique), page %d (%d unique), missing %d" % (sum(a.values()), len(a), sum(b.values()), len(b), sum(missing.values())))

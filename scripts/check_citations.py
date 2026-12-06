@@ -10,6 +10,9 @@
 - Bellingcat links (bellingcat.com) must be listed in data/bellingcat_sources.json
   (a list of {"url", "title", "published"}), the reviewed allowlist of Bellingcat articles the guide cites.
 
+- Sources approved 2026-12-06 (see NEW below): each must be listed in its data/<name>_sources.json.
+  PDF sources may carry a #page= fragment.
+
 Usage: python3 -I scripts/check_citations.py distilled/lessons.md site/index.html
 """
 import json, pathlib, re, sys
@@ -23,10 +26,28 @@ WIT = r'https?://(?:www\.)?(?:techpolicy\.press|blog\.witness\.org|library\.witn
 BP = r'https?://(?:www\.)?ohchr\.org/[^\s)"\'<>\]#]+\.pdf'
 DOG = r'https?://(?:www\.)?dutchosintguy\.com/post/[^\s)"\'<>\]]+'
 OM = r'https?://(?:www\.)?osintme\.com/index\.php/\d{4}/[^\s)"\'<>\]]+'
+_U = r'[^\s)"\'<>\]]+'
+# (label, allowlist file, URL pattern, PDF with #page= fragments?) for sources approved 2026-12-06
+NEW = [
+    ("Caulfield", "caulfield", r"https?://hapgood\.us/" + _U, True),
+    ("Tactical Tech", "tacticaltech", r"https?://kit\.exposingtheinvisible\.org/" + _U, False),
+    ("Verification Handbook", "verificationhandbook", r"https?://datajournalism\.com/read/handbook/verification-[123]" + _U, False),
+    ("Eurojust/ICC", "eurojust", r"https?://(?:www\.)?eurojust\.europa\.eu/" + _U, True),
+    ("Leiden Guidelines", "leiden", r"https?://(?:www\.)?leiden-guidelines\.com/" + _U, True),
+    ("Mnemonic", "mnemonic", r"https?://(?:www\.|cms\.)?(?:mnemonic\.org|syrianarchive\.org|yemeniarchive\.org|sudanesearchive\.org|ukrainianarchive\.org)/" + _U, True),
+    ("Quiztime", "quiztime", r"https?://(?:medium\.com/quiztime/|(?:www\.)?nixintel\.info/)" + _U, False),
+    ("Digital Digging", "digitaldigging", r"https?://(?:www\.)?digitaldigging\.org/" + _U, False),
+    ("Dart Center", "dart", r"https?://(?:www\.)?gcjt\.org/" + _U, False),
+    ("Eyewitness Media Hub", "emh", r"https?://(?:www\.)?firstdraftnews\.org/" + _U, True),
+    ("Murad Code", "murad", r"https?://(?:www\.)?muradcode\.com/" + _U, True),
+]
+NEW_PDF = [pat for _, _, pat, pdf in NEW if pdf]
 OPS = r'https?://(?:docs\.google\.com/document/d/[^\s)"\'<>\]]+|github\.com/[^\s)"\'<>\]#]+)'
 
 
 def norm(u):
+    if any(re.match(pat, u) for pat in NEW_PDF):
+        u = u.split("#")[0]
     u = u.replace("http://", "https://").replace("https://bellingcat.com", "https://www.bellingcat.com")
     u = u.split("#")[0] if ("ohchr.org" in u or "aljazeera.net" in u or "oup.com" in u) else u
     u = u.replace("https://www.osintme.com", "https://osintme.com").replace("https://dutchosintguy.com", "https://www.dutchosintguy.com")
@@ -46,12 +67,16 @@ bp = {norm(s["url"]) for s in json.loads(bp_file.read_text())} if bp_file.exists
 dog_file = ROOT / "data/dutchosintguy_sources.json"
 dog = {norm(s["url"]) for s in json.loads(dog_file.read_text())} if dog_file.exists() else set()
 om = {norm(s["url"]) for s in json.loads(om_file.read_text())} if om_file.exists() else set()
+newsets = {}
+for _, name, _, _ in NEW:
+    f = ROOT / ("data/%s_sources.json" % name)
+    newsets[name] = {norm(s["url"]) for s in json.loads(f.read_text())} if f.exists() else set()
 ops = {norm(s["url"]) for s in json.loads((ROOT / "data/operator_sources.json").read_text())}
 
 bad = 0
 for f in sys.argv[1:]:
     text = pathlib.Path(f).read_text()
-    for label, pat, known in (("SearchReSearch", SRR, srr), ("Bellingcat", BC, bc), ("OSINTme", OM, om), ("Dutch OSINT Guy", DOG, dog), ("Berkeley Protocol", BP, bp), ("WITNESS", WIT, wit), ("Digital Witness", DWIT, dw), ("Al Jazeera", AJ, aj), ("Operator lists", OPS, ops)):
+    for label, pat, known in (("SearchReSearch", SRR, srr), ("Bellingcat", BC, bc), ("OSINTme", OM, om), ("Dutch OSINT Guy", DOG, dog), ("Berkeley Protocol", BP, bp), ("WITNESS", WIT, wit), ("Digital Witness", DWIT, dw), ("Al Jazeera", AJ, aj), ("Operator lists", OPS, ops)) + tuple((lab, pat, newsets[name]) for lab, name, pat, _ in NEW):
         found = re.findall(pat, text)
         if label == "Bellingcat":
             # the home page and category pages are navigation, not citations
