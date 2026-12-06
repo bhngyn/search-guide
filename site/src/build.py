@@ -45,7 +45,7 @@ SRC_CLASS = [
     (("hapgood.us/",), "src-cf"), (("exposingtheinvisible.org/",), "src-eti"), (("datajournalism.com/",), "src-vh"),
     (("eurojust.europa.eu/",), "src-ej"), (("leiden-guidelines.com/",), "src-lg"),
     (("mnemonic.org/", "syrianarchive.org/", "yemeniarchive.org/", "sudanesearchive.org/", "ukrainianarchive.org/"), "src-mn"),
-    (("quiztime.net/",), "src-qt"), (("digitaldigging.org/",), "src-dd"), (("gcjt.org/",), "src-dart"),
+    (("medium.com/quiztime/", "nixintel.info/"), "src-qt"), (("digitaldigging.org/",), "src-dd"), (("gcjt.org/",), "src-dart"),
     (("firstdraftnews.org/",), "src-emh"), (("muradcode.com/",), "src-murad"),
 ]
 LINK = r"\[([^\]]+)\]\((https?://[^)\s]+)\)"
@@ -474,7 +474,7 @@ assert not left, left
 
 # ---------- verify ----------
 cite = r'https?://searchresearch1\.blogspot\.com/\d{4}/\d{2}/[^\s)"\'<>\]]+\.html|https?://(?:www\.)?bellingcat\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?osintme\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?dutchosintguy\.com/[^\s)"\'<>\]]+|https?://(?:www\.)?ohchr\.org/[^\s)"\'<>\]]+|https?://(?:www\.)?(?:techpolicy\.press|blog\.witness\.org|library\.witness\.org)/[^\s)"\'<>\]]+|https?://global\.oup\.com/[^\s)"\'<>\]]+|https?://institute\.aljazeera\.net/[^\s)"\'<>\]]+'
-cite += r'|https?://(?:www\.)?(?:hapgood\.us|kit\.exposingtheinvisible\.org|datajournalism\.com|eurojust\.europa\.eu|leiden-guidelines\.com|mnemonic\.org|syrianarchive\.org|yemeniarchive\.org|sudanesearchive\.org|ukrainianarchive\.org|quiztime\.net|digitaldigging\.org|gcjt\.org|firstdraftnews\.org|muradcode\.com)/[^\s)"\'<>\]]+'
+cite += r'|https?://(?:www\.)?(?:medium\.com/quiztime|hapgood\.us|kit\.exposingtheinvisible\.org|datajournalism\.com|eurojust\.europa\.eu|leiden-guidelines\.com|mnemonic\.org|syrianarchive\.org|yemeniarchive\.org|sudanesearchive\.org|ukrainianarchive\.org|nixintel\.info|digitaldigging\.org|gcjt\.org|firstdraftnews\.org|muradcode\.com)/[^\s)"\'<>\]]+'
 a, b = Counter(re.findall(cite, MD)), Counter(re.findall(cite, tpl))
 missing = a - b
 print("citations: source %d (%d unique), page %d (%d unique), missing %d" % (sum(a.values()), len(a), sum(b.values()), len(b), sum(missing.values())))
