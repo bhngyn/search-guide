@@ -16,3 +16,4 @@
 - CSAM never-save exception: keep it only in Working safely & ethically; do not add it to the preservation chapter or the checklist.
 - The 38% sentence: correct it to what the Eyewitness Media Hub report says (figure and who was surveyed), using the wellbeing reviewer's note.
 - Syrian Archive's undated Methods page: cite it where relevant, as "undated".
+- "7 Digital safety tips" (2023, CC0; multi-organisation Gaza War Response resource in the WITNESS library, crediting CPJ): approved by the user as a citable source, labelled WITNESS.
