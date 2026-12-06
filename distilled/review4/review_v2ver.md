@@ -55,7 +55,7 @@ WHY: [COPY] the list and the words after it follow the source in the same order 
 === FIX | lessons.md
 OLD: That figure traces back to the 1984 textbook, which gives no source.
 NEW: The websites' 200-pound figure traces back to the 1984 textbook, which gives no source.
-WHY: [CLARITY] "That figure" reads as Russell's own result in the sentence before; the figure that traces to the textbook is the one the websites repeat. No fact changed. (If the sentence before does not give Russell's figure in your reading, skip this fix.)
+WHY: [CLARITY] "That figure" reads as Russell's own result in the sentence before (about 200 lb, from the 1996 study's 300 g a day). The figure that traces to the 1984 textbook is the 200-pound figure the websites repeat — evidence: data/text/6081426328310316004.txt lines 37 (Wikipedia's 200 pounds points to Thurman 1984) and 204–209 (Russell's own figure from Bruggemann). No fact changed.
 
 === FIX | lessons.md
 OLD: In the post, SunCalc and Shadowmap gave times
