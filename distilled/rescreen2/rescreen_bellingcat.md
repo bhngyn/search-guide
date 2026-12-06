@@ -1,0 +1,217 @@
+# Bellingcat Resources: full re-screen (2026-12-06)
+
+Listing: all 28 pages of https://www.bellingcat.com/category/resources/ fetched (276 articles; saved as `raw/bellingcat/list_*.html`, index in `raw/bellingcat/all.json`). 80 are already cited in the guide and were not re-screened. Of the other 196, 129 were fetched and saved as text (`raw/bellingcat/art/`), and 67 were judged from the title alone (workshops, hiring, podcasts, regional politics, chemistry explainers, and two items rejected earlier for a Protocol conflict). Fetched articles that looked like method or how-to pieces were read in full; tool-launch posts, Python tutorials and announcements were skimmed (opening, headings, caveats) and read further only where a teaching appeared. Each candidate teaching was checked against the full text of the closest techniques in `lessons.md`.
+
+One line per article: date, title, verdict.
+
+## ADD
+
+- 2026-06-30 Burning Forests: Tools for Tracking and Reporting Wildfire Damage — ADD: new technique "Measure a burned area and how badly it burned."
+- 2025-07-04 The Story of a Storm Part II: Visualising Conflict and Displacement Data — ADD: EXTENSION to "Test a dataset for gaps, duplicates and errors before you analyse it." (ACLED and OpenStreetMap limits)
+- 2024-08-30 On Slicks and Satellites: An Open Source Guide to Marine Oil Spill Detection — ADD: EXTENSION to "Look at more than true colour, then confirm." (radar and oil slicks; look-alikes)
+- 2024-08-15 Easy AI: A Simplified Approach to Classifying Images with Off-the-Shelf AI Models — ADD: new technique "Sort a large image set with a zero-shot classifier, and write labels that cover everything."
+- 2024-07-16 Exploring the Skyline: How we Located an Alleged Cartel Member in Dubai — ADD: new technique "Find the camera's height from where the perspective lines cross." (earlier pass wrongly said a case covered it; the guide has no Dubai case)
+- 2024-02-08 Uncovering Illegal Weapons Trafficking Trends in Latin America Through Open Source Research — ADD: EXTENSION to "Turn key queries into alerts." (slang terms; about 5% yield). Database workflow COVERED BY: Tag every verified item from one shared list
+- 2023-08-18 A New Tool Shows What War Has Done to Ukraine's Forests — ADD: second citation (NBR does not show cause) for "Measure a burned area and how badly it burned."
+- 2023-05-11 Peering Beyond the Clouds: A Guide to Bellingcat's Ship Detection Tool — ADD: EXTENSION to "Identify a ship by its IMO number, then follow its track." (radar cross-check against AIS; imagery gap)
+- 2021-03-11 Launching an Open Source Aircraft Database for Venezuela — ADD: EXTENSION to "Track aircraft by their lasting IDs, then rule out routine." (two trackers each hold part of a flight)
+- 2020-10-01 The Disappearance of Quitobaquito Springs: Tracking Hydrologic Change with Google Earth Engine — ADD: EXTENSION to "Look for the competing explanation." (test rival explanations with public data)
+- 2020-08-12 Historic Bombing Runs: The Memphis Belle Case — ADD: new technique "Stitch video frames into one wide view before you geolocate." (filetype:kml tip not proposed: minor)
+- 2019-02-01 Tracking Illicit Transactions With Blockchain: A Guide, Featuring Mueller — ADD: EXTENSION to "Follow crypto donations to the exchange that handled them." (start from an amount and date in an indictment)
+- 2018-06-01 Colangelo's Sock Puppets? Open Source Sleuthing Methods in Recent NBA Scandal — ADD: new technique "Link one person's accounts through the obscure accounts they all follow." + EXTENSION to "Don't let your research alert the subject." (password-recovery trick: REJECT, deceives the platform; Protocol passive-collection principle)
+- 2018-04-19 Methodology: How we Tracked the Illegal Shipment of Sarin Precursor from Belgium to Syria — ADD: new technique "Search trade statistics for a sanctioned product, and check what its code covers."
+- 2017-07-28 HISTINT: Unearthing declassified Soviet military journals in CIA archives — ADD: new technique "Compare differently redacted copies of the same document."
+- 2016-09-05 How to Uncover Corruption Using Open Source Research — ADD: new technique "Compare an official's visible wealth with their declared income." + EXTENSION to "Read company filings, not just the summary." (money-laundering warning signs)
+- 2016-05-03 The Importance of OSINT: Misinformation and Verification of Conflict Media — ADD: new technique "Check who held the place before you accept who attacked it."
+- 2015-08-07 Shadow of a Doubt: Crowdsourcing Time Verification of the MH17 Missile Launch Photo — ADD: new technique "Photograph the same shadow at known times, and compare without seeing the times."
+- 2015-07-25 Searching the Earth: Essential Geolocation Tools for Verification — ADD: new technique "Check the date of your reference imagery before you count a mismatch." (Yomapic/EchoSec/Panoramio parts: REJECT, tools gone)
+- 2015-03-15 How Tall is That Gantry? — ADD: new technique "Measure a structure's height from its shadow in a dated satellite image."
+- 2014-07-15 Geolocation Techniques – Mapping Landmarks — ADD: new technique "Build a map of an area's landmarks before you geolocate many videos from it."
+- 2014-07-09 A Beginner's Guide to Geolocating Videos — ADD: EXTENSION to "Sketch the scene as it would look from above." (sketch the route of a moving camera)
+- 2014-07-09 Verification and Geolocation Tricks and Tips with Google Earth — ADD: second citation for the landmark-map technique; rest COVERED BY: Step through historical imagery to see the sides of things
+
+## COVERED or REJECT
+
+- 2026-12-01 The December Daily: Test Yourself With Our Geolocation Challenge — REJECT: challenge announcement
+- 2026-06-25 How to Use AI to Help Find Civilian Harm — COVERED BY: Check batch output: the first rows and a random sample (same verdict as 2026-12-04; model-building detail is too specialised)
+- 2025-03-05 The Story of a Storm – Part 1: Visualising Climate Data with NASA's Giovanni Tool — REJECT: tool walkthrough (NASA Giovanni rainfall charts); no investigative instruction beyond the tool
+- 2025-03-03 The Bellingcat Open Source Challenge is Back — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2024-12-16 Visualising Tree Cutting, Air Pollution and Mudflows in Kyrgyzstan: Bellingcat's First Hackathon Where Everyone Was A Winner — REJECT: event results
+- 2024-10-15 What's in a Name? Discovering Clues Hidden in Google Maps Image Filenames — REJECT: tool dead (article's own update, Jan 2026: Google no longer exposes filenames)
+- 2024-10-11 From Mauritius to Sudan, You Told Us Where To Look. Here Are the Results — REJECT: imagery showcase, no method
+- 2024-05-17 How to Use Free Satellite Imagery to Monitor the Expansion of West Bank Settlements — COVERED BY: Use dated imagery to find when something changed
+- 2024-03-15 Geolocating a US Far-Right Fight Night — COVERED BY: Collect all readable text, then search the rarest in quotes
+- 2024-03-06 How Code Notebooks Enable Open Source Research — REJECT: explains Colab notebooks; no investigative technique
+- 2024-02-12 Retracing a UK Street 100 Years On — COVERED BY: Date a physical change with dated imagery and maps (NLS maps tool note)
+- 2023-11-29 Bringing Command Line Tools to the Browser and Investigating Russian Courts, Social Media Narratives, and Gaza's Landfills: Here are the Results of Bellingcat's First In-person Hackathon — REJECT: event results
+- 2023-11-15 A New Tool Allows Researchers to Track Damage in Gaza — COVERED BY: Look at more than true colour, then confirm (radar damage flagging, confirm optically)
+- 2023-09-25 We Tasked a Satellite Based on Your Suggestions. Here are the Results — REJECT: imagery showcase, no method
+- 2023-06-16 Investigating India's Army, Instagram Location Searches and Handling Traumatic Imagery: Here are the Results of Bellingcat's Third Hackathon — REJECT: event results
+- 2022-10-06 Automated Map Searches, Scam-Busting Tools and Twitter Search Translations: Here are the Results of Bellingcat's Second Hackathon — REJECT: event results
+- 2022-09-19 Identifying Suspicious Businesses, Reddit Analysis and Tracking Russian Propaganda: Here are the Results of Bellingcat's First Ever Hackathon — REJECT: event results
+- 2022-08-12 These are the Tools Open Source Researchers Say They Need — REJECT: survey of tool wishes, no method
+- 2022-02-17 Help Bellingcat Decide Which Open Source Tools to Build — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2022-02-11 Radar Interference Tracker: A New Open Source Tool to Locate Active Military Radar Systems — REJECT: niche tool launch (military radar interference); its caveats are COVERED BY: Test an analysis tool on dates when nothing happened
+- 2022-01-08 Launching an Open Source Flight Database for Kazakhstan in Wake of Protests — COVERED BY: Track aircraft by their lasting IDs, then rule out routine
+- 2021-11-09 First Steps to Getting Started in Open Source Research — REJECT: community and career advice (set aside 2026-12-04)
+- 2021-11-02 You Told Us Where To Point A Satellite. Here Are The Results — REJECT: imagery showcase, no method
+- 2021-09-21 Bellingcat Can Now Access Specialised Satellite Imagery. Tell Us Where We Should Look — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2021-08-26 The Telltale Traces of the US Military's New 'Bladed' Missile — COVERED BY: Identify ordnance from images, and never go near it (damage pattern is a clue, not proof)
+- 2021-07-06 Help Bellingcat Build Tools For Open Source Investigators! — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2021-05-19 Geofenced Searches on Twitter: A Case Study Detailing South Asia's Covid Crisis — REJECT: tool gone (Twitter geocode search via TWINT)
+- 2021-05-12 An Update from Bellingcat's Anti-Equality Monitoring Project — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2021-04-30 Bellingcat Digital Showcase Series — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2021-04-15 What Oil, Satellite Technology and Iraq can Tell us About Pollution — COVERED BY: Look at more than true colour, then confirm; Test an analysis tool on dates when nothing happened (model points are not confirmed sites)
+- 2021-01-14 Understanding Police Use of 'Less Lethal' Munitions — REJECT: stub linking to a video; no text method
+- 2020-12-14 Hunting the Hunters: How We Identified Navalny's FSB Stalkers — REJECT: relies on purchased leaked personal data (Protocol conflict; same verdict as 2026-12-04)
+- 2020-10-14 Testing Twitter's Methods of Restricting Blocked Links and Domains — REJECT: news experiment, no method
+- 2020-08-28 A Guide to Cholinesterase Inhibitors in Wake of Suspected Alexei Navalny Poisoning — REJECT: chemical-agent science explainer (2026-12-04 verdict kept); judged from title
+- 2020-08-24 Cleared for Takeoff: Exploring Microsoft Flight Simulator 2020's Research Potential — REJECT: article itself finds very limited use for geolocation
+- 2020-08-06 Bellingcat and Newsy Nominated for Emmy Award — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2020-07-28 The Bellingcat Podcast Season 2 – The Hunt — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2020-07-21 The Bellingcat Podcast Season 2 – The Executions — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2020-07-17 BellingChat Episode 5 – That's Not My DM, The Phone Number Is Too Belgian — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2020-07-14 Help Bellingcat Launch its New Website — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2020-07-03 BellingChat Episode 4 – Return to the MH17 Trial, and More Russian Spy Shenanigans — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2020-06-23 How To Track Desert Locust Swarms — COVERED BY: Confirm a fact through independent routes (dataset reports matched to geotagged videos); Twitter geocode search gone
+- 2020-06-16 BellingChat Episode 3 – Hunting the The Salisbury Poisonings Suspects — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2020-06-11 BellingChat Episode 2 – Racism Today — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2020-06-05 BellingChat Episode 1 – MH17: Past, Present, and Future — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2020-03-27 Investigating Coronavirus Fakes And Disinfo? Here Are Some Tools For You — REJECT: link list to other guides
+- 2020-02-24 New Bellingcat Workshops Announced for May – September 2020 — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2020-01-14 Bellingcat Is Hiring: Editor (Europe-Based, Part-Time) – Applications Closed — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2020-01-08 New Bellingcat Workshops Announced for February – April 2020 — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2019-12-26 Guide To Using Reverse Image Search For Investigations — COVERED BY: Run the same image through several engines; Crop to the part other people photograph
+- 2019-11-06 Massive White Supremacist Message Board Leak: How to Access and Interpret the Data — REJECT: leaked personal data (set aside 2026-12-04)
+- 2019-10-31 New Bellingcat Workshop Announced for Washington D.C. — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2019-10-22 Sign Up For CryptOsint Today! — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2019-09-05 New Bellingcat Workshop Announced for London — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2019-09-02 New Bellingcat Workshop Announced for Washington D.C. and London — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2019-08-14 Bellingcat Podcast: MH17, Episode 5 Guide: The Men on the Ground — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2019-08-07 Bellingcat Podcast: MH17, Episode 4 Guide: Manhunt — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2019-07-31 Bellingcat Podcast: MH17, Episode 3 Guide: The Murder Weapon — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2019-07-24 Bellingcat Podcast: MH17, Episode 2 Guide: A Pack of Lies — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2019-07-17 Bellingcat Podcast: MH17, Episode 1 Guide: The People Who Fell From the Sky — REJECT: podcast guide
+- 2019-07-15 New Bellingcat Workshops Announced for Amsterdam and Copenhagen — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2019-06-21 The Most Comprehensive TweetDeck Research Guide In Existence (Probably) — REJECT: tool gone
+- 2019-05-06 New Bellingcat Workshops Announced for Munich, Berkeley, and Zurich — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2019-04-08 Using Phone Contact Book Apps For Digital Research — REJECT: Protocol conflict (2026-12-04 verdict kept); not re-read
+- 2019-03-08 New Bellingcat Workshops Announced for Sydney (April 1-5) and Melbourne (April 8-12) — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2019-02-19 Using the New Russian Facial Recognition Site SearchFace — REJECT: face recognition, Protocol conflict (2026-12-04 verdict kept); not re-read
+- 2019-02-19 Pesticides as Poisons: Analysis of the Gebrev Case — REJECT: chemical-agent science explainer (2026-12-04 verdict kept); judged from title
+- 2019-02-14 Creating Your Own Citizen Database — REJECT: bulk scraping of a voter roll into a personal-data database (Protocol: collect only what is needed)
+- 2019-01-04 New Bellingcat Workshop Announced for Toronto (May 20 – 24) [Workshop Full] — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2018-11-20 Bellingcat is Hiring – Business Director — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2018-11-19 Using Time-Lapse Satellite Imagery To Detect Infrastructure Changes: Case-Studies via Myanmar, Nigeria and the South China Sea — COVERED BY: Use dated imagery to find when something changed; Look at more than true colour, then confirm
+- 2018-11-01 New Bellingcat Workshops Announced for Berlin, London, Washington, and Amsterdam (All workshops now full) — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2018-10-15 Use of Ricin: Is This Amateur Hour? — REJECT: chemical-agent science explainer (2026-12-04 verdict kept); judged from title
+- 2018-09-05 How to Scrape Interactive Geospatial Data — REJECT: developer-tools scraping walkthrough, tool-specific; the archiving point is COVERED BY: Save a copy before the page disappears
+- 2018-08-13 Why are Nerve Agents so Difficult to Make? — REJECT: chemical-agent science explainer (2026-12-04 verdict kept); judged from title
+- 2018-07-27 Bellingcat is Hiring – Editor – Applications Closed — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2018-07-20 New York, Washington, and San Francisco September and October Workshop Details Announced — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2018-07-19 كيفية التحقق رقمياً من انتماء العناصر المسلحة في الصراعات في الشرق الاوسط — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2018-07-04 Getting the Message Out: Coordinating International and Regional Communication in the Syrian Conflict — REJECT: communications essay
+- 2018-06-14 New Spaces Available for Amsterdam and London 5 Day Workshops — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2018-05-01 Additional London 5 Day Workshop Announced for July and US Workshop News — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2018-03-08 Nerve Agents: What are they? — REJECT: chemical-agent science explainer (2026-12-04 verdict kept); judged from title
+- 2018-02-21 New Bellingcat Workshops Announced for London and Amsterdam — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2017-11-13 Daily Quizzes to Train Your Verification Skills — REJECT: announcement (Quiztime is a separate approved source)
+- 2017-09-15 Follow the Bitcoin With Python, BlockExplorer and Webhose.io — REJECT: Python tutorial on dead services (BlockExplorer, Webhose.io)
+- 2017-08-03 Upcoming Bellingcat Open Source Investigation Workshops in Amsterdam, London, and Berlin — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2017-07-31 Automatically Discover Website Connections Through Tracking Codes — COVERED BY: Link anonymous sites through shared tracking IDs (Python automation not needed)
+- 2017-05-03 Amines and Sarin – Hexamine, Isopropylamine, and the Rest… — REJECT: chemical-agent science explainer (2026-12-04 verdict kept); judged from title
+- 2017-04-21 Building a Keyword Monitoring Pipeline with Python, Pastebin and Searx — COVERED BY: Turn key queries into alerts (Python/Searx pipeline is tool-specific)
+- 2017-04-19 Forecasting An Internet Shutdown: An Exercise With Indicators — REJECT: forecasting model, not an investigative technique
+- 2017-04-13 Anatomy of a Sarin Bomb Explosion (Part I) — REJECT: chemical-agent science explainer (2026-12-04 verdict kept); judged from title
+- 2017-03-10 Water Filtration Plants and Risks of a Chlorine Mass-Casualty Event in Donetsk — REJECT: chemical-agent science explainer (2026-12-04 verdict kept); judged from title
+- 2017-02-27 VX Nerve Agent: Frequently Asked Questions — REJECT: chemical-agent science explainer (2026-12-04 verdict kept); judged from title
+- 2016-12-06 Vacuuming Image Metadata from the Wayback Machine — REJECT: Python 2 tutorial; reports no finding. Idea (EXIF from archived images) is COVERED BY: Check an image fully, including its metadata
+- 2016-11-30 There's No Such Thing as a Good Fake – When Publicity Stunts Go Wrong — REJECT: advice to advocacy groups not to stage footage; not a research technique
+- 2016-11-12 Dark Web OSINT Part Four: Using Scikit-Learn to Find Hidden Service Clones — REJECT: OnionScan tutorials, dated (2026-12-04 verdict kept)
+- 2016-09-01 Dark Web OSINT With Python Part Three: Visualization — REJECT: OnionScan tutorials, dated (2026-12-04 verdict kept)
+- 2016-08-11 Dark Web OSINT with Python Part Two: SSH Keys and Shodan — REJECT: OnionScan tutorials, dated (2026-12-04 verdict kept)
+- 2016-07-28 Dark Web OSINT With Python and OnionScan: Part One — REJECT: OnionScan tutorials, dated (2026-12-04 verdict kept)
+- 2016-07-14 A Brief History of Open Source Intelligence — REJECT: history essay
+- 2016-06-01 Expanding Skype Forensics with OSINT and Python: IP Addresses — REJECT: needs a seized Skype database; services gone
+- 2016-05-13 Dataset of Russian Attacks Against Syria's Civilians — COVERED BY: Check an image fully, including its metadata; Listen to a video's sound for clues; Tag every verified item from one shared list
+- 2016-05-02 Expanding Skype Forensics with OSINT: Email Accounts — REJECT: needs a seized Skype database; services gone
+- 2016-04-22 The Russian Ministry of Foreign Affairs Publishes “Their” Evidence of MH17 Fakery — REJECT: published correspondence, no method
+- 2016-04-14 Response from the Russian Ministry of Foreign Affairs to Bellingcat Regarding Fakery Allegations — REJECT: published correspondence, no method
+- 2016-04-12 Automated Reverse Image Search Part 2: Vimeo — REJECT: Python tutorial, tool-specific and dated
+- 2016-03-29 When People Sleep: Determine Facebook Activity Using Google Chrome, Javascript and Python — REJECT: Facebook page-scraping trick from 2016, dated
+- 2016-03-01 Automatically Finding Weapons in Social Media Images Part 2 — REJECT: Python tutorials on a discontinued API
+- 2016-02-03 “That's Not a Cluster Bomb” – The Differences Between OFAB 250-270s and RBK-500s — COVERED BY: Identify ordnance from images, and never go near it
+- 2016-01-22 Using Citizen Science to Assess Environmental Damage in the Syrian Conflict — REJECT: physical sampling in the field, outside online research
+- 2016-01-11 Misattribution, Verification, ISIS, and Madaya — COVERED BY: Separate a borrowed image from the claim it illustrates; Find the first uploader, not the aggregator
+- 2016-01-11 Automatically Finding Weapons in Social Media Images Part 1 — REJECT: Python tutorials on a discontinued API
+- 2015-12-22 Case Study: The Wikipedia page on Sarin — REJECT: chemical-agent science explainer (2026-12-04 verdict kept); judged from title
+- 2015-12-17 Online Identification of Conflict Related Environmental Damage — COVERED BY: Identify unlabelled sites with crowd-sourced maps and signs; Look at more than true colour, then confirm
+- 2015-12-08 Women in OSINT: Diversifying the Field, Part 1 — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2015-12-02 Automatically Reverse Image Search YouTube Videos — REJECT: Python tutorial, tool-specific and dated
+- 2015-10-29 WixFul Thinking: Mining Hidden Wix Pages — REJECT: 2015 quirk of one hosting platform, not verified as current
+- 2015-10-05 Gangs of Detroit: OSINT and Indictment Documents — COVERED BY: Look for the lawsuit; Collect only what the question needs (indictment as source of search terms; Twitter list and geotag steps dated)
+- 2015-10-05 Crowdsourced Geolocation and Analysis of Russian MoD Airstrike Videos from Syria — REJECT: project announcement
+- 2015-09-11 Follow the Money with Python — REJECT: Python tutorial, dated
+- 2015-08-28 Automatically Discover Website Connections Through Tracking Codes — COVERED BY: Link anonymous sites through shared tracking IDs (Python automation not needed)
+- 2015-08-19 Yachtspotting: OSINT Methods in Navalny's Corruption Investigation — COVERED BY: Find people through their groups and companions; Identify a ship by its IMO number, then follow its track (the family-posts lesson is cited through the 2016 corruption guide)
+- 2015-08-13 Using Python to Mine Common Crawl — REJECT: Python tutorial, tool-specific
+- 2015-07-27 Interview with “WowihaY,” the Man Who Narrated MH17 as it Happened — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2015-07-23 Gaming Meets OSINT: Using Python to Help Solve Her Story — REJECT: game walkthrough
+- 2015-06-23 Mapping Where Sex Offenders Can Live — REJECT: Python/Wikimapia API tutorial; no investigative instruction
+- 2015-06-17 Tactical Nuclear Ambiguity (Part II): Mushroom clouds, Flashes, and Bangs — COVERED BY: Check explosion claims against how explosives behave
+- 2015-06-09 Analyzing Bin Ladin's Bookshelf Part 2 — REJECT: Python tutorial on a discontinued API
+- 2015-06-02 Tactical Nuclear Ambiguity: A short history of incidents mistakenly believed to be nuclear detonations — COVERED BY: Check explosion claims against how explosives behave
+- 2015-05-29 Photo Interpretation Student Handbook — REJECT: one-line pointer to a 1944 handbook
+- 2015-05-28 Tankspotting: How to Identify the T-72B3 — COVERED BY: Judge a fighter's side from several features, never one (same rule for vehicle variants)
+- 2015-05-26 Analyzing Bin Ladin's Bookshelf — REJECT: Python tutorial on a discontinued API
+- 2015-05-22 Back of the Envelope on the DPRK's New SLBM — REJECT: missile engineering estimate, too specialised
+- 2015-05-13 Automating Photo Retrieval for Geolocating – Part 2:Wikimapia — REJECT: Panoramio gone; Wikimapia use COVERED BY: Identify unlabelled sites with crowd-sourced maps and signs
+- 2015-05-11 Automating Photo Retrieval for Geolocating – Part 1 Continued: Panoramio — REJECT: Panoramio gone; Wikimapia use COVERED BY: Identify unlabelled sites with crowd-sourced maps and signs
+- 2015-05-08 Manual Reverse Image Search With Google and TinEye — COVERED BY: Run the same image through several engines
+- 2015-05-04 Automating Photo Retrieval for Geolocating – Part 1: Panoramio — REJECT: Panoramio gone; Wikimapia use COVERED BY: Identify unlabelled sites with crowd-sourced maps and signs
+- 2015-04-24 Metadata: MetaUseful & MetaCreepy — COVERED BY: Check an image fully, including its metadata (set aside 2026-12-04)
+- 2015-04-10 There's a Map for That — COVERED BY: Never rely on one imagery provider
+- 2015-03-24 Bellingcat at the SKUP Journalism Festival Talking MH17, Ukraine, Russia, and Propaganda — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2015-03-03 Stunt Geolocation – Verifying the Unverifiable — COVERED BY: Search with big details, confirm with small ones; Treat EXIF GPS as a lead to check
+- 2015-02-12 Ukraine Conflict Vehicle Tracking Project: First Week — REJECT: project announcement (cross-referencing sightings COVERED BY: Tag every verified item from one shared list)
+- 2015-02-06 Ukraine Conflict Vehicle Tracking Project: First Days — REJECT: project announcement (cross-referencing sightings COVERED BY: Tag every verified item from one shared list)
+- 2015-02-03 Bellingcat Launches the Ukraine Conflict Vehicle Tracking Project — REJECT: project announcement (cross-referencing sightings COVERED BY: Tag every verified item from one shared list)
+- 2015-01-25 India's Middle East Foreign Policy — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2015-01-20 A Call to Arms: Open Source Intelligence and Evidence Based Policymaking — REJECT: policy essay
+- 2015-01-20 Social Media and Conflict Zones: The New Evidence Base For Policymaking — REJECT: policy essay
+- 2015-01-12 Fact Checking the Russian Ministry of Defence's July 21st MH17 Press Briefing with Checkdesk — REJECT: project announcement
+- 2014-12-29 Jabhat al-Nusrah: Infighting & Evolving Strategy — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2014-12-10 Investigathon – Follow the Money with David Clinch, Executive Editor of Storyful — REJECT: event video stub
+- 2014-12-10 Investigathon – A Fresh Look at Libel Insurance — REJECT: event video stub
+- 2014-11-25 Investigathon – Near Misses: Tools that Almost Worked — REJECT: event video stub
+- 2014-11-25 Investigathon – War and Pieces – Social Media Investigations — REJECT: event video stub
+- 2014-11-22 Kurdish Independence — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2014-11-14 Political Chaos in Yemen — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2014-11-14 Monitoring Missile Proliferation with Open Source Tools — REJECT: stub pointing to a talk
+- 2014-11-08 Open Source Verification in Arms Control — REJECT: stub pointing to a talk
+- 2014-11-05 Tunisian Politics: Beyond Secular vs. Islamist — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2014-10-27 Countering Violent Extremism — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2014-10-14 Is it Mustard or Not? Guidelines for Assessing Claimed Use of the Mustard Family of Blister Agents — REJECT: chemical-agent science explainer (2026-12-04 verdict kept); judged from title
+- 2014-10-14 Iran Nuclear Negotiations — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2014-10-03 Khorasan, Jabhat al-Nusra, ISIS… — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2014-09-23 Kobani Crisis & Airstrikes in Syria — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2014-09-23 Video Presentation – Open Source Information in Conflict Zones — REJECT: video stub
+- 2014-09-22 Update on the Conflict in Iraq — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2014-09-01 Libyan Crisis Deteriorating — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2014-08-27 Algeria's Challenges & Opportunities — REJECT: news, event, hiring, podcast or regional-politics post, no method; judged from title
+- 2014-08-22 Gun Safety, Self Defense, and Road Marches – Finding an ISIS Training Camp — COVERED BY: Never rely on one imagery provider; Find other people's photos taken from the angle you need
+- 2014-08-15 How to Locate a “Secret” Pro-Russian Training Camp — COVERED BY: Identify unlabelled sites with crowd-sourced maps and signs; Find other people's photos taken from the angle you need
+- 2014-08-12 The Process Of Video Verification – Rabaa, Egypt, August 14th 2013 — COVERED BY: Sketch the scene as it would look from above; List candidate spots, then check each against every clue
+- 2014-08-10 Locating the Rockets Used During the August 21st Sarin Attacks in Damascus — COVERED BY: Rule a place out with a clue that cannot exist there; Find a community that knows the topic; read before posting
+- 2014-08-06 Investigating the MH17 Crash Site with Meedan's Checkdesk — REJECT: project announcement
+- 2014-07-18 Identifying the Location of the MH17 Linked Missile Launcher From One Photograph — COVERED BY: Collect all readable text, then search the rarest in quotes
+
+## Summary
+
+- Articles considered: 196 (all Resources articles not cited in the guide). ADD: 23 articles. COVERED BY: 32. REJECT: 141.
+- Proposed in `techniques_bellingcat.txt`: 13 new techniques and 10 extensions, citing 23 articles not yet in `data/bellingcat_sources.json` (listed in `allowlist_bellingcat.json`). No cases and no tool notes.
+- All 23 cited URLs are in the Resources category; none is an Investigations article.
+- Not re-proposed: anything the 2026-12-04 report rejected for a Protocol conflict (contact-book apps, SearchFace, purchased or leaked personal data). The Twitter password-recovery trick in the 2018 sock-puppet article is also left out, because it means posing to the platform as the account owner.
+- Hedges kept from the sources: the 2015 shadow poll "lacked the rigour of a trial"; the Colangelo accounts were "more likely" run by his wife; the minister's Camaro was declared, so no hidden asset was found; Comtrade figures are self-reported and one code covers two chemicals; NBR does not show cause; the Cape Verde flight identification is "in all likelihood".
+- Dated tools named inside new text: SketchUp (2015 gantry guide; the text says only "free 3D modelling software"), GIMP, Google Earth Pro, Copernicus Browser, QGIS, UN Comtrade, Sentinel-1/2. None was tested in this pass.
+- Possible worked case, not drafted: the Belgian isopropanol shipments (2018 methodology article) has enough concrete steps for a case in People, organizations & specialized collections.
