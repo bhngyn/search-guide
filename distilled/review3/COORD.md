@@ -27,3 +27,5 @@
 - geo: Google Earth web version: line 775 -> "The web version's historical imagery is partial [unverified]." to agree with line 1692; add Earth Pro download end 25 June 2027 (toolkit status) to line 775.
 - geo: ponds cross-link replacement accepted.
 - geo: other small points (400 ft vs 383 ft, ISS arithmetic in source): leave; ISS slip is Russell's and reported faithfully.
+- USER (2026-12-06): archive.today -> [changed] with dated caution; Wayback Machine first, archive.today only as a second copy. Applied.
+- USER (2026-12-06): unsupported [still works] chips -> [unverified]. Applied to 36 notes (toolnotes_status "not in toolkit" plus reviewer-flagged Yandex and photosphere dots); kept 8 with live checks, Russell's Feb 2024 operator list, or basic browser/spreadsheet functions.
