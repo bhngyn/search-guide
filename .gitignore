@@ -11,3 +11,5 @@ __pycache__/
 # Reference PDFs supplied by the user (copyrighted): keep local
 guides/
 distilled/structure/backup/
+# New-source downloads (third-party, keep local)
+distilled/newsources/raw/
