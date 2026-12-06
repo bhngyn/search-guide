@@ -65,9 +65,9 @@
       {"name": "Post type", "rows": [
         {"op": "filter:replies", "ex": "to:username filter:replies", "what": "Only replies. Use it to read a conversation."},
         {"op": "filter:self_threads", "ex": "from:username filter:self_threads", "what": "Only an account's replies to itself, which is how threads are built."},
-        {"op": "conversation_id:", "ex": "conversation_id:<post ID>", "what": "Every reply in the conversation that started with a post."},
+        {"op": "conversation_id:", "ex": "conversation_id:<post ID>", "what": "Posts in the conversation that started with a post: direct replies and replies to those."},
         {"op": "filter:quote / quoted_tweet_id:", "ex": "quoted_tweet_id:<post ID>", "what": "Quote posts, or quotes of one post. Searching for a post's URL without its ?s= ending also finds quotes."},
-        {"op": "filter:nativeretweets / include:nativeretweets", "ex": "from:username filter:nativeretweets", "what": "Only reposts, or reposts as well as other posts. Reportedly covers only the last 7 to 10 days."}
+        {"op": "filter:nativeretweets / include:nativeretweets", "ex": "from:username filter:nativeretweets", "what": "Only reposts, or reposts as well as other posts. Reportedly covers only about the last 7 to 10 days."}
       ]},
       {"name": "Engagement", "rows": [
         {"op": "min_retweets: / min_faves: / min_replies:", "ex": "min_retweets:100", "what": "At least that many reposts, likes or replies. Put a minus in front for at most."},
@@ -81,7 +81,7 @@
         {"op": "filter:safe", "ex": "-filter:safe", "what": "Leaves out posts marked as sensitive. Not reliable."},
         {"op": "filter:spaces", "ex": "filter:spaces", "what": "Posts that share a Space, one of X's live audio rooms."},
         {"op": "source:", "ex": "source:twitter_web_app lang:en", "what": "Posts sent from one app. Use underscores for spaces. Needs another operator to work. Anyone can name an app, so treat it as a clue, not proof."},
-        {"op": "card_name:", "ex": "card_name:poll4choice_text_only", "what": "Posts with a type of card, such as polls (poll2choice to poll4choice), animated_gif, player or summary_large_image. Reportedly covers only the last week."}
+        {"op": "card_name:", "ex": "card_name:poll4choice_text_only", "what": "Posts with a type of card, such as polls (poll2choice to poll4choice), animated_gif, player or summary_large_image. Reportedly covers only the last 7 to 8 days."}
       ]}
     ],
     "gone": "Left out: operators for Vine and Periscope, which have closed (filter:vine, filter:periscope, card_domain:pscp.tv), and the Moments card."

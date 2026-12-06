@@ -1,1 +1,5 @@
 - v2ppl: rename 'Search ad libraries for who pays and whom ads target.' -> 'Search ad libraries for who pays and when ads ran.' (body has nothing on targeting); update every [[...]].
+- Applied all 8 second-pass reviews: 163 fixes, 0 failures.
+- Coordinator: remaining "WITNESS Africa" (3) -> "WITNESS"; "Every few months" (feeds, line 1608) -> "From time to time"; ad-library technique renamed to "... who pays and when ads ran".
+- Dekens "former ... law enforcement" gloss: keep (his own post: "over 20 years at law enforcement").
+- Lens faces note keeps [still works]: supported by the February 2026 post itself.
