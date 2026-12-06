@@ -1,6 +1,6 @@
 === FIX | techniques_mnemonic.txt
 OLD: The second list might hold local journalists, rights defenders and aid workers. Syrian Archive works this way, and never uses a source to verify its own material.
-NEW: The second list might hold citizen journalists, human rights defenders and humanitarian workers. Syrian Archive works this way: the sources it collects material from are not on its list of verifiers.
+NEW: The second list might hold citizen journalists, rights defenders and humanitarian workers. Syrian Archive works this way: the sources it collects material from are not on its list of verifiers.
 WHY: Page section 2 says verifiers are "citizen journalists ... based in Syria and abroad" (not "local"), and only that collection sources "do not comprise part of the database for verification"; "never" is too strong, because the same page says the team contacts sources directly, when possible, to confirm locations.
 
 === FIX | techniques_mnemonic.txt
@@ -20,7 +20,7 @@ WHY: "often" is not in the source; the report shows such posts for these officer
 
 === FIX | techniques_mnemonic.txt
 OLD: The posts put him at the 102nd Regiment in Aleppo through 2016 and at the 147th Regiment by January 2017.
-NEW: Posts from July to November 2016 named him as commander of the 102nd Regiment in Aleppo, and he was appointed to the 147th Regiment by January 2017.
+NEW: Posts from July to November 2016 named him as commander of the 102nd Regiment in Aleppo. He was appointed to the 147th Regiment by January 2017.
 WHY: Source ("102nd Regiment") cites 2016 posts for July, August, October and November, not the whole year; "through 2016" overstates.
 
 === FIX | techniques_mnemonic.txt
@@ -50,7 +50,7 @@ WHY: Source says "Ultimately six posts were identified containing visually-exami
 
 === FIX | cases_alhamidiya.md
 OLD: Free satellite imagery from Copernicus, at 10 metres per pixel, suggested a change near that spot, but was too coarse to confirm it. The team obtained high-resolution imagery. It showed a crater-shaped feature that matched the videos.
-NEW: Satellite imagery from Copernicus, at 10 metres per pixel, suggested there may have been a change near that spot, but was too coarse to confirm it. The team bought high-resolution imagery. It showed what appears to be a crater-shaped feature, in a place that matched the videos.
+NEW: Satellite imagery from Copernicus, at 10 metres per pixel, suggested there may have been a change near that spot, but was too coarse to confirm it. The team bought high-resolution imagery. It showed what looks like a crater-shaped feature, in a place that matched the videos.
 WHY: "Free" is not in the source; source hedges with "may have been a change" and "what appears to be a crater-shaped feature"; "Methodology" says the high-resolution imagery "was purchased".
 
 === FIX | cases_alhamidiya.md
