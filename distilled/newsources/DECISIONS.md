@@ -5,3 +5,4 @@
 - The Dart Center's traumatic-imagery guides are cited at their successor site, gcjt.org (Global Center for Journalism and Trauma), labelled "Dart Center".
 - The Bellingcat Online Investigations Toolkit is used only to check tool-note status and is not cited.
 - The Berkeley Protocol PDF could not be downloaded in this session (the OHCHR server returned an HTML page). Check conflicts against the Protocol citations already in lessons.md.
+- Mnemonic: the 2017 Al-Jinah mosque piece on syrianarchive.org reads as Bellingcat's own work. Leave it out unless the user approves it (pending).
