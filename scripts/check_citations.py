@@ -34,7 +34,7 @@ NEW = [
     ("Verification Handbook", "verificationhandbook", r"https?://datajournalism\.com/read/handbook/verification-[123]" + _U, False),
     ("Eurojust/ICC", "eurojust", r"https?://(?:www\.)?eurojust\.europa\.eu/" + _U, True),
     ("Leiden Guidelines", "leiden", r"https?://(?:www\.)?leiden-guidelines\.com/" + _U, True),
-    ("Mnemonic", "mnemonic", r"https?://(?:www\.)?(?:mnemonic\.org|syrianarchive\.org|yemeniarchive\.org|sudanesearchive\.org|ukrainianarchive\.org)/" + _U, True),
+    ("Mnemonic", "mnemonic", r"https?://(?:www\.|cms\.)?(?:mnemonic\.org|syrianarchive\.org|yemeniarchive\.org|sudanesearchive\.org|ukrainianarchive\.org)/" + _U, True),
     ("Quiztime", "quiztime", r"https?://(?:medium\.com/quiztime/|(?:www\.)?nixintel\.info/)" + _U, False),
     ("Digital Digging", "digitaldigging", r"https?://(?:www\.)?digitaldigging\.org/" + _U, False),
     ("Dart Center", "dart", r"https?://(?:www\.)?gcjt\.org/" + _U, False),
