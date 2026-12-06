@@ -18,3 +18,8 @@
 - ppl: "leave legal conclusions to lawyers": add Eurojust/ICC 2022 p. 7 citation (#page=9; checked: "do not apply legal assessments when gathering factual information").
 - ppl: ICANN RDRS chip -> [unverified] (note says requests not tested).
 - ppl: other unsourced tool-note sentences (USPTO, LinkedIn /in/, trackers changed hands): leave; they are hedges or dated corrections, flag to user.
+- qai: all 24 fixes accepted.
+- qai: AROUND outside slice: line 822 -> "You can also try Google's AROUND(n) operator to find two terms near each other, but check the snippets to see whether it worked."; line 1282 tool note -> "... (2014): [unverified]." (drop "undocumented and inconsistent").
+- qai: operators row AROUND: leave syntax note as fixed; flag both forms to user.
+- qai: alerts technique: add " See: [[Decide for each task whether AI may help]]." before citations if wording permits.
+- qai: habit link suggestions: leave (optional).
