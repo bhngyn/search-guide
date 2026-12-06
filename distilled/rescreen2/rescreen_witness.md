@@ -1,0 +1,123 @@
+# Re-screen: WITNESS library, blog and techpolicy.press (2026-12-06)
+
+Input: `distilled/witness_library/inventory_A.md` to `inventory_D.md` (every teaching marked NEW, and OVERLAP rows said to add a citation-worthy detail), `PLAN.md` (sections C and D), `IMPLEMENTED.md`, and `data/witness_sources.json`. Each candidate was checked against the full text of the closest technique in `lessons.md`. Every ADD was confirmed on the page of the PDF, fetched again from the library on 2026-12-06 into `raw/witness/` and read with `pdftotext -f N -l N`. Page numbers are PDF pages, as in the guide's existing WITNESS citations.
+
+## Verdicts (ADD first)
+
+- AI Detection Tips, pp. 2–3: know what the tool was trained on, what it claims to detect and what evidence it returns; agree rules for conflicting results; check last update and re-test dropped tools; shared record; specialist review — ADD: NEW TECHNIQUE "Learn what a detector covers, and agree how to settle conflicting results" (Images & video). "Treat manipulation detectors as weak evidence" has only the control sample, per-platform versions and minimum length from pp. 1–2.
+- Field Guide, pp. 194–195: Al Arabiya's 2013 Camp Ashraf compilation; four questions about placing clips together; NYT "Watching Syria's War" as contrast — ADD: NEW TECHNIQUE "Check each clip in a compilation, and do not let your own edit mislead" (Verification). The plan held this back "for a later pass"; no technique covers compilations or montage.
+- Archiving guide, p. 71: free downloader apps and browser extensions are often unsafe; check developer, source, last-updated date, permissions — ADD: NEW TECHNIQUE "Check a downloader app or browser extension before you install it" (Opsec).
+- 7 Digital safety tips, p. 10: crossing a border — ADD: NEW TECHNIQUE "Prepare your devices before you cross a border" (Opsec). NOTE for the coordinator: this sheet is a multi-organisation Gaza War Response Resource (credits cpj.org, CC0) hosted in the WITNESS library, not a WITNESS-only publication. The text says so. Drop this block and the next if the user wants such items approved first, as with the judges guide.
+- 7 Digital safety tips, pp. 3–4: look yourself and family up on live and archive sites, alerts on name and address; authenticator app not SMS, security key, print backup codes — ADD: EXTENSION to "Prepare for attacks once your work is public" (same source note as above).
+- Archiving guide, pp. 77–78: limits of Archive Today and the Wayback Machine; no guarantee content stays up; 2024 Internet Archive breach; local copies for substantial use — ADD: EXTENSION to "Archive a post when you first see it". The sentence that an archive copy "may be sufficient" for reference is left out (PLAN conflict 20).
+- Archiving guide, p. 52: if generative AI is used to hide a face or voice, keep the original, log the use, label the result — ADD: EXTENSION to "Cover a face completely, and hide every other route to the person".
+- Internet Shutdowns series, p. 17: a shutdown is often a partial block; OONI and NetBlocks measure disruptions — ADD: EXTENSION to "Expect weaker evidence for footage filmed during an internet shutdown".
+- Field Guide, p. 175: low-quality or low-light video hides edits — ADD: EXTENSION to "Test authenticity: earliest copy, then physical consistency".
+- US Immigration legal guide, pp. 49–50: interview everyone who filmed or handled the footage; sworn declaration from each — ADD: EXTENSION to "Keep a chain-of-custody log for every item".
+- Field Guide, p. 181: consent does not carry over to unexpected uses (prisoner example); consult someone who knows local norms and security — ADD: EXTENSION to "Ask for consent before you republish footage of people".
+- Community-based Approaches, pp. 25–26, and Should I Collect and Archive These Videos?, p. 3: questions before contacting a source; no guarantee of anonymity under a court order; confidentiality agreements and subpoenas — ADD: EXTENSION to "List everyone your work could put at risk".
+- Community-based Approaches, p. 43: a genuine broadcaster watermark does not date footage (Hayder Hamoz, INSM) — ADD: EXTENSION to "Trace a reused image, map or film to its original version".
+- Community-based Approaches, p. 23: collect the same footage from several platforms, since length and clues differ — ADD: EXTENSION to "Gather every video of an event, starting with livestreams". (The detector technique has the per-platform point only for detectors.)
+- Judges guide, p. 28: weather analysis can be unreliable; weather in imagery can be altered — ADD: EXTENSION to "Check the official weather record for the date and place".
+- How To Batch Export Videos from Telegram, p. 2: export does not work for secret chats — ADD: EXTENSION to "Save Telegram media as files, and export whole channels". Cited by the library entry's date, 2023; the PDF prints no date.
+
+- AI Detection Tips, pp. 1–2: control sample, per-platform versions, minimum clip length — COVERED BY: Treat manipulation detectors as weak evidence
+- AI Detection Tips, p. 1: trace earliest version first; several reverse-image engines; negative result is not proof — COVERED BY: Treat manipulation detectors as weak evidence; Run the same image through several engines
+- Things to know before using AI detection tools, p. 3: test audio and video separately — COVERED BY: Check suspect audio twice: is it AI, and is it this person?
+- TRIED overview, p. 3: 36% of cases unreliable — COVERED BY: Treat manipulation detectors as weak evidence
+- TRIED overview, pp. 3–4: media and region shares; Nigeria, Mexico and Ghana examples — REJECT: p. 4 chart text is ambiguous (PLAN section D); examples add no instruction
+- Nepal floods, pp. 4, 10–11: two kinds of detection; makers' detectors; 7 of 13 providers; silence means little — COVERED BY: Try the AI maker's own detector, and treat no result as no answer
+- Nepal floods, p. 8: detector verdicts varied across a three-clip compilation — COVERED BY: Case: The border-post footage that was called AI (obvious-approach field)
+- Nepal floods, p. 13: Gyirong clip; fixed timestamp in a fake — COVERED BY: Case: The border-post footage that was called AI
+- Nepal floods, p. 6: AI fakes recycled between disasters — COVERED BY: Separate a borrowed image from the claim it illustrates (reuse); REJECT as extension: example only
+- Nepal floods, p. 13: run detection and open source verification side by side — COVERED BY: Try the AI maker's own detector, and treat no result as no answer
+- Audio tip sheet (inventory A): removing background noise can change a detector's result — REJECT: the guide already says background noise lowers confidence and to ask for the original; minor
+- Judges guide, p. 14: creation date and available tools; fake content can still be evidence — COVERED BY: Treat manipulation detectors as weak evidence
+- Judges guide, pp. 14–15: what a court tests in a report — COVERED BY: Show your methods and authors if a report may go to court
+- Judges guide, pp. 16–17: Lekki Tollgate viewers; surveillance clocks — COVERED BY: Check the file's details before searching the image
+- Judges guide, pp. 19–20: four source roles; verified badge; anonymous accounts; Cameroon video — COVERED BY: Find the first uploader, not the aggregator
+- Judges guide, p. 21: rerun reverse image searches — COVERED BY: Log how you searched, and rerun the decisive queries
+- Judges guide, pp. 12–13, 20, 22–27, 29: five ways content misleads; geolocation reports; upload stamps; shadows; historical imagery — COVERED BY: Test authenticity: earliest copy, then physical consistency; Convert upload times to the time where the event happened; Work out date and time from shadows; expect two answers
+- Community-based Approaches, p. 70: "Date taken" against "Created" — COVERED BY: Check the file's details before searching the image
+- Community-based Approaches, pp. 85–86: TinEye sort by oldest — COVERED BY: Run the same image through several engines
+- Community-based Approaches, p. 32: download in native format; folder naming pattern — COVERED BY: Download a video with the platform's metadata, and name it by its IDs; Keep one untouched original and work only on copies
+- Community-based Approaches, p. 15: keep the VPN country constant — REJECT: minor
+- Community-based Approaches, p. 14: research accounts with no terms caveat — REJECT: Protocol conflict (PLAN conflict 13)
+- Community-based Approaches, p. 87: always start with Yandex — REJECT: PLAN conflict 14
+- Community-based Approaches, pp. 53, 55: shadows never point south — REJECT: false in the tropics (PLAN conflict 15)
+- Community-based Approaches, p. 37: Kisumu "HELMART CHEMIST" example — REJECT: fewer than four concrete steps; technique covered by Collect all readable text, then search the rarest in quotes
+- Community-based Approaches, pp. 59–66: archiving steps; ways to share — COVERED BY: Describe each saved item so others can use it later
+- Community-based Approaches, pp. 88–95: SunCalc URL editing, photomeasure tool — REJECT: dated tool detail (PLAN section D)
+- Ethical guidelines / Field Guide, pp. 182–183: anonymising checklist; blurring perpetrators — COVERED BY: Cover a face completely, and hide every other route to the person
+- Field Guide, p. 185: perpetrator-made footage — COVERED BY: Show only what the finding needs, and record hard decisions
+- Field Guide, p. 173: removed video may have been withdrawn for safety — COVERED BY: Ask for consent before you republish footage of people
+- Field Guide, p. 173: is it the original upload; uploader history — COVERED BY: Find the first uploader, not the aggregator
+- Field Guide, pp. 63–65, 104–110, 175: slate, shot set, map test, narration as a claim — COVERED BY: Know what verifiable footage contains, and ask your source for it
+- Field Guide, pp. 76–83: collection plan, finding the elements — COVERED BY: List what you must prove, what you hold and what is missing
+- Field Guide, pp. 36–37, 119–121: command responsibility, effective command, Tolimir — COVERED BY: Look for what links leaders to the events
+- Field Guide, pp. 124–129: Bemba notice evidence and failure-to-act indicators — REJECT: needs the primary source (PLAN section D)
+- Field Guide, pp. 23–26: Lubanga age estimation — REJECT: needs the primary source (PLAN section D)
+- Field Guide, p. 54: footage excluded as duplicative or prejudicial — COVERED BY: Separate what a recording shows from what its narrator says; Describe people and evidence in neutral, exact words
+- Field Guide, pp. 140–162: interviewing, question technique, consent process — REJECT: interviewing is out of scope (DECISIONS: no witness-questioning advice)
+- Field Guide, pp. 189–190: share unverified footage with caveats — REJECT: PLAN conflict 16
+- Field Guide, p. 68: integrity before custody — REJECT: PLAN conflict 10
+- Field Guide, pp. 127, 136: publish notice evidence widely — REJECT: PLAN conflict 11
+- Field Guide, pp. 196–197: warn before graphic content; link, do not embed — COVERED BY: Check each clip in a compilation (new, NYT contrast) in part; REJECT the rest: publishing advice, minor
+- Field Guide, pp. 70–71: title, description and tag conventions as a search lead — REJECT: the source instructs uploaders; the search use is the inventory's inference, not in the source
+- Field Guide, pp. 167, 169: offline hand-over — REJECT: filmer-side, minor
+- Ethical guidelines, p. 16: "what we know / what we don't know" format — REJECT: minor; Grade your confidence and keep records already sets the labels
+- Ethical guidelines, p. 17: 2014 Gaza wedding video placed in two towns — REJECT: example needs a primary source
+- Dokmanović case study — COVERED BY: Case: The alibi video and the walnut tree
+- Al Mahdi field note — COVERED BY: List what you must prove, what you hold and what is missing
+- Archiving guide, pp. 73–75: yt-dlp options, cookies, Stacher — COVERED BY: Download a video with the platform's metadata, and name it by its IDs (and its tool note)
+- Archiving guide, pp. 63, 78, 80–81: ask for originals through chat apps; submission details — COVERED BY: Ask the sender for the original file, not a compressed copy
+- Archiving guide, p. 82: securing a public submission form — REJECT: for teams that run intake systems; outside online research
+- Archiving guide, pp. 41–44: hash choice — COVERED BY: Hash each file when you collect it, and recheck it later
+- Archiving guide, pp. 55, 89–94: information packages, BagIt, DART — COVERED BY: Package each item with its documentation (technique citing pp. 55, 89–94)
+- Archiving guide, pp. 55, 87–88, 105, 109–110: do not rename; sync and RAID are not backup; copy with a trusted organisation — COVERED BY: Keep one untouched original and work only on copies
+- Archiving guide, pp. 88, 97, 60, 101, 59: path length, exFAT, field offload — REJECT: storage housekeeping, minor
+- Archiving guide, pp. 94, 110–111: fixity checks, Fixity Pro — COVERED BY: existing tool note citing pp. 94, 110–111
+- Archiving guide, pp. 70, 79, 119, 122: label AI media; graphic-content field — COVERED BY: Describe each saved item so others can use it later
+- Archiving guide, p. 160: AI can undo blurring — COVERED BY: Cover a face completely, and hide every other route to the person
+- Archiving guide, pp. 156–157: transcoding strips metadata — COVERED BY: Check what your own files reveal before you share them
+- Archiving guide, p. 156: context in titles may spare graphic content from takedown — REJECT: uploader-side; the source gives no guarantee
+- Archiving guide, pp. 67–68, and El Grito workbook, pp. 17–19, 24–27: collection policy, retention plan — COVERED BY: Collect only what the question needs; and the Protocol re-screen's new "Write rules for keeping, deleting and sharing data before you collect"
+- Archiving guide, pp. 9–10: Pew link-rot figures — REJECT: figures need checking at Pew (PLAN section D)
+- Quick Guide / Activists' Guide / Environmental Defense Guide archiving chapters — COVERED BY: Keep one untouched original and work only on copies; Describe each saved item so others can use it later (five-year media figure: REJECT, minor)
+- Downloading Livestreams, pp. 5, 8: capture while live; screen-recording caveat; comments — COVERED BY: Gather every video of an event, starting with livestreams
+- Downloading Livestreams, pp. 6–7: OBS and Android details — REJECT: dated tool detail
+- Internet Shutdowns series, pp. 9–12: why shutdown footage is harder to verify; offline location errors; original from the filmer — COVERED BY: Expect weaker evidence for footage filmed during an internet shutdown
+- Internet Shutdowns series: phone set-up, factory reset, offline backup and sharing, Bluetooth risks, documentation-app questions, ProofMode, Tella, eyeWitness — REJECT: filmer-side or app facts dated January 2020 (PLAN section D)
+- Should I Collect and Archive These Videos?, pp. 1–4: seven questions before collecting — COVERED BY: Collect only what the question needs (subpoena point added above)
+- Telegram export, pp. 3–11: Mac build, filters, uncompressed sending — COVERED BY: Save Telegram media as files, and export whole channels; Ask the sender for the original file, not a compressed copy
+- C2PA surveillance report, pp. 11–12: ways credentials expose a person; checking leaves a record — COVERED BY: Check what your own files reveal before you share them
+- C2PA surveillance report, pp. 24–28: scenarios; stripping EXIF leaves the credential — REJECT: illustrative scenarios only (IMPLEMENTED item 13)
+- C2PA explainer, pp. 5–7: manifest structure — COVERED BY: Read content credentials as a file's history, not as proof
+- Ticks or It Didn't Happen, pp. 27, 47–48: analog hole, GPS spoofing, sensor noise pattern — REJECT: 2019 policy report, only skimmed by the inventory; the limits of credentials are already in Read content credentials as a file's history, not as proof
+- Tomorrow's Great Digital Divide (blog) and Five Things 2025 Taught Us (techpolicy.press) — COVERED BY: Read content credentials as a file's history, not as proof; Check suspect audio twice: is it AI, and is it this person?
+- Filming the Aftermath of Aerial Attacks, pp. 8–9, 13: opening statement, horizon, craters in context — COVERED BY: Know what verifiable footage contains, and ask your source for it
+- Filming the Aftermath: double-tap timing, crater and remnant filming, warnings, sketch map — REJECT: filmer-only (PLAN section D)
+- Filming the Aftermath: Khan Sheikhoun note; Kenya ammunition; "Killings They Tweeted" — REJECT: wrong year in the source, or work WITNESS only points to (PLAN section D)
+- US Immigration legal guide, p. 46: other cameras; surveillance footage overwritten within days — COVERED BY: Gather every video of an event, starting with livestreams
+- US Immigration legal guide, pp. 29–30, 47, 80–84: last-minute custody example; releasing a clip to find witnesses; film continuously — REJECT: US litigation examples; filmer-side; the release tactic conflicts with Don't let your research alert the subject
+- Hernandez Cuevas declaration — REJECT: needs the primary source (PLAN section D)
+- 7 Digital safety tips, pp. 7–8: cloud auto-backup; email metadata not encrypted — REJECT: minor; named products are tool-specific
+- Doxxing sheet, pp. 9, 12: burner accounts, denying an account — REJECT: Protocol conflict (PLAN conflict 13)
+- Sharing-footage sheet: four-question test; 2017 misidentified rally-goer; Walter Scott and Eric Garner timing — COVERED BY: Ask for consent before you republish footage of people; examples REJECT: need primary sources (PLAN section D)
+- Concealing Identity, pp. 1, 3: raw footage as liability — REJECT: PLAN conflict 19 (p. 1 already cited for describing footage in words)
+- Interviewing with Care, p. 9: deletion on request — REJECT: PLAN conflict 7
+- Protest, police, election and immigration filming tip sheets (GPS on, passcodes, memory cards, badge numbers, slates) — REJECT: filmer-only, and "turn GPS on" is PLAN conflict 2; what a verifier needs is in Know what verifiable footage contains, and ask your source for it
+- Election sheets: disinformation typology; Kenya subtitle example; "was it forwarded" — REJECT: examples need primary sources; typology gives no instruction; forwarding is covered by Find the first uploader, not the aggregator
+- West Papua report, pp. 14–18: Papuans Behind Bars database; do not force sources onto unfamiliar secure apps — REJECT: one regional collection; the security point is minor
+- Counter-narrative report, pp. 10, 15: reframing through quote-tweets — REJECT: finding about platform dynamics, no instruction
+- Forced-evictions toolkit, p. 41: 114 Rio eviction videos systematised — REJECT: advocacy example, no method detail
+- SGBV guides: gate questions before recording, trauma and memory, context indicators, existing interviews — REJECT: interviewing and testimony are out of scope (DECISIONS); the guide's nearest technique is Recognise sexual violence in material; handle it lawfully
+- SGBV guide, Bemba linkage footage — REJECT: needs the primary source (PLAN section D)
+- SGBV search-term example, p. 48 (terms that flood results) — REJECT: single example; covered in substance by Query craft's result-management techniques
+- Transferring Human Rights Video Online, 2014: eight factors; Internet Archive checksums — REJECT: 2014 tool facts, unverified
+- DatNav (all items: photo of a photo, EXIF checks, subpoena, secondary trauma figure) — REJECT: not a WITNESS publication and not approved as a source (CLAUDE.md and the git log approve only the judges guide)
+- Translations, videos and courses — REJECT: English originals only; none watched (PLAN section D)
+
+## Summary
+
+About 300 NEW or citation-worthy OVERLAP teachings across the four inventories were re-screened, grouped above into 112 lines. 16 ADD: 4 new techniques (detector pre-checks; compilations and montage; vetting downloaders; devices at a border) and 12 extensions. The rest are covered (most by the 20 items and judges-guide extensions already applied) or rejected for scope, date, an earlier Protocol conflict, or a source that is not approved. No worked case is proposed. Three library URLs are new to the allowlist (`allowlist_witness.json`). One decision is needed: the "7 Digital safety tips" sheet is a multi-organisation resource hosted by WITNESS; two blocks depend on it.
