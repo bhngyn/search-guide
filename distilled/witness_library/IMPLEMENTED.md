@@ -27,3 +27,13 @@ All 20 items in `PLAN.md` section B were applied to `distilled/lessons.md`, plus
 
 - `data/witness_sources.json` is not in this checkout. The 16 new entries are in `allowlist_additions.json`.
 - `CLAUDE.md` was not edited (the task limited edits to `lessons.md`, `site/src/*` and `scripts/*`). It still says 46 worked cases and does not list library.witness.org among the WITNESS locations.
+
+## Judges guide (added 2026-12-06, approved by the user)
+
+*Evaluating digital open source imagery: A guide for judges and fact-finders* (Koenig and twelve co-authors, 2024; all rights reserved, paraphrased only) is not a WITNESS publication but is hosted in the WITNESS library. It is cited by its library landing page, so the page labels it "WITNESS", and the text names it as a guide "published in WITNESS's library". Pages were checked with `pdftotext`. Applied by `apply_judges.py`; five extensions:
+
+- "Show your methods and authors if a report may go to court": what a court looks for in an investigator's report (pp. 14–15).
+- "Find the first uploader, not the aggregator": the four source roles, the verified badge, judging anonymous accounts, the 2018 Cameroon video (pp. 19–20).
+- "Check the file's details before searching the image": the Lekki Tollgate example of two metadata viewers giving different dates; surveillance-camera clocks set by hand (pp. 16–17).
+- "Log how you searched, and rerun the decisive queries": rerun reverse image searches, which can find matches later (p. 21).
+- "Treat manipulation detectors as weak evidence": creation date tells you which tools existed; fake or edited content can still be evidence (p. 14).
