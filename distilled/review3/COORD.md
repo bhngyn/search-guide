@@ -23,3 +23,7 @@
 - qai: operators row AROUND: leave syntax note as fixed; flag both forms to user.
 - qai: alerts technique: add " See: [[Decide for each task whether AI may help]]." before citations if wording permits.
 - qai: habit link suggestions: leave (optional).
+- geo: Kyl-Bingaman fix rewritten: name the law in the past tense, no claim that it is still in force (earlier pass cut it as possibly dated); the archaeologists sentence that follows keeps "reduced its restrictions".
+- geo: Google Earth web version: line 775 -> "The web version's historical imagery is partial [unverified]." to agree with line 1692; add Earth Pro download end 25 June 2027 (toolkit status) to line 775.
+- geo: ponds cross-link replacement accepted.
+- geo: other small points (400 ft vs 383 ft, ISS arithmetic in source): leave; ISS slip is Russell's and reported faithfully.

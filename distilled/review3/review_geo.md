@@ -22,7 +22,7 @@ WHY: [CITATION] the technique's example "a list of research stations in Greenlan
 
 === FIX | lessons.md
 OLD: The law can limit a map as well. It notes that a team of archaeologists
-NEW: The law can limit a map as well. The chapter says that a US law in force since 1997, the Kyl-Bingaman Amendment, in effect lets US companies distribute only low-resolution satellite imagery of Israeli-occupied territories, with several exceptions. Google Maps, Bing Maps and Apple Maps are all subject to it. It notes that a team of archaeologists
+NEW: The law can limit a map as well. The chapter describes a 1997 US law, the Kyl-Bingaman Amendment, that limited US companies to distributing low-resolution satellite imagery of Israeli-occupied territories. It notes that a team of archaeologists
 WHY: [ERROR] "that law" in the next clause refers to a law the guide never names, so the sentence cannot be understood or checked — evidence: eti/critical-maps.txt: "a law called the Kyl-Bingaman Amendment (KBA) which was put in force in the 1997. The KBA essentially ensures that US companies are only allowed to disseminate low resolution satellite imagery over Israel-occupied territories (with several exceptions)" and "successful in challenging elements of the Kyl-Bingaman Amendment (KBA) and in reducing its restrictions"
 
 === FIX | lessons.md
