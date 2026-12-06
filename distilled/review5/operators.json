@@ -23,7 +23,7 @@
       {"op": "site:*.domain", "ex": "site:*.un.org", "what": "A star in a site: address stands for one part of the name. Use it to find subdomains."},
       {"op": "site:x -site:www.x", "ex": "site:nyc.gov -site:www.nyc.gov", "what": "Pages on a domain that are not on its www subdomain. A quick way to discover other subdomains."}
     ],
-    "advanced_page": "Google's Advanced Search page (google.com/advanced_search) also filters by language, last update, reading level and usage rights. Verbatim mode (Tools, then All results, then Verbatim) turns off synonyms and spelling correction.",
+    "advanced_page": "Google's Advanced Search page (google.com/advanced_search) also filters by language, last update, reading level and usage rights. Verbatim mode turns off synonyms and spelling correction.",
     "gone": "No longer work: link: (removed 2016), info: (2017), related: (2023), the + operator and the ~ synonym operator, and filetype:csv and filetype:mp3."
   },
   "x": {
@@ -40,7 +40,7 @@
         {"op": "\"... * ...\"", "ex": "\"the * convoy\"", "what": "Wildcard, inside a quoted phrase only."},
         {"op": "-word", "ex": "flood -football", "what": "Leaves out the word, a phrase or another operator."},
         {"op": "#tag / $TAG", "ex": "#MahsaAmini", "what": "A hashtag, or a cashtag for a stock symbol."},
-        {"op": "url:", "ex": "url:youtube.com", "what": "Posts that link to a domain. Works best for domains, short links and YouTube video IDs. Replace a hyphen in a domain with an underscore."},
+        {"op": "url:", "ex": "url:youtube.com", "what": "Posts that link to a domain. Works best for domains, short links and YouTube video IDs. Replace a hyphen in a domain with an underscore, though underscores may not match either."},
         {"op": "lang:", "ex": "lang:ar", "what": "Posts in a language, by two-letter code. X guesses the language, so it is not always right. lang:und finds posts with no detectable language."}
       ]},
       {"name": "Accounts", "rows": [
