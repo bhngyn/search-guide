@@ -1,0 +1,1 @@
+- v2ppl: rename 'Search ad libraries for who pays and whom ads target.' -> 'Search ad libraries for who pays and when ads ran.' (body has nothing on targeting); update every [[...]].
