@@ -131,24 +131,17 @@ NEW: WITNESS's 2025 verification guide notes that TinEye's
 WHY: [CLARITY] "The same" refers to nothing inside this item (the guide is introduced only in the item before it); each item must stand alone — evidence: distilled/prose/STYLE_BRIEF.md, "every item must make sense on its own"; community.pdf PDF pp. 85–86 supports the claim
 
 === FIX | lessons.md
-OLD: Ask whether it captured everything in the image, and tell it to write
-NEW: Ask the AI tool whether it captured everything in the image, and tell it to write
-WHY: [CLARITY] "It" has no referent: the sentences before use the plural "they" for AI assistants and overviews — evidence: STYLE_BRIEF.md item 4 (loose references)
-
-=== FIX | lessons.md
 OLD: In an example from a 2024 guide for judges and fact-finders, written by ten authors, among them Alexa Koenig, and published in WITNESS's library, the University of Essex's Digital Verification Unit checked a video of an event at the Lekki Tollgate in Nigeria.
 NEW: A 2024 guide for judges and fact-finders gives an example. The guide was written by ten authors, among them Alexa Koenig, and is published in WITNESS's library. In the example, the University of Essex's Digital Verification Unit checked a video of an event at the Lekki Tollgate in Nigeria.
 WHY: [CLARITY] One 43-word sentence with three nested clauses before its subject; split into three, no fact changed — evidence: STYLE_BRIEF.md item 6; judges.pdf PDF p. 16 supports the content
 
 === FIX | lessons.md
-OLD: Try several crops quickly. A live-crop tool lets you try many crops very quickly.
-NEW: Try several crops. A live-crop tool, like the one Russell described on Bing in 2018, lets you try many crops very quickly.
-WHY: [CLARITY] The two sentences repeat each other, and "live-crop tool" is not explained; the cited 2018 post is about Bing's crop tool — evidence: data/text/4432120164941021263.txt ("When you select the crop tool, the UI changes to let you do live cropping")
-
-=== FIX | lessons.md
 OLD: Marek Tuszynski's 2020 chapter in the Kit calls that association wrongful.
 NEW: Marek Tuszynski's 2020 chapter in Exposing the Invisible: The Kit, a guide from Tactical Tech, calls that association wrongful.
 WHY: [CLARITY] "The Kit" is not explained anywhere in this item — evidence: CLAUDE.md citation form for Tactical Tech; distilled/newsources/raw/eti/signs-symbols.txt line 78 ("By Marek Tuszynski"), line 895 ("Published March 2020")
+
+=== NOTE
+Two clarity fixes in this slice are already in `review_v2chg.md`, so they are not repeated here (a second block with the same OLD would fail): line 293 "Ask whether it captured everything…" (unclear "it") and line 281 "Try several crops quickly. A live-crop tool…" (repetition). I agree with both. For line 281, "live-crop tool" is still unexplained after that fix; "like the one Russell described on Bing in 2018" would explain it from the cited post.
 
 === NOTE
 Line 487, tool note "Lens refusing to identify faces (2026): [still works]". After the first-pass fix the label and chip no longer fit the body: the body says Lens "does badly with faces" and still identifies famous people, so it does not refuse, and "[still works]" attached to "doing badly" reads oddly. Suggested label: "Lens on faces (2026): [unverified]." followed by the existing sentence. I did not write this as a FIX because it changes a chip.
@@ -176,7 +169,7 @@ Still not verifiable here (Digital Witness not in the container), same eight cit
 - Items in slice: 85 (46 techniques, 8 worked cases, 31 tool notes), plus the chapter introduction.
 - Checked sentence by sentence against the opened source: 45 of 46 techniques, all 8 cases (all fields and steps), and the 16 tool notes that carry a citation. Sources read: SearchReSearch posts in data/text; Bellingcat, techpolicy.press and blog.witness.org pages saved in distilled/review3/raw/img/; WITNESS PDFs (community, judges, field guide, immigration, downloading, aftermath, tips, TRIED, things, Nepal) by PDF page; Verification Handbook 2; Caulfield PDF; Al Jazeera handbook; Berkeley Protocol p. 57 and p. 64; Exposing the Invisible; Dutch OSINT Guy, OSINTme, Quiztime, Nixintel and Digital Digging local copies. Nothing was fetched.
 - Checked by keyword search only, not line by line: "Zoom to full resolution and read everything" (line 299; five posts, first-pass fix already applied), parts of "Crop to the part other people photograph" (281) and "Search video for moving things" (329), and the general-advice sentences in items 285 and 303.
-- Fixes: 30 blocks. By tag: ERROR 4, HEDGE 4 (one shared with CLARITY), MINOR 5, COPY 11 (one shared with CLARITY), CLARITY 6 on their own plus 2 shared.
-- Items with no change needed: 62.
+- Fixes: 28 blocks. By tag: ERROR 4, HEDGE 4 (one shared with CLARITY), MINOR 5, COPY 11 (one shared with CLARITY), CLARITY 4 on their own plus 2 shared. Two further clarity fixes for this slice are in review_v2chg.md.
+- Items with a FIX here: 16 (11 techniques, 4 cases, 1 tool note). Items with no change needed: 69, of which 2 have a clarity fix in review_v2chg.md.
 - Not verifiable: the eight Digital Witness citations; the 15 uncited tool notes; tool currency (no live tests, per the brief).
 - No new conflict with the Berkeley Protocol found. Each error was grepped across the whole guide; none of the wrong claims recurs outside this slice (the "mid-2026" date occurs twice, lines 301 and 454, both fixed above).
