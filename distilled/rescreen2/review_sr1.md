@@ -28,7 +28,8 @@ OLD: He judged that this is not a statistically useful sample for most purposes.
 NEW: He judged that this was not a statistically useful sample for most purposes.
 WHY: Same note: the judgement is about 2017 figures (about 1%, "less than 2%"), so past tense keeps the [unverified] 2017 note honest.
 
-=== DROP | techniques_sr1.txt | **When records conflict, ask the AI to map the contradictions.**
+=== NOTE
+Coordinator: DROP withdrawn (the sr3 duplicate sentences were removed instead, in review_srr234.md). Was: **When records conflict, ask the AI to map the contradictions.**
 WHY: Duplicate of another draft: the EXTENSION to "Write deep-research prompts as a detailed brief." in rescreen2/techniques_sr3.txt adds the same instruction from the same 2026 post ("ask the tool to extract what each source claims and to flag the discrepancies. Tell it not to give you one final number.").
 
 === NOTE
